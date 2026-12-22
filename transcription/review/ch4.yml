@@ -1,0 +1,17 @@
+entry: ch4
+decisions:
+  - pdf_page: 73
+    where: "§ 1, paragraph 'Thousands ...', '1,823 was expressed by ͵αωκγʹ or ͵αωκγ'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed at 300 dpi: no stroke over the second ͵αωκγ (the bar over ρνγ in the same paragraph prints clearly). The transcription had supplied the bar; now kept as printed with a misprint comment, since the sense calls for a stroke."
+  - pdf_page: 74
+    where: "§ 1, footnote on Diophantus' fractions, last line (= 3,069,000/331,776)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "The page prints a bar over ͵θ in 'τϛ̄ . ͵θ̄ μορ.'; added \\overline to θ."
+summary: "Both findings were confirmed on the scan and fixed. The bar over ͵θ in the footnote on PDF 74 was added. The 1,823 numeral on PDF 73 is now kept as printed, with no bar, and marked as a misprint."
