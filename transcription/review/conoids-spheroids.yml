@@ -1,0 +1,31 @@
+entry: conoids-spheroids
+decisions:
+  - pdf_page: 301
+    where: "Lemma to Prop. 2, Cor. 1, results (1) and (2)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: structure
+    note: "The page runs Cor. 1 on through the roman working ('Also ... and therefore ...') to the italic 'It follows from the proposition that ... (2).', before Cor. 2 begins. The working and statement (2) are now inside the corollary's statement, and the em is gone from (2) because the statement is already italic. A comment records that the working is roman on the page."
+  - pdf_page: 303
+    pdf_pages: [303, 304]
+    where: "Prop. 3 (1), 'And this is proved in the elements of conics.'; PDF 304, 'For this is proved in the conics.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints both quotation marks, and <lq/>…<rq/> gives the same output as <q>. Each quotation also contains a footnote, which <lq/>/<rq/> holds without trouble. No convention requires <q>."
+  - pdf_page: 308
+    where: "Prop. 7, 'And this is possible, since BE.ED : EO² > BC.CB' : CO².'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "A <q> cannot contain a display (md). The closing quote is printed at the end of the display line, so the only place to put it is as \\text{”} inside the mrow. The opening <lq/> and the closing ” match the page."
+  - pdf_page: 313
+    where: "Prop. 10, the whole text"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "Prop. 10 has no enunciation. The page sets its text in roman, with only the cited propositions in italics. Inside <statement> the em is reversed: the text comes out italic and the propositions upright. This keeps the contrast, but the faces are swapped. The alternatives are to keep the proposition with its text outside a statement, which PreTeXt's theorem-like elements do not allow, or to replace it with a titled division or paragraphs, which would change the proposition numbering and the cross-references. Someone must decide how the book handles propositions that have no enunciation. The transcription is unchanged."
+summary: "Of four minor markup findings, one is fixed: Cor. 1 of the lemma on PDF 301 now includes its working and statement (2). Two are rejected (the quotations on PDF 303/304 and PDF 308 are right as marked up). One is left as a question: how to render Prop. 10, which has no enunciation, on PDF 313."

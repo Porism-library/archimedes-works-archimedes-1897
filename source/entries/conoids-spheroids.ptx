@@ -1,7 +1,2509 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: ON CONOIDS AND SPHEROIDS. -->
 <chapter xml:id="conoids-spheroids" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On conoids and spheroids</title>
+
+    <!-- page 99 (PDF 291) -->
+    <!-- Original: Introduction*. (the footnote mark is on the heading; PreTeXt allows no footnote in a title, so the note hangs on the first word) -->
+    <paragraphs xml:id="conoids-spheroids-introduction">
+        <title>Introduction</title>
+
+        <p>
+            <lq/>Archimedes<!-- Original: footnote * (on the heading "Introduction") --><fn>The whole of this introductory matter, including the definitions, is translated literally from the Greek text in order that the terminology of Archimedes may be faithfully represented. When this has once been set out, nothing will be lost by returning to modern phraseology and notation. These will accordingly be employed, as usual, when we come to the actual propositions of the treatise.</fn> to Dositheus greeting.
+        </p>
+
+        <p>
+            In this book I have set forth and send you the proofs of the remaining theorems not included in what I sent you before, and also of some others discovered later which, though I had often tried to investigate them previously, I had failed to arrive at because I found their discovery attended with some difficulty. And this is why even the propositions themselves were not published with the rest. But afterwards, when I had studied them with greater care, I discovered what I had failed in before.
+        </p>
+
+        <p>
+            Now the remainder of the earlier theorems were propositions concerning the right-angled conoid [paraboloid of revolution]; but the discoveries which I have now added relate to an obtuse-angled conoid [hyperboloid of revolution] and to spheroidal figures, some of which I call <em>oblong</em> (<foreign xml:lang="grc">παραμάκεα</foreign>) and others <em>flat</em> (<foreign xml:lang="grc">ἐπιπλατέα</foreign>).
+        </p>
+
+        <p>
+            I. Concerning the <em>right-angled conoid</em> it was laid down that, if a section of a right-angled cone [a parabola] be made to revolve about the diameter [axis] which remains fixed and
+            <!-- page 100 (PDF 292) -->
+            return to the position from which it started, the figure comprehended by the section of the right-angled cone is called a <term>right-angled conoid</term>, and the diameter which has remained fixed is called its <term>axis</term>, while its <term>vertex</term> is the point in which the axis meets (<foreign xml:lang="grc">ἅπτεται</foreign>) the surface of the conoid. And if a plane touch the right-angled conoid, and another plane drawn parallel to the tangent plane cut off a segment of the conoid, the <term>base</term> of the segment cut off is defined as the portion intercepted by the section of the conoid on the cutting plane, the <term>vertex</term> [of the segment] as the point in which the first plane touches the conoid, and the <term>axis</term> [of the segment] as the portion cut off within the segment from the line drawn through the vertex of the segment parallel to the axis of the conoid.
+        </p>
+
+        <p>
+            The questions propounded for consideration were
+        </p>
+
+        <p>
+            (1) why, if a segment of the right-angled conoid be cut off by a plane at right angles to the axis, will the segment so cut off be half as large again as the cone which has the same base as the segment and the same axis, and
+        </p>
+
+        <p>
+            (2) why, if two segments be cut off from the right-angled conoid by planes drawn in any manner, will the segments so cut off have to one another the duplicate ratio of their axes.
+        </p>
+
+        <p>
+            II. Respecting the <em>obtuse-angled conoid</em> we lay down the following premisses. If there be in a plane a section of an obtuse-angled cone [a hyperbola], its diameter [axis], and the nearest lines to the section of the obtuse-angled cone [<em>i.e.</em> the asymptotes of the hyperbola], and if, the diameter [axis] remaining fixed, the plane containing the aforesaid lines be made to revolve about it and return to the position from which it started, the nearest lines to the section of the obtuse-angled cone [the asymptotes] will clearly comprehend an isosceles cone whose vertex will be the point of concourse of the nearest lines and whose axis will be the diameter [axis] which has remained fixed. The figure comprehended by the section of the obtuse-angled cone is called an <term>obtuse-angled conoid</term> [hyperboloid of revolution], its <term>axis</term> is the diameter which has remained fixed, and its <term>vertex</term> the point in which the axis meets the surface
+            <!-- page 101 (PDF 293) -->
+            of the conoid. The cone comprehended by the nearest lines to the section of the obtuse-angled cone is called [the cone] <term>enveloping the conoid</term> (<foreign xml:lang="grc">περιέχων τὸ κωνοειδές</foreign>), and the straight line between the vertex of the conoid and the vertex of the cone enveloping the conoid is called [the line] <term>adjacent to the axis</term> (<foreign xml:lang="grc">ποτεοῦσα τῷ ἄξονι</foreign>). And if a plane touch the obtuse-angled conoid, and another plane drawn parallel to the tangent plane cut off a segment of the conoid, the <term>base</term> of the segment so cut off is defined as the portion intercepted by the section of the conoid on the cutting plane, the <term>vertex</term> [of the segment] as the point of contact of the plane which touches the conoid, the <term>axis</term> [of the segment] as the portion cut off within the segment from the line drawn through the vertex of the segment and the vertex of the cone enveloping the conoid; and the straight line between the said vertices is called <term>adjacent to the axis</term>.
+        </p>
+
+        <p>
+            Right-angled conoids are all similar; but of obtuse-angled conoids let those be called similar in which the cones enveloping the conoids are similar.
+        </p>
+
+        <p>
+            The following questions are propounded for consideration,
+        </p>
+
+        <p>
+            (1) why, if a segment be cut off from the obtuse-angled conoid by a plane at right angles to the axis, the segment so cut off has to the cone which has the same base as the segment and the same axis the ratio which the line equal to the sum of the axis of the segment and three times the line adjacent to the axis bears to the line equal to the sum of the axis of the segment and twice the line adjacent to the axis, and
+        </p>
+
+        <p>
+            (2) why, if a segment of the obtuse-angled conoid be cut off by a plane not at right angles to the axis, the segment so cut off will bear to the figure which has the same base as the segment and the same axis, being a segment of a cone<!-- Original: footnote * --><fn>A <em>segment of a cone</em> is defined later (<xref ref="conoids-spheroids-definitions" text="custom">p. 104</xref>).</fn> (<foreign xml:lang="grc">ἀπότμαμα κώνου</foreign>), the ratio which the line equal to the sum of the axis of the segment and three times the line adjacent to the axis bears to the line equal to the sum of the axis of the segment and twice the line adjacent to the axis.
+        </p>
+
+        <!-- page 102 (PDF 294) -->
+        <p>
+            III. Concerning spheroidal figures we lay down the following premisses. If a section of an acute-angled cone [ellipse] be made to revolve about the greater diameter [major axis] which remains fixed and return to the position from which it started, the figure comprehended by the section of the acute-angled cone is called an <term>oblong spheroid</term> (<foreign xml:lang="grc">παραμᾶκες σφαιροειδές</foreign>). But if the section of the acute-angled cone revolve about the lesser diameter [minor axis] which remains fixed and return to the position from which it started, the figure comprehended by the section of the acute-angled cone is called a <term>flat spheroid</term> (<foreign xml:lang="grc">ἐπιπλατὺ σφαιροειδές</foreign>). In either of the spheroids the <term>axis</term> is defined as the diameter [axis] which has remained fixed, the <term>vertex</term> as the point in which the axis meets the surface of the spheroid, the <term>centre</term> as the middle point of the axis, and the <term>diameter</term> as the line drawn through the centre at right angles to the axis. And, if parallel planes touch, without cutting, either of the spheroidal figures, and if another plane be drawn parallel to the tangent planes and cutting the spheroid, the <term>base</term> of the resulting segments is defined as the portion intercepted by the section of the spheroid on the cutting plane, their <term>vertices</term> as the points in which the parallel planes touch the spheroid, and their <term>axes</term> as the portions cut off within the segments from the straight line joining their vertices. And that the planes touching the spheroid meet its surface at one point only, and that the straight line joining the points of contact passes through the centre of the spheroid, we shall prove. Those spheroidal figures are called <term>similar</term> in which the axes have the same ratio to the <sq>diameters.</sq> And let segments of spheroidal figures and conoids be called <term>similar</term> if they are cut off from similar figures and have their bases similar, while their axes, being either at right angles to the planes of the bases or making equal angles with the corresponding diameters [axes] of the bases, have the same ratio to one another as the corresponding diameters [axes] of the bases.
+        </p>
+
+        <p>
+            The following questions about spheroids are propounded for consideration,
+        </p>
+
+        <p>
+            (1) why, if one of the spheroidal figures be cut by a plane
+            <!-- page 103 (PDF 295) -->
+            through the centre at right angles to the axis, each of the resulting segments will be double of the cone having the same base as the segment and the same axis; while, if the plane of section be at right angles to the axis without passing through the centre, (<em>a</em>) the greater of the resulting segments will bear to the cone which has the same base as the segment and the same axis the ratio which the line equal to the sum of half the straight line which is the axis of the spheroid and the axis of the lesser segment bears to the axis of the lesser segment, and (<em>b</em>) the lesser segment bears to the cone which has the same base as the segment and the same axis the ratio which the line equal to the sum of half the straight line which is the axis of the spheroid and the axis of the greater segment bears to the axis of the greater segment;
+        </p>
+
+        <p>
+            (2) why, if one of the spheroids be cut by a plane passing through the centre but not at right angles to the axis, each of the resulting segments will be double of the figure having the same base as the segment and the same axis and consisting of a segment of a cone<!-- Original: footnote * --><fn>See the definition of a <em>segment of a cone</em> (<foreign xml:lang="grc">ἀπότμαμα κώνου</foreign>) on <xref ref="conoids-spheroids-definitions" text="custom">p. 104</xref>.</fn>.
+        </p>
+
+        <p>
+            (3) But, if the plane cutting the spheroid be neither through the centre nor at right angles to the axis, (<em>a</em>) the greater of the resulting segments will have to the figure which has the same base as the segment and the same axis the ratio which the line equal to the sum of half the line joining the vertices of the segments and the axis of the lesser segment bears to the axis of the lesser segment, and (<em>b</em>) the lesser segment will have to the figure with the same base as the segment and the same axis the ratio which the line equal to the sum of half the line joining the vertices of the segments and the axis of the greater segment bears to the axis of the greater segment. And the figure referred to is in these cases also a segment of a cone.<!-- The footnote mark * is printed here too ("cone*."); the one footnote on this page is attached to the first mark, in (2) above. -->
+        </p>
+
+        <p>
+            When the aforesaid theorems are proved, there are discovered by means of them many theorems and problems.
+        </p>
+
+        <p>
+            Such, for example, are the theorems
+        </p>
+
+        <p>
+            (1) that similar spheroids and similar segments both of
+            <!-- page 104 (PDF 296) -->
+            spheroidal figures and conoids have to one another the triplicate ratio of their axes, and
+        </p>
+
+        <p>
+            (2) that in equal spheroidal figures the squares on the <sq>diameters</sq> are reciprocally proportional to the axes, and, if in spheroidal figures the squares on the <sq>diameters</sq> are reciprocally proportional to the axes, the spheroids are equal.
+        </p>
+
+        <p>
+            Such also is the problem, From a given spheroidal figure or conoid to cut off a segment by a plane drawn parallel to a given plane so that the segment cut off is equal to a given cone or cylinder or to a given sphere.
+        </p>
+
+        <p>
+            After prefixing therefore the theorems and directions (<foreign xml:lang="grc">ἐπιτάγματα</foreign>) which are necessary for the proof of them, I will then proceed to expound the propositions themselves to you. Farewell.
+        </p>
+    </paragraphs>
+
+    <!-- Original: DEFINITIONS. (small capitals, on a line of its own, inside the quotation of the letter) -->
+    <paragraphs xml:id="conoids-spheroids-definitions">
+        <title>Definitions</title>
+
+        <p>
+            If a cone be cut by a plane meeting all the sides [generators] of the cone, the section will be either a circle or a section of an acute-angled cone [an ellipse]. If then the section be a circle, it is clear that the segment cut off from the cone towards the same parts as the vertex of the cone will be a cone. But, if the section be a section of an acute-angled cone [an ellipse], let the figure cut off from the cone towards the same parts as the vertex of the cone be called a <term>segment of a cone</term>. Let the <term>base</term> of the segment be defined as the plane comprehended by the section of the acute-angled cone, its <term>vertex</term> as the point which is also the vertex of the cone, and its <term>axis</term> as the straight line joining the vertex of the cone to the centre of the section of the acute-angled cone.
+        </p>
+
+        <p>
+            And if a cylinder be cut by two parallel planes meeting all the sides [generators] of the cylinder, the sections will be either circles or sections of acute-angled cones [ellipses] equal and similar to one another. If then the sections be circles, it is clear that the figure cut off from the cylinder between the parallel planes will be a cylinder. But, if the sections be sections of acute-angled cones [ellipses], let the figure cut off from the cylinder between the parallel planes be called a <term>frustum</term> (<foreign xml:lang="grc">τόμος</foreign>) <term>of a cylinder</term>. And let the <term>bases</term> of the
+            <!-- page 105 (PDF 297) -->
+            frustum be defined as the planes comprehended by the sections of the acute-angled cones [ellipses], and the <term>axis</term> as the straight line joining the centres of the sections of the acute-angled cones, so that the axis will be in the same straight line with the axis of the cylinder.<rq/>
+        </p>
+    </paragraphs>
+
+    <!-- Original: Lemma. -->
+    <lemma xml:id="conoids-spheroids-lemma-1">
+        <statement>
+            <p>
+                If in an ascending arithmetical progression consisting of the magnitudes <m>A_1, A_2, \dots A_n</m> the common difference be equal to the least term <m>A_1</m>, then
+                <md>
+                    <mrow>n \,.\, A_n \amp \lt 2\,(A_1 + A_2 + \dots + A_n),</mrow>
+                    <intertext>and</intertext>
+                    <mrow>\amp > 2\,(A_1 + A_2 + \dots + A_{n-1}).</mrow>
+                </md>
+            </p>
+        </statement>
+    </lemma>
+
     <p>
-        Not yet transcribed (printed pages 99-150).
+        [The proof of this is given incidentally in the treatise <xref ref="spirals" text="custom"><pubtitle>On Spirals</pubtitle></xref>, Prop. 11<!-- XREF: On spirals, Prop. 11 (entry spirals) -->. By placing lines side by side to represent the terms of the progression and then producing each so as to make it equal to the greatest term, Archimedes gives the equivalent of the following proof.
     </p>
+
+    <p>
+        If
+        <md>
+            <mrow>S_n = A_1 + A_2 + \dots + A_{n-1} + A_n,</mrow>
+            <intertext>we have also</intertext>
+            <mrow>S_n = A_n + A_{n-1} + A_{n-2} + \dots + A_1.</mrow>
+            <intertext>And</intertext>
+            <mrow>A_1 + A_{n-1} = A_2 + A_{n-2} = \dots = A_n.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>2S_n = (n + 1)\, A_n,</mrow>
+            <intertext>whence</intertext>
+            <mrow>n \,.\, A_n \lt 2S_n,</mrow>
+            <intertext>and</intertext>
+            <mrow>n \,.\, A_n > 2S_{n-1}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Thus, if the progression is <m>a, 2a, \dots na</m>,
+        <md>
+            <mrow>S_n = \frac{n\,(n + 1)}{2}\, a,</mrow>
+            <intertext>and</intertext>
+            <mrow>n^2 a \amp \lt 2S_n,</mrow>
+            <intertext>but</intertext>
+            <mrow>\amp > 2S_{n-1}.]</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 1. -->
+    <proposition xml:id="conoids-spheroids-prop-1">
+        <statement>
+            <p>
+                If <m>A_1, B_1, C_1, \dots K_1</m> and <m>A_2, B_2, C_2, \dots K_2</m> be two series of magnitudes such that
+                <md>
+                    <!-- Original: (α), a brace grouping the two lines, the tag after a dotted leader -->
+                    <mrow xml:id="conoids-spheroids-p1-eq-alpha">\left.\begin{array}{l} A_1 : B_1 = A_2 : B_2, \\ B_1 : C_1 = B_2 : C_2, \text{ and so on} \end{array}\right\} \tag{\alpha}</mrow>
+                </md>
+                <!-- page 106 (PDF 298) -->
+                and if <m>A_3, B_3, C_3, \dots K_3</m> and <m>A_4, B_4, C_4, \dots K_4</m> be two other series such that
+                <md>
+                    <!-- Original: (β), a brace grouping the two lines, the tag after a dotted leader -->
+                    <mrow xml:id="conoids-spheroids-p1-eq-beta">\left.\begin{array}{l} A_1 : A_3 = A_2 : A_4, \\ B_1 : B_3 = B_2 : B_4, \text{ and so on} \end{array}\right\} \tag{\beta}</mrow>
+                </md>
+                then
+                <md>
+                    <mrow>(A_1 + B_1 + C_1 + \dots + K_1) \amp : (A_3 + B_3 + C_3 + \dots + K_3)</mrow>
+                    <mrow>\amp = (A_2 + B_2 + C_2 + \dots + K_2) : (A_4 + B_4 + \dots + K_4).</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        The proof is as follows.
+    </p>
+
+    <p>
+        Since
+        <md>
+            <mrow>A_3 : A_1 = A_4 : A_2,</mrow>
+            <intertext>and</intertext>
+            <mrow>A_1 : B_1 = A_2 : B_2,</mrow>
+            <intertext>while</intertext>
+            <mrow>B_1 : B_3 = B_2 : B_4,</mrow>
+        </md>
+        we have, <em>ex aequali</em>,
+        <md>
+            <!-- Original: (γ), a brace grouping the two lines (the second begun by "Similarly" at the paragraph indent), the tag after a dotted leader -->
+            <mrow xml:id="conoids-spheroids-p1-eq-gamma">\left.\begin{array}{rl} \amp A_3 : B_3 = A_4 : B_4. \\ \text{Similarly} \amp B_3 : C_3 = B_4 : C_4, \text{ and so on} \end{array}\right\} \tag{\gamma}</mrow>
+        </md>
+    </p>
+
+    <p>
+        Again, it follows from equations <xref ref="conoids-spheroids-p1-eq-alpha" text="custom">(<m>\alpha</m>)</xref> that
+        <md>
+            <mrow>A_1 : A_2 = B_1 : B_2 = C_1 : C_2 = \dots.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>A_1 : A_2 = (A_1 + B_1 + C_1 + \dots + K_1) : (A_2 + B_2 + \dots + K_2),</mrow>
+            <intertext>or</intertext>
+            <mrow>(A_1 + B_1 + C_1 + \dots + K_1) : A_1 = (A_2 + B_2 + C_2 + \dots + K_2) : A_2;</mrow>
+            <intertext>and</intertext>
+            <mrow>A_1 : A_3 = A_2 : A_4,</mrow>
+        </md>
+        while from equations <xref ref="conoids-spheroids-p1-eq-gamma" text="custom">(<m>\gamma</m>)</xref> it follows in like manner that
+        <md>
+            <mrow>A_3 : (A_3 + B_3 + C_3 + \dots + K_3) = A_4 : (A_4 + B_4 + C_4 + \dots + K_4).</mrow>
+        </md>
+    </p>
+
+    <p>
+        By the last three equations, <em>ex aequali</em>,
+        <md>
+            <mrow>(A_1 + B_1 + C_1 + \dots + K_1) \amp : (A_3 + B_3 + C_3 + \dots + K_3)</mrow>
+            <mrow>\amp = (A_2 + B_2 + C_2 + \dots + K_2) : (A_4 + B_4 + C_4 + \dots + K_4).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Cor. -->
+    <corollary xml:id="conoids-spheroids-p1-cor">
+        <statement>
+            <p>
+                If any terms in the third and fourth series corresponding to terms in the first and second be left out, the result is the same. For example, if the last terms <m>K_3</m>, <m>K_4</m> are absent,
+                <md>
+                    <mrow>(A_1 + B_1 + C_1 + \dots + K_1) \amp : (A_3 + B_3 + C_3 + \dots + I_3)</mrow>
+                    <mrow>\amp = (A_2 + B_2 + C_2 + \dots + K_2) : (A_4 + B_4 + C_4 + \dots + I_4),</mrow>
+                </md>
+                where <m>I</m> immediately precedes <m>K</m> in each series.
+            </p>
+        </statement>
+    </corollary>
+    <!-- page 107 (PDF 299) -->
+    <!-- Original: Lemma to Proposition 2. [On Spirals, Prop. 10.] (the bracketed line is centred below the heading) -->
+    <lemma xml:id="conoids-spheroids-lemma-2">
+        <title>to Proposition 2</title>
+        <statement>
+            <p>
+                [<xref ref="spirals" text="custom"><pubtitle>On Spirals</pubtitle></xref>, Prop. 10.]<!-- XREF: On spirals, Prop. 10 (entry spirals) -->
+            </p>
+            <p>
+                If <m>A_1, A_2, A_3, \dots A_n</m> be <m>n</m> lines forming an ascending arithmetical progression in which the common difference is equal to the least term <m>A_1</m>, then
+                <md>
+                    <mrow>(n + 1)\, A_n^2 + A_1(A_1 + A_2 + A_3 + \dots + A_n) \amp</mrow>
+                    <mrow>\amp = 3\,(A_1^2 + A_2^2 + A_3^2 + \dots + A_n^2).</mrow>
+                </md>
+            </p>
+        </statement>
+    </lemma>
+
+    <figure xml:id="conoids-spheroids-fig-1">
+        <caption/>
+        <image source="conoids-spheroids-figure-1" width="58%">
+            <description>
+                <p>A row of vertical lines of equal length, standing side by side and grouped by a brace above them. Read from left to right, the lines are labelled at the foot <m>A_n</m>, <m>A_{n-1}</m>, <m>A_{n-2}</m>, then, after a row of dots, <m>A_3</m>, <m>A_2</m>, <m>A_1</m>. Each line after the first carries a short cross-stroke marking where its original length ends and the part produced begins; the produced parts are labelled at the top <m>A_1</m>, <m>A_2</m>, <m>\dots</m>, <m>A_{n-3}</m>, <m>A_{n-2}</m>, <m>A_{n-1}</m>, so that each line, together with the part added to it, is equal to <m>A_n</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let the lines <m>A_n, A_{n-1}, A_{n-2}, \dots A_1</m> be placed in a row from left to right. Produce <m>A_{n-1}, A_{n-2}, \dots A_1</m> until they are each equal to <m>A_n</m>, so that the parts produced are respectively equal to <m>A_1, A_2, \dots A_{n-1}</m>.
+    </p>
+
+    <p>
+        Taking each line successively, we have
+        <md>
+            <mrow>2A_n^2 \amp = 2A_n^2,</mrow>
+            <mrow>(A_1 + A_{n-1})^2 \amp = A_1^2 + A_{n-1}^2 + 2A_1 \,.\, A_{n-1},</mrow>
+            <mrow>(A_2 + A_{n-2})^2 \amp = A_2^2 + A_{n-2}^2 + 2A_2 \,.\, A_{n-2},</mrow>
+            <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+            <mrow>(A_{n-1} + A_1)^2 \amp = A_{n-1}^2 + A_1^2 + 2A_{n-1} \,.\, A_1.</mrow>
+        </md>
+    </p>
+
+    <!-- page 108 (PDF 300) -->
+    <p>
+        And, by addition,
+        <md>
+            <mrow>(n + 1)\, A_n^2 = 2\,(A_1^2 + A_2^2 + \dots + A_n^2) \amp</mrow>
+            <mrow>\amp + 2A_1 \,.\, A_{n-1} + 2A_2 \,.\, A_{n-2} + \dots + 2A_{n-1} \,.\, A_1.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore, in order to obtain the required result, we have to prove that
+        <md>
+            <mrow>2(A_1 \,.\, A_{n-1} + A_2 \,.\, A_{n-2} + \dots + A_{n-1} \,.\, A_1) + A_1(A_1 + A_2 + A_3 + \dots + A_n) \amp</mrow>
+            <!-- Original: (α), the tag after a dotted leader -->
+            <mrow xml:id="conoids-spheroids-l2-eq-alpha">\amp = A_1^2 + A_2^2 + \dots + A_n^2 \tag{\alpha}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Now
+        <md>
+            <mrow>2A_2 \,.\, A_{n-2} \amp = A_1 \,.\, 4A_{n-2}, \text{ because } A_2 = 2A_1,</mrow>
+            <mrow>2A_3 \,.\, A_{n-3} \amp = A_1 \,.\, 6A_{n-3}, \text{ because } A_3 = 3A_1,</mrow>
+            <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+            <mrow>2A_{n-1} \,.\, A_1 \amp = A_1 \,.\, 2(n - 1)A_1.</mrow>
+        </md>
+    </p>
+
+    <p>
+        It follows that
+        <md>
+            <mrow>2(A_1 \,.\, A_{n-1} + A_2 \,.\, A_{n-2} + \dots + A_{n-1} \,.\, A_1) + A_1(A_1 + A_2 + \dots + A_n) \amp</mrow>
+            <mrow>\amp = A_1 \{A_n + 3A_{n-1} + 5A_{n-2} + \dots + (2n - 1)A_1\}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        And this last expression can be proved to be equal to
+        <md>
+            <mrow>A_1^2 + A_2^2 + \dots + A_n^2.</mrow>
+        </md>
+    </p>
+
+    <p>
+        For
+        <md>
+            <mrow>A_n^2 \amp = A_1(n \,.\, A_n)</mrow>
+            <mrow>\amp = A_1 \{A_n + (n - 1)A_n\}</mrow>
+            <mrow>\amp = A_1 \{A_n + 2(A_{n-1} + A_{n-2} + \dots + A_1)\},</mrow>
+            <mrow>\amp \qquad \text{because } (n - 1)\, A_n = \begin{array}[t]{l} A_{n-1} + A_1 \\ {} + A_{n-2} + A_2 \\ {} + \cdots\cdots\cdots \\ {} + A_1 + A_{n-1}. \end{array}</mrow>
+        </md>
+    </p>
+
+    <p>
+        Similarly
+        <md>
+            <mrow>A_{n-1}^2 \amp = A_1 \{A_{n-1} + 2(A_{n-2} + A_{n-3} + \dots + A_1)\},</mrow>
+            <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+            <mrow>A_2^2 \amp = A_1(A_2 + 2A_1),</mrow>
+            <mrow>A_1^2 \amp = A_1 \,.\, A_1;</mrow>
+        </md>
+        whence, by addition,
+        <md>
+            <mrow>A_1^2 + A_2^2 + A_3^2 + \dots + A_n^2 \amp</mrow>
+            <mrow>\amp = A_1 \{A_n + 3A_{n-1} + 5A_{n-2} + \dots + (2n - 1)A_1\}.</mrow>
+        </md>
+    </p>
+
+    <!-- page 109 (PDF 301) -->
+    <p>
+        Thus the equation marked <xref ref="conoids-spheroids-l2-eq-alpha" text="custom">(<m>\alpha</m>)</xref> above is true; and it follows that
+        <md>
+            <mrow>(n + 1)\, A_n^2 + A_1(A_1 + A_2 + A_3 + \dots + A_n) = 3\,(A_1^2 + A_2^2 + \dots + A_n^2).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Cor. 1. -->
+    <corollary xml:id="conoids-spheroids-l2-cor-1">
+        <statement>
+            <p>
+                From this it is evident that
+                <md>
+                    <!-- Original: (1), the tag after a dotted leader -->
+                    <mrow xml:id="conoids-spheroids-l2-eq-1">n \,.\, A_n^2 \lt 3\,(A_1^2 + A_2^2 + \dots + A_n^2) \tag{1}.</mrow>
+                </md>
+            </p>
+            <!-- The working from "Also" to "and therefore ..." is in roman type on the page; Cor. 1 runs on through result (2). -->
+            <p>
+                Also
+                <md>
+                    <mrow>A_n^2 = A_1 \{A_n + 2(A_{n-1} + A_{n-2} + \dots + A_1)\}, \text{ as above,}</mrow>
+                    <intertext>so that</intertext>
+                    <mrow>A_n^2 > A_1(A_n + A_{n-1} + \dots + A_1),</mrow>
+                </md>
+                and therefore
+                <md>
+                    <mrow>A_n^2 + A_1(A_1 + A_2 + \dots + A_n) \lt 2A_n^2.</mrow>
+                </md>
+            </p>
+            <!-- The next sentence is in italics on the page, the second statement of Cor. 1. -->
+            <p>
+                It follows from the proposition that
+                <md>
+                    <!-- Original: (2), the tag after a dotted leader -->
+                    <mrow xml:id="conoids-spheroids-l2-eq-2">n \,.\, A_n^2 > 3\,(A_1^2 + A_2^2 + \dots + A_{n-1}^2) \tag{2}.</mrow>
+                </md>
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2. -->
+    <corollary xml:id="conoids-spheroids-l2-cor-2">
+        <statement>
+            <p>
+                All these results will hold if we substitute <em>similar figures</em> for squares on all the lines; for similar figures are in the duplicate ratio of their sides.
+            </p>
+        </statement>
+    </corollary>
+
+    <p>
+        [In the above proposition the symbols <m>A_1, A_2, \dots A_n</m> have been used instead of <m>a, 2a, 3a, \dots na</m> in order to exhibit the geometrical character of the proof; but, if we now substitute the latter terms in the various results, we have (1)
+        <md>
+            <mrow>(n + 1)\, n^2 a^2 + a\,(a + 2a + \dots + na) \amp</mrow>
+            <mrow>\amp = 3\,\{a^2 + (2a)^2 + (3a)^2 + \dots + (na)^2\}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>a^2 + (2a)^2 + (3a)^2 + \dots + (na)^2 \amp</mrow>
+            <mrow>\amp = \frac{a^2}{3} \left\{(n + 1)\, n^2 + \frac{n\,(n + 1)}{2}\right\}</mrow>
+            <mrow>\amp = a^2 \,.\, \frac{n\,(n + 1)\,(2n + 1)}{6}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Also (2)
+        <md>
+            <mrow>n^3 \lt 3\,(1^2 + 2^2 + 3^2 + \dots + n^2),</mrow>
+        </md>
+        and (3)
+        <md>
+            <mrow>n^3 > 3\,(1^2 + 2^2 + 3^2 + \dots + \overline{n - 1}|^2).]</mrow>
+        </md>
+    </p>
+    <!-- page 110 (PDF 302) -->
+    <!-- Original: Proposition 2. -->
+    <proposition xml:id="conoids-spheroids-prop-2">
+        <statement>
+            <p>
+                If <m>A_1, A_2 \dots A_n</m> be any number of areas such that<!-- Original: footnote * --><fn>The phraseology of Archimedes here is that associated with the traditional method of application of areas: <foreign xml:lang="grc">εἴ κα...παρ᾽ ἑκάσταν αὐτᾶν παραπέσῃ τι χωρίον ὑπερβάλλον εἴδει τετραγώνῳ</foreign>, <q>if to each of the lines there be applied a space [rectangle] exceeding by a square figure.</q> Thus <m>A_1</m> is a rectangle of height <m>x</m> applied to a line <m>a</m> but overlapping it so that the base extends a distance <m>x</m> beyond <m>a</m>.</fn>
+                <md>
+                    <mrow>A_1 \amp = ax + x^2,</mrow>
+                    <mrow>A_2 \amp = a \,.\, 2x + (2x)^2,</mrow>
+                    <mrow>A_3 \amp = a \,.\, 3x + (3x)^2,</mrow>
+                    <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+                    <mrow>A_n \amp = a \,.\, nx + (nx)^2,</mrow>
+                </md>
+                then
+                <md>
+                    <mrow>n \,.\, A_n : (A_1 + A_2 + \dots + A_n) \lt (a + nx) : \left(\frac{a}{2} + \frac{nx}{3}\right),</mrow>
+                    <intertext>and</intertext>
+                    <mrow>n \,.\, A_n : (A_1 + A_2 + \dots + A_{n-1}) > (a + nx) : \left(\frac{a}{2} + \frac{nx}{3}\right).</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For, by the <xref ref="conoids-spheroids-lemma-1" text="custom">Lemma immediately preceding Prop. 1</xref>,
+        <md>
+            <mrow>n \,.\, anx \amp \lt 2\,(ax + a \,.\, 2x + \dots + a \,.\, nx),</mrow>
+            <intertext>and</intertext>
+            <mrow>\amp > 2\,(ax + a \,.\, 2x + \dots + a \,.\, \overline{n - 1}\, x).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Also, by the <xref ref="conoids-spheroids-lemma-2" text="custom">Lemma preceding this proposition</xref>,
+        <md>
+            <mrow>n \,.\, (nx)^2 \amp \lt 3\,\{x^2 + (2x)^2 + (3x)^2 + \dots + (nx)^2\}</mrow>
+            <intertext>and</intertext>
+            <mrow>\amp > 3\,\{x^2 + (2x)^2 + \dots + (\overline{n - 1}\, x)^2\}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Hence
+        <md>
+            <mrow>\frac{an^2x}{2} + \frac{n\,(nx)^2}{3} \lt [(ax + x^2) + \{a \,.\, 2x + (2x)^2\} + \dots + \{a \,.\, nx + (nx)^2\}],</mrow>
+            <intertext>and</intertext>
+            <mrow>> [(ax + x^2) + \{a \,.\, 2x + (2x)^2\} + \dots + \{a \,.\, \overline{n - 1}\, x + (\overline{n - 1}\, x)^2\}],</mrow>
+            <intertext>or</intertext>
+            <mrow>\frac{an^2x}{2} + \frac{n\,(nx)^2}{3} \amp \lt A_1 + A_2 + \dots + A_n,</mrow>
+            <intertext>and</intertext>
+            <mrow>\amp > A_1 + A_2 + \dots + A_{n-1}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        It follows that
+        <md>
+            <mrow>n \,.\, A_n : (A_1 + A_2 + \dots + A_n) \lt n\,\{a \,.\, nx + (nx)^2\} : \left\{\frac{an^2x}{2} + \frac{n\,(nx)^2}{3}\right\},</mrow>
+            <intertext>or</intertext>
+            <mrow>n \,.\, A_n : (A_1 + A_2 + \dots + A_n) \lt (a + nx) : \left(\frac{a}{2} + \frac{nx}{3}\right);</mrow>
+            <intertext>also</intertext>
+            <mrow>n \,.\, A_n : (A_1 + A_2 + \dots + A_{n-1}) > (a + nx) : \left(\frac{a}{2} + \frac{nx}{3}\right).</mrow>
+        </md>
+    </p>
+    <!-- page 111 (PDF 303) -->
+    <!-- Original: Proposition 3. -->
+    <proposition xml:id="conoids-spheroids-prop-3">
+        <statement>
+            <p>
+                (1) If <m>TP</m>, <m>TP'</m> be two tangents to any conic meeting in <m>T</m>, and if <m>Qq</m>, <m>Q'q'</m> be any two chords parallel respectively to <m>TP</m>, <m>TP'</m> and meeting in <m>O</m>, then
+                <md>
+                    <mrow>QO \,.\, Oq : Q'O \,.\, Oq' = TP^2 : TP'^2.</mrow>
+                </md>
+            </p>
+            <!-- The next line is in roman type. -->
+            <p>
+                <lq/>And this is proved in the elements of conics<!-- Original: footnote * --><fn><em>i.e.</em> in the treatises on conics by Aristaeus and Euclid.</fn>.<rq/>
+            </p>
+            <p>
+                (2) If <m>QQ'</m> be a chord of a parabola bisected in <m>V</m> by the diameter <m>PV</m>, and if <m>PV</m> be of constant length, then the areas of the triangle <m>PQQ'</m> and of the segment <m>PQQ'</m> are both constant whatever be the direction of <m>QQ'</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>ABB'</m> be the particular segment of the parabola whose vertex is <m>A</m>, so that <m>BB'</m> is bisected perpendicularly by the axis at the point <m>H</m>, where <m>AH = PV</m>.
+    </p>
+
+    <p>
+        Draw <m>QD</m> perpendicular to <m>PV</m>.
+    </p>
+
+    <figure xml:id="conoids-spheroids-fig-2">
+        <caption/>
+        <image source="conoids-spheroids-figure-2" width="50%">
+            <description>
+                <p>An arc of a parabola with its vertex <m>A</m> at the left and its axis running horizontally to the right through <m>A</m>, <m>N</m>, <m>M'</m>, <m>O</m>, <m>H</m>, <m>M</m>; <m>T</m> is on the axis just to the left of <m>A</m>. The chord <m>BB'</m> is vertical, bisected by the axis at <m>H</m>. A second chord <m>QQ'</m> runs from <m>Q</m> at the upper right to <m>Q'</m> at the lower left, crossing the axis at <m>O</m>; it is bisected at <m>V</m> by the horizontal diameter <m>PV</m>, which starts from <m>P</m> on the curve and runs on to <m>D</m>, the foot of the perpendicular <m>QD</m>. <m>QM</m> (dotted below <m>D</m>), <m>Q'M'</m> (dotted) and <m>PN</m> are ordinates to the axis. The tangent at <m>A</m> rises vertically to <m>E</m> on <m>PV</m> produced; the tangent at <m>P</m> meets the axis in <m>T</m>, crossing <m>AE</m> at <m>C</m>. Lines join <m>P</m> to <m>Q</m> and <m>Q'</m>, <m>A</m> to <m>B</m> and <m>B'</m>. To the right stand two vertical lines labelled <m>p_a</m> and <m>p</m>, the second the longer.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let <m>p_a</m> be the parameter of the principal ordinates, and let <m>p</m> be another line of such length that
+        <md>
+            <mrow>QV^2 : QD^2 = p : p_a;</mrow>
+        </md>
+        it will then follow that <m>p</m> is equal to the parameter of the ordinates to the diameter <m>PV</m>, <em>i.e.</em> those which are parallel to <m>QV</m>.
+    </p>
+
+    <!-- page 112 (PDF 304) -->
+    <p>
+        <lq/>For this is proved in the conics<!-- Original: footnote * --><fn>The theorem which is here assumed by Archimedes as known can be proved in various ways. <!-- new paragraph in the original -->(1) It is easily deduced from Apollonius I. 49 (cf. <pubtitle>Apollonius of Perga</pubtitle>, pp. liii, 39). If in the figure the tangents at <m>A</m> and <m>P</m> be drawn, the former meeting <m>PV</m> in <m>E</m>, and the latter meeting the axis in <m>T</m>, and if <m>AE</m>, <m>PT</m> meet at <m>C</m>, the proposition of Apollonius is to the effect that <!-- displayed in the original --><m>CP : PE = p : 2PT,</m> where <m>p</m> is the parameter of the ordinates to <m>PV</m>. <!-- new paragraph in the original -->(2) It may be proved independently as follows. <!-- new paragraph in the original -->Let <m>QQ'</m> meet the axis in <m>O</m>, and let <m>QM</m>, <m>Q'M'</m>, <m>PN</m> be ordinates to the axis. <!-- new paragraph in the original -->Then <!-- displayed in the original --><m>AM : AM' = QM^2 : Q'M'^2 = OM^2 : OM'^2,</m> whence <!-- displayed in the original, two lines --><m>AM : MM' = OM^2 : OM^2 - OM'^2 = OM^2 : (OM - OM') \,.\, MM',</m> so that <!-- displayed in the original --><m>OM^2 = AM \,.\, (OM - OM').</m> That is to say, <!-- displayed in the original --><m>(AM - AO)^2 = AM \,.\, (AM + AM' - 2AO),</m> or <!-- displayed in the original --><m>AO^2 = AM \,.\, AM'.</m> <!-- new paragraph in the original -->And, since <m>QM^2 = p_a \,.\, AM</m>, and <m>Q'M'^2 = p_a \,.\, AM'</m>, it follows that <!-- displayed in the original, the label (α) after a dotted leader --><m>QM \,.\, Q'M' = p_a \,.\, AO \qquad (\alpha).</m> <!-- new paragraph in the original -->Now <!-- displayed in the original, four lines --><m>QV^2 : QD^2 = QV^2 : \left(\frac{QM + Q'M'}{2}\right)^2 = QV^2 : \left(\frac{QM - Q'M'}{2}\right)^2 + QM \,.\, Q'M' = QV^2 : (PN^2 + QM \,.\, Q'M') = p \,.\, PV : p_a \,.\, (AN + AO)</m>, by (<m>\alpha</m>). <!-- new paragraph in the original -->But <!-- displayed in the original --><m>PV = TO = AN + AO.</m> <!-- new paragraph in the original -->Therefore <!-- displayed in the original --><m>QV^2 : QD^2 = p : p_a.</m></fn>.<rq/>
+    </p>
+
+    <p>
+        Thus
+        <md>
+            <mrow>QV^2 = p \,.\, PV.</mrow>
+        </md>
+        And <m>BH^2 = p_a \,.\, AH</m>, while <m>AH = PV</m>.
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>QV^2 : BH^2 = p : p_a.</mrow>
+            <intertext>But</intertext>
+            <mrow>QV^2 : QD^2 = p : p_a;</mrow>
+            <intertext>hence</intertext>
+            <mrow>BH = QD.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Thus
+        <md>
+            <mrow>BH \,.\, AH = QD \,.\, PV,</mrow>
+            <intertext>and therefore</intertext>
+            <mrow>\triangle ABB' = \triangle PQQ';</mrow>
+        </md>
+        that is, the area of the triangle <m>PQQ'</m> is constant so long as <m>PV</m> is of constant length.
+    </p>
+
+    <p>
+        Hence also the area of the segment <m>PQQ'</m> is constant under the same conditions; for the segment is equal to <m>\frac{4}{3} \triangle PQQ'</m>. [<xref ref="quadrature-parabola" text="custom"><pubtitle>Quadrature of the Parabola</pubtitle></xref>, Prop. 17 or 24.]<!-- XREF: Quadrature of the Parabola, Props. 17 and 24 (entry quadrature-parabola) -->
+    </p>
+    <!-- page 113 (PDF 305) -->
+    <!-- Original: Proposition 4. -->
+    <proposition xml:id="conoids-spheroids-prop-4">
+        <statement>
+            <p>
+                The area of any ellipse is to that of the auxiliary circle as the minor axis to the major.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>AA'</m> be the major and <m>BB'</m> the minor axis of the ellipse, and let <m>BB'</m> meet the auxiliary circle in <m>b</m>, <m>b'</m>.
+    </p>
+
+    <p>
+        Suppose <m>O</m> to be such a circle that
+        <md>
+            <mrow>(\text{circle } AbA'b') : O = CA : CB.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Then shall <m>O</m> be equal to the area of the ellipse.
+    </p>
+
+    <p>
+        For, if not, <m>O</m> must be either greater or less than the ellipse.
+    </p>
+
+    <p>
+        I. If possible, let <m>O</m> be greater than the ellipse.
+    </p>
+
+    <p>
+        We can then inscribe in the circle <m>O</m> an equilateral polygon of <m>4n</m> sides such that its area is greater than that of the ellipse. [cf. <xref ref="sphere-cylinder-1" text="custom"><pubtitle>On the Sphere and Cylinder</pubtitle>, I. 6</xref>.]<!-- XREF: On the sphere and cylinder I, Prop. 6 (entry sphere-cylinder-1) -->
+    </p>
+
+    <figure xml:id="conoids-spheroids-fig-3">
+        <caption/>
+        <image source="conoids-spheroids-figure-3" width="95%">
+            <description>
+                <p>Two drawings side by side. On the left, an ellipse with major axis <m>AA'</m> (horizontal) and minor axis <m>BB'</m> (vertical) crossing at the centre <m>C</m>, inside its auxiliary circle, which meets <m>BB'</m> produced in <m>b</m> above and <m>b'</m> below. A polygon <m>A e f b g h A' \dots</m> is inscribed in the circle, and the corresponding polygon <m>A E F B G H A' \dots</m> in the ellipse. Vertical perpendiculars drop from <m>e</m>, <m>f</m> (and the corresponding points on the right) to the axis at <m>M</m>, <m>N</m>, passing through <m>E</m>, <m>F</m> on the ellipse. On the right, a circle with centre <m>O</m>, its two perpendicular diameters drawn dotted, and an equilateral polygon inscribed in it.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let this be done, and inscribe in the auxiliary circle of the ellipse the polygon <m>AefbghA' \dots</m> similar to that inscribed in <m>O</m>. Let the perpendiculars <m>eM</m>, <m>fN</m>,<m>\dots</m> on <m>AA'</m> meet the ellipse in <m>E</m>, <m>F</m>,<m>\dots</m> respectively. Join <m>AE</m>, <m>EF</m>, <m>FB</m>,<m>\dots</m>.
+    </p>
+
+    <p>
+        Suppose that <m>P'</m> denotes the area of the polygon inscribed in the auxiliary circle, and <m>P</m> that of the polygon inscribed in the ellipse.
+    </p>
+
+    <!-- page 114 (PDF 306) -->
+    <p>
+        Then, since all the lines <m>eM</m>, <m>fN</m>,<m>\dots</m> are cut in the same proportions at <m>E</m>, <m>F</m>,<m>\dots</m>,
+        <em>i.e.</em>
+        <md>
+            <mrow>eM : EM = fN : FN = \dots = bC : BC,</mrow>
+        </md>
+        the pairs of triangles, as <m>eAM</m>, <m>EAM</m>, and the pairs of trapeziums, as <m>eMNf</m>, <m>EMNF</m>, are all in the same ratio to one another as <m>bC</m> to <m>BC</m>, or as <m>CA</m> to <m>CB</m>.
+    </p>
+
+    <p>
+        Therefore, by addition,
+        <md>
+            <mrow>P' : P = CA : CB.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Now
+        <md>
+            <mrow>P' : (\text{polygon inscribed in } O) \amp</mrow>
+            <mrow>\amp = (\text{circle } AbA'b') : O</mrow>
+            <mrow>\amp = CA : CB, \text{ by hypothesis.}</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore <m>P</m> is equal to the polygon inscribed in <m>O</m>.
+    </p>
+
+    <p>
+        But this is impossible, because the latter polygon is by hypothesis greater than the ellipse, and <em>a fortiori</em> greater than <m>P</m>.
+    </p>
+
+    <p>
+        Hence <m>O</m> is not greater than the ellipse.
+    </p>
+
+    <p>
+        II. If possible, let <m>O</m> be less than the ellipse.
+    </p>
+
+    <p>
+        In this case we inscribe in the <em>ellipse</em> a polygon <m>P</m> with <m>4n</m> equal sides such that <m>P > O</m>.
+    </p>
+
+    <p>
+        Let the perpendiculars from the angular points on the axis <m>AA'</m> be produced to meet the auxiliary circle, and let the corresponding polygon (<m>P'</m>) in the circle be formed.
+    </p>
+
+    <p>
+        Inscribe in <m>O</m> a polygon similar to <m>P'</m>.
+    </p>
+
+    <p>
+        Then
+        <md>
+            <mrow>P' : P \amp = CA : CB</mrow>
+            <mrow>\amp = (\text{circle } AbA'b') : O, \text{ by hypothesis,}</mrow>
+            <mrow>\amp = P' : (\text{polygon inscribed in } O).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore the polygon inscribed in <m>O</m> is equal to the polygon <m>P</m>; which is impossible, because <m>P > O</m>.
+    </p>
+
+    <p>
+        Hence <m>O</m>, being neither greater nor less than the ellipse, is equal to it; and the required result follows.
+    </p>
+    <!-- page 115 (PDF 307) -->
+    <!-- Original: Proposition 5. -->
+    <proposition xml:id="conoids-spheroids-prop-5">
+        <statement>
+            <p>
+                If <m>AA'</m>, <m>BB'</m> be the major and minor axis of an ellipse respectively, and if <m>d</m> be the diameter of any circle, then
+                <md>
+                    <mrow>(\text{area of ellipse}) : (\text{area of circle}) = AA' \,.\, BB' : d^2.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For
+        <md>
+            <mrow>(\text{area of ellipse}) : (\text{area of auxiliary circle}) \amp = BB' : AA'</mrow>
+            <mrow>\amp = AA' \,.\, BB' : AA'^2.</mrow>
+        </md>
+        [<xref ref="conoids-spheroids-prop-4" text="custom">Prop. 4</xref>]<!-- The reference is printed at the right of the first line of the display. -->
+    </p>
+
+    <p>
+        And
+        <md>
+            <mrow>(\text{area of aux. circle}) : (\text{area of circle with diam. } d) = AA'^2 : d^2.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore the required result follows <em>ex aequali</em>.
+    </p>
+
+    <!-- Original: Proposition 6. -->
+    <proposition xml:id="conoids-spheroids-prop-6">
+        <statement>
+            <p>
+                The areas of ellipses are as the rectangles under their axes.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        This follows at once from Props. <xref ref="conoids-spheroids-prop-4" text="custom">4</xref>, <xref ref="conoids-spheroids-prop-5" text="custom">5</xref>.
+    </p>
+
+    <!-- Original: Cor. -->
+    <corollary xml:id="conoids-spheroids-p6-cor">
+        <statement>
+            <p>
+                The areas of similar ellipses are as the squares of corresponding axes.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition 7. -->
+    <proposition xml:id="conoids-spheroids-prop-7">
+        <statement>
+            <p>
+                Given an ellipse with centre <m>C</m>, and a line <m>CO</m> drawn perpendicular to its plane, it is possible to find a circular cone with vertex <m>O</m> and such that the given ellipse is a section of it [or, in other words, to find the circular sections of the cone with vertex <m>O</m> passing through the circumference of the ellipse].
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Conceive an ellipse with <m>BB'</m> as its minor axis and lying in a plane perpendicular to that of the paper. Let <m>CO</m> be drawn perpendicular to the plane of the ellipse, and let <m>O</m> be the vertex of the required cone. Produce <m>OB</m>, <m>OC</m>, <m>OB'</m>, and in the same plane with them draw <m>BED</m> meeting <m>OC</m>, <m>OB'</m> produced in <m>E</m>, <m>D</m> respectively and in such a direction that
+        <md>
+            <mrow>BE \,.\, ED : EO^2 = CA^2 : CO^2,</mrow>
+        </md>
+        where <m>CA</m> is half the major axis of the ellipse.
+    </p>
+
+    <!-- page 116 (PDF 308) -->
+    <p>
+        <lq/>And this is possible, since
+        <md>
+            <mrow>BE \,.\, ED : EO^2 > BC \,.\, CB' : CO^2.\text{”}</mrow>
+        </md>
+        [Both the construction and this proposition are assumed as known.]
+    </p>
+
+    <figure xml:id="conoids-spheroids-fig-4">
+        <caption/>
+        <image source="conoids-spheroids-figure-4" width="58%">
+            <description>
+                <p>A triangle with vertex <m>O</m> at the top, seen as the section of a cone by the plane of the paper. A vertical line drops from <m>O</m> through <m>A</m>, <m>C</m> and <m>E</m> and on below the triangle. Three horizontal lines cross the triangle: <m>BB'</m> through <m>C</m> (the minor axis of the ellipse), <m>FG</m> through <m>E</m>, and <m>HK</m> lower down through <m>M</m>. The line <m>BED</m> runs from <m>B</m> through <m>E</m> and <m>M</m> to <m>D</m> on <m>OB'</m> produced. A dashed arc through <m>A</m> and <m>P</m> joins <m>B</m> to <m>B'</m> (the half of the ellipse seen in perspective); <m>PN</m> is drawn to <m>BB'</m>, <m>ON</m> is produced to <m>M</m>, and a dotted line from <m>O</m> passes through <m>P</m> to <m>Q</m>, with <m>MQ</m> drawn from <m>M</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Now conceive a circle with <m>BD</m> as diameter lying in a plane at right angles to that of the paper, and describe a cone with this circle for its base and with vertex <m>O</m>.
+    </p>
+
+    <p>
+        We have therefore to prove that the given ellipse is a section of the cone, or, if <m>P</m> be any point on the ellipse, that <m>P</m> lies on the surface of the cone.
+    </p>
+
+    <p>
+        Draw <m>PN</m> perpendicular to <m>BB'</m>. Join <m>ON</m> and produce it to meet <m>BD</m> in <m>M</m>, and let <m>MQ</m> be drawn in the plane of the circle on <m>BD</m> as diameter perpendicular to <m>BD</m> and meeting the circle in <m>Q</m>. Also let <m>FG</m>, <m>HK</m> be drawn through <m>E</m>, <m>M</m> respectively parallel to <m>BB'</m>.
+    </p>
+
+    <p>
+        We have then
+        <md>
+            <mrow>QM^2 : HM \,.\, MK \amp = BM \,.\, MD : HM \,.\, MK</mrow>
+            <mrow>\amp = BE \,.\, ED : FE \,.\, EG</mrow>
+            <mrow>\amp = (BE \,.\, ED : EO^2) \,.\, (EO^2 : FE \,.\, EG)</mrow>
+            <mrow>\amp = (CA^2 : CO^2) \,.\, (CO^2 : BC \,.\, CB')</mrow>
+            <mrow>\amp = CA^2 : CB^2</mrow>
+            <mrow>\amp = PN^2 : BN \,.\, NB'.</mrow>
+        </md>
+    </p>
+
+    <!-- page 117 (PDF 309) -->
+    <p>
+        Therefore
+        <md>
+            <mrow>QM^2 : PN^2 \amp = HM \,.\, MK : BN \,.\, NB'</mrow>
+            <mrow>\amp = OM^2 : ON^2;</mrow>
+        </md>
+        whence, since <m>PN</m>, <m>QM</m> are parallel, <m>OPQ</m> is a straight line.
+    </p>
+
+    <p>
+        But <m>Q</m> is on the circumference of the circle on <m>BD</m> as diameter; therefore <m>OQ</m> is a generator of the cone, and hence <m>P</m> lies on the cone.
+    </p>
+
+    <p>
+        Thus the cone passes through all points on the ellipse.
+    </p>
+
+    <!-- Original: Proposition 8. -->
+    <proposition xml:id="conoids-spheroids-prop-8">
+        <statement>
+            <p>
+                Given an ellipse, a plane through one of its axes <m>AA'</m> and perpendicular to the plane of the ellipse, and a line <m>CO</m> drawn from <m>C</m>, the centre, in the given plane through <m>AA'</m> but not perpendicular to <m>AA'</m>, it is possible to find a cone with vertex <m>O</m> such that the given ellipse is a section of it [or, in other words, to find the circular sections of the cone with vertex <m>O</m> whose surface passes through the circumference of the ellipse].
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        By hypothesis, <m>OA</m>, <m>OA'</m> are unequal. Produce <m>OA'</m> to <m>D</m> so that <m>OA = OD</m>. Join <m>AD</m>, and draw <m>FG</m> through <m>C</m> parallel to it.
+    </p>
+
+    <p>
+        The given ellipse is to be supposed to lie in a plane perpendicular to the plane of the paper. Let <m>BB'</m> be the other axis of the ellipse.
+    </p>
+
+    <p>
+        Conceive a plane through <m>AD</m> perpendicular to the plane of the paper, and in it describe either (<em>a</em>), if <m>CB^2 = FC \,.\, CG</m>, a circle with diameter <m>AD</m>, or (<em>b</em>), if not, an ellipse on <m>AD</m> as axis such that, if <m>d</m> be the other axis,
+        <md>
+            <mrow>d^2 : AD^2 = CB^2 : FC \,.\, CG.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Take a cone with vertex <m>O</m> whose surface passes through the circle or ellipse just drawn. This is possible even when the curve is an ellipse, because the line from <m>O</m> to the middle point of <m>AD</m> is perpendicular to the plane of the ellipse, and the construction is effected by means of <xref ref="conoids-spheroids-prop-7" text="custom">Prop. 7</xref>.
+    </p>
+
+    <p>
+        Let <m>P</m> be any point on the given ellipse, and we have only to prove that <m>P</m> lies on the surface of the cone so described.
+    </p>
+
+    <!-- page 118 (PDF 310) -->
+    <p>
+        Draw <m>PN</m> perpendicular to <m>AA'</m>. Join <m>ON</m>, and produce it to meet <m>AD</m> in <m>M</m>. Through <m>M</m> draw <m>HK</m> parallel to <m>A'A</m>.
+    </p>
+
+    <figure xml:id="conoids-spheroids-fig-5">
+        <caption/>
+        <image source="conoids-spheroids-figure-5" width="54%">
+            <description>
+                <p>A triangle <m>ODA</m> with vertex <m>O</m> at the top and base <m>DA</m> horizontal, <m>OD</m> passing through <m>A'</m>, <m>F</m>, <m>H</m> on the left side. The axis <m>A'A</m> of the ellipse runs from <m>A'</m> down to <m>A</m>, through <m>N</m> and the centre <m>C</m>; <m>FG</m> is drawn through <m>C</m> parallel to <m>DA</m>, with <m>B</m> marked near <m>C</m>. From <m>M</m> on <m>DA</m> a line <m>HK</m> parallel to <m>A'A</m> runs from <m>H</m> on <m>OD</m> down to the right, meeting <m>OA</m> produced at <m>K</m> far below. <m>PN</m> is drawn to <m>A'A</m>, <m>ON</m> is produced to <m>M</m>, a dotted line from <m>O</m> passes through <m>P</m> towards <m>Q</m>, and <m>MQ</m> is drawn from <m>M</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Lastly, draw <m>MQ</m> perpendicular to the plane of the paper (and therefore perpendicular to both <m>HK</m> and <m>AD</m>) meeting the ellipse or circle about <m>AD</m> (and therefore the surface of the cone) in <m>Q</m>.
+    </p>
+
+    <p>
+        Then
+        <md>
+            <mrow>QM^2 : HM \,.\, MK \amp = (QM^2 : DM \,.\, MA) \,.\, (DM \,.\, MA : HM \,.\, MK)</mrow>
+            <mrow>\amp = (d^2 : AD^2) \,.\, (FC \,.\, CG : A'C \,.\, CA)</mrow>
+            <mrow>\amp = (CB^2 : FC \,.\, CG) \,.\, (FC \,.\, CG : A'C \,.\, CA)</mrow>
+            <mrow>\amp = CB^2 : CA^2</mrow>
+            <mrow>\amp = PN^2 : A'N \,.\, NA.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore, alternately,
+        <md>
+            <mrow>QM^2 : PN^2 \amp = HM \,.\, MK : A'N \,.\, NA</mrow>
+            <mrow>\amp = OM^2 : ON^2.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Thus, since <m>PN</m>, <m>QM</m> are parallel, <m>OPQ</m> is a straight line; and, <m>Q</m> being on the surface of the cone, it follows that <m>P</m> is also on the surface of the cone.
+    </p>
+
+    <p>
+        Similarly all points on the ellipse are also on the cone, and the ellipse is therefore a section of the cone.
+    </p>
+    <!-- page 119 (PDF 311) -->
+    <!-- Original: Proposition 9. -->
+    <proposition xml:id="conoids-spheroids-prop-9">
+        <statement>
+            <p>
+                Given an ellipse, a plane through one of its axes and perpendicular to that of the ellipse, and a straight line <m>CO</m> drawn from the centre <m>C</m> of the ellipse in the given plane through the axis but not perpendicular to that axis, it is possible to find a cylinder with axis <m>OC</m> such that the ellipse is a section of it [or, in other words, to find the circular sections of the cylinder with axis <m>OC</m> whose surface passes through the circumference of the given ellipse].
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>AA'</m> be an axis of the ellipse, and suppose the plane of the ellipse to be perpendicular to that of the paper, so that <m>OC</m> lies in the plane of the paper.
+    </p>
+
+    <figure xml:id="conoids-spheroids-fig-6">
+        <caption/>
+        <image source="conoids-spheroids-figure-6" width="55%">
+            <description>
+                <p>A quadrilateral <m>ADEA'</m> in the plane of the paper: the axis <m>AA'</m> of the ellipse is horizontal at the bottom, with the centre <m>C</m> and the point <m>N</m> on it; <m>AD</m> and <m>A'E</m> rise parallel to each other and to <m>CO</m>, and <m>DE</m> crosses them, perpendicular to both, through <m>O</m> and <m>M</m>. A dashed arc over <m>AA'</m> through <m>B</m> and <m>P</m> stands for the ellipse. <m>CB</m> and <m>PN</m> are drawn, and <m>NM</m> rises parallel to <m>CO</m> to meet <m>DE</m> in <m>M</m>; <m>MQ</m> and <m>PQ</m> are drawn. A dotted line from <m>D</m> runs to <m>E'</m> on <m>A'E</m> produced, through <m>M'</m>, with <m>Q'</m> above <m>M'</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Draw <m>AD</m>, <m>A'E</m> parallel to <m>CO</m>, and let <m>DE</m> be the line through <m>O</m> perpendicular to both <m>AD</m> and <m>A'E</m>.
+    </p>
+
+    <p>
+        We have now three different cases according as the other axis <m>BB'</m> of the ellipse is (1) equal to, (2) greater than, or (3) less than, <m>DE</m>.
+    </p>
+
+    <p>
+        (1) Suppose <m>BB' = DE</m>.
+    </p>
+
+    <p>
+        Draw a plane through <m>DE</m> at right angles to <m>OC</m>, and in this plane describe a circle on <m>DE</m> as diameter. Through this circle describe a cylinder with axis <m>OC</m>.
+    </p>
+
+    <p>
+        This cylinder shall be the cylinder required, or its surface shall pass through every point <m>P</m> of the ellipse.
+    </p>
+
+    <p>
+        For, if <m>P</m> be any point on the ellipse, draw <m>PN</m> perpendicular to <m>AA'</m>; through <m>N</m> draw <m>NM</m> parallel to <m>CO</m> meeting <m>DE</m> in <m>M</m>, and through <m>M</m>, in the plane of the circle on <m>DE</m> as diameter, draw <m>MQ</m> perpendicular to <m>DE</m>, meeting the circle in <m>Q</m>.
+    </p>
+
+    <!-- page 120 (PDF 312) -->
+    <p>
+        Then, since
+        <md>
+            <mrow>DE = BB',</mrow>
+            <mrow>PN^2 : AN \,.\, NA' = DO^2 : AC \,.\, CA'.</mrow>
+            <intertext>And</intertext>
+            <mrow>DM \,.\, ME : AN \,.\, NA' = DO^2 : AC^2,</mrow>
+        </md>
+        since <m>AD</m>, <m>NM</m>, <m>CO</m>, <m>A'E</m> are parallel.
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>PN^2 \amp = DM \,.\, ME</mrow>
+            <mrow>\amp = QM^2,</mrow>
+        </md>
+        by the property of the circle.
+    </p>
+
+    <p>
+        Hence, since <m>PN</m>, <m>QM</m> are equal as well as parallel, <m>PQ</m> is parallel to <m>MN</m> and therefore to <m>CO</m>. It follows that <m>PQ</m> is a generator of the cylinder, whose surface accordingly passes through <m>P</m>.
+    </p>
+
+    <p>
+        (2) If <m>BB' > DE</m>, we take <m>E'</m> on <m>A'E</m> such that <m>DE' = BB'</m> and describe a circle on <m>DE'</m> as diameter in a plane perpendicular to that of the paper; and the rest of the construction and proof is exactly similar to those given for case (1).
+    </p>
+
+    <p>
+        (3) Suppose <m>BB' \lt DE</m>.
+    </p>
+
+    <p>
+        Take a point <m>K</m> on <m>CO</m> produced such that
+        <md>
+            <mrow>DO^2 - CB^2 = OK^2.</mrow>
+        </md>
+    </p>
+
+    <p>
+        From <m>K</m> draw <m>KR</m> perpendicular to the plane of the paper and equal to <m>CB</m>.
+    </p>
+
+    <p>
+        Thus
+        <md>
+            <mrow>OR^2 = OK^2 + CB^2 = OD^2.</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="conoids-spheroids-fig-7">
+        <caption/>
+        <image source="conoids-spheroids-figure-7" width="58%">
+            <description>
+                <p>The figure of case (3): the quadrilateral <m>ADEA'</m> as before, with <m>AA'</m> horizontal at the bottom through <m>C</m> and <m>N</m>, <m>AD</m> and <m>A'E</m> parallel to <m>CO</m>, and <m>DE</m> through <m>O</m> and <m>M</m>. A dashed arc over <m>AA'</m> through <m>P</m> stands for the ellipse, and a dashed semicircle on <m>DE</m> passes through <m>R</m> and <m>Q</m>. <m>CO</m> is produced to <m>K</m>, and <m>KR</m> and <m>OR</m> are drawn; <m>NM</m> is produced to <m>H</m>, <m>QM</m> and <m>QH</m> are drawn, and <m>PQ</m> is joined.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In the plane containing <m>DE</m>, <m>OR</m> describe a circle on <m>DE</m> as diameter. Through this circle (which must pass through <m>R</m>) draw a cylinder with axis <m>OC</m>.
+    </p>
+
+    <!-- page 121 (PDF 313) -->
+    <p>
+        We have then to prove that, if <m>P</m> be any point on the given ellipse, <m>P</m> lies on the cylinder so described.
+    </p>
+
+    <p>
+        Draw <m>PN</m> perpendicular to <m>AA'</m>, and through <m>N</m> draw <m>NM</m> parallel to <m>CO</m> meeting <m>DE</m> in <m>M</m>. In the plane of the circle on <m>DE</m> as diameter draw <m>MQ</m> perpendicular to <m>DE</m> and meeting the circle in <m>Q</m>.
+    </p>
+
+    <p>
+        Lastly, draw <m>QH</m> perpendicular to <m>NM</m> produced. <m>QH</m> will then be perpendicular to the plane containing <m>AC</m>, <m>DE</m>, <em>i.e.</em> the plane of the paper.
+    </p>
+
+    <p>
+        Now
+        <md>
+            <mrow>QH^2 : QM^2 = KR^2 : OR^2, \text{ by similar triangles.}</mrow>
+            <intertext>And</intertext>
+            <mrow>QM^2 : AN \,.\, NA' \amp = DM \,.\, ME : AN \,.\, NA'</mrow>
+            <mrow>\amp = OD^2 : CA^2.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Hence, <em>ex aequali</em>, since <m>OR = OD</m>,
+        <md>
+            <mrow>QH^2 : AN \,.\, NA' \amp = KR^2 : CA^2</mrow>
+            <mrow>\amp = CB^2 : CA^2</mrow>
+            <mrow>\amp = PN^2 : AN \,.\, NA'.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Thus <m>QH = PN</m>. And <m>QH</m>, <m>PN</m> are also parallel. Accordingly <m>PQ</m> is parallel to <m>MN</m>, and therefore to <m>CO</m>, so that <m>PQ</m> is a generator, and the cylinder passes through <m>P</m>.
+    </p>
+
+    <!-- Original: Proposition 10. (The heading is followed by roman text with the propositions themselves in italics; there is no separate enunciation.) -->
+    <proposition xml:id="conoids-spheroids-prop-10">
+        <statement>
+            <p>
+                It was proved by the earlier geometers that <em>any two cones have to one another the ratio compounded of the ratios of their bases and of their heights</em><!-- Original: footnote * --><fn>This follows from Eucl. XII. 11 and 14 taken together. Cf. <xref ref="sphere-cylinder-1" text="custom"><pubtitle>On the Sphere and Cylinder</pubtitle> I</xref>, Lemma 1.<!-- XREF: On the sphere and cylinder I, Lemma 1 (entry sphere-cylinder-1) --></fn>. The same method of proof will show that <em>any segments of cones have to one another the ratio compounded of the ratios of their bases and of their heights</em>.
+            </p>
+            <p>
+                The proposition that <em>any <sq>frustum</sq> of a cylinder is triple of the conical segment which has the same base as the frustum and equal height</em> is also proved in the same manner as the proposition that <em>the cylinder is triple of the cone which has the same base as the cylinder and equal height</em><!-- Original: footnote † --><fn>This proposition was proved by Eudoxus, as stated in the preface to <xref ref="sphere-cylinder-1" text="custom"><pubtitle>On the Sphere and Cylinder</pubtitle> I</xref>.<!-- XREF: On the sphere and cylinder I, preface (entry sphere-cylinder-1) --> Cf. Eucl. XII. 10.</fn>.
+            </p>
+        </statement>
+    </proposition>
+    <!-- page 122 (PDF 314) -->
+    <!-- Original: Proposition 11. -->
+    <proposition xml:id="conoids-spheroids-prop-11">
+        <statement>
+            <p>
+                (1) If a paraboloid of revolution be cut by a plane through, or parallel to, the axis, the section will be a parabola equal to the original parabola which by its revolution generates the paraboloid. And the axis of the section will be the intersection between the cutting plane and the plane through the axis of the paraboloid at right angles to the cutting plane.
+            </p>
+            <p>
+                If the paraboloid be cut by a plane at right angles to its axis, the section will be a circle whose centre is on the axis.
+            </p>
+            <p>
+                (2) If a hyperboloid of revolution be cut by a plane through the axis, parallel to the axis, or through the centre, the section will be a hyperbola, (<em>a</em>) if the section be through the axis, equal, (<em>b</em>) if parallel to the axis, similar, (<em>c</em>) if through the centre, not similar, to the original hyperbola which by its revolution generates the hyperboloid. And the axis of the section will be the intersection of the cutting plane and the plane through the axis of the hyperboloid at right angles to the cutting plane.
+            </p>
+            <p>
+                Any section of the hyperboloid by a plane at right angles to the axis will be a circle whose centre is on the axis.
+            </p>
+            <p>
+                (3) If any of the spheroidal figures be cut by a plane through the axis or parallel to the axis, the section will be an ellipse, (<em>a</em>) if the section be through the axis, equal, (<em>b</em>) if parallel to the axis, similar, to the ellipse which by its revolution generates the figure. And the axis of the section will be the intersection of the cutting plane and the plane through the axis of the spheroid at right angles to the cutting plane.
+            </p>
+            <p>
+                If the section be by a plane at right angles to the axis of the spheroid, it will be a circle whose centre is on the axis.
+            </p>
+            <p>
+                (4) If any of the said figures be cut by a plane through the axis, and if a perpendicular be drawn to the plane of section from any point on the surface of the figure but not on the section, that perpendicular will fall within the section.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        <q>And the proofs of all these propositions are evident.</q><!-- Original: footnote * --><fn>Cf. the Introduction, <xref ref="ch3" text="custom">chapter III.</xref> § 4.<!-- XREF: Introduction, chapter III, § 4 (entry ch3) --></fn>
+    </p>
+    <!-- page 123 (PDF 315) -->
+    <!-- Original: Proposition 12. -->
+    <proposition xml:id="conoids-spheroids-prop-12">
+        <statement>
+            <p>
+                If a paraboloid of revolution be cut by a plane neither parallel nor perpendicular to the axis, and if the plane through the axis perpendicular to the cutting plane intersect it in a straight line of which the portion intercepted within the paraboloid is <m>RR'</m>, the section of the paraboloid will be an ellipse whose major axis is <m>RR'</m> and whose minor axis is equal to the perpendicular distance between the lines through <m>R</m>, <m>R'</m> parallel to the axis of the paraboloid.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Suppose the cutting plane to be perpendicular to the plane of the paper, and let the latter be the plane through the axis <m>ANF</m> of the paraboloid which intersects the cutting plane at right angles in <m>RR'</m>. Let <m>RH</m> be parallel to the axis of the paraboloid, and <m>R'H</m> perpendicular to <m>RH</m>.
+    </p>
+
+    <p>
+        Let <m>Q</m> be any point on the section made by the cutting plane, and from <m>Q</m> draw <m>QM</m> perpendicular to <m>RR'</m>. <m>QM</m> will therefore be perpendicular to the plane of the paper.
+    </p>
+
+    <p>
+        Through <m>M</m> draw <m>DMFE</m> perpendicular to the axis <m>ANF</m> meeting the parabolic section made by the plane of the paper in <m>D</m>, <m>E</m>. Then <m>QM</m> is perpendicular to <m>DE</m>, and, if a plane be drawn through <m>DE</m>, <m>QM</m>, it will be perpendicular to the axis and will cut the paraboloid in a circular section.
+    </p>
+
+    <figure xml:id="conoids-spheroids-fig-8">
+        <caption/>
+        <image source="conoids-spheroids-figure-8" width="52%">
+            <description>
+                <p>A parabola with vertex <m>A</m> at the top and axis <m>ANF</m> vertical, <m>T</m> on the axis above <m>A</m>. The chord <m>R'R</m> runs from <m>R'</m> on the left branch down to <m>R</m> below and to the right of the curve; <m>RH</m> rises vertically from <m>R</m>, and <m>R'H</m> is horizontal. A horizontal chord <m>EFMD</m> crosses the axis at <m>F</m> and <m>R'R</m> at <m>M</m>. The tangent at <m>P</m>, parallel to <m>R'R</m>, meets the tangent at <m>A</m> in <m>O</m> and the axis in <m>T</m>; <m>NP</m> is an ordinate. A dotted curve from <m>R'</m> through <m>Q</m> to <m>R</m> represents the section, with <m>QM</m> drawn.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Since <m>Q</m> is on this circle,
+        <md>
+            <mrow>QM^2 = DM \,.\, ME.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Again, if <m>PT</m> be that tangent to the parabolic section in the
+        <!-- page 124 (PDF 316) -->
+        plane of the paper which is parallel to <m>RR'</m>, and if the tangent at <m>A</m> meet <m>PT</m> in <m>O</m>, then, from the property of the parabola,
+        <md>
+            <mrow>DM \,.\, ME : RM \,.\, MR' \amp = AO^2 : OP^2</mrow>
+            <mrow>\amp = AO^2 : OT^2, \text{ since } AN = AT.</mrow>
+        </md>
+        [<xref ref="conoids-spheroids-prop-3" text="custom">Prop. 3 (1)</xref>]<!-- The reference is printed at the right of the first line of the display. -->
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>QM^2 : RM \,.\, MR' \amp = AO^2 : OT^2</mrow>
+            <mrow>\amp = R'H^2 : RR'^2,</mrow>
+            <mrow>\amp \text{by similar triangles.}</mrow>
+        </md>
+    </p>
+
+    <p>
+        Hence <m>Q</m> lies on an ellipse whose major axis is <m>RR'</m> and whose minor axis is equal to <m>R'H</m>.
+    </p>
+
+    <!-- Original: Propositions 13, 14. -->
+    <proposition xml:id="conoids-spheroids-prop-13-14">
+        <statement>
+            <p>
+                If a hyperboloid of revolution be cut by a plane meeting all the generators of the enveloping cone, or if an <sq>oblong</sq> spheroid be cut by a plane not perpendicular to the axis<!-- Original: footnote * --><fn>Archimedes begins Prop. 14 for the <em>spheroid</em> with the remark that, when the cutting plane passes through or is parallel to the axis, the case is clear (<foreign xml:lang="grc">δῆλον</foreign>). Cf. <xref ref="conoids-spheroids-prop-11" text="custom">Prop. 11 (3)</xref>.</fn>, and if a plane through the axis intersect the cutting plane at right angles in a straight line on which the hyperboloid or spheroid intercepts a length <m>RR'</m>, then the section by the cutting plane will be an ellipse whose major axis is <m>RR'</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Suppose the cutting plane to be at right angles to the plane of the paper, and suppose the latter plane to be that
+        <!-- page 125 (PDF 317) -->
+        through the axis <m>ANF</m> which intersects the cutting plane at right angles in <m>RR'</m>. The section of the hyperboloid or spheroid by the plane of the paper is thus a hyperbola or ellipse having <m>ANF</m> for its transverse or major axis.
+    </p>
+
+    <!-- The figure is printed at the foot of page 124 (PDF 316), before the end of the paragraph above. -->
+    <figure xml:id="conoids-spheroids-fig-9">
+        <caption/>
+        <image source="conoids-spheroids-figure-9" width="100%">
+            <description>
+                <p>Two drawings side by side. On the left, a hyperbola with vertex <m>A</m> and axis <m>ANF</m> vertical, <m>T</m> above <m>A</m>: the chord <m>R'R</m> runs down to <m>R</m> outside the curve, the horizontal line <m>EFMD</m> crosses the axis at <m>F</m> and <m>R'R</m> at <m>M</m>, the tangent at <m>P</m> (parallel to <m>R'R</m>) meets the tangent at <m>A</m> in <m>O</m> and the axis in <m>T</m>, and a dotted curve from <m>R'</m> through <m>Q</m> stands for the section. On the right, an ellipse with major axis vertical through <m>A</m>, <m>N</m>, <m>F</m>, <m>C</m> and <m>T</m> above it: the chord <m>R'R</m>, the horizontal line <m>EFMD</m>, the minor axis <m>BCB</m> through the centre <m>C</m>, the diameter <m>K'K</m> through <m>C</m> parallel to <m>R'R</m>, the tangent at <m>P</m> meeting the tangent at <m>A</m> in <m>O</m>, and a dotted curve from <m>R'</m> through <m>Q</m> to <m>R</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Take any point on the section made by the cutting plane, as <m>Q</m>, and draw <m>QM</m> perpendicular to <m>RR'</m>. <m>QM</m> will then be perpendicular to the plane of the paper.
+    </p>
+
+    <p>
+        Through <m>M</m> draw <m>DFE</m> at right angles to the axis <m>ANF</m> meeting the hyperbola or ellipse in <m>D</m>, <m>E</m>; and through <m>QM</m>, <m>DE</m> let a plane be described. This plane will accordingly be perpendicular to the axis and will cut the hyperboloid or spheroid in a circular section.
+    </p>
+
+    <p>
+        Thus
+        <md>
+            <mrow>QM^2 = DM \,.\, ME.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Let <m>PT</m> be that tangent to the hyperbola or ellipse which is parallel to <m>RR'</m>, and let the tangent at <m>A</m> meet <m>PT</m> in <m>O</m>.
+    </p>
+
+    <p>
+        Then, by the property of the hyperbola or ellipse,
+        <md>
+            <mrow>DM \,.\, ME : RM \,.\, MR' = OA^2 : OP^2,</mrow>
+            <intertext>or</intertext>
+            <mrow>QM^2 : RM \,.\, MR' = OA^2 : OP^2.</mrow>
+        </md>
+    </p>
+
+    <!-- The two cases are set with a hanging indent after "Now". -->
+    <p>
+        Now
+        <ol marker="(1)">
+            <li>
+                in the hyperbola <m>OA \lt OP</m>, because <m>AT \lt AN</m><!-- Original: footnote * --><fn>With reference to this assumption cf. the Introduction, <xref ref="ch3" text="custom">chapter III.</xref> § 3.<!-- XREF: Introduction, chapter III, § 3 (entry ch3) --></fn>, and accordingly <m>OT \lt OP</m>, while <m>OA \lt OT</m>,
+            </li>
+            <li>
+                <p>
+                    in the ellipse, if <m>KK'</m> be the diameter parallel to <m>RR'</m>, and <m>BB'</m> the minor axis,
+                    <md>
+                        <mrow>BC \,.\, CB' : KC \,.\, CK' = OA^2 : OP^2;</mrow>
+                        <intertext>and</intertext>
+                        <mrow>BC \,.\, CB' \lt KC \,.\, CK', \text{ so that } OA \lt OP.</mrow>
+                    </md>
+                </p>
+            </li>
+        </ol>
+    </p>
+
+    <p>
+        Hence in both cases the locus of <m>Q</m> is an ellipse whose major axis is <m>RR'</m>.
+    </p>
+
+    <!-- Original: Cor. 1. -->
+    <corollary xml:id="conoids-spheroids-p14-cor-1">
+        <statement>
+            <p>
+                If the spheroid be a <sq>flat</sq> spheroid, the section will be an ellipse, and everything will proceed as before except that <m>RR'</m> will in this case be the <em>minor</em> axis.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2. -->
+    <corollary xml:id="conoids-spheroids-p14-cor-2">
+        <statement>
+            <p>
+                In all conoids or spheroids parallel sections will be similar, since the ratio <m>OA^2 : OP^2</m> is the same for all the parallel sections.
+            </p>
+        </statement>
+    </corollary>
+    <!-- page 126 (PDF 318) -->
+    <!-- Original: Proposition 15. (The italic enunciations of parts (2) and later follow the proof of the part before; only part (1) is in the statement, the others are italic paragraphs.) -->
+    <proposition xml:id="conoids-spheroids-prop-15">
+        <statement>
+            <p>
+                (1) If from any point on the surface of a conoid a line be drawn, in the case of the paraboloid, parallel to the axis, and, in the case of the hyperboloid, parallel to any line passing through the vertex of the enveloping cone, the part of the straight line which is in the same direction as the convexity of the surface will fall without it, and the part which is in the other direction within it.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For, if a plane be drawn, in the case of the paraboloid, through the axis and the point, and, in the case of the hyperboloid, through the given point and through the given straight line drawn through the vertex of the enveloping cone, the section by the plane will be (<em>a</em>) in the paraboloid a parabola whose axis is the axis of the paraboloid, (<em>b</em>) in the hyperboloid a hyperbola in which the given line through the vertex of the enveloping cone is a diameter<!-- Original: footnote * --><fn>There seems to be some error in the text here, which says that <q>the <em>diameter</em></q> (<em>i.e.</em> axis) of the hyperbola is <q>the straight line drawn in the conoid from the vertex of the cone.</q> But this straight line is not, in general, the <em>axis</em> of the section.</fn>. [<xref ref="conoids-spheroids-prop-11" text="custom">Prop. 11</xref>]
+    </p>
+
+    <p>
+        Hence the property follows from the plane properties of the conics.
+    </p>
+
+    <p>
+        (2) <em>If a plane touch a conoid without cutting it, it will touch it at one point only, and the plane drawn through the point of contact and the axis of the conoid will be at right angles to the plane which touches it.</em>
+    </p>
+
+    <p>
+        For, if possible, let the plane touch at two points. Draw through each point a parallel to the axis. The plane passing through both parallels will therefore either pass through, or be parallel to, the axis. Hence the section of the conoid made by this plane will be a conic [<xref ref="conoids-spheroids-prop-11" text="custom">Prop. 11 (1), (2)</xref>], the two points will lie on this conic, and the line joining them will lie within the conic and therefore within the conoid. But this line will be in the tangent plane, since the two points are in it. Therefore some portion of the tangent plane will be within the conoid; which is impossible, since the plane does not cut it.
+    </p>
+
+    <!-- page 127 (PDF 319) -->
+    <p>
+        Therefore the tangent plane touches in one point only.
+    </p>
+
+    <p>
+        That the plane through the point of contact and the axis is perpendicular to the tangent plane is evident in the particular case where the point of contact is the vertex of the conoid. For, if two planes through the axis cut it in two conics, the tangents at the vertex in both conics will be perpendicular to the axis of the conoid. And all such tangents will be in the tangent plane, which must therefore be perpendicular to the axis and to any plane through the axis.
+    </p>
+
+    <p>
+        If the point of contact <m>P</m> is not the vertex, draw the plane passing through the axis <m>AN</m> and the point <m>P</m>. It will cut the conoid in a conic whose axis is <m>AN</m> and the tangent plane in a line <m>DPE</m> touching the conic at <m>P</m>. Draw <m>PNP'</m> perpendicular to the axis, and draw a plane through it also perpendicular to the axis. This plane will make a circular section and meet the tangent plane in a tangent to the circle, which will therefore be at right angles to <m>PN</m>. Hence the tangent to the circle will be at right angles to the plane containing <m>PN</m>, <m>AN</m>; and it follows that this last plane is perpendicular to the tangent plane.
+    </p>
+
+    <!-- The figure is printed at the right of the paragraph above. -->
+    <figure xml:id="conoids-spheroids-fig-10">
+        <caption/>
+        <image source="conoids-spheroids-figure-10" width="23%">
+            <description>
+                <p>An arc of a conic, convex to the left, with its vertex <m>A</m> on the horizontal axis <m>AN</m>. <m>P</m> is a point on the arc above the axis and <m>P'</m> the corresponding point below it, joined by the vertical chord <m>PNP'</m> crossing the axis at <m>N</m>. The tangent <m>DPE</m> touches the arc at <m>P</m>, <m>D</m> below and to the left, <m>E</m> above and to the right.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Proposition 16. -->
+    <proposition xml:id="conoids-spheroids-prop-16">
+        <statement>
+            <p>
+                (1) If a plane touch any of the spheroidal figures without cutting it, it will touch at one point only, and the plane through the point of contact and the axis will be at right angles to the tangent plane.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        This is proved by the same method as the last proposition.
+    </p>
+
+    <p>
+        (2) <em>If any conoid or spheroid be cut by a plane through the axis, and if through any tangent to the resulting conic a plane be erected at right angles to the plane of section, the plane so erected will touch the conoid or spheroid in the same point as that in which the line touches the conic.</em>
+    </p>
+
+    <p>
+        For it cannot meet the surface at any other point. If it did, the perpendicular from the second point on the cutting
+        <!-- page 128 (PDF 320) -->
+        plane would be perpendicular also to the tangent to the conic and would therefore fall outside the surface. But it must fall within it. [<xref ref="conoids-spheroids-prop-11" text="custom">Prop. 11 (4)</xref>]
+    </p>
+
+    <p>
+        (3) <em>If two parallel planes touch any of the spheroidal figures, the line joining the points of contact will pass through the centre of the spheroid.</em>
+    </p>
+
+    <p>
+        If the planes are at right angles to the axis, the proposition is obvious. If not, the plane through the axis and one point of contact is at right angles to the tangent plane at that point. It is therefore at right angles to the parallel tangent plane, and therefore passes through the second point of contact. Hence both points of contact lie on one plane through the axis, and the proposition is reduced to a plane one.
+    </p>
+
+    <!-- Original: Proposition 17. -->
+    <proposition xml:id="conoids-spheroids-prop-17">
+        <statement>
+            <p>
+                If two parallel planes touch any of the spheroidal figures, and another plane be drawn parallel to the tangent planes and passing through the centre, the line drawn through any point of the circumference of the resulting section parallel to the chord of contact of the tangent planes will fall outside the spheroid.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        This is proved at once by reduction to a plane proposition.
+    </p>
+
+    <p>
+        Archimedes adds that it is evident that, if the plane parallel to the tangent planes does not pass through the centre, a straight line drawn in the manner described will fall without the spheroid in the direction of the smaller segment but within it in the other direction.
+    </p>
+
+    <!-- Original: Proposition 18. -->
+    <proposition xml:id="conoids-spheroids-prop-18">
+        <statement>
+            <p>
+                Any spheroidal figure which is cut by a plane through the centre is divided, both as regards its surface and its volume, into two equal parts by that plane.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        To prove this, Archimedes takes another equal and similar spheroid, divides it similarly by a plane through the centre, and then uses the method of application.
+    </p>
+    <!-- page 129 (PDF 321) -->
+    <!-- Original: Propositions 19, 20. -->
+    <proposition xml:id="conoids-spheroids-prop-19-20">
+        <statement>
+            <p>
+                Given a segment cut off by a plane from a paraboloid or hyperboloid of revolution, or a segment of a spheroid less than half the spheroid also cut off by a plane, it is possible to inscribe in the segment one solid figure and to circumscribe about it another solid figure, each made up of cylinders or <sq>frusta</sq> of cylinders of equal height, and such that the circumscribed figure exceeds the inscribed figure by a volume less than that of any given solid.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the plane base of the segment be perpendicular to the plane of the paper, and let the plane of the paper be the plane through the axis of the conoid or spheroid which cuts the base of the segment at right angles in <m>BC</m>. The section in the plane of the paper is then a conic <m>BAC</m>. [<xref ref="conoids-spheroids-prop-11" text="custom">Prop. 11</xref>]
+    </p>
+
+    <p>
+        Let <m>EAF</m> be that tangent to the conic which is parallel to <m>BC</m>, and let <m>A</m> be the point of contact. Through <m>EAF</m> draw a plane parallel to the plane through <m>BC</m> bounding the segment. The plane so drawn will then touch the conoid or spheroid at <m>A</m>. [<xref ref="conoids-spheroids-prop-16" text="custom">Prop. 16</xref>]
+    </p>
+
+    <p>
+        (1) If the base of the segment is at right angles to the axis of the conoid or spheroid, <m>A</m> will be the vertex of the conoid or spheroid, and its axis <m>AD</m> will bisect <m>BC</m> at right angles.
+    </p>
+
+    <p>
+        (2) If the base of the segment is not at right angles to the axis of the conoid or spheroid, we draw <m>AD</m>
+    </p>
+
+    <p>
+        (<em>a</em>) in the paraboloid, parallel to the axis,
+    </p>
+
+    <p>
+        (<em>b</em>) in the hyperboloid, through the centre (or the vertex of the enveloping cone),
+    </p>
+
+    <p>
+        (<em>c</em>) in the spheroid, through the centre,
+    </p>
+
+    <p>
+        and in all the cases it will follow that <m>AD</m> bisects <m>BC</m> in <m>D</m>.
+    </p>
+
+    <p>
+        Then <m>A</m> will be the vertex of the segment, and <m>AD</m> will be its axis.
+    </p>
+
+    <p>
+        Further, the base of the segment will be a circle or an ellipse with <m>BC</m> as diameter or as an axis respectively, and with centre <m>D</m>. We can therefore describe through this circle
+        <!-- page 130 (PDF 322) -->
+        or ellipse a cylinder or a <sq>frustum</sq> of a cylinder whose axis is <m>AD</m>. [<xref ref="conoids-spheroids-prop-9" text="custom">Prop. 9</xref>]
+    </p>
+
+    <figure xml:id="conoids-spheroids-fig-11">
+        <caption/>
+        <image source="conoids-spheroids-figure-11" width="56%">
+            <description>
+                <p>A parallelogram <m>EBCF</m> leaning to the right, its base <m>BC</m> at the bottom and the tangent <m>EAF</m> at the top, containing the arc <m>BAC</m> of the conic with vertex <m>A</m>. The axis <m>AD</m> runs from <m>A</m> down to <m>D</m> on <m>BC</m>, divided into equal parts at <m>L</m>, <m>M</m>, <m>\dots</m>, <m>O</m>. Through the points of division, lines parallel to <m>BC</m> meet the arc in <m>P</m>, <m>Q</m>, <m>\dots</m>, and on each of them stand two thin slanting parallelograms, one reaching up towards <m>A</m> and one down towards <m>D</m>, forming a staircase of slabs above and below the arc; <m>G</m>, <m>H</m>, <m>I</m>, <m>K</m> mark corners of the slabs on the right.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Dividing this cylinder or frustum continually into equal parts by planes parallel to the base, we shall at length arrive at a cylinder or frustum less in volume than any given solid.
+    </p>
+
+    <p>
+        Let this cylinder or frustum be that whose axis is <m>OD</m>, and let <m>AD</m> be divided into parts equal to <m>OD</m>, at <m>L</m>, <m>M</m>,<m>\dots</m>. Through <m>L</m>, <m>M</m>,<m>\dots</m> draw lines parallel to <m>BC</m> meeting the conic in <m>P</m>, <m>Q</m>,<m>\dots</m>, and through these lines draw planes parallel to the base of the segment. These will cut the conoid or spheroid in circles or similar ellipses. On each of these circles or ellipses describe two cylinders or frusta of cylinders each with axis equal to <m>OD</m>, one of them lying in the direction of <m>A</m> and the other in the direction of <m>D</m>, as shown in the figure.
+    </p>
+
+    <p>
+        Then the cylinders or frusta of cylinders drawn in the direction of <m>A</m> make up a circumscribed figure, and those in the direction of <m>D</m> an inscribed figure, in relation to the segment.
+    </p>
+
+    <p>
+        Also the cylinder or frustum <m>PG</m> in the circumscribed figure is equal to the cylinder or frustum <m>PH</m> in the inscribed figure, <m>QI</m> in the circumscribed figure is equal to <m>QK</m> in the inscribed figure, and so on.
+    </p>
+
+    <p>
+        Therefore, by addition,
+        <md>
+            <mrow>(\text{circumscribed fig.}) = (\text{inscr. fig.}) \amp</mrow>
+            <mrow>\amp + (\text{cylinder or frustum whose axis is } OD).</mrow>
+        </md>
+    </p>
+
+    <p>
+        But the cylinder or frustum whose axis is <m>OD</m> is less than the given solid figure; whence the proposition follows.
+    </p>
+
+    <!-- A short horizontal rule is printed here, before the quotation. -->
+    <p>
+        <q>Having set out these preliminary propositions, let us proceed to demonstrate the theorems propounded with reference to the figures.</q>
+    </p>
+    <!-- page 131 (PDF 323) -->
+    <!-- Original: Propositions 21, 22. -->
+    <proposition xml:id="conoids-spheroids-prop-21-22">
+        <statement>
+            <p>
+                Any segment of a paraboloid of revolution is half as large again as the cone or segment of a cone which has the same base and the same axis.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the base of the segment be perpendicular to the plane of the paper, and let the plane of the paper be the plane through the axis of the paraboloid which cuts the base of the segment at right angles in <m>BC</m> and makes the parabolic section <m>BAC</m>.
+    </p>
+
+    <p>
+        Let <m>EF</m> be that tangent to the parabola which is parallel to <m>BC</m>, and let <m>A</m> be the point of contact.
+    </p>
+
+    <p>
+        Then (1), if the plane of the base of the segment is perpendicular to the axis of the paraboloid, that axis is the line <m>AD</m> bisecting <m>BC</m> at right angles in <m>D</m>.
+    </p>
+
+    <p>
+        (2) If the plane of the base is not perpendicular to the axis of the paraboloid, draw <m>AD</m> parallel to the axis of the paraboloid. <m>AD</m> will then bisect <m>BC</m>, but not at right angles.
+    </p>
+
+    <p>
+        Draw through <m>EF</m> a plane parallel to the base of the segment. This will touch the paraboloid at <m>A</m>, and <m>A</m> will be the vertex of the segment, <m>AD</m> its axis.
+    </p>
+
+    <p>
+        The base of the segment will be a circle with diameter <m>BC</m> or an ellipse with <m>BC</m> as major axis.
+    </p>
+
+    <p>
+        Accordingly a cylinder or a frustum of a cylinder can be found passing through the circle or ellipse and having <m>AD</m> for its axis [<xref ref="conoids-spheroids-prop-9" text="custom">Prop. 9</xref>]; and likewise a cone or a segment of a cone can be drawn passing through the circle or ellipse and having <m>A</m> for vertex and <m>AD</m> for axis. [<xref ref="conoids-spheroids-prop-8" text="custom">Prop. 8</xref>]
+    </p>
+
+    <p>
+        Suppose <m>X</m> to be a cone equal to <m>\frac{3}{2}</m> (cone or segment of cone <m>ABC</m>). The cone <m>X</m> is therefore equal to half the cylinder or frustum of a cylinder <m>EC</m>. [Cf. <xref ref="conoids-spheroids-prop-10" text="custom">Prop. 10</xref>]
+    </p>
+
+    <p>
+        We shall prove that the volume of the segment of the paraboloid is equal to <m>X</m>.
+    </p>
+
+    <p>
+        If not, the segment must be either greater or less than <m>X</m>.
+    </p>
+
+    <p>
+        I. If possible, let the segment be greater than <m>X</m>.
+    </p>
+
+    <p>
+        We can then inscribe and circumscribe, as in the last
+        <!-- page 132 (PDF 324) -->
+        proposition, figures made up of cylinders or frusta of cylinders with equal height and such that
+        <md>
+            <mrow>(\text{circumscribed fig.}) - (\text{inscribed fig.}) \lt (\text{segment}) - X.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Let the greatest of the cylinders or frusta forming the circumscribed figure be that whose base is the circle or ellipse about <m>BC</m> and whose axis is <m>OD</m>, and let the smallest of them be that whose base is the circle or ellipse about <m>PP'</m> and whose axis is <m>AL</m>.
+    </p>
+
+    <p>
+        Let the greatest of the cylinders forming the inscribed figure be that whose base is the circle or ellipse about <m>RR'</m> and whose axis is <m>OD</m>, and let the smallest be that whose base is the circle or ellipse about <m>PP'</m> and whose axis is <m>LM</m>.
+    </p>
+
+    <figure xml:id="conoids-spheroids-fig-12">
+        <caption/>
+        <image source="conoids-spheroids-figure-12" width="69%">
+            <description>
+                <p>A parallelogram <m>FCBE</m> leaning to the right, with the tangent <m>FAE</m> at the top and the base <m>CB</m> at the bottom, containing the arc of the parabola <m>CP'APB</m> with vertex <m>A</m>. The axis <m>AD</m> runs from <m>A</m> down to <m>D</m> on <m>CB</m>, divided at <m>L</m>, <m>M</m>, <m>N</m>, <m>O</m>, and horizontal lines through these points cross the whole parallelogram, cutting it into slabs. Short slanting segments, parallel to the sides, mark the cylinders of the inscribed and circumscribed figures at the ends of the chords <m>P'P</m>, <m>Q</m>, <m>R'R</m>. The line <m>AB</m> is drawn from the vertex down to <m>B</m>, crossing the horizontals at points including <m>S</m> and <m>T</m>; <m>H</m> is on the right side of the parallelogram, level with <m>O</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Produce all the plane bases of the cylinders or frusta to meet the surface of the complete cylinder or frustum <m>EC</m>.
+    </p>
+
+    <p>
+        Now, since
+        <md>
+            <mrow>(\text{circumscribed fig.}) - (\text{inscr. fig.}) \lt (\text{segment}) - X,</mrow>
+        </md>
+        it follows that
+        <md>
+            <!-- Original: (α), the tag after a dotted leader -->
+            <mrow xml:id="conoids-spheroids-p21-eq-alpha">(\text{inscribed figure}) > X \tag{\alpha}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Next, comparing successively the cylinders or frusta with heights equal to <m>OD</m> and respectively forming parts of the complete cylinder or frustum <m>EC</m> and of the inscribed figure, we have
+        <md>
+            <mrow>(\text{first cylinder or frustum in } EC) : (\text{first in inscr. fig.}) \amp</mrow>
+            <mrow>\amp = BD^2 : RO^2</mrow>
+            <mrow>\amp = AD : AO</mrow>
+            <mrow>\amp = BD : TO, \text{ where } AB \text{ meets } OR \text{ in } T.</mrow>
+        </md>
+        And
+        <md>
+            <mrow>(\text{second cylinder or frustum in } EC) : (\text{second in inscr. fig.}) \amp</mrow>
+            <mrow>\amp = HO : SN, \text{ in like manner,}</mrow>
+        </md>
+        and so on.
+    </p>
+
+    <!-- page 133 (PDF 325) -->
+    <p>
+        Hence [<xref ref="conoids-spheroids-prop-1" text="custom">Prop. 1</xref>]
+        <md>
+            <mrow>(\text{cylinder or frustum } EC) : (\text{inscribed figure}) \amp</mrow>
+            <mrow>\amp = (BD + HO + \dots) : (TO + SN + \dots),</mrow>
+        </md>
+        where <m>BD</m>, <m>HO</m>,<m>\dots</m> are all equal, and <m>BD</m>, <m>TO</m>, <m>SN</m>,<m>\dots</m> diminish in arithmetical progression.
+    </p>
+
+    <p>
+        But [<xref ref="conoids-spheroids-lemma-1" text="custom">Lemma preceding Prop. 1</xref>]
+        <md>
+            <mrow>BD + HO + \dots > 2\,(TO + SN + \dots).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>(\text{cylinder or frustum } EC) > 2\, (\text{inscribed fig.}),</mrow>
+            <intertext>or</intertext>
+            <mrow>X > (\text{inscribed fig.});</mrow>
+        </md>
+        which is impossible, by <xref ref="conoids-spheroids-p21-eq-alpha" text="custom">(<m>\alpha</m>)</xref> above.
+    </p>
+
+    <p>
+        II. If possible, let the segment be less than <m>X</m>.
+    </p>
+
+    <p>
+        In this case we inscribe and circumscribe figures as before, but such that
+        <md>
+            <mrow>(\text{circumscr. fig.}) - (\text{inscr. fig.}) \lt X - (\text{segment}),</mrow>
+        </md>
+        whence it follows that
+        <md>
+            <!-- Original: (β), the tag after a dotted leader -->
+            <mrow xml:id="conoids-spheroids-p21-eq-beta">(\text{circumscribed figure}) \lt X \tag{\beta}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        And, comparing the cylinders or frusta making up the complete cylinder or frustum <m>CE</m> and the <em>circumscribed</em> figure respectively, we have
+        <md>
+            <mrow>(\text{first cylinder or frustum in } CE) : (\text{first in circumscr. fig.}) \amp</mrow>
+            <mrow>\amp = BD^2 : BD^2</mrow>
+            <mrow>\amp = BD : BD.</mrow>
+            <mrow>(\text{second in } CE) : (\text{second in circumscr. fig.}) \amp</mrow>
+            <mrow>\amp = HO^2 : RO^2</mrow>
+            <mrow>\amp = AD : AO</mrow>
+            <mrow>\amp = HO : TO,</mrow>
+        </md>
+        and so on.
+    </p>
+
+    <p>
+        Hence [<xref ref="conoids-spheroids-prop-1" text="custom">Prop. 1</xref>]
+        <md>
+            <mrow>(\text{cylinder or frustum } CE) : (\text{circumscribed fig.}) \amp</mrow>
+            <mrow>\amp = (BD + HO + \dots) : (BD + TO + \dots),</mrow>
+            <mrow>\amp \lt 2 : 1,</mrow>
+        </md>
+        [<xref ref="conoids-spheroids-lemma-1" text="custom">Lemma preceding Prop. 1</xref>]<!-- The reference is printed at the right of the last line of the display. -->
+        and it follows that
+        <md>
+            <mrow>X \lt (\text{circumscribed fig.});</mrow>
+        </md>
+        which is impossible, by <xref ref="conoids-spheroids-p21-eq-beta" text="custom">(<m>\beta</m>)</xref>.
+    </p>
+
+    <p>
+        Thus the segment, being neither greater nor less than <m>X</m>, is equal to it, and therefore to <m>\frac{3}{2}</m> (cone or segment of cone <m>ABC</m>).
+    </p>
+    <!-- page 134 (PDF 326) -->
+    <!-- Original: Proposition 23. -->
+    <proposition xml:id="conoids-spheroids-prop-23">
+        <statement>
+            <p>
+                If from a paraboloid of revolution two segments be cut off, one by a plane perpendicular to the axis, the other by a plane not perpendicular to the axis, and if the axes of the segments are equal, the segments will be equal in volume.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the two planes be supposed perpendicular to the plane of the paper, and let the latter plane be the plane through the axis of the paraboloid cutting the other two planes at right angles in <m>BB'</m>, <m>QQ'</m> respectively and the paraboloid itself in the parabola <m>QPQ'B'</m>.
+    </p>
+
+    <p>
+        Let <m>AN</m>, <m>PV</m> be the equal axes of the segments, and <m>A</m>, <m>P</m> their respective vertices.
+    </p>
+
+    <figure xml:id="conoids-spheroids-fig-13">
+        <caption/>
+        <image source="conoids-spheroids-figure-13" width="46%">
+            <description>
+                <p>An arc of a parabola, convex to the left, with vertex <m>A</m> and horizontal axis <m>AN</m>. The vertical chord <m>BB'</m> crosses the axis at <m>N</m>. A second chord <m>QQ'</m> runs from <m>Q</m> at the upper right to <m>Q'</m> at the lower left; the diameter <m>PV</m> from <m>P</m> on the curve bisects it at <m>V</m> and runs on to <m>D</m>, where <m>QD</m> drops perpendicular to it. A dashed line <m>QL</m> runs left from <m>Q</m>, parallel to the axis, and a dashed line <m>Q'L</m> rises from <m>Q'</m> to meet it at <m>L</m>. Lines join <m>A</m> to <m>B</m> and <m>B'</m>, and <m>P</m> to <m>Q</m> and <m>Q'</m>; <m>PK</m> is drawn perpendicular to <m>QQ'</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Draw <m>QL</m> parallel to <m>AN</m> or <m>PV</m> and <m>Q'L</m> perpendicular to <m>QL</m>.
+    </p>
+
+    <p>
+        Now, since the segments of the parabolic section cut off by <m>BB'</m>, <m>QQ'</m> have equal axes, the triangles <m>ABB'</m>, <m>PQQ'</m> are equal [<xref ref="conoids-spheroids-prop-3" text="custom">Prop. 3</xref>]. Also, if <m>QD</m> be perpendicular to <m>PV</m>, <m>QD = BN</m> (as in the same <xref ref="conoids-spheroids-prop-3" text="custom">Prop. 3</xref>).
+    </p>
+
+    <p>
+        Conceive two cones drawn with the same bases as the segments and with <m>A</m>, <m>P</m> as vertices respectively. The height of the cone <m>PQQ'</m> is then <m>PK</m>, where <m>PK</m> is perpendicular to <m>QQ'</m>.
+    </p>
+
+    <!-- page 135 (PDF 327) -->
+    <p>
+        Now the cones are in the ratio compounded of the ratios of their bases and of their heights, <em>i.e.</em> the ratio compounded of (1) the ratio of the circle about <m>BB'</m> to the ellipse about <m>QQ'</m>, and (2) the ratio of <m>AN</m> to <m>PK</m>.
+    </p>
+
+    <p>
+        That is to say, we have, by means of Props. <xref ref="conoids-spheroids-prop-5" text="custom">5</xref>, <xref ref="conoids-spheroids-prop-12" text="custom">12</xref>,
+        <md>
+            <mrow>(\text{cone } ABB') : (\text{cone } PQQ') = (BB'^2 : QQ' \,.\, Q'L) \,.\, (AN : PK).</mrow>
+        </md>
+        And <m>BB' = 2BN = 2QD = Q'L</m>, while <m>QQ' = 2QV</m>.
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>(\text{cone } ABB') : (\text{cone } PQQ') \amp = (QD : QV) \,.\, (AN : PK)</mrow>
+            <mrow>\amp = (PK : PV) \,.\, (AN : PK)</mrow>
+            <mrow>\amp = AN : PV.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Since <m>AN = PV</m>, the ratio of the cones is a ratio of equality: and it follows that the segments, being each half as large again as the respective cones [<xref ref="conoids-spheroids-prop-21-22" text="custom">Prop. 22</xref>], are equal.
+    </p>
+
+    <!-- Original: Proposition 24. -->
+    <proposition xml:id="conoids-spheroids-prop-24">
+        <statement>
+            <p>
+                If from a paraboloid of revolution two segments be cut off by planes drawn in any manner, the segments will be to one another as the squares on their axes.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For let the paraboloid be cut by a plane through the axis in the parabolic section <m>P'PApp'</m>, and let the axis of the parabola and paraboloid be <m>ANN'</m>.
+    </p>
+
+    <p>
+        Measure along <m>ANN'</m> the lengths <m>AN</m>, <m>AN'</m> equal to the respective axes of the given segments, and through <m>N</m>, <m>N'</m> draw planes perpendicular to the axis, making circular sections on <m>Pp</m>, <m>P'p'</m> as diameters respectively. With these circles as bases and with the common vertex <m>A</m> let two cones be described.
+    </p>
+
+    <!-- The figure is printed at the right of the paragraphs above and below. -->
+    <figure xml:id="conoids-spheroids-fig-14">
+        <caption/>
+        <image source="conoids-spheroids-figure-14" width="36%">
+            <description>
+                <p>An arc of a parabola, convex to the left, with vertex <m>A</m> and horizontal axis <m>ANN'</m>. Two vertical chords cross the axis: <m>Pp</m> at <m>N</m> and the longer <m>P'p'</m> at <m>N'</m>, further from the vertex. <m>A</m> is joined to <m>P</m>, <m>p</m>, <m>P'</m> and <m>p'</m>, forming the two cones in section.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Now the segments of the paraboloid whose bases are the circles about <m>Pp</m>, <m>P'p'</m> are equal to the given segments respectively, since their respective axes are equal [<xref ref="conoids-spheroids-prop-23" text="custom">Prop. 23</xref>]; and, since the segments <m>APp</m>, <m>AP'p'</m> are half as large
+        <!-- page 136 (PDF 328) -->
+        again as the cones <m>APp</m>, <m>AP'p'</m> respectively, we have only to show that the cones are in the ratio of <m>AN^2</m> to <m>AN'^2</m>.
+    </p>
+
+    <p>
+        But
+        <md>
+            <mrow>(\text{cone } APp) : (\text{cone } AP'p') \amp = (PN^2 : P'N'^2) \,.\, (AN : AN')</mrow>
+            <mrow>\amp = (AN : AN') \,.\, (AN : AN')</mrow>
+            <mrow>\amp = AN^2 : AN'^2;</mrow>
+        </md>
+        thus the proposition is proved.
+    </p>
+
+    <!-- Original: Propositions 25, 26. -->
+    <proposition xml:id="conoids-spheroids-prop-25-26">
+        <statement>
+            <p>
+                In any hyperboloid of revolution, if <m>A</m> be the vertex and <m>AD</m> the axis of any segment cut off by a plane, and if <m>CA</m> be the semidiameter of the hyperboloid through <m>A</m> (<m>CA</m> being of course in the same straight line with <m>AD</m>), then
+                <md>
+                    <mrow>(\text{segment}) : (\text{cone with same base and axis}) \amp</mrow>
+                    <mrow>\amp = (AD + 3CA) : (AD + 2CA).</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the plane cutting off the segment be perpendicular to the plane of the paper, and let the latter plane be the plane through the axis of the hyperboloid which intersects the cutting plane at right angles in <m>BB'</m>, and makes the hyperbolic segment <m>BAB'</m>. Let <m>C</m> be the centre of the hyperboloid (or the vertex of the enveloping cone).
+    </p>
+
+    <p>
+        Let <m>EF</m> be that tangent to the hyperbolic section which is parallel to <m>BB'</m>. Let <m>EF</m> touch at <m>A</m>, and join <m>CA</m>. Then <m>CA</m> produced will bisect <m>BB'</m> at <m>D</m>, <m>CA</m> will be a semi-diameter of the hyperboloid, <m>A</m> will be the vertex of the segment, and <m>AD</m> its axis. Produce <m>AC</m> to <m>A'</m> and <m>H</m>, so that <m>AC = CA' = A'H</m>.
+    </p>
+
+    <p>
+        Through <m>EF</m> draw a plane parallel to the base of the segment. This plane will touch the hyperboloid at <m>A</m>.
+    </p>
+
+    <p>
+        Then (1), if the base of the segment is at right angles to the axis of the hyperboloid, <m>A</m> will be the vertex, and <m>AD</m> the axis, of the hyperboloid as well as of the segment, and the base of the segment will be a circle on <m>BB'</m> as diameter.
+    </p>
+    <!-- page 137 (PDF 329) -->
+    <p>
+        (2) If the base of the segment is not perpendicular to the axis of the hyperboloid, the base will be an ellipse on <m>BB'</m> as major axis. [<xref ref="conoids-spheroids-prop-13-14" text="custom">Prop. 13</xref>]
+    </p>
+
+    <figure xml:id="conoids-spheroids-fig-15">
+        <caption/>
+        <image source="conoids-spheroids-figure-15" width="78%">
+            <description>
+                <p>A parallelogram <m>EBB'F</m> leaning to the right, with the tangent <m>EAF</m> at the top and the base <m>BB'</m> at the bottom, containing the dotted arc of the hyperbolic segment <m>BAB'</m> with vertex <m>A</m>. The axis <m>AD</m> runs down from <m>A</m> to <m>D</m> on <m>BB'</m>, through <m>L</m>, <m>M</m>, <m>N</m>; horizontal lines through these points divide the parallelogram into slabs, and short slanting segments mark the cylinders of the inscribed and circumscribed figures near the arc, at <m>P</m> and <m>Q</m> on the left. The line <m>DA</m> is produced up and to the right through <m>C</m> and <m>A'</m> to <m>H</m>, with short ticks at <m>C</m> and <m>A'</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <figure xml:id="conoids-spheroids-fig-16">
+        <caption/>
+        <image source="conoids-spheroids-figure-16" width="93%">
+            <description>
+                <p>Rectangles standing side by side on a common base line, each of height <m>a</m> below a horizontal line (the first labelled <m>(AA')</m>), with a square of side <m>b</m>, <m>p</m>, <m>q</m>, <m>\dots</m>, <m>l</m> on top of each, the squares decreasing from left to right: the first rectangle is labelled <m>(AD)</m> in its upper part, and its upper side is <m>b</m>; the next have upper parts with sides <m>p</m>, <m>q</m>, an unlabelled one, and <m>l</m>, the widths decreasing with the heights. Separately, on the right, a tall rectangle labelled <m>S</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then we can draw a cylinder or a frustum of a cylinder <m>EBB'F</m> passing through the circle or ellipse about <m>BB'</m> and having <m>AD</m> for its axis; also we can describe a cone or a segment of a cone through the circle or ellipse and having <m>A</m> for its vertex.
+    </p>
+
+    <p>
+        We have to prove that
+        <md>
+            <mrow>(\text{segment } ABB') : (\text{cone or segment of cone } ABB') = HD : A'D.</mrow>
+        </md>
+    </p>
+
+    <!-- page 138 (PDF 330) -->
+    <p>
+        Let <m>V</m> be a cone such that
+        <md>
+            <!-- Original: (α), the tag after a dotted leader -->
+            <mrow xml:id="conoids-spheroids-p25-eq-alpha">V : (\text{cone or segment of cone } ABB') = HD : A'D, \tag{\alpha}</mrow>
+        </md>
+        and we have to prove that <m>V</m> is equal to the segment.
+    </p>
+
+    <p>
+        Now
+        <md>
+            <mrow>(\text{cylinder or frustum } EB') : (\text{cone or segmt. of cone } ABB') = 3 : 1.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore, by means of <xref ref="conoids-spheroids-p25-eq-alpha" text="custom">(<m>\alpha</m>)</xref>,
+        <md>
+            <!-- Original: (β), the tag after a dotted leader -->
+            <mrow xml:id="conoids-spheroids-p25-eq-beta">(\text{cylinder or frustum } EB') : V = A'D : \frac{HD}{3} \tag{\beta}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        If the segment is not equal to <m>V</m>, it must either be greater or less.
+    </p>
+
+    <p>
+        I. If possible, let the segment be greater than <m>V</m>.
+    </p>
+
+    <p>
+        Inscribe and circumscribe to the segment figures made up of cylinders or frusta of cylinders, with axes along <m>AD</m> and all equal to one another, such that
+        <md>
+            <mrow>(\text{circumscribed fig.}) - (\text{inscr. fig.}) \lt (\text{segmt.}) - V,</mrow>
+            <intertext>whence</intertext>
+            <!-- Original: (γ), the tag after a dotted leader -->
+            <mrow xml:id="conoids-spheroids-p25-eq-gamma">(\text{inscribed figure}) > V \tag{\gamma}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Produce all the planes forming the bases of the cylinders or frusta of cylinders to meet the surface of the complete cylinder or frustum <m>EB'</m>.
+    </p>
+
+    <p>
+        Then, if <m>ND</m> be the axis of the greatest cylinder or frustum in the circumscribed figure, the complete cylinder will be divided into cylinders or frusta each equal to this greatest cylinder or frustum.
+    </p>
+
+    <p>
+        Let there be a number of straight lines <m>a</m> equal to <m>AA'</m> and as many in number as the parts into which <m>AD</m> is divided by the bases of the cylinders or frusta. To each line <m>a</m> apply a rectangle which shall overlap it by a square, and let the greatest of the rectangles be equal to the rectangle <m>AD \,.\, A'D</m> and the least equal to the rectangle <m>AL \,.\, A'L</m>; also let the sides of the overlapping squares <m>b, p, q, \dots l</m> be in descending arithmetical progression. Thus <m>b, p, q, \dots l</m> will be respectively equal to <m>AD, AN, AM, \dots AL</m>, and the rectangles <m>(ab + b^2)</m>, <m>(ap + p^2)</m>,<m>\dots (al + l^2)</m> will be respectively equal to <m>AD \,.\, A'D</m>, <m>AN \,.\, A'N</m>,<m>\dots AL \,.\, A'L</m>.
+    </p>
+
+    <!-- page 139 (PDF 331) -->
+    <p>
+        Suppose, further, that we have a series of spaces <m>S</m> each equal to the largest rectangle <m>AD \,.\, A'D</m> and as many in number as the diminishing rectangles.
+    </p>
+
+    <p>
+        Comparing now the successive cylinders or frusta (1) in the complete cylinder or frustum <m>EB'</m> and (2) in the inscribed figure, beginning from the base of the segment, we have
+        <md>
+            <mrow>(\text{first cylinder or frustum in } EB') : (\text{first in inscr. figure}) \amp</mrow>
+            <mrow>\amp = BD^2 : PN^2</mrow>
+            <mrow>\amp = AD \,.\, A'D : AN \,.\, A'N, \text{ from the hyperbola,}</mrow>
+            <mrow>\amp = S : (ap + p^2).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Again
+        <md>
+            <mrow>(\text{second cylinder or frustum in } EB') : (\text{second in inscr. fig.}) \amp</mrow>
+            <mrow>\amp = BD^2 : QM^2</mrow>
+            <mrow>\amp = AD \,.\, A'D : AM \,.\, A'M</mrow>
+            <mrow>\amp = S : (aq + q^2),</mrow>
+        </md>
+        and so on.
+    </p>
+
+    <p>
+        The last cylinder or frustum in the complete cylinder or frustum <m>EB'</m> has no cylinder or frustum corresponding to it in the inscribed figure.
+    </p>
+
+    <p>
+        Combining the proportions, we have [<xref ref="conoids-spheroids-prop-1" text="custom">Prop. 1</xref>]
+        <md>
+            <mrow>(\text{cylinder or frustum } EB') : (\text{inscribed figure}) \amp</mrow>
+            <mrow>\amp = (\text{sum of all the spaces } S) : (ap + p^2) + (aq + q^2) + \dots</mrow>
+            <mrow>\amp > (a + b) : \left(\frac{a}{2} + \frac{b}{3}\right)</mrow>
+            <mrow>\amp > A'D : \frac{HD}{3}, \quad \text{since } a = AA', \quad b = AD,</mrow>
+            <mrow>\amp > (EB') : V, \quad \text{by } (\beta) \text{ above.}</mrow>
+        </md>
+        [<xref ref="conoids-spheroids-prop-2" text="custom">Prop. 2</xref>]<!-- The reference is printed at the right of the third line of the display, (a + b) : (a/2 + b/3); the reference to (β) in the last line is in the display, where an xref cannot go. -->
+    </p>
+
+    <p>
+        Hence
+        <md>
+            <mrow>(\text{inscribed figure}) \lt V.</mrow>
+        </md>
+    </p>
+
+    <p>
+        But this is impossible, because, by <xref ref="conoids-spheroids-p25-eq-gamma" text="custom">(<m>\gamma</m>)</xref> above, the inscribed figure is greater than <m>V</m>.
+    </p>
+    <!-- page 140 (PDF 332) -->
+    <p>
+        II. Next suppose, if possible, that the segment is less than <m>V</m>.
+    </p>
+
+    <p>
+        In this case we circumscribe and inscribe figures such that
+        <md>
+            <mrow>(\text{circumscribed fig.}) - (\text{inscribed fig.}) \lt V - (\text{segment}),</mrow>
+        </md>
+        whence we derive
+        <md>
+            <!-- Original: (δ), the tag after a dotted leader -->
+            <mrow xml:id="conoids-spheroids-p25-eq-delta">V > (\text{circumscribed figure}) \tag{\delta}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        We now compare successive cylinders or frusta in the complete cylinder or frustum and in the <em>circumscribed</em> figure; and we have
+        <md>
+            <mrow>(\text{first cylinder or frustum in } EB') : (\text{first in circumscribed fig.}) \amp</mrow>
+            <mrow>\amp = S : S</mrow>
+            <mrow>\amp = S : (ab + b^2),</mrow>
+            <mrow>(\text{second in } EB') : (\text{second in circumscribed fig.}) \amp</mrow>
+            <!-- A stray ink mark is printed at the left of the next line. -->
+            <mrow>\amp = S : (ap + p^2),</mrow>
+        </md>
+        and so on.
+    </p>
+
+    <p>
+        Hence [<xref ref="conoids-spheroids-prop-1" text="custom">Prop. 1</xref>]
+        <md>
+            <mrow>(\text{cylinder or frustum } EB') : (\text{circumscribed fig.}) \amp</mrow>
+            <mrow>\amp = (\text{sum of all spaces } S) : (ab + b^2) + (ap + p^2) + \dots</mrow>
+            <mrow>\amp \lt (a + b) : \left(\frac{a}{2} + \frac{b}{3}\right)</mrow>
+            <mrow>\amp \lt A'D : \frac{HD}{3}</mrow>
+            <mrow>\amp \lt (EB') : V, \text{ by } (\beta) \text{ above.}</mrow>
+        </md>
+        [<xref ref="conoids-spheroids-prop-2" text="custom">Prop. 2</xref>]<!-- The reference is printed at the right of the third line of the display. -->
+    </p>
+
+    <p>
+        Hence the circumscribed figure is greater than <m>V</m>; which is impossible, by <xref ref="conoids-spheroids-p25-eq-delta" text="custom">(<m>\delta</m>)</xref> above.
+    </p>
+
+    <p>
+        Thus the segment is neither greater nor less than <m>V</m>, and is therefore equal to it.
+    </p>
+
+    <p>
+        Therefore, by <xref ref="conoids-spheroids-p25-eq-alpha" text="custom">(<m>\alpha</m>)</xref>,
+        <md>
+            <mrow>(\text{segment } ABB') : (\text{cone or segment of cone } ABB') \amp</mrow>
+            <mrow>\amp = (AD + 3CA) : (AD + 2CA).</mrow>
+        </md>
+    </p>
+    <!-- page 141 (PDF 333) -->
+    <!-- Original: Propositions 27, 28, 29, 30. -->
+    <proposition xml:id="conoids-spheroids-prop-27-30">
+        <statement>
+            <p>
+                (1) In any spheroid whose centre is <m>C</m>, if a plane meeting the axis cut off a segment not greater than half the spheroid and having <m>A</m> for its vertex and <m>AD</m> for its axis, and if <m>A'D</m> be the axis of the remaining segment of the spheroid, then
+                <md>
+                    <mrow>(\text{first segmt.}) : (\text{cone or segmt. of cone with same base and axis}) \amp</mrow>
+                    <mrow>\amp = CA + A'D : A'D</mrow>
+                    <mrow>\amp [= 3CA - AD : 2CA - AD].</mrow>
+                </md>
+            </p>
+            <p>
+                (2) As a particular case, if the plane passes through the centre, so that the segment is half the spheroid, half the spheroid is double of the cone or segment of a cone which has the same vertex and axis.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the plane cutting off the segment be at right angles to the plane of the paper, and let the latter plane be the plane through the axis of the spheroid which intersects the cutting plane in <m>BB'</m> and makes the elliptic section <m>ABA'B'</m>.
+    </p>
+
+    <p>
+        Let <m>EF</m>, <m>E'F'</m> be the two tangents to the ellipse which are parallel to <m>BB'</m>, let them touch it in <m>A</m>, <m>A'</m>, and through the tangents draw planes parallel to the base of the segment. These planes will touch the spheroid at <m>A</m>, <m>A'</m>, which will be the vertices of the two segments into which it is divided. Also <m>AA'</m> will pass through the centre <m>C</m> and bisect <m>BB'</m> in <m>D</m>.
+    </p>
+
+    <p>
+        Then (1) if the base of the segments be perpendicular to the axis of the spheroid, <m>A</m>, <m>A'</m> will be the vertices of the spheroid as well as of the segments, <m>AA'</m> will be the axis of the spheroid, and the base of the segments will be a circle on <m>BB'</m> as diameter;
+    </p>
+
+    <p>
+        (2) if the base of the segments be not perpendicular to the axis of the spheroid, the base of the segments will be an ellipse of which <m>BB'</m> is one axis, and <m>AD</m>, <m>A'D</m> will be the axes of the segments respectively.
+    </p>
+
+    <!-- page 142 (PDF 334) -->
+    <p>
+        We can now draw a cylinder or a frustum of a cylinder <m>EBB'F</m> through the circle or ellipse about <m>BB'</m> and having <m>AD</m> for its axis; and we can also draw a cone or a segment of a cone passing through the circle or ellipse about <m>BB'</m> and having <m>A</m> for its vertex.
+    </p>
+
+    <figure xml:id="conoids-spheroids-fig-17">
+        <caption/>
+        <image source="conoids-spheroids-figure-17" width="57%">
+            <description>
+                <p>An ellipse inscribed in a parallelogram <m>EE'F'F</m> leaning to the right, touching the top side <m>EF</m> at <m>A</m> and the bottom side <m>E'F'</m> at <m>A'</m>. The chord <m>BB'</m>, parallel to <m>EF</m>, cuts off the upper segment; the diameter <m>AA'</m> runs from <m>A</m> through <m>L</m>, <m>M</m>, <m>N</m>, <m>D</m> (on <m>BB'</m>) and the centre <m>C</m> to <m>A'</m>, and is produced below the parallelogram to <m>H</m>. The part <m>EBB'F</m> of the parallelogram above <m>BB'</m> is divided by horizontal lines through <m>L</m>, <m>M</m>, <m>N</m> into slabs, with short slanting segments marking the inscribed and circumscribed cylinders near the arc, at <m>P</m> and <m>Q</m> on the left.</p>
+            </description>
+        </image>
+    </figure>
+
+    <figure xml:id="conoids-spheroids-fig-18">
+        <caption/>
+        <image source="conoids-spheroids-figure-18" width="66%">
+            <description>
+                <p>A row of equal rectangles side by side forming one long rectangle, its left side marked <m>a'</m> at the top, <m>a</m> at the middle and <m>d</m> at the bottom, and its right side marked <m>c</m> above and <m>b</m> below a horizontal line through the <m>a</m> marks; the tops of the dividing lines are marked <m>a'</m> and their feet <m>d</m>. A horizontal line at the level <m>a</m> runs across the whole, labelled <m>S</m> in the last rectangle. From each rectangle but the last a gnomon-shaped piece is cut off by steps, the steps of successive rectangles decreasing in size; one step is marked <m>x</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        We have then to show that, if <m>CA'</m> be produced to <m>H</m> so that <m>CA' = A'H</m>,
+        <md>
+            <mrow>(\text{segment } ABB') : (\text{cone or segment of cone } ABB') = HD : A'D.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Let <m>V</m> be such a cone that
+        <md>
+            <!-- Original: (α), the tag after a dotted leader -->
+            <mrow xml:id="conoids-spheroids-p27-eq-alpha">V : (\text{cone or segment of cone } ABB') = HD : A'D \tag{\alpha};</mrow>
+        </md>
+        and we have to show that the segment <m>ABB'</m> is equal to <m>V</m>.
+    </p>
+
+    <!-- page 143 (PDF 335) -->
+    <p>
+        But, since
+        <md>
+            <mrow>(\text{cylinder or frustum } EB') : (\text{cone or segment of cone } ABB') \amp</mrow>
+            <mrow>\amp = 3 : 1,</mrow>
+        </md>
+        we have, by the aid of <xref ref="conoids-spheroids-p27-eq-alpha" text="custom">(<m>\alpha</m>)</xref>,
+        <md>
+            <!-- Original: (β), the tag after a dotted leader -->
+            <mrow xml:id="conoids-spheroids-p27-eq-beta">(\text{cylinder or frustum } EB') : V = A'D : \frac{HD}{3} \tag{\beta}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Now, if the segment <m>ABB'</m> is not equal to <m>V</m>, it must be either greater or less.
+    </p>
+
+    <p>
+        I. Suppose, if possible, that the segment is greater than <m>V</m>.
+    </p>
+
+    <p>
+        Let figures be inscribed and circumscribed to the segment consisting of cylinders or frusta of cylinders, with axes along <m>AD</m> and all equal to one another, such that
+        <md>
+            <mrow>(\text{circumscribed fig.}) - (\text{inscribed fig.}) \lt (\text{segment}) - V,</mrow>
+        </md>
+        whence it follows that
+        <md>
+            <!-- Original: (γ), the tag after a dotted leader -->
+            <mrow xml:id="conoids-spheroids-p27-eq-gamma">(\text{inscribed fig.}) > V \tag{\gamma}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Produce all the planes forming the bases of the cylinders or frusta to meet the surface of the complete cylinder or frustum <m>EB'</m>. Thus, if <m>ND</m> be the axis of the greatest cylinder or frustum of a cylinder in the circumscribed figure, the complete cylinder or frustum <m>EB'</m> will be divided into cylinders or frusta of cylinders each equal to the greatest of those in the circumscribed figure.
+    </p>
+
+    <p>
+        Take straight lines <m>da'</m> each equal to <m>A'D</m> and as many in number as the parts into which <m>AD</m> is divided by the bases of the cylinders or frusta, and measure <m>da</m> along <m>da'</m> equal to <m>AD</m>. It follows that <m>aa' = 2CD</m>.
+    </p>
+
+    <p>
+        Apply to each of the lines <m>a'd</m> rectangles with height equal to <m>ad</m>, and draw the squares on each of the lines <m>ad</m> as in the figure. Let <m>S</m> denote the area of each complete rectangle.
+    </p>
+
+    <p>
+        From the first rectangle take away a gnomon with breadth equal to <m>AN</m> (<em>i.e.</em> with each end of a length equal to <m>AN</m>); take away from the second rectangle a gnomon with breadth equal to <m>AM</m>, and so on, the last rectangle having no gnomon taken from it.
+    </p>
+
+    <!-- page 144 (PDF 336) -->
+    <p>
+        Then
+        <md>
+            <!-- A speck is printed just after the minus sign in the first line. -->
+            <mrow>\text{the first gnomon} \amp = A'D \,.\, AD - ND \,.\, (A'D - AN)</mrow>
+            <mrow>\amp = A'D \,.\, AN + ND \,.\, AN</mrow>
+            <mrow>\amp = AN \,.\, A'N.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Similarly,
+        <md>
+            <mrow>\text{the second gnomon} = AM \,.\, A'M,</mrow>
+        </md>
+        and so on.
+    </p>
+
+    <p>
+        And the last gnomon (that in the last rectangle but one) is equal to <m>AL \,.\, A'L</m>.
+    </p>
+
+    <p>
+        Also, after the gnomons are taken away from the successive rectangles, the remainders (which we will call <m>R_1, R_2, \dots R_n</m>, where <m>n</m> is the number of rectangles and accordingly <m>R_n = S</m>) are rectangles applied to straight lines each of length <m>aa'</m> and <q>exceeding by squares</q> whose sides are respectively equal to <m>DN</m>, <m>DM</m>,<m>\dots DA</m>.
+    </p>
+
+    <p>
+        For brevity, let <m>DN</m> be denoted by <m>x</m>, and <m>aa'</m> or <m>2CD</m> by <m>c</m>, so that <m>R_1 = cx + x^2</m>, <m>R_2 = c \,.\, 2x + (2x)^2</m>,<m>\dots</m>
+    </p>
+
+    <p>
+        Then, comparing successively the cylinders or frusta of cylinders (1) in the complete cylinder or frustum <m>EB'</m> and (2) in the inscribed figure, we have
+        <md>
+            <mrow>(\text{first cylinder or frustum in } EB') : (\text{first in inscribed fig.}) \amp</mrow>
+            <mrow>\amp = BD^2 : PN^2</mrow>
+            <mrow>\amp = AD \,.\, A'D : AN \,.\, A'N</mrow>
+            <mrow>\amp = S : (\text{first gnomon});</mrow>
+            <mrow>(\text{second cylinder or frustum in } EB') : (\text{second in inscribed fig.}) \amp</mrow>
+            <mrow>\amp = S : (\text{second gnomon}),</mrow>
+        </md>
+        and so on.
+    </p>
+
+    <p>
+        The last of the cylinders or frusta in the cylinder or frustum <m>EB'</m> has none corresponding to it in the inscribed figure, and there is no corresponding gnomon.
+    </p>
+
+    <p>
+        Combining the proportions, we have [by <xref ref="conoids-spheroids-prop-1" text="custom">Prop. 1</xref>]
+        <md>
+            <mrow>(\text{cylinder or frustum } EB') : (\text{inscribed fig.}) \amp</mrow>
+            <mrow>\amp = (\text{sum of all spaces } S) : (\text{sum of gnomons}).</mrow>
+        </md>
+    </p>
+
+    <!-- page 145 (PDF 337) -->
+    <p>
+        Now the differences between <m>S</m> and the successive gnomons are <m>R_1, R_2, \dots R_n</m>, while
+        <md>
+            <mrow>R_1 \amp = cx + x^2,</mrow>
+            <mrow>R_2 \amp = c \,.\, 2x + (2x)^2,</mrow>
+            <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+            <mrow>R_n \amp = cb + b^2 = S,</mrow>
+        </md>
+        where <m>b = nx = AD</m>.
+    </p>
+
+    <p>
+        Hence [<xref ref="conoids-spheroids-prop-2" text="custom">Prop. 2</xref>]
+        <md>
+            <mrow>(\text{sum of all spaces } S) : (R_1 + R_2 + \dots + R_n) \lt (c + b) : \left(\frac{c}{2} + \frac{b}{3}\right).</mrow>
+        </md>
+        It follows that
+        <md>
+            <mrow>(\text{sum of all spaces } S) : (\text{sum of gnomons}) \amp > (c + b) : \left(\frac{c}{2} + \frac{2b}{3}\right)</mrow>
+            <mrow>\amp > A'D : \frac{HD}{3}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Thus
+        <md>
+            <mrow>(\text{cylinder or frustum } EB') : (\text{inscribed fig.}) \amp</mrow>
+            <mrow>\amp > A'D : \frac{HD}{3}</mrow>
+            <mrow>\amp > (\text{cylinder or frustum } EB') : V,</mrow>
+        </md>
+        from <xref ref="conoids-spheroids-p27-eq-beta" text="custom">(<m>\beta</m>)</xref> above.
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>(\text{inscribed fig.}) \lt V;</mrow>
+        </md>
+        which is impossible, by <xref ref="conoids-spheroids-p27-eq-gamma" text="custom">(<m>\gamma</m>)</xref> above.
+    </p>
+
+    <p>
+        Hence the segment <m>ABB'</m> is not greater than <m>V</m>.
+    </p>
+
+    <p>
+        II. If possible, let the segment <m>ABB'</m> be less than <m>V</m>.
+    </p>
+
+    <p>
+        We then inscribe and circumscribe figures such that
+        <md>
+            <mrow>(\text{circumscribed fig.}) - (\text{inscribed fig.}) \lt V - (\text{segment}),</mrow>
+            <intertext>whence</intertext>
+            <!-- Original: (δ), the tag after a dotted leader -->
+            <mrow xml:id="conoids-spheroids-p27-eq-delta">V > (\text{circumscribed fig.}) \tag{\delta}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        In this case we compare the cylinders or frusta in <m>(EB')</m> with those in the <em>circumscribed</em> figure.
+    </p>
+
+    <p>
+        Thus
+        <md>
+            <mrow>(\text{first cylinder or frustum in } EB') : (\text{first in circumscribed fig.}) \amp</mrow>
+            <mrow>\amp = S : S;</mrow>
+            <mrow>(\text{second in } EB') : (\text{second in circumscribed fig.}) \amp</mrow>
+            <mrow>\amp = S : (\text{first gnomon}),</mrow>
+        </md>
+        and so on.
+    </p>
+    <!-- page 146 (PDF 338) -->
+    <p>
+        Lastly
+        <md>
+            <mrow>(\text{last in } EB') : (\text{last in circumscribed fig.}) \amp</mrow>
+            <mrow>\amp = S : (\text{last gnomon}).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Now
+        <md>
+            <!-- The plus sign after R_1 is worn in the print. -->
+            <mrow>\{S + (\text{all the gnomons})\} = nS - (R_1 + R_2 + \dots + R_{n-1}).</mrow>
+        </md>
+        And
+        <md>
+            <mrow>nS : R_1 + R_2 + \dots + R_{n-1} > (c + b) : \left(\frac{c}{2} + \frac{b}{3}\right),</mrow>
+        </md>
+        [<xref ref="conoids-spheroids-prop-2" text="custom">Prop. 2</xref>]<!-- The reference is printed at the right of the display. -->
+        so that
+        <md>
+            <mrow>nS : \{S + (\text{all the gnomons})\} \lt (c + b) : \left(\frac{c}{2} + \frac{2b}{3}\right).</mrow>
+        </md>
+    </p>
+
+    <p>
+        It follows that, if we combine the above proportions as in <xref ref="conoids-spheroids-prop-1" text="custom">Prop. 1</xref>, we obtain
+        <md>
+            <mrow>(\text{cylinder or frustum } EB') : (\text{circumscribed fig.}) \amp</mrow>
+            <mrow>\amp \lt (c + b) : \left(\frac{c}{2} + \frac{2b}{3}\right)</mrow>
+            <mrow>\amp \lt A'D : \frac{HD}{3}</mrow>
+            <mrow>\amp \lt (EB') : V, \text{ by } (\beta) \text{ above.}</mrow>
+        </md>
+        Hence the circumscribed figure is greater than <m>V</m>; which is impossible, by <xref ref="conoids-spheroids-p27-eq-delta" text="custom">(<m>\delta</m>)</xref> above.
+    </p>
+
+    <p>
+        Thus, since the segment <m>ABB'</m> is neither greater nor less than <m>V</m>, it is equal to it; and the proposition is proved.
+    </p>
+
+    <p>
+        (2) The particular case [Props. 27, 28] where the segment is half the spheroid differs from the above in that the distance <m>CD</m> or <m>c/2</m> vanishes, and the rectangles <m>cb + b^2</m> are simply squares (<m>b^2</m>), so that the gnomons are simply the differences between <m>b^2</m> and <m>x^2</m>, <m>b^2</m> and <m>(2x)^2</m>, and so on.
+    </p>
+
+    <p>
+        Instead therefore of <xref ref="conoids-spheroids-prop-2" text="custom">Prop. 2</xref> we use the <em><xref ref="conoids-spheroids-l2-cor-1" text="custom">Lemma to Prop. 2, Cor. 1</xref></em>, given above [<xref ref="spirals" text="custom"><pubtitle>On Spirals</pubtitle></xref>, Prop. 10]<!-- XREF: On spirals, Prop. 10 (entry spirals) -->, and instead of the ratio <m>(c + b) : \left(\frac{c}{2} + \frac{2b}{3}\right)</m> we obtain the ratio <m>3 : 2</m>, whence
+        <md>
+            <mrow>(\text{segment } ABB') : (\text{cone or segment of cone } ABB') = 2 : 1.</mrow>
+        </md>
+    </p>
+
+    <p>
+        [This result can also be obtained by simply substituting <m>CA</m> for <m>AD</m> in the ratio <m>(3CA - AD) : (2CA - AD)</m>.]
+    </p>
+
+    <!-- page 147 (PDF 339) -->
+    <!-- Original: Propositions 31, 32. -->
+    <proposition xml:id="conoids-spheroids-prop-31-32">
+        <statement>
+            <p>
+                If a plane divide a spheroid into two unequal segments, and if <m>AN</m>, <m>A'N</m> be the axes of the lesser and greater segments respectively, while <m>C</m> is the centre of the spheroid, then
+                <md>
+                    <mrow>(\text{greater segmt.}) : (\text{cone or segmt. of cone with same base and axis}) \amp</mrow>
+                    <mrow>\amp = CA + AN : AN.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the plane dividing the spheroid be that through <m>PP'</m> perpendicular to the plane of the paper, and let the latter plane be that through the axis of the spheroid which intersects the cutting plane in <m>PP'</m> and makes the elliptic section <m>PAP'A'</m>.
+    </p>
+
+    <figure xml:id="conoids-spheroids-fig-19">
+        <caption/>
+        <image source="conoids-spheroids-figure-19" width="89%">
+            <description>
+                <p>An ellipse with the chord <m>PP'</m> drawn vertically near its left end and the parallel diameter <m>BB'</m> through the centre <m>C</m>. The tangents at <m>A</m> and <m>A'</m> are vertical lines, parallel to <m>PP'</m>. The diameter <m>AA'</m>, sloping slightly upward to the right through <m>N</m> (on <m>PP'</m>), <m>C</m> and <m>K</m>, is produced at both ends, to <m>H</m> on the left and <m>H'</m> on the right. Lines join <m>A</m> to <m>P</m>, <m>B</m>, <m>P'</m> and <m>B'</m>, and <m>A'</m> to <m>P</m> and <m>P'</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Draw the tangents to the ellipse which are parallel to <m>PP'</m>; let them touch the ellipse at <m>A</m>, <m>A'</m>, and through the tangents draw planes parallel to the base of the segments. These planes will touch the spheroid at <m>A</m>, <m>A'</m>, the line <m>AA'</m> will pass through the centre <m>C</m> and bisect <m>PP'</m> in <m>N</m>, while <m>AN</m>, <m>A'N</m> will be the axes of the segments.
+    </p>
+
+    <p>
+        Then (1) if the cutting plane be perpendicular to the axis of the spheroid, <m>AA'</m> will be that axis, and <m>A</m>, <m>A'</m> will be the vertices of the spheroid as well as of the segments. Also the sections of the spheroid by the cutting plane and all planes parallel to it will be circles.
+    </p>
+
+    <p>
+        (2) If the cutting plane be not perpendicular to the axis,
+        <!-- page 148 (PDF 340) -->
+        the base of the segments will be an ellipse of which <m>PP'</m> is an axis, and the sections of the spheroid by all planes parallel to the cutting plane will be similar ellipses.
+    </p>
+
+    <p>
+        Draw a plane through <m>C</m> parallel to the base of the segments and meeting the plane of the paper in <m>BB'</m>.
+    </p>
+
+    <p>
+        Construct three cones or segments of cones, two having <m>A</m> for their common vertex and the plane sections through <m>PP'</m>, <m>BB'</m> for their respective bases, and a third having the plane section through <m>PP'</m> for its base and <m>A'</m> for its vertex.
+    </p>
+
+    <p>
+        Produce <m>CA</m> to <m>H</m> and <m>CA'</m> to <m>H'</m> so that
+        <md>
+            <mrow>AH = A'H' = CA.</mrow>
+        </md>
+    </p>
+
+    <p>
+        We have then to prove that
+        <md>
+            <mrow>(\text{segment } A'PP') : (\text{cone or segment of cone } A'PP') \amp</mrow>
+            <mrow>\amp = CA + AN : AN</mrow>
+            <mrow>\amp = NH : AN.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Now half the spheroid is double of the cone or segment of a cone <m>ABB'</m> [<xref ref="conoids-spheroids-prop-27-30" text="custom">Props. 27, 28</xref>]. Therefore
+        <md>
+            <mrow>(\text{the spheroid}) = 4\, (\text{cone or segment of cone } ABB').</mrow>
+        </md>
+    </p>
+
+    <p>
+        But
+        <md>
+            <mrow>(\text{cone or segmt. of cone } ABB') : (\text{cone or segmt. of cone } APP') \amp</mrow>
+            <mrow>\amp = (CA : AN) \,.\, (BC^2 : PN^2)</mrow>
+            <!-- Original: (α), the tag after a dotted leader -->
+            <mrow xml:id="conoids-spheroids-p31-eq-alpha">\amp = (CA : AN) \,.\, (CA \,.\, CA' : AN \,.\, A'N) \tag{\alpha}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        If we measure <m>AK</m> along <m>AA'</m> so that
+        <md>
+            <mrow>AK : AC = AC : AN,</mrow>
+            <intertext>we have</intertext>
+            <mrow>AK \,.\, A'N : AC \,.\, A'N = CA : AN,</mrow>
+        </md>
+        and the compound ratio in <xref ref="conoids-spheroids-p31-eq-alpha" text="custom">(<m>\alpha</m>)</xref> becomes
+        <md>
+            <mrow>(AK \,.\, A'N : CA \,.\, A'N) \,.\, (CA \,.\, CA' : AN \,.\, A'N),</mrow>
+            <intertext><em>i.e.</em></intertext>
+            <mrow>AK \,.\, CA' : AN \,.\, A'N.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Thus
+        <md>
+            <mrow>(\text{cone or segmt. of cone } ABB') : (\text{cone or segmt. of cone } APP') \amp</mrow>
+            <mrow>\amp = AK \,.\, CA' : AN \,.\, A'N.</mrow>
+        </md>
+    </p>
+
+    <!-- page 149 (PDF 341) -->
+    <p>
+        But
+        <md>
+            <mrow>(\text{cone or segment of cone } APP') : (\text{segment } APP') \amp</mrow>
+            <mrow>\amp = A'N : NH'</mrow>
+            <mrow>\amp = AN \,.\, A'N : AN \,.\, NH'.</mrow>
+        </md>
+        [<xref ref="conoids-spheroids-prop-27-30" text="custom">Props. 29, 30</xref>]<!-- The reference is printed at the right of the second line of the display. -->
+    </p>
+
+    <p>
+        Therefore, <em>ex aequali</em>,
+        <md>
+            <mrow>(\text{cone or segment of cone } ABB') : (\text{segment } APP') \amp</mrow>
+            <mrow>\amp = AK \,.\, CA' : AN \,.\, NH',</mrow>
+            <intertext>so that</intertext>
+            <mrow>(\text{spheroid}) : (\text{segment } APP') \amp</mrow>
+            <mrow>\amp = HH' \,.\, AK : AN \,.\, NH',</mrow>
+            <intertext>since</intertext>
+            <mrow>HH' = 4CA'.</mrow>
+            <intertext>Hence</intertext>
+            <mrow>(\text{segment } A'PP') : (\text{segment } APP') \amp</mrow>
+            <mrow>\amp = (HH' \,.\, AK - AN \,.\, NH') : AN \,.\, NH'</mrow>
+            <mrow>\amp = (AK \,.\, NH + NH' \,.\, NK) : AN \,.\, NH'.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Further,
+        <md>
+            <mrow>(\text{segment } APP') : (\text{cone or segment of cone } APP') \amp</mrow>
+            <mrow>\amp = NH' : A'N</mrow>
+            <mrow>\amp = AN \,.\, NH' : AN \,.\, A'N,</mrow>
+            <intertext>and</intertext>
+            <mrow>(\text{cone or segmt. of cone } APP') : (\text{cone or segmt. of cone } A'PP') \amp</mrow>
+            <mrow>\amp = AN : A'N</mrow>
+            <mrow>\amp = AN \,.\, A'N : A'N^2.</mrow>
+        </md>
+    </p>
+
+    <p>
+        From the last three proportions we obtain, <em>ex aequali</em>,
+        <md>
+            <mrow>(\text{segment } A'PP') : (\text{cone or segment of cone } A'PP') \amp</mrow>
+            <mrow>\amp = (AK \,.\, NH + NH' \,.\, NK) : A'N^2</mrow>
+            <mrow>\amp = (AK \,.\, NH + NH' \,.\, NK) : (CA^2 + NH' \,.\, CN)</mrow>
+            <!-- Original: (β), the tag after a dotted leader -->
+            <mrow xml:id="conoids-spheroids-p31-eq-beta">\amp = (AK \,.\, NH + NH' \,.\, NK) : (AK \,.\, AN + NH' \,.\, CN) \tag{\beta}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        But
+        <md>
+            <mrow>AK \,.\, NH : AK \,.\, AN \amp = NH : AN</mrow>
+            <mrow>\amp = CA + AN : AN</mrow>
+            <mrow>\amp = AK + CA : CA</mrow>
+            <mrow>\amp \qquad\qquad (\text{since } AK : AC = AC : AN)</mrow>
+            <mrow>\amp = HK : CA</mrow>
+            <mrow>\amp = HK - NH : CA - AN</mrow>
+            <mrow>\amp = NK : CN</mrow>
+            <mrow>\amp = NH' \,.\, NK : NH' \,.\, CN.</mrow>
+        </md>
+    </p>
+
+    <!-- page 150 (PDF 342) -->
+    <p>
+        Hence the ratio in <xref ref="conoids-spheroids-p31-eq-beta" text="custom">(<m>\beta</m>)</xref> is equal to the ratio
+        <md>
+            <mrow>AK \,.\, NH : AK \,.\, AN, \text{ or } NH : AN.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>(\text{segment } A'PP') : (\text{cone or segment of cone } A'PP') \amp</mrow>
+            <mrow>\amp = NH : AN</mrow>
+            <mrow>\amp = CA + AN : AN.</mrow>
+        </md>
+    </p>
+
+    <p>
+        [If <m>(x, y)</m> be the coordinates of <m>P</m> referred to the conjugate diameters <m>AA'</m>, <m>BB'</m> as axes of <m>x</m>, <m>y</m>, and if <m>2a</m>, <m>2b</m> be the lengths of the diameters respectively, we have, since
+        <md>
+            <mrow>(\text{spheroid}) - (\text{lesser segment}) = (\text{greater segment}),</mrow>
+            <mrow>4 \,.\, ab^2 - \frac{2a + x}{a + x} \,.\, y^2 \,(a - x) = \frac{2a - x}{a - x} \,.\, y^2 \,(a + x);</mrow>
+        </md>
+        and the above proposition is the geometrical proof of the truth of this equation where <m>x</m>, <m>y</m> are connected by the equation
+        <md>
+            <mrow>\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1.]</mrow>
+        </md>
+    </p>
+
 </chapter>
