@@ -1,0 +1,3 @@
+entry: ch2
+decisions: []
+summary: "The one reviewer (claude) reported no findings, and there is no checks file. Spot checks on the scan where the OCR disagrees with the transcription (\"Iuphanensis\" on PDF 32; the stemma, \"Leipzig, 1880—1\", \"Wallis,\" and \"pp. 509—546\" on PDF 34) all confirm the transcription. No changes were made to source/entries/ch2.ptx."

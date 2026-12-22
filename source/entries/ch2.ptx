@@ -2,7 +2,300 @@
 <!-- Original: II. Manuscripts and principal editions—order of composition—dialect—lost works -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Manuscripts and principal editions<mdash/>order of composition<mdash/>dialect<mdash/>lost works</title>
+
+    <!-- page xxiii (PDF 27) -->
     <p>
-        Not yet transcribed (printed pages xxiii-xxxviii).
+        The sources of the text and versions are very fully described by Heiberg in the Prolegomena to Vol. III. of his edition of Archimedes, where the editor supplements and to some extent amends what he had previously written on the same subject in his dissertation entitled <pubtitle>Quaestiones Archimedeae</pubtitle> (1879). It will therefore suffice here to state briefly the main points of the discussion.
+    </p>
+
+    <p>
+        The MSS. of the best class all had a common origin in a MS. which, so far as is known, is no longer extant. It is described in one of the copies made from it (to be mentioned later and dating from some time between A.D. 1499 and 1531) as <sq>most ancient</sq> (<foreign xml:lang="grc">παλαιοτάτου</foreign>), and all the evidence goes to show that it was written as early as the 9th or 10th century. At one time it was in the possession of George Valla, who taught at Venice between the years 1486 and 1499; and many important inferences with regard to its readings can be drawn from some translations of parts of Archimedes and Eutocius made by Valla himself and published in his book entitled <pubtitle>de expetendis et fugiendis rebus</pubtitle> (Venice, 1501). It appears to have been carefully copied from an original belonging to some one well versed in mathematics, and it contained figures drawn for the most part with great care and accuracy, but there was considerable confusion between the letters in the figures and those in the text. This MS., after the death of Valla in 1499, became the property of Albertus Pius Carpensis (Alberto Pio, prince of Carpi). Part of his library passed through various hands and ultimately reached the Vatican; but the fate of the Valla MS. appears to have been different, for we hear of its being in the possession of Cardinal Rodolphus Pius (Rodolfo Pio), a nephew of Albertus, in 1544, after which it seems to have disappeared.
+    </p>
+
+    <!-- page xxiv (PDF 28) -->
+    <p>
+        The three most important MSS. extant are:
+    </p>
+
+    <p>
+        F (= Codex Florentinus bibliothecae Laurentianae Mediceae plutei XXVIII. 4to.).
+    </p>
+
+    <p>
+        B (= Codex Parisinus 2360, olim Mediceus).
+    </p>
+
+    <p>
+        C (= Codex Parisinus 2361, Fonteblandensis).
+    </p>
+
+    <p>
+        Of these it is certain that B was copied from the Valla MS. This is proved by a note on the copy itself, which states that the archetype formerly belonged to George Valla and afterwards to Albertus Pius. From this it may also be inferred that B was written before the death of Albertus in 1531; for, if at the date of B the Valla MS. had passed to Rodolphus Pius, the name of the latter would presumably have been mentioned. The note referred to also gives a list of peculiar abbreviations used in the archetype, which list is of importance for the purpose of comparison with F and other MSS.
+    </p>
+
+    <p>
+        From a note on C it appears that that MS. was written by one Christophorus Auverus at Rome in 1544, at the expense of Georgius Armagniacus (Georges d'Armagnac), Bishop of Rodez, then on a mission from King Francis I. to Pope Paul III. Further, a certain Guilelmus Philander, in a letter to Francis I. published in an edition of Vitruvius (1552), mentions that he was allowed, by the kindness of Cardinal Rodolphus Pius, acting at the instance of Georgius Armagniacus, to see and make extracts from a volume of Archimedes which was destined to adorn the library founded by Francis at Fontainebleau. He adds that the volume had been the property of George Valla. We can therefore hardly doubt that C was the copy which Georgius Armagniacus had made in order to present it to the library at Fontainebleau.
+    </p>
+
+    <p>
+        Now F, B and C all contain the same works of Archimedes and Eutocius, and in the same order, viz. (1) two Books <pubtitle>de sphaera et cylindro</pubtitle>, (2) <pubtitle>de dimensione circuli</pubtitle>, (3) <pubtitle>de conoidibus</pubtitle>, (4) <pubtitle>de lineis spiralibus</pubtitle>, (5) <pubtitle>de planis aeque ponderantibus</pubtitle>, (6) <pubtitle>arenarius</pubtitle>, (7) <pubtitle>quadratura parabolae</pubtitle>, and the commentaries of Eutocius on (1) (2) and (5). At the end of the <pubtitle>quadratura parabolae</pubtitle> both F and B give the following lines:
+    </p>
+
+    <blockquote>
+        <p>
+            <foreign xml:lang="grc">εὐτυχοίης λέον γεώμετρα</foreign>
+        </p>
+        <p>
+            <foreign xml:lang="grc">πολλοὺς εἰς λυκάβαντας ἴοις πολὺ φίλτατε μούσαις.</foreign>
+        </p>
+    </blockquote>
+
+    <p>
+        F and C also contain <pubtitle>mensurae</pubtitle> from Heron and two fragments <foreign xml:lang="grc">περὶ σταθμῶν</foreign> and <foreign xml:lang="grc">περὶ μέτρων</foreign>, the order being the same in both
+        <!-- page xxv (PDF 29) -->
+        and the contents only differing in the one respect that the last fragment <foreign xml:lang="grc">περὶ μέτρων</foreign> is slightly longer in F than in C.
+    </p>
+
+    <p>
+        A short preface to C states that the first page of the archetype was so rubbed and worn with age that not even the name of Archimedes could be read upon it, while there was no copy at Rome by means of which the defect could be made good, and further that the last page of Heron's <pubtitle>de mensuris</pubtitle> was similarly obliterated. Now in F the first page was apparently left blank at first and afterwards written in by a different hand with many gaps, while in B there are similar deficiencies and a note attached by the copyist is to the effect that the first page of the archetype was indistinct. In another place (p. 4 of Vol. III., ed. Heiberg) all three MSS. have the same lacuna, and the scribe of B notes that one whole page or even two are missing.
+    </p>
+
+    <p>
+        Now C could not have been copied from F because the last page of the fragment <foreign xml:lang="grc">περὶ μέτρων</foreign> is perfectly distinct in F; and, on the other hand, the archetype of F must have been illegible at the end because there is no word <foreign xml:lang="grc">τέλος</foreign> at the end of F, nor any other of the signs by which copyists usually marked the completion of their task. Again, Valla's translations show that his MS. had certain readings corresponding to correct readings in B and C instead of incorrect readings given by F. Hence F cannot have been<!-- The page shows a speck after "been", read by the OCR as a period; not a stop. --> Valla's MS. itself.
+    </p>
+
+    <p>
+        The positive evidence about F is as follows. Valla's translations, with the exception of the few readings just referred to, agree completely with the text of F. From a letter written at Venice in 1491 by Angelus Politianus (Angelo Poliziano) to Laurentius Mediceus (Lorenzo de' Medici), it appears that the former had found a MS. at Venice containing works by Archimedes and Heron and proposed to have it copied. As G. Valla then lived at Venice, the MS. can hardly have been any other but his, and no doubt F was actually copied from it in 1491 or soon after. Confirmatory evidence for this origin of F is found in the fact that the form of most of the letters in it is older than the 15th century, and the abbreviations etc., while they all savour of an ancient archetype, agree marvellously with the description which the note to B above referred to gives of the abbreviations used in Valla's MS. Further, it is remarkable that the corrupt passage corresponding to the illegible first page of the archetype just takes up one page of F, no more and no less.
+    </p>
+
+    <!-- page xxvi (PDF 30) -->
+    <p>
+        The natural inference from all the evidence is that F, B and C all had their origin in the Valla MS.; and of the three F is the most trustworthy. For (1) the extreme care with which the copyist of F kept to the original is illustrated by a number of mistakes in it which correspond to Valla's readings but are corrected in B and C, and (2) there is no doubt that the writer of B was somewhat of an expert and made many alterations on his own authority, not always with success.
+    </p>
+
+    <p>
+        Passing to other MSS., we know that Pope Nicholas V. had a MS. of Archimedes which he caused to be translated into Latin. The translation was made by Jacobus Cremonensis (Jacopo Cassiani<fn>Tiraboschi, <pubtitle>Storia della Letteratura Italiana</pubtitle>, Vol. VI. Pt. 1 (p. 358 of the edition of 1807). Cantor (<pubtitle>Vorlesungen üb. Gesch. d. Math.</pubtitle>, II. p. 192) gives the full name and title as Jacopo da S. Cassiano Cremonese canonico regolare.</fn>), and one copy of this was written out by Joannes Regiomontanus (Johann Müller of Königsberg, near Hassfurt, in Franconia), about 1461, who not only noted in the margin a number of corrections of the Latin but added also in many places Greek readings from another MS. This copy by Regiomontanus is preserved at Nürnberg and was the source of the Latin translation given in the <em>editio princeps</em> of Thomas Gechauff Venatorius (Basel, 1544); it is called <m>\mathrm{N}^{\mathrm{b}}</m> by Heiberg. (Another copy of the same translation is alluded to by Regiomontanus, and this is doubtless the Latin MS. 327 of 15th c. still extant at Venice.) From the fact that the translation of Jacobus Cremonensis has the same lacuna as that in F, B and C above referred to (Vol. III., ed. Heiberg, p. 4), it seems clear that the translator had before him either the Valla MS. itself or (more likely) a copy of it, though the order of the books in the translation differs in one respect from that in our MSS., viz. that the <pubtitle>arenarius</pubtitle> comes after instead of before the <pubtitle>quadratura parabolae</pubtitle>.
+    </p>
+
+    <p>
+        It is probable that the Greek MS. used by Regiomontanus was V (= Codex Venetus Marcianus CCCV. of the 15th c.), which is still extant and contains the same books of Archimedes and Eutocius with the same fragment of Heron as F has, and in the same order. If the above conclusion that F dates from 1491 or thereabouts is correct, then, as V belonged to Cardinal Bessarione who died in 1472, it cannot have been copied from F, and the simplest way of accounting for its similarity to F is to suppose that it too was derived from Valla's MS.
+    </p>
+
+    <!-- page xxvii (PDF 31) -->
+    <p>
+        Regiomontanus mentions, in a note inserted later than the rest and in different ink, two other Greek MSS., one of which he calls <q><foreign xml:lang="la">exemplar vetus apud magistrum Paulum.</foreign></q> Probably the monk Paulus (Albertini) of Venice is here meant, whose date was 1430 to 1475; and it is possible that the <q><foreign xml:lang="la">exemplar vetus</foreign></q> is the MS. of Valla.
+    </p>
+
+    <p>
+        The two other inferior MSS., viz. A (= Codex Parisinus 2359, olim Mediceus) and D (= Cod. Parisinus 2362, Fonteblandensis), owe their origin to V.
+    </p>
+
+    <p>
+        It is next necessary to consider the probabilities as to the MSS. used by Nicolas Tartaglia for his Latin translation of certain of the works of Archimedes. The portion of this translation published at Venice in 1543 contained the books <pubtitle>de centris gravium vel de aequerepentibus I<ndash/>II</pubtitle>, <pubtitle>tetragonismus [parabolae]</pubtitle>, <pubtitle>dimensio circuli</pubtitle> and <pubtitle>de insidentibus aquae I</pubtitle>; the rest, consisting of Book II <pubtitle>de insidentibus aquae</pubtitle>, was published with Book I of the same treatise, after Tartaglia's death in 1557, by Troianus Curtius (Venice, 1565). Now the last-named treatise is not extant in any Greek MS. and, as Tartaglia adds it, without any hint of a separate origin, to the rest of the books which he says he took from a mutilated and almost illegible Greek MS., it might easily be inferred that the Greek MS. contained that treatise also. But it is established, by a letter written by Tartaglia himself eight years later (1551) that he then had no Greek text of the Books <pubtitle>de insidentibus aquae</pubtitle>, and it would be strange if it had disappeared in so short a time without leaving any trace. Further, Commandinus in the preface to his edition of the same treatise (Bologna, 1565) shows that he had never heard of a Greek text of it. Hence it is most natural to suppose that it reached Tartaglia from some other source and in the Latin translation only<fn xml:id="ch2-fn-mai">The Greek fragment of Book I., <foreign xml:lang="grc">περὶ τῶν ὕδατι ἐφισταμένων ἢ περὶ τῶν ὀχουμένων</foreign>, edited by A. Mai from two Vatican MSS. (<pubtitle>Classici auct.</pubtitle> I. p. 426<ndash/>30; Vol. II. of Heiberg's edition, pp. 356<ndash/>8), seems to be of doubtful authenticity. Except for the first proposition, it contains enunciations only and no proofs. Heiberg is inclined to think that it represents an attempt at retranslation into Greek made by some mediaeval scholar, and he compares the similar attempt made by Rivault.</fn>.
+    </p>
+
+    <p>
+        The fact that Tartaglia speaks of the old MS. which he used as <q><foreign xml:lang="la">fracti et qui vix legi poterant libri</foreign>,</q> at practically the same time as the writer of the preface to C was giving a similar description of Valla's MS., makes it probable that the two were
+        <!-- page xxviii (PDF 32) -->
+        identical; and this probability is confirmed by a considerable agreement between the mistakes in Tartaglia and in Valla's versions.
+    </p>
+
+    <p>
+        But in the case of the <pubtitle>quadratura parabolae</pubtitle> and the <pubtitle>dimensio circuli</pubtitle> Tartaglia adopted bodily, without alluding in any way to the source of it, another Latin translation published by Lucas Gauricus <q><foreign xml:lang="la">Iuphanensis ex regno Neapolitano</foreign></q> (Luca Gaurico of Gifuni) in 1503, and he copied it so faithfully as to reproduce most obvious errors and perverse punctuation, only filling up a few gaps and changing some figures and letters. This translation by Gauricus is seen, by means of a comparison with Valla's readings and with the translation of Jacobus Cremonensis, to have been made from the same MS. as the latter, viz. that of Pope Nicolas V.
+    </p>
+
+    <p>
+        Even where Tartaglia used the Valla MS. he does not seem to have taken very great pains to decipher it when it was not easily legible<mdash/>it may be that he was unused to deciphering MSS.<mdash/>and in such cases he did not hesitate to draw from other sources. In one place (<pubtitle>de planor. equilib.</pubtitle> II. 9)<!-- XREF: On the equilibrium of planes, Book II, Prop. 9 (entry equilibrium-planes-2) --> he actually gives as the Archimedean proof a paraphrase of Eutocius somewhat retouched and abridged, and in many other instances he has inserted corrections and interpolations from another Greek MS. which he once names. This MS. appears to have been a copy made from F, with interpolations due to some one not unskilled in the subject-matter; and this interpolated copy of F was apparently also the source of the Nürnberg MS. now to be mentioned.
+    </p>
+
+    <p>
+        <m>\mathrm{N}^{\mathrm{a}}</m> (= Codex Norimbergensis) was written in the 16th century and brought from Rome to Nürnberg by Wilibald Pirckheymer. It contains the same works of Archimedes and Eutocius, and in the same order, as F, but was evidently not copied from F direct, while, on the other hand, it agrees so closely with Tartaglia's version as to suggest a common origin. <m>\mathrm{N}^{\mathrm{a}}</m> was used by Venatorius in preparing the <em>editio princeps</em>, and Venatorius corrected many mistakes in it with his own hand by notes in the margin or on slips attached thereto; he also made many alterations in the body of it, erasing the original, and sometimes wrote on it directions to the printer, so that it was probably actually used to print from. The character of the MS. shows it to belong to the same class as the others; it agrees with them in the more important errors and in having a similar lacuna at the beginning. Some mistakes common to it and F alone show that its source was F, though at second hand, as above indicated.
+    </p>
+
+    <!-- page xxix (PDF 33) -->
+    <p>
+        It remains to enumerate the principal editions of the Greek text and the published Latin versions which are based, wholly or partially, upon direct collation of the MSS. These are as follows, in addition to Gaurico's and Tartaglia's translations.
+    </p>
+
+    <p>
+        1. The <em>editio princeps</em> published at Basel in 1544 by Thomas Gechauff Venatorius under the title <pubtitle>Archimedis opera quae quidem exstant omnia nunc primum graece et latine in lucem edita. Adiecta quoque sunt Eutocii Ascalonitae commentaria item graece et latine nunquam antea excusa.</pubtitle> The Greek text and the Latin version in this edition were taken from different sources, that of the Greek text being <m>\mathrm{N}^{\mathrm{a}}</m>, while the translation was Joannes Regiomontanus' revised copy (<m>\mathrm{N}^{\mathrm{b}}</m>) of the Latin version made by Jacobus Cremonensis from the MS. of Pope Nicolas V. The revision by Regiomontanus was effected by the aid of (1) another copy of the same translation still extant, (2) other Greek MSS., one of which was probably V, while another may have been Valla's MS. itself.
+    </p>
+
+    <p>
+        2. A translation by F. Commandinus (containing the following works, <pubtitle>circuli dimensio</pubtitle>, <pubtitle>de lineis spiralibus</pubtitle>, <pubtitle>quadratura parabolae</pubtitle>, <pubtitle>de conoidibus et sphaeroidibus</pubtitle>, <pubtitle>de arenae numero</pubtitle>) appeared at Venice in 1558 under the title <pubtitle>Archimedis opera nonnulla in latinum conversa et commentariis illustrata</pubtitle>. For this translation several MSS. were used, among which was V, but none preferable to those which we now possess.
+    </p>
+
+    <p>
+        3. D. Rivault's edition, <pubtitle>Archimedis opera quae exstant graece et latine novis demonstr. et comment. illustr.</pubtitle> (Paris, 1615), gives only the propositions in Greek, while the proofs are in Latin and somewhat retouched. Rivault followed the Basel <em>editio princeps</em> with the assistance of B.
+    </p>
+
+    <p>
+        4. Torelli's edition (Oxford, 1792) entitled <foreign xml:lang="grc">Ἀρχιμήδους τὰ σωζόμενα μετὰ τῶν Εὐτοκίου Ἀσκαλωνίτου ὑπομνημάτων</foreign>, <pubtitle>Archimedis quae supersunt omnia cum Eutocii Ascalonitae commentariis ex recensione J. Torelli Veronensis cum nova versione latina. Accedunt lectiones variantes ex codd. Mediceo et Parisiensibus.</pubtitle> Torelli followed the Basel <em>editio princeps</em> in the main, but also collated V. The book was brought out after Torelli's death by Abram Robertson, who added the collation of five more MSS., F, A, B, C, D, with the Basel edition. The collation however was not well done, and the edition was not properly corrected when in the press.
+    </p>
+
+    <!-- page xxx (PDF 34) -->
+    <p>
+        5. Last of all comes the definitive edition of Heiberg (<pubtitle>Archimedis opera omnia cum commentariis Eutocii. E codice Florentino recensuit, Latine uertit notisque illustrauit J. L. Heiberg.</pubtitle> Leipzig, 1880<mdash/>1).
+    </p>
+
+    <p>
+        The relation of all the MSS. and the above editions and translations is well shown by Heiberg in the following scheme (with the omission, however, of his own edition):
+    </p>
+
+    <figure xml:id="ch2-figure-1">
+        <caption></caption>
+        <!-- Original: unnumbered, uncaptioned figure (PDF 34) -->
+        <image source="ch2-figure-1" width="85%">
+            <description><p>Heiberg's stemma of the manuscripts and editions. At the top, <q>Codex Uallae saec. IX<mdash/>X</q>; a brace below it spans six descendants: <q>Cod. Nicolai V, c. 1453</q>, <q>F, c. 1491</q>, <q>Tartalea, a. 1543</q>, <q>V, saec. XV</q>, <q>B, c. 1500</q>, <q>C, a. 1544</q>. A brace under the Cod. Nicolai V and F leads to <q>Cod. Tartaleae II</q>, from which a line leads to <q>N (superscript a) saec. XVI</q> and then to <q>Ed. Basil. 1544</q>. A brace under B leads to <q>Ed. Riualti, a. 1615</q>. A line from V leads down to a brace over <q>A, D, saec. XVI</q> and <q>Commandinus, 1558</q>. Lines from Ed. Basil. 1544 and from V meet at <q>Torellius 1792</q>. A line from Cod. Nicolai V leads to a brace over <q>Gauricus</q> and <q>Cremonensis c. 1460</q>; a brace under Cremonensis leads to <q>Cod. Uenet. 327, saec. XV</q> and <q>N (superscript b), c. 1461</q>.</p></description>
+        </image>
+    </figure>
+
+    <p>
+        The remaining editions which give portions of Archimedes in Greek, and the rest of the translations of the complete works or parts of them which appeared before Heiberg's edition, were not based upon any fresh collation of the original sources, though some excellent corrections of the text were made by some of the editors, notably Wallis and Nizze. The following books may be mentioned.
+    </p>
+
+    <p>
+        Joh. Chr. Sturm, <pubtitle>Des unvergleichlichen Archimedis Kunstbücher, übersetzt und erläutert</pubtitle> (Nürnberg, 1670). This translation embraced all the works extant in Greek and followed three years after the same author's separate translation of the <pubtitle>Sand-reckoner</pubtitle>. It appears from Sturm's preface that he principally used the edition of Rivault.
+    </p>
+
+    <p>
+        Is. Barrow, <pubtitle>Opera Archimedis, Apollonii Pergaei conicorum libri, Theodosii sphaerica methodo novo illustrata et demonstrata</pubtitle> (London, 1675).
+    </p>
+
+    <p>
+        Wallis, <pubtitle>Archimedis arenarius et dimensio circuli, Eutocii in hanc commentarii cum versione et notis</pubtitle> (Oxford, 1678), also given in Wallis' <pubtitle>Opera</pubtitle>, Vol. III. pp. 509<mdash/>546.
+    </p>
+
+    <p>
+        Karl Friedr. Hauber, <pubtitle>Archimeds zwei Bücher über Kugel und Cylinder. Ebendesselben Kreismessung. Uebersetzt mit Anmerkungen u. s. w. begleitet</pubtitle> (Tübingen, 1798).
+    </p>
+
+    <!-- page xxxi (PDF 35) -->
+    <p>
+        F. Peyrard, <pubtitle>Œuvres d'Archimède, traduites littéralement, avec un commentaire, suivies d'un mémoire du traducteur, sur un nouveau miroir ardent, et d'un autre mémoire de M. Delambre, sur l'arithmétique des Grecs.</pubtitle> (Second edition, Paris, 1808.)
+    </p>
+
+    <p>
+        Ernst Nizze, <pubtitle>Archimedes von Syrakus vorhandene Werke, aus dem Griechischen übersetzt und mit erläuternden und kritischen Anmerkungen begleitet</pubtitle> (Stralsund, 1824).
+    </p>
+
+    <p>
+        The MSS. give the several treatises in the following order.
+        <ol marker="1.">
+            <li><foreign xml:lang="grc">περὶ σφαίρας καὶ κυλίνδρου αʹ βʹ</foreign>, two Books <xref ref="sphere-cylinder-1" text="custom">On the Sphere and Cylinder</xref><!-- XREF: both Books; Book II is entry sphere-cylinder-2 -->.</li>
+            <li><foreign xml:lang="grc">κύκλου μέτρησις</foreign><fn>Pappus alludes (I. p. 312, ed. Hultsch) to the <foreign xml:lang="grc">κύκλου μέτρησις</foreign> in the words <foreign xml:lang="grc">ἐν τῷ περὶ τῆς τοῦ κύκλου περιφερείας</foreign>.</fn>, <xref ref="measurement-circle" text="custom">Measurement of a Circle</xref>.</li>
+            <li><foreign xml:lang="grc">περὶ κωνοειδέων καὶ σφαιροειδέων</foreign>, <xref ref="conoids-spheroids" text="custom">On Conoids and Spheroids</xref>.</li>
+            <li><foreign xml:lang="grc">περὶ ἑλίκων</foreign>, <xref ref="spirals" text="custom">On Spirals</xref>.</li>
+            <li><foreign xml:lang="grc">ἐπιπέδων ἰσορροπιῶν αʹ βʹ</foreign><fn>Archimedes himself twice alludes to properties proved in Book I. as demonstrated <foreign xml:lang="grc">ἐν τοῖς μηχανικοῖς</foreign> (<xref ref="quadrature-parabola" text="custom">Quadrature of the Parabola</xref>, Props. 6, 10<!-- XREF: Quadrature of the Parabola, Props. 6 and 10 (entry quadrature-parabola) -->). Pappus (VIII. p. 1034) quotes <foreign xml:lang="grc">τὰ Ἀρχιμήδους περὶ ἰσορροπιῶν</foreign>. The beginning of Book I. is also cited by Proclus in his <pubtitle>Commentary on Eucl. I.</pubtitle>, p. 181, where the reading should be <foreign xml:lang="grc">τοῦ ᾱ ἰσορροπιῶν</foreign>, and not <foreign xml:lang="grc">τῶν ἀνισορροπιῶν</foreign> (Hultsch).</fn>, two Books <xref ref="equilibrium-planes-1" text="custom">On the Equilibrium of Planes</xref><!-- XREF: both Books; Book II is entry equilibrium-planes-2 -->.</li>
+            <li><foreign xml:lang="grc">ψαμμίτης</foreign>, <xref ref="sand-reckoner" text="custom">The Sand-reckoner</xref>.</li>
+            <li><foreign xml:lang="grc">τετραγωνισμὸς παραβολῆς</foreign> (a name substituted later for that given to the treatise by Archimedes himself, which must undoubtedly have been <foreign xml:lang="grc">τετραγωνισμὸς τῆς τοῦ ὀρθογωνίου κώνου τομῆς</foreign><fn>The name <sq>parabola</sq> was first applied to the curve by Apollonius. Archimedes always used the old term <sq>section of a right-angled cone.</sq> Cf. Eutocius (Heiberg, vol. III., p. 342) <foreign xml:lang="grc">δέδεικται ἐν τῷ περὶ τῆς τοῦ ὀρθογωνίου κώνου τομῆς</foreign>.</fn>), <xref ref="quadrature-parabola" text="custom">Quadrature of the Parabola</xref>.</li>
+        </ol>
+    </p>
+
+    <p>
+        To these should be added
+    </p>
+
+    <!-- Original: item 8 of the list above, set after the line "To these should be added" -->
+    <p>
+        8. <foreign xml:lang="grc">περὶ ὀχουμένων</foreign><fn>This title corresponds to the references to the book in Strabo I. p. 54 (<foreign xml:lang="grc">Ἀρχιμήδης ἐν τοῖς περὶ τῶν ὀχουμένων</foreign>) and Pappus VIII. p. 1024 (<foreign xml:lang="grc">ὡς Ἀρχιμήδης ὀχουμένοις</foreign>). The fragment edited by Mai has a longer title, <foreign xml:lang="grc">περὶ τῶν ὕδατι ἐφισταμένων ἢ περὶ τῶν ὀχουμένων</foreign>, where the first part corresponds to Tartaglia's version, <pubtitle>de insidentibus aquae</pubtitle>, and to that of Commandinus, <pubtitle>de iis quae vehuntur in aqua</pubtitle>. But Archimedes intentionally used the more general word <foreign xml:lang="grc">ὑγρόν</foreign> (fluid) instead of <foreign xml:lang="grc">ὕδωρ</foreign>; and hence the shorter title <foreign xml:lang="grc">περὶ ὀχουμένων</foreign>, <pubtitle>de iis quae in humido vehuntur</pubtitle> (Torelli and Heiberg), seems the better.</fn>, the Greek title of the treatise <xref ref="floating-bodies-1" text="custom">On floating bodies</xref><!-- XREF: both Books; Book II is entry floating-bodies-2 -->, only preserved in a Latin translation.
+    </p>
+
+    <!-- page xxxii (PDF 36) -->
+    <p>
+        The books were not, however, written in the above order; and Archimedes himself, partly through his prefatory letters and partly by the use in later works of properties proved in earlier treatises, gives indications sufficient to enable the chronological sequence to be stated approximately as follows:
+        <ol marker="1.">
+            <li><xref ref="equilibrium-planes-1" text="custom">On the equilibrium of planes, I.</xref></li>
+            <li><xref ref="quadrature-parabola" text="custom">Quadrature of the Parabola.</xref></li>
+            <li><xref ref="equilibrium-planes-2" text="custom">On the equilibrium of planes, II.</xref></li>
+            <li><xref ref="sphere-cylinder-1" text="custom">On the Sphere and Cylinder, I</xref>, <xref ref="sphere-cylinder-2" text="custom">II.</xref></li>
+            <li><xref ref="spirals" text="custom">On Spirals.</xref></li>
+            <li><xref ref="conoids-spheroids" text="custom">On Conoids and Spheroids.</xref></li>
+            <li><xref ref="floating-bodies-1" text="custom">On floating bodies, I</xref>, <xref ref="floating-bodies-2" text="custom">II.</xref></li>
+            <li><xref ref="measurement-circle" text="custom">Measurement of a circle.</xref></li>
+            <li><xref ref="sand-reckoner" text="custom">The Sand-reckoner.</xref></li>
+        </ol>
+    </p>
+
+    <p>
+        It should however be observed that, with regard to (7), no more is certain than that it was written after (6), and with regard to (8) no more than that it was later than (4) and before (9).
+    </p>
+
+    <p>
+        In addition to the above we have a collection of Lemmas (<xref ref="book-of-lemmas" text="custom">Liber Assumptorum</xref>) which has reached us through the Arabic. The collection was first edited by S. Foster, <pubtitle>Miscellanea</pubtitle> (London, 1659), and next by Borelli in a book published at Florence, 1661, in which the title is given as <pubtitle>Liber assumptorum Archimedis interprete Thebit ben Kora et exponente doctore Almochtasso Abilhasan</pubtitle>. The Lemmas cannot, however, have been written by Archimedes in their present form, because his name is quoted in them more than once. The probability is that they were propositions collected by some Greek writer<fn>It would seem that the compiler of the <pubtitle>Liber Assumptorum</pubtitle> must have drawn, to a considerable extent, from the same sources as Pappus. The number of propositions appearing substantially in the same form in both collections is, I think, even greater than has yet been noticed. Tannery (<pubtitle>La Géométrie grecque</pubtitle>, p. 162) mentions, as instances, Lemmas 1, 4, 5, 6<!-- XREF: Book of lemmas, Props. 1, 4, 5, 6 (entry book-of-lemmas) -->; but it will be seen from the notes in this work that there are several other coincidences.</fn> of a later date for the purpose of elucidating some ancient work, though it is quite likely that some of the propositions were of Archimedean origin, e.g. those concerning the geometrical figures called respectively <foreign xml:lang="grc">ἄρβηλος</foreign><fn>Pappus gives (p. 208) what he calls an <sq>ancient proposition</sq> (<foreign xml:lang="grc">ἀρχαία πρότασις</foreign>) about the same figure, which he describes as <foreign xml:lang="grc">χωρίον, ὃ δὴ καλοῦσιν ἄρβηλον</foreign>. Cf. the note to Prop. 6 (p. 308)<!-- XREF: page 308 (PDF 500), the note to Prop. 6 of the Book of lemmas (entry book-of-lemmas) -->. The meaning of the word is gathered <!-- footnote continues on page xxxiii (PDF 37) -->from the Scholia to Nicander, <pubtitle>Theriaca</pubtitle>, 423: <foreign xml:lang="grc">ἄρβηλοι λέγονται τὰ κυκλοτερῆ σιδήρια, οἷς οἱ σκυτοτόμοι τέμνουσι καὶ ξύουσι τὰ δέρματα.</foreign> Cf. Hesychius, <foreign xml:lang="grc">ἀνάρβηλα, τὰ μὴ ἐξεσμένα δέρματα· ἄρβηλοι γὰρ τὰ σμιλία.</foreign></fn> (literally
+        <!-- page xxxiii (PDF 37) -->
+        <sq>shoemaker's knife</sq>) and <foreign xml:lang="grc">σάλινον</foreign> (probably a <sq>salt-cellar</sq><fn>The best authorities appear to hold that in any case the name <foreign xml:lang="grc">σάλινον</foreign> was not applied to the figure in question by Archimedes himself but by some later writer. Subject to this remark, I believe <foreign xml:lang="grc">σάλινον</foreign> to be simply a Graecised form of the Latin word <em>salinum</em>. We know that a salt-cellar was an essential part of the domestic apparatus in Italy from the early days of the Roman Republic. <q>All who were raised above poverty had one of silver which descended from father to son (Hor., <pubtitle>Carm.</pubtitle> II. 16, 13, Liv. XXVI. 36), and was accompanied by a silver <em>patella</em> which was used together with the salt-cellar in the domestic sacrifices (Pers. III. 24, 25). These two articles of silver were alone compatible with the simplicity of Roman manners in the early times of the Republic (Plin., <pubtitle>H. N.</pubtitle> XXXIII. § 153, Val. Max. IV. 4, § 3). <ellipsis/>In shape the <em>salinum</em> was probably in most cases a round shallow bowl</q> [<pubtitle>Dict. of Greek and Roman Antiquities</pubtitle>, article <em>salinum</em>]. Further we have in the early chapters of Mommsen's <pubtitle>History of Rome</pubtitle> abundant evidence of similar transferences of Latin words to the Sicilian dialect of Greek. Thus (Book I., ch. xiii.) it is shown that, in consequence of Latino-Sicilian commerce, certain words denoting measures of weight, <em>libra</em>, <em>triens</em>, <em>quadrans</em>, <em>sextans</em>, <em>uncia</em>, found their way into the common speech of Sicily in the third century of the city under the forms <foreign xml:lang="grc">λίτρα, τριᾶς, τετρᾶς, ἑξᾶς, οὐγκία</foreign>. Similarly Latin law-terms (ch. xi.) were transferred; thus <em>mutuum</em> (a form of loan) became <foreign xml:lang="grc">μοῖτον</foreign>, <em>carcer</em> (a prison) <foreign xml:lang="grc">κάρκαρον</foreign>. Lastly, the Latin word for lard, <em>arvina</em>, became in Sicilian Greek <foreign xml:lang="grc">ἀρβίνη</foreign>, and <em>patina</em> (a dish) <foreign xml:lang="grc">πατάνη</foreign>. The last word is as close a parallel for the supposed transfer of <em>salinum</em> as could be wished. Moreover the explanation of <foreign xml:lang="grc">σάλινον</foreign> as <em>salinum</em> has two obvious advantages in that (1) it does not require any alteration in the word, and <!-- here the original prints the figure of the salinon (ch2-figure-2), placed after this paragraph --> (2) the resemblance of the lower curve to an ordinary type of salt-cellar is evident. I should add, as confirmation of my hypothesis, that Dr A. S. Murray, of the British Museum, expresses the opinion that we cannot be far wrong in accepting as a <em>salinum</em> one of the small silver bowls in the Roman ministerium <!-- footnote continues on page xxxiv (PDF 38) -->at the Museum which was found at Chaourse (Aisne) in France and is of a section sufficiently like the curve in the Salinon. <!-- new paragraph in the original --> The other explanations of <foreign xml:lang="grc">σάλινον</foreign> which have been suggested are as follows. <!-- new paragraph in the original --> (1) Cantor connects it with <foreign xml:lang="grc">σάλος</foreign>, <q><foreign xml:lang="de">das Schwanken des hohen Meeres</foreign>,</q> and would presumably translate it as <em>wave-line</em>. But the resemblance is not altogether satisfactory, and the termination <foreign xml:lang="grc">-ινον</foreign> would need explanation. <!-- new paragraph in the original --> (2) Heiberg says the word is <q><foreign xml:lang="la">sine dubio ab Arabibus deprauatum</foreign>,</q> and suggests that it should be <foreign xml:lang="grc">σέλινον</foreign>, <em>parsley</em> (<q><foreign xml:lang="la">ex similitudine frondis apii</foreign></q>). But, whatever may be thought of the resemblance, the theory that the word is corrupted is certainly not supported by the analogy of <foreign xml:lang="grc">ἄρβηλος</foreign> which is correctly reproduced by the Arabs, as we know from the passage of Pappus referred to in the last note. <!-- new paragraph in the original --> (3) Dr Gow suggests that <foreign xml:lang="grc">σάλινον</foreign> may be a <sq>sieve,</sq> comparing <foreign xml:lang="grc">σάλαξ</foreign>. But this guess is not supported by any evidence.</fn>), and Prop. 8<!-- XREF: Book of lemmas, Prop. 8 (entry book-of-lemmas) --> which bears on the problem of trisecting an angle.
+    </p>
+
+    <figure xml:id="ch2-figure-2">
+        <caption></caption>
+        <!-- Original: unnumbered, uncaptioned figure (PDF 37), printed inside the footnote on σάλινον, between "(1) it does not require any alteration in the word, and" and "(2) the resemblance of the lower curve" -->
+        <image source="ch2-figure-2" width="40%">
+            <description><p>The salinon: a large semicircle standing on a dotted diameter; at each end of the diameter a small semicircle rises above it, and between them a semicircle hangs below the diameter, so that the lower outline resembles a shallow bowl.</p></description>
+        </image>
+    </figure>
+
+    <!-- page xxxiv (PDF 38) -->
+    <p>
+        Archimedes is further credited with the authorship of the <xref ref="cattle-problem" text="custom">Cattle-problem</xref> enunciated in the epigram edited by Lessing in 1773. According to the heading prefixed to the epigram it was communicated by Archimedes to the mathematicians at Alexandria in a letter to Eratosthenes<fn>The heading is, <foreign xml:lang="grc">Πρόβλημα ὅπερ Ἀρχιμήδης ἐν ἐπιγράμμασιν εὑρὼν τοῖς ἐν Ἀλεξανδρείᾳ περὶ ταῦτα πραγματευομένοις ζητεῖν ἀπέστειλεν ἐν τῇ πρὸς Ἐρατοσθένην τὸν Κυρηναῖον ἐπιστολῇ.</foreign> Heiberg translates this as <q>the problem which Archimedes discovered and sent in an epigram<ellipsis/>in a letter to Eratosthenes.</q> He admits however that the order of words is against this, as is also the use of the plural <foreign xml:lang="grc">ἐπιγράμμασιν</foreign>. It is clear that to take the two expressions <foreign xml:lang="grc">ἐν ἐπιγράμμασιν</foreign> and <foreign xml:lang="grc">ἐν ἐπιστολῇ</foreign> as both following <foreign xml:lang="grc">ἀπέστειλεν</foreign> is very awkward. In fact there seems to be no alternative but to translate, as Krumbiegel does, in accordance with the order of the words, <q>a problem which Archimedes found among (some) epigrams and sent<ellipsis/>in his letter to Eratosthenes</q>; and this sense is certainly unsatisfactory. Hultsch remarks that, though the mistake <foreign xml:lang="grc">πραγματουμένοις</foreign> for <foreign xml:lang="grc">πραγματευομένοις</foreign> and the composition of the heading as a whole betray the hand of a writer who lived some centuries after Archimedes, yet he must have had an earlier source of information, because he could hardly have invented the story of the letter to Eratosthenes.</fn>. There is also in the Scholia to Plato's <pubtitle>Charmides</pubtitle> 165 E a reference to the problem <q>called by Archimedes the Cattle-problem</q> (<foreign xml:lang="grc">τὸ κληθὲν ὑπ' Ἀρχιμήδους βοεικὸν πρόβλημα</foreign>). The question whether Archimedes really propounded the problem, or whether his name was only prefixed to it in order to mark the extraordinary difficulty of it, has been much debated. A complete account of the arguments for and against is given in an article by Krumbiegel in the <pubtitle>Zeitschrift für Mathematik und Physik</pubtitle> (<em>Hist. litt. Abtheilung</em>) XXV. (1880), p. 121 sq., to which Amthor added (<em>ibid.</em> p. 153 sq.) a discussion of the problem itself. The general result of Krumbiegel's investigation is to show (1) that
+        <!-- page xxxv (PDF 39) -->
+        the epigram can hardly have been written by Archimedes in its present form, but (2) that it is possible, nay probable, that the problem was in substance originated by Archimedes. Hultsch<fn>Pauly-Wissowa's <pubtitle>Real-Encyclopädie</pubtitle>, II. 1, pp. 534, 5.</fn> has an ingenious suggestion as to the occasion of it. It is known that Apollonius in his <foreign xml:lang="grc">ὠκυτόκιον</foreign> had calculated a closer approximation to the value of <m>\pi</m> than that of Archimedes, and he must therefore have worked out more difficult multiplications than those contained in the <xref ref="measurement-circle" text="custom">Measurement of a circle</xref>. Also the other work of Apollonius on the multiplication of large numbers, which is partly preserved in Pappus, was inspired by the <xref ref="sand-reckoner" text="custom">Sand-reckoner</xref> of Archimedes; and, though we need not exactly regard the treatise of Apollonius as polemical, yet it did in fact constitute a criticism of the earlier book. Accordingly, that Archimedes should then reply with a problem which involved such a manipulation of immense numbers as would be difficult even for Apollonius is not altogether outside the bounds of possibility. And there is an unmistakable vein of satire in the opening words of the epigram <q>Compute the number of the oxen of the Sun, giving thy mind thereto, if thou hast a share of wisdom,</q> in the transition from the first part to the second where it is said that ability to solve the first part would entitle one to be regarded as <q>not unknowing nor unskilled in numbers, but still not yet to be numbered among the wise,</q> and again in the last lines. Hultsch concludes that in any case the problem is not much later than the time of Archimedes and dates from the beginning of the 2nd century B.C. at the latest.
+    </p>
+
+    <p>
+        Of the extant books it is certain that in the 6th century A.D. only three were generally known, viz. <xref ref="sphere-cylinder-1" text="custom">On the Sphere and Cylinder</xref>, the <xref ref="measurement-circle" text="custom">Measurement of a circle</xref>, and <xref ref="equilibrium-planes-1" text="custom">On the equilibrium of planes</xref>. Thus Eutocius of Ascalon who wrote commentaries on these works only knew the <xref ref="quadrature-parabola" text="custom">Quadrature of the Parabola</xref> by name and had never seen it nor the book <xref ref="spirals" text="custom">On Spirals</xref>. Where passages might have been elucidated by references to the former book, Eutocius gives explanations derived from Apollonius and other sources, and he speaks vaguely of the discovery of a straight line equal to the circumference of a given circle <q>by means of certain spirals,</q> whereas, if he had known the treatise <xref ref="spirals" text="custom">On Spirals</xref>, he would have quoted Prop. 18<!-- XREF: On spirals, Prop. 18 (entry spirals) -->. There is reason to suppose that only the three treatises on which Eutocius commented were contained in the
+        <!-- page xxxvi (PDF 40) -->
+        ordinary editions of the time such as that of Isidorus of Miletus, the teacher of Eutocius, to which the latter several times alludes.
+    </p>
+
+    <p>
+        In these circumstances the wonder is that so many more books have survived to the present day. As it is, they have lost to a considerable extent their original form. Archimedes wrote in the Doric dialect<fn>Thus Eutocius in his commentary on Prop. 4 of Book II. <xref ref="sphere-cylinder-2" text="custom">On the Sphere and Cylinder</xref><!-- XREF: On the sphere and cylinder, Book II, Prop. 4 and Eutocius' extract after it (entry sphere-cylinder-2) --> speaks of the fragment, which he found in an old book and which appeared to him to be the missing supplement to the proposition referred to, as <q>preserving in part Archimedes' favourite Doric dialect</q> (<foreign xml:lang="grc">ἐν μέρει δὲ τὴν Ἀρχιμήδει φίλην Δωρίδα γλῶσσαν ἀπέσωζον</foreign>). From the use of the expression <foreign xml:lang="grc">ἐν μέρει</foreign> Heiberg concludes that the Doric forms had by the time of Eutocius begun to disappear in the books which have come down to us no less than in the fragment referred to.</fn>, but in the best known books (<xref ref="sphere-cylinder-1" text="custom">On the Sphere and Cylinder</xref> and the <xref ref="measurement-circle" text="custom">Measurement of a circle</xref>) practically all traces of that dialect have disappeared, while a partial loss of Doric forms has taken place in other books, of which however the <xref ref="sand-reckoner" text="custom">Sand-reckoner</xref> has suffered least. Moreover in all the books, except the <xref ref="sand-reckoner" text="custom">Sand-reckoner</xref>, alterations and additions were first of all made by an interpolator who was acquainted with the Doric dialect, and then, at a date subsequent to that of Eutocius, the book <xref ref="sphere-cylinder-1" text="custom">On the Sphere and Cylinder</xref> and the <xref ref="measurement-circle" text="custom">Measurement of a circle</xref> were completely recast.
+    </p>
+
+    <p>
+        Of the lost works of Archimedes the following can be identified.
+    </p>
+
+    <p>
+        1. Investigations relating to <em>polyhedra</em> are referred to by Pappus who, after alluding (V. p. 352) to the five regular polyhedra, gives a description of thirteen others discovered by Archimedes which are semi-regular, being contained by polygons equilateral and equiangular but not similar.
+    </p>
+
+    <p>
+        2. A book of arithmetical content, entitled <foreign xml:lang="grc">ἀρχαί</foreign> <pubtitle>Principles</pubtitle> and dedicated to Zeuxippus. We learn from Archimedes himself that the book dealt with the <em>naming of numbers</em> (<foreign xml:lang="grc">κατονόμαξις τῶν ἀριθμῶν</foreign>)<fn>Observing that in all the references to this work in the <xref ref="sand-reckoner" text="custom">Sand-reckoner</xref> Archimedes speaks of the <em>naming of numbers</em> or of <em>numbers which are named</em> or <em>have their names</em> (<foreign xml:lang="grc">ἀριθμοὶ κατωνομασμένοι, τὰ ὀνόματα ἔχοντες, τὰν κατονομαξίαν ἔχοντες</foreign>), Hultsch (Pauly-Wissowa's <pubtitle>Real-Encyclopädie</pubtitle>, II. 1, p. 511) speaks of <foreign xml:lang="grc">κατονόμαξις τῶν ἀριθμῶν</foreign> as the name of the work; and he explains the words <foreign xml:lang="grc">τινὰς τῶν ἐν ἀρχαῖς &lt;ἀριθμῶν&gt; τῶν κατονομαξίαν ἐχόντων</foreign> as meaning <q>some of the numbers mentioned <em>at the beginning</em> which have a special name,</q> where <q>at the beginning</q> refers to the passage in which Archimedes first mentions <!-- footnote continues on page xxxvii (PDF 41) --><foreign xml:lang="grc">τῶν ὑφ' ἁμῶν κατωνομασμένων ἀριθμῶν καὶ ἐνδεδομένων ἐν τοῖς ποτὶ Ζεύξιππον γεγραμμένοις</foreign>. But <foreign xml:lang="grc">ἐν ἀρχαῖς</foreign> seems a less natural expression for <q>at the beginning</q> than <foreign xml:lang="grc">ἐν ἀρχῇ</foreign> or <foreign xml:lang="grc">κατ' ἀρχάς</foreign> would have been. Moreover, there being no participial expression except <foreign xml:lang="grc">κατονομαξίαν ἐχόντων</foreign> to be taken with <foreign xml:lang="grc">ἐν ἀρχαῖς</foreign> in this sense, the meaning would be unsatisfactory; for the numbers are not <em>named</em> at the beginning, but only <em>referred to</em>, and therefore some word like <foreign xml:lang="grc">εἰρημένων</foreign> should have been used. For these reasons I think that Heiberg, Cantor and Susemihl are right in taking <foreign xml:lang="grc">ἀρχαί</foreign> to be the name of the treatise.</fn> and expounded a system of expressing numbers higher
+        <!-- page xxxvii (PDF 41) -->
+        than those which could be expressed in the ordinary Greek notation. This system embraced all numbers up to the enormous figure which we should now represent by a 1 followed by 80,000 billion ciphers; and, in setting out the same system in the <xref ref="sand-reckoner" text="custom">Sand-reckoner</xref>, Archimedes explains that he does so for the benefit of those who had not had the opportunity of seeing the earlier work addressed to Zeuxippus.
+    </p>
+
+    <p>
+        3. <foreign xml:lang="grc">περὶ ζυγῶν</foreign>, <pubtitle>On balances</pubtitle> or <pubtitle>levers</pubtitle>, in which Pappus says (VIII. p. 1068) that Archimedes proved that <q>greater circles overpower (<foreign xml:lang="grc">κατακρατοῦσι</foreign>) lesser circles when they revolve about the same centre.</q> It was doubtless in this book that Archimedes proved the theorem assumed by him in the <xref ref="quadrature-parabola" text="custom">Quadrature of the Parabola</xref>, Prop. 6<!-- XREF: Quadrature of the parabola, Prop. 6 (entry quadrature-parabola) -->, viz. that, if a body hangs at rest from a point, the centre of gravity of the body and the point of suspension are in the same vertical line.
+    </p>
+
+    <p>
+        4. <foreign xml:lang="grc">κεντροβαρικά</foreign>, <pubtitle>On centres of gravity</pubtitle>. This work is mentioned by Simplicius on Aristot. <pubtitle>de caelo</pubtitle> II. (<pubtitle>Scholia in Arist.</pubtitle> 508 a 30). Archimedes may be referring to it when he says (<xref ref="equilibrium-planes-1" text="custom">On the equilibrium of planes</xref> I. 4<!-- XREF: On the equilibrium of planes, Book I, Prop. 4 (entry equilibrium-planes-1) -->) that it has before been proved that the centre of gravity of two bodies taken together lies on the line joining the centres of gravity of the separate bodies. In the treatise <xref ref="floating-bodies-1" text="custom">On floating bodies</xref> Archimedes assumes that the centre of gravity of a segment of a paraboloid of revolution is on the axis of the segment at a distance from the vertex equal to <m>\frac{2}{3}</m>rds of its length. This may perhaps have been proved in the <foreign xml:lang="grc">κεντροβαρικά</foreign>, if it was not made the subject of a separate work.
+    </p>
+
+    <p>
+        Doubtless both the <foreign xml:lang="grc">περὶ ζυγῶν</foreign> and the <foreign xml:lang="grc">κεντροβαρικά</foreign> preceded the extant treatise <xref ref="equilibrium-planes-1" text="custom">On the equilibrium of planes</xref>.
+    </p>
+
+    <p>
+        5. <foreign xml:lang="grc">κατοπτρικά</foreign>, an optical work, from which Theon (on Ptolemy, <pubtitle>Synt.</pubtitle> I. p. 29, ed. Halma) quotes a remark about refraction. Cf. Olympiodorus <pubtitle>in Aristot. Meteor.</pubtitle>, II. p. 94, ed. Ideler.
+    </p>
+
+    <!-- page xxxviii (PDF 42) -->
+    <p>
+        6. <foreign xml:lang="grc">περὶ σφαιροποιΐας</foreign>, <pubtitle>On sphere-making</pubtitle>, a mechanical work on the construction of a sphere representing the motions of the heavenly bodies as already mentioned (p. xxi)<!-- XREF: page xxi (PDF 25), the paragraph of chapter I (entry ch1) on Archimedes' sphere -->.
+    </p>
+
+    <p>
+        7. <foreign xml:lang="grc">ἐφόδιον</foreign>, a <pubtitle>Method</pubtitle>, noticed by Suidas, who says that Theodosius wrote a commentary on it, but gives no further information about it.
+    </p>
+
+    <p>
+        8. According to Hipparchus Archimedes must have written on the <pubtitle>Calendar</pubtitle> or the length of the year (cf. p. xxi)<!-- XREF: page xxi (PDF 25), the passage of chapter I (entry ch1) quoting Hipparchus on the length of the year -->.
+    </p>
+
+    <p>
+        Some Arabian writers attribute to Archimedes works (1) On a heptagon in a circle, (2) On circles touching one another, (3) On parallel lines, (4) On triangles, (5) On the properties of right-angled triangles, (6) a book of <pubtitle>Data</pubtitle>; but there is no confirmatory evidence of his having written such works. A book translated into Latin from the Arabic by Gongava (Louvain, 1548) and entitled <pubtitle>antiqui scriptoris de speculo comburente concavitatis parabolae</pubtitle> cannot be the work of Archimedes, since it quotes Apollonius.
     </p>
 </chapter>
