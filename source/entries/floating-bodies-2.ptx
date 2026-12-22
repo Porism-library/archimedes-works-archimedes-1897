@@ -1,7 +1,1869 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: ON FLOATING BODIES. / BOOK II. (followed by a short rule) -->
 <chapter xml:id="floating-bodies-2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On floating bodies, Book II</title>
+
+    <!-- page 263 (PDF 455) -->
+    <!-- Original: Proposition 1. -->
+    <proposition xml:id="floating-bodies-2-prop-1">
+        <statement>
+            <p>
+                If a solid lighter than a fluid be at rest in it, the weight of the solid will be to that of the same volume of the fluid as the immersed portion of the solid is to the whole.
+            </p>
+        </statement>
+    </proposition>
+
     <p>
-        Not yet transcribed (printed pages 263-300).
+        Let <m>(A + B)</m> be the solid, <m>B</m> the portion immersed in the fluid.
+    </p>
+
+    <p>
+        Let <m>(C + D)</m> be an equal volume of the fluid, <m>C</m> being equal in volume to <m>A</m> and <m>B</m> to <m>D</m>.
+    </p>
+
+    <p>
+        Further suppose the line <m>E</m> to represent the weight of the solid <m>(A + B)</m>, <m>(F + G)</m> to represent the weight of <m>(C + D)</m>, and <m>G</m> that of <m>D</m>.
+    </p>
+
+    <figure xml:id="floating-bodies-2-fig-1">
+        <caption/>
+        <image source="floating-bodies-2-figure-1" width="52%">
+            <description>
+                <p>Three parts side by side. On the left, a tall upright rectangle divided across into an upper part <m>A</m> and a lower part <m>B</m>. In the middle, a vertical line marked off by two short ticks into three segments, labelled <m>E</m>, <m>F</m>, <m>G</m> from the top. On the right, a smaller rectangle divided across into an upper part <m>C</m> and a lower part <m>D</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then
+        <md>
+            <!-- Original: (1), the tag after a dotted leader -->
+            <mrow xml:id="floating-bodies-2-p1-eq-1">\text{weight of } (A + B) : \text{weight of } (C + D) = E : (F + G) \tag{1}.</mrow>
+        </md>
+    </p>
+
+    <!-- page 264 (PDF 456) -->
+    <p>
+        And the weight of <m>(A + B)</m> is equal to the weight of a volume <m>B</m> of the fluid [I. 5]<!-- XREF: On floating bodies I, Prop. 5 (floating-bodies-1-prop-5) -->, i.e. to the weight of <m>D</m>.
+    </p>
+
+    <p>
+        That is to say, <m>E = G</m>.
+    </p>
+
+    <p>
+        Hence, by <xref ref="floating-bodies-2-p1-eq-1" text="custom">(1)</xref>,
+        <md>
+            <mrow>\text{weight of } (A + B) : \text{weight of } (C + D) \amp = G : F + G</mrow>
+            <mrow>\amp = D : C + D</mrow>
+            <mrow>\amp = B : A + B.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 2. -->
+    <proposition xml:id="floating-bodies-2-prop-2">
+        <statement>
+            <p>
+                If a right segment of a paraboloid of revolution whose axis is not greater than <m>\frac{3}{4} p</m> (where <m>p</m> is the principal parameter of the generating parabola), and whose specific gravity is less than that of a fluid, be placed in the fluid with its axis inclined to the vertical at any angle, but so that the base of the segment does not touch the surface of the fluid, the segment of the paraboloid will not remain in that position but will return to the position in which its axis is vertical.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the axis of the segment of the paraboloid be <m>AN</m>, and through <m>AN</m> draw a plane perpendicular to the surface of the fluid. Let the plane intersect the paraboloid in the parabola <m>BAB'</m>, the base of the segment of the paraboloid in <m>BB'</m>, and the plane of the surface of the fluid in the chord <m>QQ'</m> of the parabola.
+    </p>
+
+    <p>
+        Then, since the axis <m>AN</m> is placed in a position not perpendicular to <m>QQ'</m>, <m>BB'</m> will not be parallel to <m>QQ'</m>.
+    </p>
+
+    <p>
+        Draw the tangent <m>PT</m> to the parabola which is parallel to <m>QQ'</m>, and let <m>P</m> be the point of contact<!-- Original: footnote * --><fn>The rest of the proof is wanting in the version of Tartaglia, but is given in brackets as supplied by Commandinus.</fn>.
+    </p>
+
+    <p>
+        [From <m>P</m> draw <m>PV</m> parallel to <m>AN</m> meeting <m>QQ'</m> in <m>V</m>. Then <m>PV</m> will be a diameter of the parabola, and also the axis of the portion of the paraboloid immersed in the fluid.
+    </p>
+
+    <!-- page 265 (PDF 457) -->
+    <p>
+        Let <m>C</m> be the centre of gravity of the paraboloid <m>BAB'</m>, and <m>F</m> that of the portion immersed in the fluid. Join <m>FC</m> and produce it to <m>H</m> so that <m>H</m> is the centre of gravity of the remaining portion of the paraboloid above the surface.
+    </p>
+
+    <figure xml:id="floating-bodies-2-fig-2">
+        <caption/>
+        <image source="floating-bodies-2-figure-2" width="48%">
+            <description>
+                <p>The parabolic section <m>BAB'</m>, tilted so that its vertex <m>A</m> is low on the right and the base <m>BB'</m> rises steeply from <m>B</m>, on the left, to <m>B'</m>, at the top right. A horizontal chord <m>QQ'</m>, the surface of the fluid, crosses just below <m>B</m>, with <m>Q</m> close under <m>B</m> on the left and <m>Q'</m> on the right branch. A horizontal line below touches the curve at <m>P</m> and runs right to <m>T</m>; on it lie <m>L</m>, <m>P</m>, <m>K</m>, <m>M</m>, <m>T</m> from left to right. The axis runs from <m>A</m> up through <m>C</m> to <m>N</m> on the base. From <m>P</m> a line rises to <m>V</m> on <m>QQ'</m>, with <m>F</m> on it. The line <m>FC</m> is produced to <m>H</m>; short vertical lines drop from <m>F</m> to <m>L</m>, from <m>C</m> to <m>K</m> and from <m>H</m> to <m>M</m>, and <m>C</m> is joined to <m>P</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then, since
+        <md>
+            <mrow>AN \amp = \frac{3}{2} AC,</mrow>
+            <intertext>and</intertext>
+            <mrow>AN \amp \not> \frac{3}{4} p,</mrow>
+            <intertext>it follows that</intertext>
+            <mrow>AC \amp \not> \frac{p}{2}.</mrow>
+        </md>
+        <!-- Original: footnote * is marked after "AC" in the first line of the display -->
+        <fn>As the determination of the centre of gravity of a segment of a paraboloid which is here assumed does not appear in any extant work of Archimedes, or in any known work by any other Greek mathematician, it appears probable that it was investigated by Archimedes himself in some treatise now lost.</fn>
+    </p>
+
+    <p>
+        Therefore, if <m>CP</m> be joined, the angle <m>CPT</m> is acute<!-- Original: footnote † --><fn>The truth of this statement is easily proved from the property of the subnormal. For, if the normal at <m>P</m> meet the axis in <m>G</m>, <m>AG</m> is greater than <m>\frac{p}{2}</m> except in the case where the normal is the normal at the vertex <m>A</m> itself. But the latter case is excluded here because, by hypothesis, <m>AN</m> is not placed vertically. Hence, <m>P</m> being a different point from <m>A</m>, <m>AG</m> is always greater than <m>AC</m>; and, since the angle <m>TPG</m> is right, the angle <m>TPC</m> must be acute.</fn>. Hence, if <m>CK</m> be drawn perpendicular to <m>PT</m>, <m>K</m> will fall between <m>P</m> and <m>T</m>. And, if <m>FL</m>, <m>HM</m> be drawn parallel to <m>CK</m> to meet <m>PT</m>, they will each be perpendicular to the surface of the fluid.
+    </p>
+
+    <p>
+        Now the force acting on the immersed portion of the segment of the paraboloid will act upwards along <m>LF</m>, while the weight of the portion outside the fluid will act downwards along <m>HM</m>.
+    </p>
+
+    <p>
+        Therefore there will not be equilibrium, but the segment
+        <!-- page 266 (PDF 458) -->
+        will turn so that <m>B</m> will rise and <m>B'</m> will fall, until <m>AN</m> takes the vertical position.]
+    </p>
+
+    <!-- Original: a short centred rule here, before Heath's bracketed note -->
+    <p xml:id="floating-bodies-2-prop-2-note">
+        [For purposes of comparison the trigonometrical equivalent of this and other propositions will be appended.
+    </p>
+
+    <p>
+        Suppose that the angle <m>NTP</m>, at which in the above figure the axis <m>AN</m> is inclined to the surface of the fluid, is denoted by <m>\theta</m>.
+    </p>
+
+    <p>
+        Then the coordinates of <m>P</m> referred to <m>AN</m> and the tangent at <m>A</m> as axes are
+        <md>
+            <mrow>\frac{p}{4} \cot^2 \theta, \quad \frac{p}{2} \cot \theta,</mrow>
+        </md>
+        where <m>p</m> is the principal parameter.
+    </p>
+
+    <p>
+        Suppose that <m>AN = h</m>, <m>PV = k</m>.
+    </p>
+
+    <p>
+        If now <m>x'</m> be the distance from <m>T</m> of the orthogonal projection of <m>F</m> on <m>TP</m>, and <m>x</m> the corresponding distance for the point <m>C</m>, we have
+        <md>
+            <mrow>x' \amp = \frac{p}{2} \cot^2 \theta \,.\, \cos \theta + \frac{p}{2} \cot \theta \,.\, \sin \theta + \frac{2}{3} k \cos \theta,</mrow>
+            <mrow>x \amp = \frac{p}{4} \cot^2 \theta \,.\, \cos \theta + \frac{2}{3} h \cos \theta,</mrow>
+            <intertext>whence</intertext>
+            <mrow>x' - x \amp = \cos \theta \left\{\frac{p}{4} (\cot^2 \theta + 2) - \frac{2}{3} (h - k)\right\}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        In order that the segment of the paraboloid may turn in the direction of increasing the angle <m>PTN</m>, <m>x'</m> must be greater than <m>x</m>, or the expression just found must be positive.
+    </p>
+
+    <p>
+        This will always be the case, whatever be the value of <m>\theta</m>, if
+        <md>
+            <mrow>\frac{p}{2} \amp \not\lt \frac{2h}{3},</mrow>
+            <intertext>or</intertext>
+            <mrow>h \amp \not> \frac{3}{4} p.]</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 3. -->
+    <proposition xml:id="floating-bodies-2-prop-3">
+        <statement>
+            <p>
+                If a right segment of a paraboloid of revolution whose axis is not greater than <m>\frac{3}{4} p</m> (where <m>p</m> is the parameter), and whose specific gravity is less than that of a fluid, be placed in the fluid with its axis inclined at any angle to the vertical, but so that its
+                <!-- page 267 (PDF 459) -->
+                base is entirely submerged, the solid will not remain in that position but will return to the position in which the axis is vertical.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the axis of the paraboloid be <m>AN</m>, and through <m>AN</m> draw a plane perpendicular to the surface of the fluid intersecting the paraboloid in the parabola <m>BAB'</m>, the base of the segment in <m>BNB'</m>, and the plane of the surface of the fluid in the chord <m>QQ'</m> of the parabola.
+    </p>
+
+    <figure xml:id="floating-bodies-2-fig-3">
+        <caption/>
+        <image source="floating-bodies-2-figure-3" width="48%">
+            <description>
+                <p>The parabolic section <m>BAB'</m> turned over, its vertex <m>A</m> near the top left and the base <m>BNB'</m> slanting up from <m>B</m>, at the bottom left, to <m>B'</m>, on the right. A horizontal line across the top touches the curve at <m>P</m>; on it lie <m>T</m>, <m>M</m>, <m>K</m>, <m>P</m>, <m>L</m> from left to right. A horizontal chord <m>QQ'</m> below it is the surface of the fluid, <m>Q'</m> just above <m>B'</m>. The axis runs from <m>T</m> through <m>A</m> and <m>C</m> down to <m>N</m> on the base. From <m>P</m> the diameter drops to <m>V</m> on <m>QQ'</m>, with <m>F</m> on it; <m>FC</m> is produced to <m>H</m>, and vertical lines rise from <m>H</m> to <m>M</m>, from <m>C</m> to <m>K</m> and from <m>F</m> to <m>L</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then, since <m>AN</m>, as placed, is not perpendicular to the surface of the fluid, <m>QQ'</m> and <m>BB'</m> will not be parallel.
+    </p>
+
+    <p>
+        Draw <m>PT</m> parallel to <m>QQ'</m> and touching the parabola at <m>P</m>. Let <m>PT</m> meet <m>NA</m> produced in <m>T</m>. Draw the diameter <m>PV</m> bisecting <m>QQ'</m> in <m>V</m>. <m>PV</m> is then the axis of the portion of the paraboloid above the surface of the fluid.
+    </p>
+
+    <p>
+        Let <m>C</m> be the centre of gravity of the whole segment of the paraboloid, <m>F</m> that of the portion above the surface. Join <m>FC</m> and produce it to <m>H</m> so that <m>H</m> is the centre of gravity of the immersed portion.
+    </p>
+
+    <p>
+        Then, since <m>AC \not> \frac{p}{2}</m>, the angle <m>CPT</m> is an acute angle, as in the last proposition.
+    </p>
+
+    <p>
+        Hence, if <m>CK</m> be drawn perpendicular to <m>PT</m>, <m>K</m> will fall between <m>P</m> and <m>T</m>. Also, if <m>HM</m>, <m>FL</m> be drawn parallel to <m>CK</m>, they will be perpendicular to the surface of the fluid.
+    </p>
+
+    <p>
+        And the force acting on the submerged portion will act upwards along <m>HM</m>, while the weight of the rest will act downwards along <m>LF</m> produced.
+    </p>
+
+    <p>
+        Thus the paraboloid will turn until it takes the position in which <m>AN</m> is vertical.
+    </p>
+
+    <!-- page 268 (PDF 460) -->
+    <!-- Original: Proposition 4. -->
+    <proposition xml:id="floating-bodies-2-prop-4">
+        <statement>
+            <p>
+                Given a right segment of a paraboloid of revolution whose axis <m>AN</m> is greater than <m>\frac{3}{4} p</m> (where <m>p</m> is the parameter), and whose specific gravity is less than that of a fluid but bears to it a ratio not less than <m>(AN - \frac{3}{4} p)^2 : AN^2</m>, if the segment of the paraboloid be placed in the fluid with its axis at any inclination to the vertical, but so that its base does not touch the surface of the fluid, it will not remain in that position but will return to the position in which its axis is vertical.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the axis of the segment of the paraboloid be <m>AN</m>, and let a plane be drawn through <m>AN</m> perpendicular to the surface of the fluid and intersecting the segment in the parabola <m>BAB'</m>, the base of the segment in <m>BB'</m>, and the surface of the fluid in the chord <m>QQ'</m> of the parabola.
+    </p>
+
+    <figure xml:id="floating-bodies-2-fig-4">
+        <caption/>
+        <image source="floating-bodies-2-figure-4" width="49%">
+            <description>
+                <p>The parabolic section <m>BAB'</m>, its vertex <m>A</m> at the bottom a little right of centre and the base <m>BB'</m> slanting up from <m>B</m>, on the left, to <m>B'</m>, at the top right. A horizontal chord <m>QQ'</m>, the surface of the fluid, crosses just below <m>B</m>. A horizontal line at the bottom touches the curve at <m>P</m>, with <m>T</m> to the right of it. The axis runs from <m>A</m> up through <m>O</m>, <m>R</m> and <m>C</m> to <m>N</m> on the base. From <m>P</m> the diameter rises to <m>V</m> on <m>QQ'</m>, with <m>K</m> and <m>F</m> on it; <m>KO</m> is drawn across to the axis, a vertical line rises from the tangent to <m>K</m>, and the line <m>FC</m> is produced to <m>H</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then <m>AN</m>, as placed, will not be perpendicular to <m>QQ'</m>.
+    </p>
+
+    <p>
+        Draw <m>PT</m> parallel to <m>QQ'</m> and touching the parabola at <m>P</m>. Draw the diameter <m>PV</m> bisecting <m>QQ'</m> in <m>V</m>. Thus <m>PV</m> will be the axis of the submerged portion of the solid.
+    </p>
+
+    <p>
+        Let <m>C</m> be the centre of gravity of the whole solid, <m>F</m> that of the immersed portion. Join <m>FC</m> and produce it to <m>H</m> so that <m>H</m> is the centre of gravity of the remaining portion.
+    </p>
+
+    <p>
+        Now, since
+        <md>
+            <mrow>AN \amp = \frac{3}{2} AC,</mrow>
+            <intertext>and</intertext>
+            <mrow>AN \amp > \frac{3}{4} p,</mrow>
+            <intertext>it follows that</intertext>
+            <mrow>AC \amp > \frac{p}{2}.</mrow>
+        </md>
+    </p>
+
+    <!-- page 269 (PDF 461) -->
+    <p>
+        Measure <m>CO</m> along <m>CA</m> equal to <m>\frac{p}{2}</m>, and <m>OR</m> along <m>OC</m> equal to <m>\frac{1}{2} AO</m>.
+    </p>
+
+    <p>
+        Then, since
+        <md>
+            <mrow>AN \amp = \frac{3}{2} AC,</mrow>
+            <intertext>and</intertext>
+            <mrow>AR \amp = \frac{3}{2} AO,</mrow>
+            <intertext>we have, by subtraction,</intertext>
+            <mrow>NR \amp = \frac{3}{2} OC.</mrow>
+            <intertext>That is,</intertext>
+            <mrow>AN - AR \amp = \frac{3}{2} OC</mrow>
+            <mrow>\amp = \frac{3}{4} p,</mrow>
+            <intertext>or</intertext>
+            <mrow>AR \amp = (AN - \frac{3}{4} p).</mrow>
+            <intertext>Thus</intertext>
+            <mrow>(AN - \frac{3}{4} p)^2 : AN^2 \amp = AR^2 : AN^2,</mrow>
+        </md>
+        and therefore the ratio of the specific gravity of the solid to that of the fluid is, by the enunciation, not less than the ratio <m>AR^2 : AN^2</m>.
+    </p>
+
+    <p>
+        But, by <xref ref="floating-bodies-2-prop-1" text="custom">Prop. 1</xref>, the former ratio is equal to the ratio of the immersed portion to the whole solid, i.e. to the ratio <m>PV^2 : AN^2</m> [<pubtitle>On Conoids and Spheroids</pubtitle>, Prop. 24]<!-- XREF: On conoids and spheroids, Prop. 24 (conoids-spheroids-prop-24) -->.
+    </p>
+
+    <p>
+        Hence
+        <md>
+            <mrow>PV^2 : AN^2 \amp \not\lt AR^2 : AN^2,</mrow>
+            <intertext>or</intertext>
+            <mrow>PV \amp \not\lt AR.</mrow>
+        </md>
+    </p>
+
+    <p>
+        It follows that
+        <md>
+            <mrow>PF (= \frac{2}{3} PV) \amp \not\lt \frac{2}{3} AR</mrow>
+            <mrow>\amp \not\lt AO.</mrow>
+        </md>
+    </p>
+
+    <p>
+        If, therefore, <m>OK</m> be drawn from <m>O</m> perpendicular to <m>OA</m>, it will meet <m>PF</m> between <m>P</m> and <m>F</m>.
+    </p>
+
+    <p>
+        Also, if <m>CK</m> be joined, the triangle <m>KCO</m> is equal and similar to the triangle formed by the normal, the subnormal and the ordinate at <m>P</m> (since <m>CO = \frac{1}{2} p</m> or the subnormal, and <m>KO</m> is equal to the ordinate).
+    </p>
+
+    <p>
+        Therefore <m>CK</m> is parallel to the normal at <m>P</m>, and therefore perpendicular to the tangent at <m>P</m> and to the surface of the fluid.
+    </p>
+
+    <p>
+        Hence, if parallels to <m>CK</m> be drawn through <m>F</m>, <m>H</m>, they will be perpendicular to the surface of the fluid, and the force acting on the submerged portion of the solid will act upwards along the former, while the weight of the other portion will act downwards along the latter.
+    </p>
+
+    <!-- page 270 (PDF 462) -->
+    <p>
+        Therefore the solid will not remain in its position but will turn until <m>AN</m> assumes a vertical position.
+    </p>
+
+    <!-- Original: a short centred rule here, before Heath's bracketed note -->
+    <p>
+        [Using the same notation as before (<xref ref="floating-bodies-2-prop-2-note" text="custom">note following Prop. 2</xref>), we have
+        <md>
+            <mrow>x' - x = \cos \theta \left\{\frac{p}{4} (\cot^2 \theta + 2) - \frac{2}{3} (h - k)\right\},</mrow>
+        </md>
+        and the <em>minimum</em> value of the expression within the bracket, for different values of <m>\theta</m>, is
+        <md>
+            <mrow>\frac{p}{2} - \frac{2}{3} (h - k),</mrow>
+        </md>
+        corresponding to the position in which <m>AM</m> is vertical, or <m>\theta = \frac{\pi}{2}</m>.
+        <!-- As printed: "AM", where the proposition's axis is AN -->
+    </p>
+
+    <p>
+        Therefore there will be stable equilibrium in that position only, provided that
+        <md>
+            <mrow>k \not\lt (h - \frac{3}{4} p),</mrow>
+        </md>
+        or, if <m>s</m> be the ratio of the specific gravity of the solid to that of the fluid (<m>= k^2/h^2</m> in this case),
+        <md>
+            <mrow>s \not\lt (h - \frac{3}{4} p)^2/h^2.]</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 5. -->
+    <proposition xml:id="floating-bodies-2-prop-5">
+        <statement>
+            <p>
+                Given a right segment of a paraboloid of revolution such that its axis <m>AN</m> is greater than <m>\frac{3}{4} p</m> (where <m>p</m> is the parameter), and its specific gravity is less than that of a fluid but in a ratio to it not greater than the ratio <m>\{AN^2 - (AN - \frac{3}{4} p)^2\} : AN^2</m>, if the segment be placed in the fluid with its axis inclined at any angle to the vertical, but so that its base is completely submerged, it will not remain in that position but will return to the position in which <m>AN</m> is vertical.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let a plane be drawn through <m>AN</m>, as placed, perpendicular to the surface of the fluid and cutting the segment of the paraboloid in the parabola <m>BAB'</m>, the base of the segment in <m>BB'</m>, and the plane of the surface of the fluid in the chord <m>QQ'</m> of the parabola.
+    </p>
+
+    <p>
+        Draw the tangent <m>PT</m> parallel to <m>QQ'</m>, and the diameter <m>PV</m>, bisecting <m>QQ'</m>, will accordingly be the axis of the portion of the paraboloid above the surface of the fluid.
+    </p>
+
+    <!-- page 271 (PDF 463) -->
+    <p>
+        Let <m>F</m> be the centre of gravity of the portion above the surface, <m>C</m> that of the whole solid, and produce <m>FC</m> to <m>H</m>, the centre of gravity of the immersed portion.
+    </p>
+
+    <p>
+        As in the last proposition, <m>AC > \frac{p}{2}</m>, and we measure <m>CO</m> along <m>CA</m> equal to <m>\frac{p}{2}</m>, and <m>OR</m> along <m>OC</m> equal to <m>\frac{1}{2} AO</m>.
+    </p>
+
+    <p>
+        Then <m>AN = \frac{3}{2} AC</m>, and <m>AR = \frac{3}{2} AO</m>; and we derive, as before,
+        <md>
+            <mrow>AR = (AN - \frac{3}{4} p).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Now, by hypothesis,
+        <md>
+            <mrow>(\text{spec. gravity of solid}) : (\text{spec. gravity of fluid}) \amp</mrow>
+            <mrow>\amp \not> \{AN^2 - (AN - \tfrac{3}{4} p)^2\} : AN^2</mrow>
+            <mrow>\amp \not> (AN^2 - AR^2) : AN^2.</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="floating-bodies-2-fig-5">
+        <caption/>
+        <image source="floating-bodies-2-figure-5" width="52%">
+            <description>
+                <p>The parabolic section <m>BAB'</m> turned over, its vertex <m>A</m> near the top and the base <m>BB'</m> slanting up from <m>B</m>, at the bottom left, to <m>B'</m>, on the right. A horizontal line across the top touches the curve at <m>P</m>, with <m>T</m> just to the left of <m>P</m>. A horizontal chord <m>QQ'</m>, the surface of the fluid, crosses the lower part of the figure. The axis runs from <m>T</m> through <m>A</m>, <m>O</m>, <m>R</m> and <m>C</m> down to <m>N</m> on the base. From <m>P</m> the diameter drops to <m>V</m> on <m>QQ'</m>, with <m>F</m> on it; a vertical line from the tangent passes through <m>K</m>, joined to <m>O</m>, and the line <m>FC</m> is produced below to <m>H</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>(\text{portion submerged}) : (\text{whole solid}) \amp</mrow>
+            <mrow>\amp \not> (AN^2 - AR^2) : AN^2,</mrow>
+            <intertext>and</intertext>
+            <mrow>(\text{whole solid}) : (\text{portion above surface}) \amp</mrow>
+            <mrow>\amp \not> AN^2 : AR^2.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Thus
+        <md>
+            <mrow>AN^2 : PV^2 \amp \not> AN^2 : AR^2,</mrow>
+            <intertext>whence</intertext>
+            <mrow>PV \amp \not\lt AR,</mrow>
+            <intertext>and</intertext>
+            <mrow>PF \amp \not\lt \frac{2}{3} AR</mrow>
+            <mrow>\amp \not\lt AO.</mrow>
+        </md>
+    </p>
+
+    <!-- page 272 (PDF 464) -->
+    <p>
+        Therefore, if a perpendicular to <m>AC</m> be drawn from <m>O</m>, it will meet <m>PF</m> in some point <m>K</m> between <m>P</m> and <m>F</m>.
+    </p>
+
+    <p>
+        And, since <m>CO = \frac{1}{2} p</m>, <m>CK</m> will be perpendicular to <m>PT</m>, as in the last proposition.
+    </p>
+
+    <p>
+        Now the force acting on the submerged portion of the solid will act upwards through <m>H</m>, and the weight of the other portion downwards through <m>F</m>, in directions parallel in both cases to <m>CK</m>; whence the proposition follows.
+    </p>
+
+    <!-- Original: Proposition 6. -->
+    <proposition xml:id="floating-bodies-2-prop-6">
+        <statement>
+            <p>
+                If a right segment of a paraboloid lighter than a fluid be such that its axis <m>AM</m> is greater than <m>\frac{3}{4} p</m>, but <m>AM : \frac{1}{2} p \lt 15 : 4</m>, and if the segment be placed in the fluid with its axis so inclined to the vertical that its base touches the fluid, it will never remain in such a position that the base touches the surface in one point only.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Suppose the segment of the paraboloid to be placed in the position described, and let the plane through the axis <m>AM</m> perpendicular to the surface of the fluid intersect the segment of the paraboloid in the parabolic segment <m>BAB'</m> and the plane of the surface of the fluid in <m>BQ</m>.
+    </p>
+
+    <p>
+        Take <m>C</m> on <m>AM</m> such that <m>AC = 2CM</m> (or so that <m>C</m> is the centre of gravity of the segment of the paraboloid), and measure <m>CK</m> along <m>CA</m> such that
+        <md>
+            <mrow>AM : CK = 15 : 4.</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="floating-bodies-2-fig-6">
+        <caption/>
+        <image source="floating-bodies-2-figure-6" width="58%">
+            <description>
+                <p>The parabolic section <m>BAB'</m>, its vertex <m>A</m> at the bottom right of centre and the base <m>BB'</m> slanting up from <m>B</m>, on the left, to <m>B'</m>, at the top right, with <m>M</m> on it. The horizontal chord <m>BQ</m>, the surface of the fluid, runs from <m>B</m> to <m>Q</m> on the right branch. A horizontal line at the bottom touches the curve at <m>P</m>, with <m>T</m> to the right. The axis runs from <m>M</m> down through <m>U</m> (on <m>BQ</m>), <m>C</m>, <m>K</m>, <m>O</m> and <m>N</m> to <m>A</m>. From <m>P</m> the diameter rises through <m>L</m>, <m>I</m> and <m>F</m> to <m>V</m> on <m>BQ</m>. The line <m>KR</m> runs from <m>K</m> to <m>R</m> on the left branch, crossing the diameter at <m>I</m>; <m>OL</m> is drawn across, and the line <m>FC</m> is produced to <m>H</m> above <m>BQ</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Thus <m>AM : CK > AM : \frac{1}{2} p</m>, by hypothesis; therefore <m>CK \lt \frac{1}{2} p</m>.
+    </p>
+
+    <!-- page 273 (PDF 465) -->
+    <p>
+        Measure <m>CO</m> along <m>CA</m> equal to <m>\frac{1}{2} p</m>. Also draw <m>KR</m> perpendicular to <m>AC</m> meeting the parabola in <m>R</m>.
+    </p>
+
+    <p>
+        Draw the tangent <m>PT</m> parallel to <m>BQ</m>, and through <m>P</m> draw the diameter <m>PV</m> bisecting <m>BQ</m> in <m>V</m> and meeting <m>KR</m> in <m>I</m>.
+    </p>
+
+    <p>
+        Then
+        <md>
+            <mrow>PV : PI \mathrel{\substack{=\\ \text{or}\,>}} KM : AK,</mrow>
+        </md>
+        <q><em>for this is proved.</em></q><!-- Original: footnote * --><fn>
+            We have no hint as to the work in which the proof of this proposition was contained. The following proof is shorter than Robertson's (in the Appendix to Torelli's edition).
+            <!-- new paragraph in the original -->
+            Let <m>BQ</m> meet <m>AM</m> in <m>U</m>, and let <m>PN</m> be the ordinate from <m>P</m> to <m>AM</m>.
+            <!-- new paragraph in the original -->
+            We have to prove that <m>PV \,.\, AK \mathrel{\substack{=\\ \text{or}\,>}} PI \,.\, KM</m>, or in other words that
+            <m>\displaystyle (PV \,.\, AK - PI \,.\, KM) \text{ is \textit{positive} or \textit{zero}.}</m><!-- display in the original; PreTeXt allows no md inside fn -->
+            Now
+            <m>\displaystyle \begin{aligned} PV \,.\, AK - PI \,.\, KM \amp = AK \,.\, PV - (AK - AN)\,(AM - AK) \\ \amp = AK^2 - AK\,(AM + AN - PV) + AM \,.\, AN \\ \amp = AK^2 - AK \,.\, UM + AM \,.\, AN, \end{aligned}</m><!-- display of three lines in the original -->
+            (since <m>AN = AT</m>).
+            <!-- new paragraph in the original -->
+            Now
+            <m>\displaystyle UM : BM = NT : PN.</m><!-- display in the original -->
+            Therefore
+            <m>\displaystyle UM^2 : p \,.\, AM = 4AN^2 : p \,.\, AN,</m><!-- display in the original -->
+            whence
+            <m>\displaystyle UM^2 = 4AM \,.\, AN,</m><!-- display in the original -->
+            or
+            <m>\displaystyle AM \,.\, AN = \frac{UM^2}{4}.</m><!-- display in the original -->
+            Therefore
+            <m>\displaystyle \begin{aligned} PV \,.\, AK - PI \,.\, KM \amp = AK^2 - AK \,.\, UM + \frac{UM^2}{4} \\ \amp = \left(AK - \frac{UM}{2}\right)^2, \end{aligned}</m><!-- display of two lines in the original -->
+            and accordingly <m>(PV \,.\, AK - PI \,.\, KM)</m> cannot be negative.
+        </fn>
+    </p>
+
+    <p>
+        And
+        <md>
+            <mrow>CK \amp = \frac{4}{15} AM = \frac{2}{5} AC;</mrow>
+            <intertext>whence</intertext>
+            <mrow>AK \amp = AC - CK = \frac{3}{5} AC = \frac{2}{5} AM.</mrow>
+            <intertext>Thus</intertext>
+            <mrow>KM \amp = \frac{3}{5} AM.</mrow>
+            <intertext>Therefore</intertext>
+            <mrow>KM \amp = \frac{3}{2} AK.</mrow>
+        </md>
+    </p>
+
+    <p>
+        It follows that
+        <md>
+            <mrow>PV \amp \mathrel{\substack{=\\ \text{or}\,>}} \frac{3}{2} PI,</mrow>
+            <intertext>so that</intertext>
+            <mrow>PI \amp \mathrel{\substack{=\\ \text{or}\,\lt}} 2IV.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Let <m>F</m> be the centre of gravity of the immersed portion of the paraboloid, so that <m>PF = 2FV</m>. Produce <m>FC</m> to <m>H</m>, the centre of gravity of the portion above the surface.
+    </p>
+
+    <p>
+        Draw <m>OL</m> perpendicular to <m>PV</m>.
+    </p>
+
+    <!-- page 274 (PDF 466) -->
+    <p>
+        Then, since <m>CO = \frac{1}{2} p</m>, <m>CL</m> must be perpendicular to <m>PT</m> and therefore to the surface of the fluid.
+    </p>
+
+    <p>
+        And the forces acting on the immersed portion of the paraboloid and the portion above the surface act respectively upwards and downwards along lines through <m>F</m> and <m>H</m> parallel to <m>CL</m>.
+    </p>
+
+    <p>
+        Hence the paraboloid cannot remain in the position in which <m>B</m> just touches the surface, but must turn in the direction of increasing the angle <m>PTM</m>.
+    </p>
+
+    <p>
+        The proof is the same in the case where the point <m>I</m> is not on <m>VP</m> but on <m>VP</m> produced, as in the second figure<!-- Original: footnote * --><fn>It is curious that the figures given by Torelli, Nizze and Heiberg are all incorrect, as they all make the point which I have called <m>I</m> lie on <m>BQ</m> instead of <m>VP</m> produced.</fn>.
+    </p>
+
+    <figure xml:id="floating-bodies-2-fig-7">
+        <caption/>
+        <image source="floating-bodies-2-figure-7" width="55%">
+            <description>
+                <p>The second figure for Proposition 6. The parabolic section rises steeply, its base <m>BB'</m> running up from <m>B</m>, at the lower left, to <m>B'</m> at the top, with <m>M</m> on it, and the curve running from <m>B</m> along the bottom, round through <m>A</m> on the right, and up to <m>B'</m>. The horizontal chord <m>BQ</m> is the surface of the fluid, and the tangent at <m>P</m>, just below it, runs right to <m>T</m>. The axis runs from <m>M</m> through <m>C</m>, <m>K</m>, <m>O</m> and <m>A</m> to <m>T</m>. Lines parallel to the axis of the curve run down from <m>C</m>, <m>K</m> and <m>O</m> to <m>V</m>, <m>R</m> and below; the diameter from <m>V</m> through <m>F</m> reaches <m>P</m>, and the line <m>KR</m> produced meets <m>VP</m> produced at <m>I</m>, below <m>P</m>. A vertical line drops from <m>H</m>, above <m>C</m>, to <m>L</m> at the bottom.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: no rule before this note; it follows the figure -->
+    <p xml:id="floating-bodies-2-prop-6-note">
+        [With the notation used on <xref ref="floating-bodies-2-prop-2-note" text="custom">p. 266</xref>, if the base <m>BB'</m> touch the surface of the fluid at <m>B</m>, we have
+        <md>
+            <mrow>BM = BV \sin \theta + PN,</mrow>
+        </md>
+        and, by the property of the parabola,
+        <md>
+            <mrow>BV^2 \amp = (p + 4AN)\, PV</mrow>
+            <mrow>\amp = pk\, (1 + \cot^2 \theta).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>\sqrt{ph} = \sqrt{pk} + \frac{p}{2} \cot \theta.</mrow>
+        </md>
+    </p>
+
+    <p>
+        To obtain the result of the proposition, we have to eliminate <m>k</m> between this equation and
+        <md>
+            <mrow>x' - x = \cos \theta \left\{\frac{p}{4} (\cot^2 \theta + 2) - \frac{2}{3} (h - k)\right\}.</mrow>
+        </md>
+    </p>
+
+    <!-- page 275 (PDF 467) -->
+    <p>
+        We have, from the first equation,
+        <md>
+            <mrow>k \amp = h - \sqrt{ph} \cot \theta + \frac{p}{4} \cot^2 \theta,</mrow>
+            <intertext>or</intertext>
+            <mrow>h - k \amp = \sqrt{ph} \cot \theta - \frac{p}{4} \cot^2 \theta.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>x' - x \amp = \cos \theta \left\{\frac{p}{4} (\cot^2 \theta + 2) - \frac{2}{3} \left(\sqrt{ph} \cot \theta - \frac{p}{4} \cot^2 \theta\right)\right\}</mrow>
+            <mrow>\amp = \cos \theta \left\{\frac{p}{4} \left(\tfrac{5}{3} \cot^2 \theta + 2\right) - \tfrac{2}{3} \sqrt{ph} \cot \theta\right\}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        If then the solid can never rest in the position described, but must turn in the direction of increasing the angle <m>PTM</m>, the expression within the bracket must be positive whatever be the value of <m>\theta</m>.
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>\left(\tfrac{2}{3}\right)^2 ph \amp \lt \tfrac{5}{6} p^2,</mrow>
+            <intertext>or</intertext>
+            <mrow>h \amp \lt \tfrac{15}{8} p.]</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 7. -->
+    <proposition xml:id="floating-bodies-2-prop-7">
+        <statement>
+            <p>
+                Given a right segment of a paraboloid of revolution lighter than a fluid and such that its axis <m>AM</m> is greater than <m>\frac{3}{4} p</m>, but <m>AM : \frac{1}{2} p \lt 15 : 4</m>, if the segment be placed in the fluid so that its base is entirely submerged, it will never rest in such a position that the base touches the surface of the fluid at one point only.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Suppose the solid so placed that one point of the base only (<m>B</m>) touches the surface of the fluid. Let the plane through <m>B</m> and the axis <m>AM</m> cut the solid in the parabolic segment <m>BAB'</m> and the plane of the surface of the fluid in the chord <m>BQ</m> of the parabola.
+    </p>
+
+    <p>
+        Let <m>C</m> be the centre of gravity of the segment, so that <m>AC = 2CM</m>; and measure <m>CK</m> along <m>CA</m> such that
+        <md>
+            <mrow>AM : CK = 15 : 4.</mrow>
+            <intertext>It follows that</intertext>
+            <mrow>CK \lt \frac{1}{2} p.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Measure <m>CO</m> along <m>CA</m> equal to <m>\frac{1}{2} p</m>. Draw <m>KR</m> perpendicular to <m>AM</m> meeting the parabola in <m>R</m>.
+    </p>
+
+    <!-- page 276 (PDF 468) -->
+    <p>
+        Let <m>PT</m>, touching at <m>P</m>, be the tangent to the parabola which is parallel to <m>BQ</m>, and <m>PV</m> the diameter bisecting <m>BQ</m>, i.e. the axis of the portion of the paraboloid above the surface.
+    </p>
+
+    <figure xml:id="floating-bodies-2-fig-8">
+        <caption/>
+        <image source="floating-bodies-2-figure-8" width="55%">
+            <description>
+                <p>The parabolic section turned over, its vertex <m>A</m> at the top and the base <m>BB'</m> slanting down from <m>B</m>, on the right, to <m>B'</m>, at the bottom left. A horizontal line across the top touches the curve at <m>P</m>, with <m>T</m> just to the left. The horizontal chord <m>QB</m> is the surface of the fluid. The axis runs from <m>T</m> through <m>A</m>, <m>O</m>, <m>K</m> and <m>C</m> down to <m>M</m> on the base. From <m>P</m> the diameter drops through <m>L</m>, <m>I</m> and <m>F</m> to <m>V</m> on <m>QB</m>. The line <m>KR</m> runs from <m>K</m> to <m>R</m> on the right branch, crossing the diameter at <m>I</m>; <m>OL</m> is drawn across, a vertical line drops from the tangent at <m>P</m>, and the line <m>FC</m> is produced to <m>H</m> below <m>QB</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then, as in the last proposition, we prove that
+        <md>
+            <mrow>PV \amp \mathrel{\substack{=\\ \text{or}\,>}} \frac{3}{2} PI,</mrow>
+            <intertext>and</intertext>
+            <mrow>PI \amp \mathrel{\substack{=\\ \text{or}\,\lt}} 2IV.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Let <m>F</m> be the centre of gravity of the portion of the solid above the surface; join <m>FC</m> and produce it to <m>H</m>, the centre of gravity of the portion submerged.
+    </p>
+
+    <p>
+        Draw <m>OL</m> perpendicular to <m>PV</m>; and, as before, since <m>CO = \frac{1}{2} p</m>, <m>CL</m> is perpendicular to the tangent <m>PT</m>. And the lines through <m>H</m>, <m>F</m> parallel to <m>CL</m> are perpendicular to the surface of the fluid; thus the proposition is established as before.
+    </p>
+
+    <p>
+        The proof is the same if the point <m>I</m> is not on <m>VP</m> but on <m>VP</m> produced.
+    </p>
+
+    <!-- Original: Proposition 8. -->
+    <proposition xml:id="floating-bodies-2-prop-8">
+        <statement>
+            <p>
+                Given a solid in the form of a right segment of a paraboloid of revolution whose axis <m>AM</m> is greater than <m>\frac{3}{4} p</m>, but such that <m>AM : \frac{1}{2} p \lt 15 : 4</m>, and whose specific gravity bears to that of a fluid a ratio less than <m>(AM - \frac{3}{4} p)^2 : AM^2</m>, then, if the solid be placed in the fluid so that its base does not touch the fluid and its axis is inclined at an angle to the vertical, the solid will not return to the position in which its axis is vertical and will not
+                <!-- page 277 (PDF 469) -->
+                remain in any position except that in which its axis makes with the surface of the fluid a certain angle to be described.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>am</m> be taken equal to the axis <m>AM</m>, and let <m>c</m> be a point on <m>am</m> such that <m>ac = 2cm</m>. Measure <m>co</m> along <m>ca</m> equal to <m>\frac{1}{2} p</m>, and <m>or</m> along <m>oc</m> equal to <m>\frac{1}{2} ao</m>.
+    </p>
+
+    <figure xml:id="floating-bodies-2-fig-9">
+        <caption/>
+        <image source="floating-bodies-2-figure-9" width="64%">
+            <description>
+                <p>Three drawings. At the top, a horizontal line <m>am</m> with the points <m>a</m>, <m>b</m>, <m>o</m>, <m>r</m>, <m>c</m>, <m>m</m> from left to right, and a short perpendicular <m>bd</m> at <m>b</m>, with <m>a</m> joined to <m>d</m>. On the left, a short vertical line divided into an upper part <m>Y</m> and a longer lower part <m>X</m>. The main drawing is the parabolic section <m>BAB'</m>, its vertex <m>A</m> at the bottom right and the base <m>BB'</m> slanting up from <m>B</m>, on the left, to <m>B'</m>, at the top right, with <m>M</m> on it. The horizontal chord <m>QQ'</m> is the surface of the fluid, and a horizontal line at the bottom touches the curve at <m>P</m>, with <m>T</m> just to the right. The axis runs from <m>M</m> through <m>H</m>, <m>C</m>, <m>O</m> and <m>N</m> to <m>A</m> and <m>T</m>. From <m>P</m> the diameter rises through <m>F</m> and <m>L</m> to <m>V</m> on <m>QQ'</m>; <m>OL</m> is drawn across, <m>PN</m> is the ordinate, and a vertical line rises from the tangent through <m>L</m> to <m>C</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let <m>X + Y</m> be a straight line such that
+        <md>
+            <!-- Original: (α), the tag after a dotted leader -->
+            <mrow xml:id="floating-bodies-2-p8-eq-alpha">(\text{spec. gr. of solid}) : (\text{spec. gr. of fluid}) = (X + Y)^2 : am^2 \tag{\alpha},</mrow>
+        </md>
+        and suppose <m>X = 2Y</m>.
+    </p>
+
+    <p>
+        Now
+        <md>
+            <mrow>ar \amp = \tfrac{3}{2} ao = \tfrac{3}{2} \left(\tfrac{2}{3} am - \tfrac{1}{2} p\right)</mrow>
+            <mrow>\amp = am - \tfrac{3}{4} p</mrow>
+            <mrow>\amp = AM - \tfrac{3}{4} p.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore, by hypothesis,
+        <md>
+            <mrow>(X + Y)^2 : am^2 \lt ar^2 : am^2,</mrow>
+        </md>
+        whence <m>(X + Y) \lt ar</m>, and therefore <m>X \lt ao</m>.
+    </p>
+
+    <p>
+        Measure <m>ob</m> along <m>oa</m> equal to <m>X</m>, and draw <m>bd</m> perpendicular to <m>ab</m> and of such length that
+        <md>
+            <!-- Original: (β), the tag after a dotted leader -->
+            <mrow xml:id="floating-bodies-2-p8-eq-beta">bd^2 = \tfrac{1}{2} co \,.\, ab \tag{\beta}.</mrow>
+        </md>
+        Join <m>ad</m>.
+    </p>
+
+    <p>
+        Now let the solid be placed in the fluid with its axis <m>AM</m> inclined at an angle to the vertical. Through <m>AM</m> draw a plane perpendicular to the surface of the fluid, and let this
+        <!-- page 278 (PDF 470) -->
+        plane cut the paraboloid in the parabola <m>BAB'</m> and the plane of the surface of the fluid in the chord <m>QQ'</m> of the parabola.
+    </p>
+
+    <p>
+        Draw the tangent <m>PT</m> parallel to <m>QQ'</m>, touching at <m>P</m>, and let <m>PV</m> be the diameter bisecting <m>QQ'</m> in <m>V</m> (or the axis of the immersed portion of the solid), and <m>PN</m> the ordinate from <m>P</m>.
+    </p>
+
+    <p>
+        Measure <m>AO</m> along <m>AM</m> equal to <m>ao</m>, and <m>OC</m> along <m>OM</m> equal to <m>oc</m>, and draw <m>OL</m> perpendicular to <m>PV</m>.
+    </p>
+
+    <p>
+        I. Suppose the angle <m>OTP</m> greater than the angle <m>dab</m>.
+    </p>
+
+    <p>
+        Thus
+        <md>
+            <mrow>PN^2 : NT^2 \amp > db^2 : ba^2.</mrow>
+            <intertext>But</intertext>
+            <mrow>PN^2 : NT^2 \amp = p : 4AN</mrow>
+            <mrow>\amp = co : NT,</mrow>
+            <intertext>and</intertext>
+            <mrow>db^2 : ba^2 \amp = \tfrac{1}{2} co : ab, \text{ by } (\beta).</mrow>
+            <intertext>Therefore</intertext>
+            <mrow>NT \amp \lt 2ab,</mrow>
+            <intertext>or</intertext>
+            <mrow>AN \amp \lt ab,</mrow>
+            <intertext>whence</intertext>
+            <mrow>NO \amp > bo \quad (\text{since } ao = AO)</mrow>
+            <mrow>\amp > X.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Now
+        <md>
+            <mrow>(X + Y)^2 : am^2 \amp = (\text{spec. gr. of solid}) : (\text{spec. gr. of fluid})</mrow>
+            <mrow>\amp = (\text{portion immersed}) : (\text{rest of solid})</mrow>
+            <mrow>\amp = PV^2 : AM^2,</mrow>
+            <intertext>so that</intertext>
+            <mrow>X + Y \amp = PV.</mrow>
+            <intertext>But</intertext>
+            <mrow>PL\, (= NO) \amp > X</mrow>
+            <mrow>\amp > \tfrac{2}{3} (X + Y), \quad \text{since } X = 2Y,</mrow>
+            <mrow>\amp > \tfrac{2}{3} PV,</mrow>
+            <intertext>or</intertext>
+            <mrow>PV \amp \lt \tfrac{3}{2} PL,</mrow>
+            <intertext>and therefore</intertext>
+            <mrow>PL \amp > 2LV.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Take a point <m>F</m> on <m>PV</m> so that <m>PF = 2FV</m>, i.e. so that <m>F</m> is the centre of gravity of the immersed portion of the solid.
+    </p>
+
+    <p>
+        Also <m>AC = ac = \frac{2}{3} am = \frac{2}{3} AM</m>, and therefore <m>C</m> is the centre of gravity of the whole solid.
+    </p>
+
+    <p>
+        Join <m>FC</m> and produce it to <m>H</m>, the centre of gravity of the portion of the solid above the surface.
+    </p>
+
+    <!-- page 279 (PDF 471) -->
+    <p>
+        Now, since <m>CO = \frac{1}{2} p</m>, <m>CL</m> is perpendicular to the surface of the fluid; therefore so are the parallels to <m>CL</m> through <m>F</m> and <m>H</m>. But the force on the immersed portion acts upwards through <m>F</m> and that on the rest of the solid downwards through <m>H</m>.
+    </p>
+
+    <p>
+        Therefore the solid will not rest but turn in the direction of diminishing the angle <m>MTP</m>.
+    </p>
+
+    <p>
+        II. Suppose the angle <m>OTP</m> less than the angle <m>dab</m>. In this case, we shall have, instead of the above results, the following,
+        <md>
+            <mrow>AN \amp > ab,</mrow>
+            <mrow>NO \amp \lt X.</mrow>
+            <intertext>Also</intertext>
+            <mrow>PV \amp > \tfrac{3}{2} PL,</mrow>
+            <intertext>and therefore</intertext>
+            <mrow>PL \amp \lt 2LV.</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="floating-bodies-2-fig-10">
+        <caption/>
+        <image source="floating-bodies-2-figure-10" width="53%">
+            <description>
+                <p>The figure for case II of Proposition 8: the parabolic section <m>BAB'</m> tilted further, its vertex <m>A</m> at the lower right and the base <m>BB'</m> rising at about forty-five degrees from <m>B</m>, on the left, to <m>B'</m>, at the top, with <m>M</m> on it. The horizontal chord <m>QQ'</m> is the surface of the fluid, <m>Q</m> close under <m>B</m>. A horizontal line at the bottom touches the curve at <m>P</m> and runs right to <m>T</m>. The axis runs from <m>M</m> through <m>C</m>, <m>O</m> and <m>N</m> to <m>A</m> and <m>T</m>. From <m>P</m> the diameter rises through <m>L</m> and <m>F</m> to <m>V</m> on <m>QQ'</m>; <m>OL</m> and the ordinate <m>PN</m> are drawn across, and a vertical line rises from the tangent past <m>F</m> and <m>C</m> to <m>H</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Make <m>PF</m> equal to <m>2FV</m>, so that <m>F</m> is the centre of gravity of the immersed portion.
+    </p>
+
+    <p>
+        And, proceeding as before, we prove in this case that the solid will turn in the direction of <em>increasing</em> the angle <m>MTP</m>.
+    </p>
+
+    <p>
+        III. When the angle <m>MTP</m> is equal to the angle <m>dab</m>, equalities replace inequalities in the results obtained, and <m>L</m> is itself the centre of gravity of the immersed portion. Thus all the forces act in one straight line, the perpendicular <m>CL</m>; therefore there is equilibrium, and the solid will rest in the position described.
+    </p>
+
+    <!-- page 280 (PDF 472) -->
+    <p>
+        [With the notation before used
+        <md>
+            <mrow>x' - x = \cos \theta \left\{\frac{p}{4} (\cot^2 \theta + 2) - \frac{2}{3} (h - k)\right\},</mrow>
+        </md>
+        and a position of equilibrium is obtained by equating to zero the expression within the bracket. We have then
+        <md>
+            <mrow>\frac{p}{4} \cot^2 \theta = \frac{2}{3} (h - k) - \frac{p}{2}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        It is easy to verify that the angle <m>\theta</m> satisfying this equation is the identical angle determined by Archimedes. For, in the above proposition,
+        <md>
+            <mrow>\frac{3X}{2} \amp = PV = k,</mrow>
+            <intertext>whence</intertext>
+            <mrow>ab \amp = \frac{2}{3} h - \frac{p}{2} - \frac{2}{3} k = \frac{2}{3} (h - k) - \frac{p}{2}.</mrow>
+            <intertext>Also</intertext>
+            <mrow>bd^2 \amp = \frac{p}{4} \,.\, ab.</mrow>
+        </md>
+        It follows that
+        <md>
+            <mrow>\cot^2 dab = ab^2/bd^2 = \frac{4}{p} \left\{\frac{2}{3} (h - k) - \frac{p}{2}\right\}.]</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 9. -->
+    <proposition xml:id="floating-bodies-2-prop-9">
+        <statement>
+            <p>
+                Given a solid in the form of a right segment of a paraboloid of revolution whose axis <m>AM</m> is greater than <m>\frac{3}{4} p</m>, but such that <m>AM : \frac{1}{2} p \lt 15 : 4</m>, and whose specific gravity bears to that of a fluid a ratio greater than <m>\{AM^2 - (AM - \frac{3}{4} p)^2\} : AM^2</m>, then, if the solid be placed in the fluid with its axis inclined at an angle to the vertical but so that its base is entirely below the surface, the solid will not return to the position in which its axis is vertical and will not remain in any position except that in which its axis makes with the surface of the fluid an angle equal to that described in the last proposition.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Take <m>am</m> equal to <m>AM</m>, and take <m>c</m> on <m>am</m> such that <m>ac = 2cm</m>. Measure <m>co</m> along <m>ca</m> equal to <m>\frac{1}{2} p</m>, and <m>ar</m> along <m>ac</m> such that <m>ar = \frac{3}{2} ao</m>.
+    </p>
+
+    <!-- page 281 (PDF 473) -->
+    <p>
+        Let <m>X + Y</m> be such a line that
+        <md>
+            <mrow>(\text{spec. gr. of solid}) : (\text{spec. gr. of fluid}) = \{am^2 - (X + Y)^2\} : am^2,</mrow>
+        </md>
+        and suppose <m>X = 2Y</m>.
+    </p>
+
+    <figure xml:id="floating-bodies-2-fig-11">
+        <caption/>
+        <image source="floating-bodies-2-figure-11" width="57%">
+            <description>
+                <p>Three drawings. At the top left, a horizontal line <m>am</m> with the points <m>a</m>, <m>b</m>, <m>o</m>, <m>r</m>, <m>c</m>, <m>m</m> from left to right, and a short perpendicular <m>bd</m> at <m>b</m>, with <m>a</m> joined to <m>d</m>. On the right, a short vertical line divided into an upper part <m>Y</m> and a longer lower part <m>X</m>. The main drawing is the parabolic section turned over, its vertex <m>A</m> near the top left and the base slanting up from <m>B</m>, at the bottom left, to <m>B'</m>, on the right, with <m>M</m> on it. A horizontal line across the top touches the curve at <m>P</m>, with <m>T</m> to the left; the horizontal chord <m>QQ'</m> is the surface of the fluid. The axis runs from <m>T</m> through <m>A</m>, <m>N</m>, <m>O</m> and <m>C</m> down to <m>M</m>. From <m>P</m> the diameter drops through <m>F</m> and <m>L</m> to <m>V</m> on <m>QQ'</m>; <m>PN</m> and <m>OL</m> are drawn across, and a vertical line drops from the tangent through <m>L</m> and <m>C</m> to <m>H</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Now
+        <md>
+            <mrow>ar \amp = \tfrac{3}{2} ao</mrow>
+            <mrow>\amp = \tfrac{3}{2} \left(\tfrac{2}{3} am - \tfrac{1}{2} p\right)</mrow>
+            <mrow>\amp = AM - \tfrac{3}{4} p.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore, by hypothesis,
+        <md>
+            <mrow>am^2 - ar^2 : am^2 \lt \{am^2 - (X + Y)^2\} : am^2,</mrow>
+            <intertext>whence</intertext>
+            <mrow>X + Y \lt ar,</mrow>
+            <intertext>and therefore</intertext>
+            <mrow>X \lt ao.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Make <m>ob</m> (measured along <m>oa</m>) equal to <m>X</m>, and draw <m>bd</m> perpendicular to <m>ba</m> and of such length that
+        <md>
+            <mrow>bd^2 = \tfrac{1}{2} co \,.\, ab.</mrow>
+        </md>
+        Join <m>ad</m>.
+    </p>
+
+    <p>
+        Now suppose the solid placed as in the figure with its axis <m>AM</m> inclined to the vertical. Let the plane through <m>AM</m> perpendicular to the surface of the fluid cut the solid in the parabola <m>BAB'</m> and the surface of the fluid in <m>QQ'</m>.
+    </p>
+
+    <p>
+        Let <m>PT</m> be the tangent parallel to <m>QQ'</m>, <m>PV</m> the diameter bisecting <m>QQ'</m> (or the axis of the portion of the paraboloid above the surface), <m>PN</m> the ordinate from <m>P</m>.
+    </p>
+
+    <!-- page 282 (PDF 474) -->
+    <p>
+        I. Suppose the angle <m>MTP</m> greater than the angle <m>dab</m>. Let <m>AM</m> be cut as before in <m>C</m> and <m>O</m> so that <m>AC = 2CM</m>, <m>OC = \frac{1}{2} p</m>, and accordingly <m>AM</m>, <m>am</m> are equally divided. Draw <m>OL</m> perpendicular to <m>PV</m>.
+    </p>
+
+    <p>
+        Then, we have, as in the last proposition,
+        <md>
+            <mrow>PN^2 : NT^2 \amp > db^2 : ba^2,</mrow>
+            <intertext>whence</intertext>
+            <mrow>co : NT \amp > \tfrac{1}{2} co : ab,</mrow>
+            <intertext>and therefore</intertext>
+            <mrow>AN \amp \lt ab.</mrow>
+            <intertext>It follows that</intertext>
+            <mrow>NO \amp > bo</mrow>
+            <mrow>\amp > X.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Again, since the specific gravity of the solid is to that of the fluid as the immersed portion of the solid to the whole,
+        <md>
+            <mrow>AM^2 - (X + Y)^2 : AM^2 \amp = AM^2 - PV^2 : AM^2,</mrow>
+            <intertext>or</intertext>
+            <mrow>(X + Y)^2 : AM^2 \amp = PV^2 : AM^2.</mrow>
+            <intertext>That is,</intertext>
+            <mrow>X + Y \amp = PV.</mrow>
+            <intertext>And</intertext>
+            <mrow>PL \,(\text{or } NO) \amp > X</mrow>
+            <mrow>\amp > \tfrac{2}{3} PV,</mrow>
+            <intertext>so that</intertext>
+            <mrow>PL \amp > 2LV.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Take <m>F</m> on <m>PV</m> so that <m>PF = 2FV</m>. Then <m>F</m> is the centre of gravity of the portion of the solid above the surface.
+    </p>
+
+    <p>
+        Also <m>C</m> is the centre of gravity of the whole solid. Join <m>FC</m> and produce it to <m>H</m>, the centre of gravity of the immersed portion.
+    </p>
+
+    <p>
+        Then, since <m>CO = \frac{1}{2} p</m>, <m>CL</m> is perpendicular to <m>PT</m> and to the surface of the fluid; and the force acting on the immersed portion of the solid acts upwards along the parallel to <m>CL</m> through <m>H</m>, while the weight of the rest of the solid acts downwards along the parallel to <m>CL</m> through <m>F</m>.
+    </p>
+
+    <p>
+        Hence the solid will not rest but turn in the direction of diminishing the angle <m>MTP</m>.
+    </p>
+
+    <p>
+        II. Exactly as in the last proposition, we prove that, if the angle <m>MTP</m> be less than the angle <m>dab</m>, the solid will not remain
+        <!-- page 283 (PDF 475) -->
+        in its position but will turn in the direction of increasing the angle <m>MTP</m>.
+    </p>
+
+    <figure xml:id="floating-bodies-2-fig-12">
+        <caption/>
+        <image source="floating-bodies-2-figure-12" width="55%">
+            <description>
+                <p>The figure for case II of Proposition 9: the parabolic section turned over and tilted, its vertex <m>A</m> at the top left and the base running from <m>B</m>, at the bottom, up to <m>B'</m> on the right, with <m>M</m> on it. A horizontal line across the top touches the curve at <m>P</m>, with <m>T</m> at its left end; the horizontal chord <m>QQ'</m> is the surface of the fluid, <m>Q'</m> just above <m>B'</m>. The axis runs from <m>T</m> through <m>A</m>, <m>N</m>, <m>O</m> and <m>C</m> to <m>M</m>. From <m>P</m> the diameter drops through <m>L</m> to <m>V</m> on <m>QQ'</m>; <m>PN</m> and <m>OL</m> are drawn across, a vertical line drops from the tangent through <m>L</m> and <m>C</m>, and the line from <m>F</m>, beside <m>L</m>, through <m>C</m> is produced to <m>H</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        III. If the angle <m>MTP</m> is equal to the angle <m>dab</m>, the solid will rest in that position, because <m>L</m> and <m>F</m> will coincide, and all the forces will act along the one line <m>CL</m>.
+    </p>
+
+    <!-- Original: Proposition 10. -->
+    <proposition xml:id="floating-bodies-2-prop-10">
+        <statement>
+            <p>
+                Given a solid in the form of a right segment of a paraboloid of revolution in which the axis <m>AM</m> is of a length such that <m>AM : \frac{1}{2} p > 15 : 4</m>, and supposing the solid placed in a fluid of greater specific gravity so that its base is entirely above the surface of the fluid, to investigate the positions of rest.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: "(Preliminary.)" in bold, on a line of its own -->
+    <paragraphs xml:id="floating-bodies-2-prop-10-preliminary">
+        <title>Preliminary</title>
+
+        <p>
+            Suppose the segment of the paraboloid to be cut by a plane through its axis <m>AM</m> in the parabolic segment <m>BAB_1</m> of which <m>BB_1</m> is the base.
+        </p>
+
+        <p>
+            Divide <m>AM</m> at <m>C</m> so that <m>AC = 2CM</m>, and measure <m>CK</m> along <m>CA</m> so that
+            <md>
+                <!-- Original: (α), the tag after a dotted leader -->
+                <mrow xml:id="floating-bodies-2-p10-eq-alpha">AM : CK = 15 : 4 \tag{\alpha},</mrow>
+            </md>
+            whence, by the hypothesis, <m>CK > \frac{1}{2} p</m>.
+        </p>
+
+        <p>
+            Suppose <m>CO</m> measured along <m>CA</m> equal to <m>\frac{1}{2} p</m>, and take a point <m>R</m> on <m>AM</m> such that <m>MR = \frac{3}{2} CO</m>.
+        </p>
+
+        <p>
+            Thus
+            <md>
+                <mrow>AR \amp = AM - MR</mrow>
+                <mrow>\amp = \tfrac{3}{2} (AC - CO)</mrow>
+                <mrow>\amp = \tfrac{3}{2} AO.</mrow>
+            </md>
+        </p>
+
+        <!-- page 284 (PDF 476) -->
+        <p>
+            Join <m>BA</m>, draw <m>KA_2</m> perpendicular to <m>AM</m> meeting <m>BA</m> in <m>A_2</m> bisect <m>BA</m> in <m>A_3</m>, and draw <m>A_2M_2</m>, <m>A_3M_3</m> parallel to <m>AM</m> meeting <m>BM</m> in <m>M_2</m>, <m>M_3</m> respectively.
+            <!-- As printed: no comma after "in A_2" at the line end -->
+        </p>
+
+        <figure xml:id="floating-bodies-2-fig-13">
+            <caption/>
+            <image source="floating-bodies-2-figure-13" width="76%">
+                <description>
+                    <p>The section of Proposition 10 with its axis upright. Across the top runs the base line from <m>B</m>, at the left, through <m>M_3</m>, <m>M_2</m>, <m>D</m>, <m>M</m> and <m>B_2</m> to <m>B_1</m>, at the right. The outer parabola <m>BAB_1</m> hangs from it with its vertex <m>A</m> on the vertical axis <m>MA</m>; inside it two smaller similar parabolas start from <m>B</m>: <m>BA_3M</m>, with vertex <m>A_3</m>, ending at <m>M</m>, and <m>BA_2B_2</m>, with vertex <m>A_2</m>, ending at <m>B_2</m> and passing through <m>C</m> on the axis. On the axis lie, from the top, <m>M</m>, <m>C</m>, <m>R</m>, <m>O</m>, <m>K</m>, <m>A</m>, <m>U</m> and <m>T_1</m>, with the axis produced as a dashed line down to <m>T</m>. The straight line <m>BA</m> passes through <m>A_3</m> and <m>A_2</m>, and vertical lines drop from <m>M_3</m> and <m>M_2</m> to the two inner vertices. A horizontal line from <m>O</m> meets the middle parabola at <m>Q_2</m> and <m>P_2</m>; through <m>Q_2</m> a vertical line runs from <m>D</m> through <m>Q_3</m> and <m>Q_2</m> to <m>Q_1</m> on the outer parabola and on, dashed, to <m>E</m>; through <m>P_2</m> a vertical line runs through <m>P_3</m> and <m>P_2</m> to <m>P_1</m>. The tangents at <m>P_1</m> and <m>Q_1</m> meet the axis at <m>T_1</m> and <m>U</m>, and a dashed tangent from <m>B</m> passes through <m>E</m> to <m>T</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            On <m>A_2M_2</m>, <m>A_3M_3</m> as axes describe parabolic segments similar to the segment <m>BAB_1</m>. (It follows, by similar triangles, that <m>BM</m> will be the base of the segment whose axis is <m>A_3M_3</m> and <m>BB_2</m> the base of that whose axis is <m>A_2M_2</m>, where <m>BB_2 = 2BM_2</m>.)
+        </p>
+
+        <p>
+            The parabola <m>BA_2B_2</m> will then pass through <m>C</m>.
+        </p>
+
+        <p>
+            [For
+            <md>
+                <mrow>BM_2 : M_2M \amp = BM_2 : A_2K</mrow>
+                <mrow>\amp = KM : AK</mrow>
+                <mrow>\amp = CM + CK : AC - CK</mrow>
+                <mrow>\amp = \left(\tfrac{1}{3} + \tfrac{4}{15}\right) AM : \left(\tfrac{2}{3} - \tfrac{4}{15}\right) AM</mrow>
+                <!-- Original: (β), the tag after a dotted leader -->
+                <mrow xml:id="floating-bodies-2-p10-eq-beta">\amp = 9 : 6 \tag{\beta}</mrow>
+                <mrow>\amp = MA : AC.</mrow>
+            </md>
+            <!-- page 285 (PDF 477) -->
+            Thus <m>C</m> is seen to be on the parabola <m>BA_2B_2</m> by the converse of Prop. 4 of the <pubtitle>Quadrature of the Parabola</pubtitle><!-- XREF: Quadrature of the parabola, Prop. 4 (entry quadrature-parabola) -->.]
+        </p>
+
+        <p>
+            Also, if a perpendicular to <m>AM</m> be drawn from <m>O</m>, it will meet the parabola <m>BA_2B_2</m> in two points, as <m>Q_2</m>, <m>P_2</m>. Let <m>Q_1Q_2Q_3D</m> be drawn through <m>Q_2</m> parallel to <m>AM</m> meeting the parabolas <m>BAB_1</m>, <m>BA_3M</m> respectively in <m>Q_1</m>, <m>Q_3</m> and <m>BM</m> in <m>D</m>; and let <m>P_1P_2P_3</m> be the corresponding parallel to <m>AM</m> through <m>P_2</m>. Let the tangents to the outer parabola at <m>P_1</m>, <m>Q_1</m> meet <m>MA</m> produced in <m>T_1</m>, <m>U</m> respectively.
+        </p>
+
+        <p>
+            Then, since the three parabolic segments are similar and similarly situated, with their bases in the same straight line and having one common extremity, and since <m>Q_1Q_2Q_3D</m> is a diameter common to all three segments, it follows that
+            <md>
+                <mrow>Q_1Q_2 : Q_2Q_3 = (B_2B_1 : B_1B) \,.\, (BM : MB_2).</mrow>
+            </md>
+            <!-- Original: footnote * is marked at the end of the display, before the period -->
+            <fn>
+                This result is assumed without proof, no doubt as being an easy deduction from Prop. 5 of the <pubtitle>Quadrature of the Parabola</pubtitle><!-- XREF: Quadrature of the parabola, Prop. 5 (entry quadrature-parabola) -->. It may be established as follows.
+                <!-- new paragraph in the original -->
+                First, since <m>AA_2A_3B</m> is a straight line, and <m>AN = AT</m> with the ordinary notation (where <m>PT</m> is the tangent at <m>P</m> and <m>PN</m> the ordinate), it follows, by similar triangles, that the tangent at <m>B</m> to the outer parabola is a tangent to each of the other two parabolas at the same point <m>B</m>.
+                <!-- new paragraph in the original -->
+                Now, by the proposition quoted, if <m>DQ_3Q_2Q_1</m> produced meet the tangent <m>BT</m> in <m>E</m>,
+                <m>\displaystyle EQ_3 : Q_3D = BD : DM,</m><!-- display in the original; PreTeXt allows no md inside fn -->
+                <m>\displaystyle \left.\begin{aligned} \text{whence} \quad \amp EQ_3 : ED = BD : BM. \\ \text{Similarly} \quad \amp EQ_2 : ED = BD : BB_2, \\ \text{and} \quad \amp EQ_1 : ED = BD : BB_1. \end{aligned}\right\}</m><!-- display of three lines in the original, the words at the left margin and a brace at the right -->
+                The first two proportions are equivalent to
+                <m>\displaystyle EQ_3 : ED = BD \,.\, BB_2 : BM \,.\, BB_2,</m><!-- display in the original -->
+                and
+                <m>\displaystyle EQ_2 : ED = BD \,.\, BM : BM \,.\, BB_2.</m><!-- display in the original -->
+                <!-- new paragraph in the original -->
+                By subtraction,
+                <m>\displaystyle Q_2Q_3 : ED = BD \,.\, MB_2 : BM \,.\, BB_2.</m><!-- display in the original -->
+                Similarly
+                <m>\displaystyle Q_1Q_2 : ED = BD \,.\, B_2B_1 : BB_2 \,.\, BB_1.</m><!-- display in the original -->
+                <!-- new paragraph in the original -->
+                It follows that
+                <m>\displaystyle Q_1Q_2 : Q_2Q_3 = (B_2B_1 : B_1B) \,.\, (BM : MB_2).</m><!-- display in the original -->
+            </fn>
+        </p>
+
+        <p>
+            Now
+            <md>
+                <mrow>B_2B_1 : B_1B \amp = MM_2 : BM \amp \amp (\text{dividing by } 2)</mrow>
+                <mrow>\amp = 2 : 5, \amp \amp \text{by means of } (\beta) \text{ above.}</mrow>
+                <intertext>And</intertext>
+                <mrow>BM : MB_2 \amp = BM : (2BM_2 - BM)</mrow>
+                <mrow>\amp = 5 : (6 - 5), \amp \amp \text{by means of } (\beta),</mrow>
+                <mrow>\amp = 5 : 1.</mrow>
+            </md>
+        </p>
+
+        <!-- page 286 (PDF 478) -->
+        <p>
+            It follows that
+            <md>
+                <mrow>Q_1Q_2 : Q_2Q_3 \amp = 2 : 1,</mrow>
+                <intertext>or</intertext>
+                <mrow>\left.\begin{aligned} Q_1Q_2 \amp = 2Q_2Q_3. \\ \text{Similarly} \quad P_1P_2 \amp = 2P_2P_3. \end{aligned}\right\} \amp</mrow>
+                <intertext>Also, since</intertext>
+                <mrow>MR \amp = \tfrac{3}{2} CO = \tfrac{3}{4} p,</mrow>
+                <mrow>AR \amp = AM - MR</mrow>
+                <mrow>\amp = AM - \tfrac{3}{4} p.</mrow>
+            </md>
+            <!-- Original: "Similarly" stands at the left margin, like "or"; the brace at the right groups the two equations -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: "(Enunciation.)" in bold, on a line of its own; the enunciation is in italics, the case labels (I.), (II.), ... upright -->
+    <paragraphs xml:id="floating-bodies-2-prop-10-enunciation">
+        <title>Enunciation</title>
+
+        <p>
+            <em>If the segment of the paraboloid be placed in the fluid with its base entirely above the surface, then</em>
+        </p>
+
+        <p xml:id="floating-bodies-2-prop-10-enun-1">
+            (I.) <em>if</em>
+            <md>
+                <mrow>(\textit{spec. gr. of solid}) : (\textit{spec. gr. of fluid}) \not\lt AR^2 : AM^2 \amp</mrow>
+                <mrow>\amp [\not\lt (AM - \tfrac{3}{4} p)^2 : AM^2],</mrow>
+            </md>
+            <em>the solid will rest in the position in which its axis <m>AM</m> is vertical;</em>
+        </p>
+
+        <p xml:id="floating-bodies-2-prop-10-enun-2">
+            (II.) <em>if</em>
+            <md>
+                <mrow>(\textit{spec. gr. of solid}) : (\textit{spec. gr. of fluid}) \lt AR^2 : AM^2 \amp</mrow>
+                <mrow>\amp \textit{but} > Q_1Q_3{}^2 : AM^2,</mrow>
+            </md>
+            <em>the solid will not rest with its base touching the surface of the fluid in one point only, but in such a position that its base does not touch the surface at any point and its axis makes with the surface an angle greater than <m>U</m>;</em>
+        </p>
+
+        <p xml:id="floating-bodies-2-prop-10-enun-3a">
+            (III. <m>a</m>) <em>if</em>
+            <md>
+                <mrow>(\textit{spec. gr. of solid}) : (\textit{spec. gr. of fluid}) = Q_1Q_3{}^2 : AM^2,</mrow>
+            </md>
+            <em>the solid will rest and remain in the position in which the base touches the surface of the fluid at one point only and the axis makes with the surface an angle equal to <m>U</m>;</em>
+        </p>
+
+        <p xml:id="floating-bodies-2-prop-10-enun-3b">
+            (III. <m>b</m>) <em>if</em>
+            <md>
+                <mrow>(\textit{spec. gr. of solid}) : (\textit{spec. gr. of fluid}) = P_1P_3{}^2 : AM^2,</mrow>
+            </md>
+            <em>the solid will rest with its base touching the surface of the fluid at one point only and with its axis inclined to the surface at an angle equal to <m>T_1</m>;</em>
+        </p>
+
+        <p xml:id="floating-bodies-2-prop-10-enun-4">
+            (IV.) <em>if</em>
+            <md>
+                <mrow>(\textit{spec. gr. of solid}) : (\textit{spec. gr. of fluid}) > P_1P_3{}^2 : AM^2 \amp</mrow>
+                <mrow>\amp \textit{but} \lt Q_1Q_3{}^2 : AM^2,</mrow>
+            </md>
+            <!-- page 287 (PDF 479) -->
+            <em>the solid will rest and remain in a position with its base more submerged;</em>
+        </p>
+
+        <p xml:id="floating-bodies-2-prop-10-enun-5">
+            (V.) <em>if</em>
+            <md>
+                <mrow>(\textit{spec. gr. of solid}) : (\textit{spec. gr. of fluid}) \lt P_1P_3{}^2 : AM^2,</mrow>
+            </md>
+            <em>the solid will rest in a position in which its axis is inclined to the surface of the fluid at an angle less than <m>T_1</m>, but so that the base does not even touch the surface at one point.</em>
+        </p>
+    </paragraphs>
+
+    <!-- Original: "(Proof.)" in bold, on a line of its own -->
+    <paragraphs xml:id="floating-bodies-2-prop-10-proof">
+        <title>Proof</title>
+
+        <p>
+            (I.) Since <m>AM > \frac{3}{4} p</m>, and
+            <md>
+                <mrow>(\text{spec. gr. of solid}) : (\text{spec. gr. of fluid}) \not\lt (AM - \tfrac{3}{4} p)^2 : AM^2,</mrow>
+            </md>
+            it follows, by <xref ref="floating-bodies-2-prop-4" text="custom">Prop. 4</xref>, that the solid will be in stable equilibrium with its axis vertical.
+        </p>
+
+        <p>
+            (II.) In this case
+            <md>
+                <mrow>(\text{spec. gr. of solid}) : (\text{spec. gr. of fluid}) \lt AR^2 : AM^2 \amp</mrow>
+                <mrow>\amp \text{but} > Q_1Q_3{}^2 : AM^2.</mrow>
+            </md>
+        </p>
+
+        <figure xml:id="floating-bodies-2-fig-14">
+            <caption/>
+            <image source="floating-bodies-2-figure-14" width="79%">
+                <description>
+                    <p>The construction of the preliminary for case II. The base line runs from <m>B</m>, at the left, through <m>M</m> and <m>B_2</m> to <m>B_1</m>. The outer parabola <m>BAB_1</m> has its vertex <m>A</m> at the bottom on the upright axis <m>MA</m>; the two inner parabolas from <m>B</m> have their lowest points near <m>P_3</m> and <m>Q_2</m> and end at <m>M</m> and <m>B_2</m>. On the axis lie <m>C</m>, <m>R</m>, <m>O</m>, <m>K</m>, <m>N'</m> and <m>A</m>, with <m>T'</m> just below <m>A</m>. A horizontal line from <m>O</m> meets the middle parabola at <m>Q_2</m> and <m>P_2</m> and crosses the line <m>P'V'</m> at <m>I</m>. Vertical lines run from <m>P_3</m> through <m>P_2</m> to <m>P_1</m>, from <m>Q_3</m> through <m>Q_2</m> to <m>Q_1</m>, and from <m>V'</m>, on the inner parabola, through <m>F'</m> and <m>I</m> down to <m>P'</m> on the outer parabola; <m>P'N'</m> is drawn across to the axis and the tangent at <m>P'</m> meets it at <m>T'</m>. A straight line from <m>B</m> through <m>V'</m> and <m>C</m> meets the outer parabola at <m>Q'</m>. To the left of the figure stands a separate vertical line marked <m>l</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Suppose the ratio of the specific gravities to be equal to
+            <md>
+                <mrow>l^2 : AM^2,</mrow>
+            </md>
+            so that <m>l \lt AR</m> but <m>> Q_1Q_3</m>.
+        </p>
+
+        <p>
+            Place <m>P'V'</m> between the two parabolas <m>BAB_1</m>, <m>BP_3Q_3M</m> equal
+            <!-- page 288 (PDF 480) -->
+            to <m>l</m> and parallel to <m>AM</m><!-- Original: footnote * --><fn xml:id="floating-bodies-2-fn-construction">
+                Archimedes does not give the solution of this problem, but it can be supplied as follows.
+                <!-- new paragraph in the original -->
+                Let <m>BR_1Q_1</m>, <m>BRQ_2</m> be two similar and similarly situated parabolic segments with their bases in the same straight line, and let <m>BE</m> be the common tangent at <m>B</m>.
+                <!-- new paragraph in the original; the footnote's figure stands here in the original, and is placed after this paragraph of the main text, since PreTeXt allows no figure inside fn -->
+                Suppose the problem solved, and let <m>ERR_1O</m>, parallel to the axes, meet the parabolas in <m>R</m>, <m>R_1</m> and <m>BQ_2</m> in <m>O</m>, making the intercept <m>RR_1</m> equal to <m>l</m>.
+                <!-- The page shows a small mark below the line between "parallel" and "to"; taken for a speck, not a comma -->
+                <!-- new paragraph in the original -->
+                Then, we have, as usual,
+                <m>\displaystyle \begin{aligned} ER_1 : EO \amp = BO : BQ_1 \\ \amp = BO \,.\, BQ_2 : BQ_1 \,.\, BQ_2, \end{aligned}</m><!-- display of two lines in the original; PreTeXt allows no md inside fn -->
+                and
+                <m>\displaystyle \begin{aligned} ER : EO \amp = BO : BQ_2 \\ \amp = BO \,.\, BQ_1 : BQ_1 \,.\, BQ_2. \end{aligned}</m><!-- display of two lines in the original -->
+                By subtraction,
+                <m>\displaystyle RR_1 : EO = BO \,.\, Q_1Q_2 : BQ_1 \,.\, BQ_2,</m><!-- display in the original -->
+                or
+                <m>\displaystyle BO \,.\, OE = l \,.\, \frac{BQ_1 \,.\, BQ_2}{Q_1Q_2}, \text{ which is known.}</m><!-- display in the original -->
+                <!-- new paragraph in the original -->
+                And the ratio <m>BO : OE</m> is known. Therefore <m>BO^2</m>, or <m>OE^2</m>, can be found, and therefore <m>O</m>.
+            </fn>; and let <m>P'V'</m> meet the intermediate parabola in <m>F'</m>.
+        </p>
+
+        <!-- The figure of the footnote above; it stands in the footnote on PDF 480, between its second and third paragraphs -->
+        <figure xml:id="floating-bodies-2-fig-15">
+            <caption/>
+            <image source="floating-bodies-2-figure-15" width="49%">
+                <description>
+                    <p>The figure of the footnote. From <m>B</m>, at the top, two similar parabolic arcs curve down to the left and round to the right: the inner one, <m>BR_1Q_1</m>, ends at <m>Q_1</m>, and the outer one, <m>BRR_2Q_2</m>, at <m>Q_2</m>; the straight line <m>BOQ_1Q_2</m> runs from <m>B</m> down to the right. The tangent <m>BE</m> at <m>B</m> runs down to the left to <m>E</m>, and a horizontal line from <m>E</m> passes through <m>R</m> on the outer arc and <m>R_1</m> on the inner arc to <m>O</m> on <m>BQ_2</m>. A straight line from <m>B</m> through <m>R_1</m> meets the outer arc at <m>R_2</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Then, by the same proof as before, we obtain
+            <md>
+                <mrow>P'F' = 2F'V'.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Let <m>P'T'</m>, the tangent at <m>P'</m> to the outer parabola, meet <m>MA</m> in <m>T'</m>, and let <m>P'N'</m> be the ordinate at <m>P'</m>.
+        </p>
+
+        <p>
+            Join <m>BV'</m> and produce it to meet the outer parabola in <m>Q'</m>. Let <m>OQ_2P_2</m> meet <m>P'V'</m> in <m>I</m>.
+        </p>
+
+        <p>
+            Now, since, in two similar and similarly situated parabolic
+            <!-- page 289 (PDF 481) -->
+            segments with bases <m>BM</m>, <m>BB_1</m> in the same straight line, <m>BV'</m>, <m>BQ'</m> are drawn making the same angle with the bases,
+            <md>
+                <mrow>BV' : BQ' \amp = BM : BB_1</mrow>
+                <mrow>\amp = 1 : 2,</mrow>
+            </md>
+            <!-- Original: footnote * is marked after "BB_1" in the first line of the display -->
+            <fn>
+                To prove this, suppose that, in <xref ref="floating-bodies-2-fig-15" text="custom">the figure on the opposite page</xref>, <m>BR_1</m> is produced to meet the outer parabola in <m>R_2</m>.
+                <!-- new paragraph in the original -->
+                We have, as before,
+                <m>\displaystyle \begin{aligned} ER_1 : EO \amp = BO : BQ_1, \\ ER : EO \amp = BO : BQ_2, \end{aligned}</m><!-- display of two lines in the original; PreTeXt allows no md inside fn -->
+                whence
+                <m>\displaystyle ER_1 : ER = BQ_2 : BQ_1.</m><!-- display in the original -->
+                And, since <m>R_1</m> is a point within the outer parabola,
+                <m>\displaystyle ER : ER_1 = BR_1 : BR_2, \text{ in like manner.}</m><!-- display in the original -->
+                <!-- new paragraph in the original -->
+                Hence
+                <m>\displaystyle BQ_1 : BQ_2 = BR_1 : BR_2.</m><!-- display in the original -->
+            </fn>
+            so that
+            <md>
+                <mrow>BV' = V'Q'.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Suppose the segment of the paraboloid placed in the fluid, as described, with its axis inclined at an angle to the vertical, and with its base touching the surface at one point <m>B</m> only. Let the solid be cut by a plane through the axis and perpendicular to the surface of the fluid, and let the plane intersect the solid in the parabolic segment <m>BAB'</m> and the plane of the surface of the fluid in <m>BQ</m>.
+        </p>
+
+        <figure xml:id="floating-bodies-2-fig-16">
+            <caption/>
+            <image source="floating-bodies-2-figure-16" width="69%">
+                <description>
+                    <p>The solid of case II with one point <m>B</m> of its base on the surface. The parabolic section <m>BAB'</m> has its vertex <m>A</m> at the lower right and its base running up from <m>B</m>, on the left, to <m>B'</m>, at the top right, with <m>M</m> on it. The horizontal chord <m>BQ</m> is the surface of the fluid. A horizontal line at the bottom touches the curve at <m>P</m> and runs right to <m>T</m>. The axis runs from <m>M</m> through <m>C</m>, <m>O</m> and <m>N</m> to <m>A</m> and <m>T</m>. From <m>P</m> the diameter rises through <m>L</m> and <m>F</m> to <m>V</m> on <m>BQ</m>; <m>OL</m> and the ordinate <m>PN</m> are drawn across, a vertical line rises from the tangent through <m>L</m> to <m>C</m>, and the line <m>FC</m> is produced to <m>H</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Take the points <m>C</m>, <m>O</m> on <m>AM</m> as before described. Draw
+            <!-- page 290 (PDF 482) -->
+            the tangent parallel to <m>BQ</m> touching the parabola in <m>P</m> and meeting <m>AM</m> in <m>T</m>; and let <m>PV</m> be the diameter bisecting <m>BQ</m> (i.e. the axis of the immersed portion of the solid).
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>l^2 : AM^2 \amp = (\text{spec. gr. of solid}) : (\text{spec. gr. of fluid})</mrow>
+                <mrow>\amp = (\text{portion immersed}) : (\text{whole solid})</mrow>
+                <mrow>\amp = PV^2 : AM^2,</mrow>
+                <intertext>whence</intertext>
+                <mrow>P'V' \amp = l = PV.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus the segments in the two figures, namely <m>BP'Q'</m>, <m>BPQ</m>, are equal and similar.
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>\angle PTN = \angle P'T'N'.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Also
+            <md>
+                <mrow>AT = AT', \ AN = AN', \ PN = P'N'.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, in the first figure, <m>P'I \lt 2IV'</m>.
+        </p>
+
+        <p>
+            Therefore, if <m>OL</m> be perpendicular to <m>PV</m> in the second figure,
+            <md>
+                <mrow>PL \lt 2LV.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Take <m>F</m> on <m>LV</m> so that <m>PF = 2FV</m>, i.e. so that <m>F</m> is the centre of gravity of the immersed portion of the solid. And <m>C</m> is the centre of gravity of the whole solid. Join <m>FC</m> and produce it to <m>H</m>, the centre of gravity of the portion above the surface.
+        </p>
+
+        <p>
+            Now, since <m>CO = \frac{1}{2} p</m>, <m>CL</m> is perpendicular to the tangent at <m>P</m> and to the surface of the fluid. Thus, as before, we prove that the solid will not rest with <m>B</m> touching the surface, but will turn in the direction of increasing the angle <m>PTN</m>.
+        </p>
+
+        <p>
+            Hence, in the position of rest, the axis <m>AM</m> must make with the surface of the fluid an angle greater than the angle <m>U</m> which the tangent at <m>Q_1</m> makes with <m>AM</m>.
+        </p>
+
+        <p>
+            (III. <m>a</m>) In this case
+            <md>
+                <mrow>(\text{spec. gr. of solid}) : (\text{spec. gr. of fluid}) = Q_1Q_3{}^2 : AM^2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Let the segment of the paraboloid be placed in the fluid so that its base nowhere touches the surface of the fluid, and its axis is inclined at an angle to the vertical.
+        </p>
+
+        <!-- page 291 (PDF 483) -->
+        <p>
+            Let the plane through <m>AM</m> perpendicular to the surface of the fluid cut the paraboloid in the parabola <m>BAB'</m> and the plane of the surface of the fluid in <m>QQ'</m>. Let <m>PT</m> be the tangent parallel to <m>QQ'</m>, <m>PV</m> the diameter bisecting <m>QQ'</m>, <m>PN</m> the ordinate at <m>P</m>.
+        </p>
+
+        <figure xml:id="floating-bodies-2-fig-17">
+            <caption/>
+            <image source="floating-bodies-2-figure-17" width="65%">
+                <description>
+                    <p>The solid of case III <m>a</m>, its base clear of the surface. The parabolic section <m>BAB'</m> has its vertex <m>A</m> at the lower right and its base running up from <m>B</m>, on the left, to <m>B'</m>, at the top right, with <m>M</m> on it. The horizontal chord <m>QQ'</m>, the surface of the fluid, lies a little below <m>B</m>. A horizontal line at the bottom touches the curve at <m>P</m> and runs right to <m>T</m>. The axis runs from <m>M</m> through <m>C</m>, <m>O</m> and <m>N</m> to <m>A</m> and <m>T</m>. From <m>P</m> the diameter rises through <m>F</m> and <m>L</m> to <m>V</m> on <m>QQ'</m>; <m>OL</m> and the ordinate <m>PN</m> are drawn across, and a vertical line rises from the tangent through <m>L</m> and <m>C</m> to <m>H</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <figure xml:id="floating-bodies-2-fig-18">
+            <caption/>
+            <image source="floating-bodies-2-figure-18" width="71%">
+                <description>
+                    <p>The construction of the preliminary again, for case III <m>a</m>. The base line runs from <m>B</m> through <m>M</m> and <m>B_2</m> to <m>B_1</m>; the outer parabola <m>BAB_1</m> has its vertex <m>A</m> on the upright axis <m>MA</m>, and the two inner parabolas from <m>B</m> end at <m>M</m> and <m>B_2</m>. On the axis lie <m>C</m>, <m>O</m>, <m>N'</m>, <m>A</m>, <m>U</m> and <m>T_1</m>. The horizontal line from <m>O</m> meets the middle parabola at <m>Q_2</m> and <m>P_2</m>; vertical lines run from <m>P_3</m> through <m>P_2</m> to <m>P_1</m> and from <m>Q_3</m> through <m>Q_2</m> to <m>Q_1</m>, and <m>Q_1N'</m> is drawn across to the axis. A straight line from <m>B</m> through <m>Q_3</m> meets the outer parabola at <m>q</m>. The tangent at <m>Q_1</m> meets the axis at <m>U</m>, and the tangent at <m>P_1</m>, a straight line from near <m>B</m>, meets it at <m>T_1</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Divide <m>AM</m> as before at <m>C</m>, <m>O</m>.
+        </p>
+
+        <!-- page 292 (PDF 484) -->
+        <p>
+            In the other figure let <m>Q_1N'</m> be the ordinate at <m>Q_1</m>. Join <m>BQ_3</m> and produce it to meet the outer parabola in <m>q</m>. Then <m>BQ_3 = Q_3q</m>, and the tangent <m>Q_1U</m> is parallel to <m>Bq</m>. Now
+            <md>
+                <mrow>Q_1Q_3{}^2 : AM^2 \amp = (\text{spec. gr. of solid}) : (\text{spec. gr. of fluid})</mrow>
+                <mrow>\amp = (\text{portion immersed}) : (\text{whole solid})</mrow>
+                <mrow>\amp = PV^2 : AM^2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore <m>Q_1Q_3 = PV</m>; and the segments <m>QPQ'</m>, <m>BQ_1q</m> of the paraboloid are equal in volume. And the base of one passes through <m>B</m>, while the base of the other passes through <m>Q</m>, a point nearer to <m>A</m> than <m>B</m> is.
+            <!-- As printed: "through Q" (no subscript visible at 600 dpi) -->
+        </p>
+
+        <p>
+            It follows that the angle between <m>QQ'</m> and <m>BB'</m> is less than the angle <m>B_1Bq</m>.
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>\angle U \amp \lt \angle PTN,</mrow>
+                <intertext>whence</intertext>
+                <mrow>AN' \amp > AN,</mrow>
+                <intertext>and therefore</intertext>
+                <mrow>N'O \,(\text{or } Q_1Q_2) \amp \lt PL,</mrow>
+            </md>
+            where <m>OL</m> is perpendicular to <m>PV</m>.
+        </p>
+
+        <p>
+            It follows, since <m>Q_1Q_2 = 2Q_2Q_3</m>, that
+            <md>
+                <mrow>PL > 2LV.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore <m>F</m>, the centre of gravity of the immersed portion of the solid, is between <m>P</m> and <m>L</m>, while, as before, <m>CL</m> is perpendicular to the surface of the fluid.
+        </p>
+
+        <p>
+            Producing <m>FC</m> to <m>H</m>, the centre of gravity of the portion of the solid above the surface, we see that the solid must turn in the direction of diminishing the angle <m>PTN</m> until one point <m>B</m> of the base just touches the surface of the fluid.
+        </p>
+
+        <p>
+            When this is the case, we shall have a segment <m>BPQ</m> equal and similar to the segment <m>BQ_1q</m>, the angle <m>PTN</m> will be equal to the angle <m>U</m>, and <m>AN</m> will be equal to <m>AN'</m>.
+        </p>
+
+        <p>
+            Hence in this case <m>PL = 2LV</m>, and <m>F</m>, <m>L</m> coincide, so that <m>F</m>, <m>C</m>, <m>H</m> are all in one vertical straight line.
+        </p>
+
+        <p>
+            Thus the paraboloid will remain in the position in which one point <m>B</m> of the base touches the surface of the fluid, and the axis makes with the surface an angle equal to <m>U</m>.
+        </p>
+
+        <!-- page 293 (PDF 485) -->
+        <p>
+            (III. <m>b</m>) In the case where
+            <md>
+                <mrow>(\text{spec. gr. of solid}) : (\text{spec. gr. of fluid}) = P_1P_3{}^2 : AM^2,</mrow>
+            </md>
+            we can prove in the same way that, if the solid be placed in the fluid so that its axis is inclined to the vertical and its base does not anywhere touch the surface of the fluid, the solid will take up and rest in the position in which one point only of the base touches the surface, and the axis is inclined to it at an angle equal to <m>T_1</m> (in the figure on <xref ref="floating-bodies-2-fig-13" text="custom">p. 284</xref>).
+        </p>
+
+        <p>
+            (IV.) In this case
+            <md>
+                <mrow>(\text{spec. gr. of solid}) : (\text{spec. gr. of fluid}) > P_1P_3{}^2 : AM^2 \amp</mrow>
+                <mrow>\amp \text{but} \lt Q_1Q_3{}^2 : AM^2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Suppose the ratio to be equal to <m>l^2 : AM^2</m>, so that <m>l</m> is greater than <m>P_1P_3</m> but less than <m>Q_1Q_3</m>.
+        </p>
+
+        <p>
+            Place <m>P'V'</m> between the parabolas <m>BP_1Q_1</m>, <m>BP_3Q_3</m> so that <m>P'V'</m> is equal to <m>l</m> and parallel to <m>AM</m>, and let <m>P'V'</m> meet the intermediate parabola in <m>F'</m> and <m>OQ_2P_2</m> in <m>I</m>.
+        </p>
+
+        <figure xml:id="floating-bodies-2-fig-19">
+            <caption/>
+            <image source="floating-bodies-2-figure-19" width="76%">
+                <description>
+                    <p>The construction of the preliminary for case IV. The base line runs from <m>B</m> through <m>M</m> and <m>B_2</m> to <m>B_1</m>; the outer parabola <m>BAB_1</m> has its vertex <m>A</m> on the upright axis, and the two inner parabolas from <m>B</m> end at <m>M</m> and <m>B_2</m>. On the axis lie <m>C</m>, <m>O</m>, <m>N'</m>, <m>A</m> and <m>T'</m>. The horizontal line from <m>O</m> meets the middle parabola at <m>Q_2</m> and <m>P_2</m> and crosses <m>P'V'</m> at <m>I</m>. Vertical lines run from <m>P_3</m> through <m>P_2</m> to <m>P_1</m>, from <m>Q_3</m> through <m>Q_2</m> to <m>Q_1</m>, and from <m>V'</m>, on the inner parabola, through <m>I</m> and <m>F'</m> to <m>P'</m> on the outer parabola, which lies between <m>P_1</m> and <m>Q_1</m>. <m>P'N'</m> is drawn across to the axis, the tangent at <m>P'</m> meets it at <m>T'</m>, and a straight line from <m>B</m> through <m>V'</m> and <m>Q_2</m> meets the outer parabola at <m>q</m>. To the left stands a separate vertical line marked <m>l</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Join <m>BV'</m> and produce it to meet the outer parabola in <m>q</m>.
+        </p>
+
+        <p>
+            Then, as before, <m>BV' = V'q</m>, and accordingly the tangent <m>P'T'</m> at <m>P'</m> is parallel to <m>Bq</m>. Let <m>P'N'</m> be the ordinate of <m>P'</m>.
+        </p>
+
+        <!-- page 294 (PDF 486) -->
+        <p>
+            1. Now let the segment be placed in the fluid, <em>first</em>, with its axis so inclined to the vertical that its base does not anywhere touch the surface of the fluid.
+        </p>
+
+        <figure xml:id="floating-bodies-2-fig-20">
+            <caption/>
+            <image source="floating-bodies-2-figure-20" width="64%">
+                <description>
+                    <p>The solid of case IV, its base clear of the surface. The parabolic section <m>BAB'</m> has its vertex <m>A</m> at the lower right and its base rising steeply from <m>B</m>, on the left, to <m>B'</m> at the top, with <m>M</m> on it. The horizontal chord <m>QQ'</m>, the surface of the fluid, lies just below <m>B</m>. A horizontal line at the bottom touches the curve at <m>P</m> and runs right to <m>T</m>. The axis runs from <m>M</m> through <m>C</m>, <m>O</m> and <m>N</m> to <m>A</m> and <m>T</m>. From <m>P</m> the diameter rises through <m>L</m> to <m>V</m> on <m>QQ'</m>; <m>OL</m> and the ordinate <m>PN</m> are drawn across, a vertical line rises from the tangent through <m>L</m> to <m>H</m>, and <m>F</m>, beside <m>L</m>, is joined to <m>C</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Let the plane through <m>AM</m> perpendicular to the surface of the fluid cut the paraboloid in the parabola <m>BAB'</m> and the plane of the surface of the fluid in <m>QQ'</m>. Let <m>PT</m> be the tangent parallel to <m>QQ'</m>, <m>PV</m> the diameter bisecting <m>QQ'</m>. Divide <m>AM</m> at <m>C</m>, <m>O</m> as before, and draw <m>OL</m> perpendicular to <m>PV</m>.
+        </p>
+
+        <p>
+            Then, as before, we have <m>PV = l = P'V'</m>.
+        </p>
+
+        <p>
+            Thus the segments <m>BP'q</m>, <m>QPQ'</m> of the paraboloid are equal in volume; and it follows that the angle between <m>QQ'</m> and <m>BB'</m> is less than the angle <m>B_1Bq</m>.
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>\angle P'T'N' \amp \lt \angle PTN,</mrow>
+                <intertext>and hence</intertext>
+                <mrow>AN' \amp > AN,</mrow>
+                <intertext>so that</intertext>
+                <mrow>NO \amp > N'O,</mrow>
+                <intertext>i.e.</intertext>
+                <mrow>PL \amp > P'I</mrow>
+                <mrow>\amp > P'F', \textit{ a fortiori}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus <m>PL > 2LV</m>, so that <m>F</m>, the centre of gravity of the immersed portion of the solid, is between <m>L</m> and <m>P</m>, while <m>CL</m> is perpendicular to the surface of the fluid.
+        </p>
+
+        <!-- page 295 (PDF 487) -->
+        <p>
+            If then we produce <m>FC</m> to <m>H</m>, the centre of gravity of the portion of the solid above the surface, we prove that the solid will not rest but turn in the direction of diminishing the angle <m>PTN</m>.
+        </p>
+
+        <p>
+            2. Next let the paraboloid be so placed in the fluid that its base touches the surface of the fluid at one point <m>B</m> only, and let the construction proceed as before.
+        </p>
+
+        <p>
+            Then <m>PV = P'V'</m>, and the segments <m>BPQ</m>, <m>BP'q</m> are equal and similar, so that
+            <md>
+                <mrow>\angle PTN = \angle P'T'N'.</mrow>
+            </md>
+        </p>
+
+        <p>
+            It follows that
+            <md>
+                <mrow>AN = AN', \ NO \amp = N'O,</mrow>
+                <intertext>and therefore</intertext>
+                <mrow>P'I \amp = PL,</mrow>
+                <intertext>whence</intertext>
+                <mrow>PL \amp > 2LV.</mrow>
+            </md>
+        </p>
+
+        <figure xml:id="floating-bodies-2-fig-21">
+            <caption/>
+            <image source="floating-bodies-2-figure-21" width="68%">
+                <description>
+                    <p>The solid of case IV with one point <m>B</m> of its base on the surface. The parabolic section <m>BAB'</m> has its vertex <m>A</m> at the lower right and its base rising from <m>B</m>, on the left, to <m>B'</m> at the top, with <m>M</m> on it. The horizontal chord <m>BQ</m> is the surface of the fluid. A horizontal line at the bottom touches the curve at <m>P</m> and runs right to <m>T</m>. The axis runs from <m>M</m> through <m>C</m>, <m>O</m> and <m>N</m> to <m>A</m> and <m>T</m>. From <m>P</m> the diameter rises through <m>L</m> to <m>V</m> on <m>BQ</m>; <m>OL</m> and the ordinate <m>PN</m> are drawn across, a vertical line rises from the tangent through <m>L</m> and <m>C</m> to <m>H</m>, and <m>F</m> lies beside <m>L</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Thus <m>F</m> again lies between <m>P</m> and <m>L</m>, and, as before, the paraboloid will turn in the direction of diminishing the angle <m>PTN</m>, i.e. so that the base will be more submerged.
+        </p>
+
+        <p>
+            (V.) In this case
+            <md>
+                <mrow>(\text{spec. gr. of solid}) : (\text{spec. gr. of fluid}) \lt P_1P_3{}^2 : AM^2.</mrow>
+            </md>
+            If then the ratio is equal to <m>l^2 : AM^2</m>, <m>l \lt P_1P_3</m>. Place <m>P'V'</m> between the parabolas <m>BP_1Q_1</m> and <m>BP_3Q_3</m> equal in length to <m>l</m>
+            <!-- page 296 (PDF 488) -->
+            and parallel to <m>AM</m>. Let <m>P'V'</m> meet the intermediate parabola in <m>F'</m> and <m>OP_2</m> in <m>I</m>.
+        </p>
+
+        <p>
+            Join <m>BV'</m> and produce it to meet the outer parabola in <m>q</m>. Then, as before, <m>BV' = V'q</m>, and the tangent <m>P'T'</m> is parallel to <m>Bq</m>.
+        </p>
+
+        <figure xml:id="floating-bodies-2-fig-22">
+            <caption/>
+            <image source="floating-bodies-2-figure-22" width="68%">
+                <description>
+                    <p>The construction of the preliminary for case V. The base line runs from <m>B</m> through <m>M</m> and <m>B_2</m> to <m>B_1</m>; the outer parabola <m>BAB_1</m> has its vertex <m>A</m> on the upright axis, and the two inner parabolas from <m>B</m> end at <m>M</m> and <m>B_2</m>. On the axis lie <m>C</m>, <m>O</m>, <m>N'</m>, <m>N_1</m>, <m>A</m>, <m>T_1</m> and <m>T'</m>. The horizontal line from <m>O</m> meets the middle parabola at <m>Q_2</m> and <m>P_2</m> and, produced, the line <m>P'V'</m> at <m>I</m>. Vertical lines run from <m>Q_3</m> through <m>Q_2</m> to <m>Q_1</m>, from <m>P_3</m> through <m>P_2</m> to <m>P_1</m>, and from <m>V'</m> through <m>F'</m> and <m>I</m> to <m>P'</m> on the outer parabola, which here lies nearer <m>B</m> than <m>P_1</m> does. <m>P'N'</m> is drawn across to the axis, and a dotted line from <m>P_1</m> to <m>N_1</m>. A straight line from <m>B</m> through <m>V'</m> meets the outer parabola at <m>q</m>; the tangent at <m>P'</m> meets the axis at <m>T'</m>, and the tangent at <m>P_1</m>, drawn dotted and dashed, at <m>T_1</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            1. Let the paraboloid be so placed in the fluid that its base touches the surface at one point only.
+        </p>
+
+        <figure xml:id="floating-bodies-2-fig-23">
+            <caption/>
+            <image source="floating-bodies-2-figure-23" width="74%">
+                <description>
+                    <p>The solid of case V with one point <m>B</m> of its base on the surface. The parabolic section <m>BAB'</m> has its vertex <m>A</m> at the right and its base rising steeply from <m>B</m>, at the lower left, to <m>B'</m> at the top, with <m>M</m> on it. The horizontal chord <m>BQ</m> is the surface of the fluid, close above the tangent at <m>P</m>, which runs right to <m>T</m>. The axis runs from <m>M</m> through <m>C</m>, <m>O</m>, <m>N</m> and <m>A</m> to <m>T</m>. From <m>P</m> the diameter rises through <m>L</m> to <m>V</m> on <m>BQ</m>; <m>OL</m> and the ordinate <m>PN</m> are drawn across, a vertical line rises from the tangent to <m>H</m>, and <m>F</m>, beside <m>L</m>, is joined to <m>C</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 297 (PDF 489) -->
+        <p>
+            Let the plane through <m>AM</m> perpendicular to the surface of the fluid cut the paraboloid in the parabolic section <m>BAB'</m> and the plane of the surface of the fluid in <m>BQ</m>.
+        </p>
+
+        <p>
+            Making the usual construction, we find
+            <md>
+                <mrow>PV = l = P'V',</mrow>
+            </md>
+            and the segments <m>BPQ</m>, <m>BP_1q</m> are equal and similar.
+            <!-- As printed: "BP_1q" -->
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>\angle PTN \amp = \angle P'T'N',</mrow>
+                <intertext>and</intertext>
+                <mrow>AN = AN', \ N'O \amp = NO.</mrow>
+                <intertext>Therefore</intertext>
+                <mrow>PL \amp = P'I,</mrow>
+                <intertext>whence it follows that</intertext>
+                <mrow>PL \amp \lt 2LV.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus <m>F</m>, the centre of gravity of the immersed portion of the solid, lies between <m>L</m> and <m>V</m>, while <m>CL</m> is perpendicular to the surface of the fluid.
+        </p>
+
+        <p>
+            Producing <m>FC</m> to <m>H</m>, the centre of gravity of the portion above the surface, we prove, as usual, that there will not be rest, but the solid will turn in the direction of increasing the angle <m>PTN</m>, so that the base will not anywhere touch the surface.
+        </p>
+
+        <p>
+            2. The solid will however rest in a position where its axis makes with the surface of the fluid an angle less than <m>T_1</m>.
+        </p>
+
+        <figure xml:id="floating-bodies-2-fig-24">
+            <caption/>
+            <image source="floating-bodies-2-figure-24" width="71%">
+                <description>
+                    <p>The solid of case V with its base clear of the surface. The parabolic section <m>BAB'</m> has its vertex <m>A</m> at the right and its base rising from <m>B</m>, at the lower left, to <m>B'</m> at the top, with <m>M</m> on it. The horizontal chord <m>QQ'</m>, the surface of the fluid, lies below <m>B</m> and just above the tangent at <m>P</m>, which runs right to <m>T</m>. The axis runs from <m>M</m> through <m>C</m>, <m>O</m>, <m>N</m> and <m>A</m> to <m>T</m>. From <m>P</m> the diameter rises through <m>L</m> to <m>V</m> on <m>QQ'</m>; <m>OL</m> and the ordinate <m>PN</m> are drawn across, a vertical line rises from the tangent through <m>V</m> to <m>H</m>, and <m>F</m>, beside <m>L</m>, is joined to <m>C</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 298 (PDF 490) -->
+        <p>
+            For let it be placed so that the angle <m>PTN</m> is not less than <m>T_1</m>.
+        </p>
+
+        <p>
+            Then, with the same construction as before, <m>PV = l = P'V'</m>.
+        </p>
+
+        <p>
+            And, since
+            <md>
+                <mrow>\angle T \amp \not\lt \angle T_1,</mrow>
+                <mrow>AN \amp \not> AN_1,</mrow>
+            </md>
+            and therefore <m>NO \not\lt N_1O</m>, where <m>P_1N_1</m> is the ordinate of <m>P_1</m>.
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>PL \amp \not\lt P_1P_2.</mrow>
+                <intertext>But</intertext>
+                <mrow>P_1P_2 \amp > P'F'.</mrow>
+                <intertext>Therefore</intertext>
+                <mrow>PL \amp > \tfrac{2}{3} PV,</mrow>
+            </md>
+            so that <m>F</m>, the centre of gravity of the immersed portion of the solid, lies between <m>P</m> and <m>L</m>.
+        </p>
+
+        <p>
+            Thus the solid will turn in the direction of diminishing the angle <m>PTN</m> until that angle becomes less than <m>T_1</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: a short centred rule here, before Heath's bracketed note -->
+    <p>
+        [As before, if <m>x</m>, <m>x'</m> be the distances from <m>T</m> of the orthogonal projections of <m>C</m>, <m>F</m> respectively on <m>TP</m>, we have
+        <md>
+            <!-- Original: (1), the tag after a dotted leader -->
+            <mrow xml:id="floating-bodies-2-p10n-eq-1">x' - x = \cos \theta \left\{\frac{p}{4} (\cot^2 \theta + 2) - \frac{2}{3} (h - k)\right\} \tag{1},</mrow>
+        </md>
+        where <m>h = AM</m>, <m>k = PV</m>.
+    </p>
+
+    <p>
+        Also, if the base <m>BB'</m> touch the surface of the fluid at one point <m>B</m>, we have further, as in the <xref ref="floating-bodies-2-prop-6-note" text="custom">note following Prop. 6</xref>,
+        <md>
+            <!-- Original: (2), the tag after a dotted leader -->
+            <mrow xml:id="floating-bodies-2-p10n-eq-2">\sqrt{ph} = \sqrt{pk} + \frac{p}{2} \cot \theta \tag{2},</mrow>
+            <intertext>and</intertext>
+            <!-- Original: (3), the tag after a dotted leader -->
+            <mrow xml:id="floating-bodies-2-p10n-eq-3">h - k = \sqrt{ph} \cot \theta - \frac{p}{4} \cot^2 \theta \tag{3}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore, to find the relation between <m>h</m> and the angle <m>\theta</m> at which the axis of the paraboloid is inclined to the surface of the fluid in a position of equilibrium with <m>B</m> just touching the surface, we eliminate <m>k</m> and equate the expression in <xref ref="floating-bodies-2-p10n-eq-1" text="custom">(1)</xref> to zero; thus
+        <md>
+            <mrow>\frac{p}{4} (\cot^2 \theta + 2) - \frac{2}{3} \left(\sqrt{ph} \cot \theta - \frac{p}{4} \cot^2 \theta\right) = 0,</mrow>
+            <intertext>or</intertext>
+            <!-- Original: (4), the tag after a dotted leader -->
+            <mrow xml:id="floating-bodies-2-p10n-eq-4">5p \cot^2 \theta - 8 \sqrt{ph} \cot \theta + 6p = 0 \tag{4}.</mrow>
+        </md>
+    </p>
+
+    <!-- page 299 (PDF 491) -->
+    <p>
+        The two values of <m>\theta</m> are given by the equations
+        <md>
+            <!-- Original: (5), the tag after a dotted leader -->
+            <mrow xml:id="floating-bodies-2-p10n-eq-5">5 \sqrt{p} \cot \theta = 4 \sqrt{h} \pm \sqrt{16h - 30p} \tag{5}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        The lower sign corresponds to the angle <m>U</m>, and the upper sign to the angle <m>T_1</m>, in the proposition of Archimedes, as can be verified thus.
+    </p>
+
+    <p>
+        In the first figure of Archimedes (<xref ref="floating-bodies-2-fig-13" text="custom">p. 284</xref> above) we have
+        <md>
+            <mrow>AK \amp = \tfrac{2}{5} h,</mrow>
+            <mrow>M_2D^2 \amp = \tfrac{3}{5} p \,.\, OK = \tfrac{3}{5} p \left(\tfrac{2}{3} h - \tfrac{2}{5} h - \tfrac{1}{2} p\right)</mrow>
+            <mrow>\amp = \frac{3p}{5} \left(\frac{4h}{15} - \frac{p}{2}\right).</mrow>
+        </md>
+    </p>
+
+    <p>
+        If <m>P_1P_2P_3</m> meet <m>BM</m> in <m>D'</m>, it follows that
+        <md>
+            <mrow>\left.\begin{matrix} M_3D \\ M_3D' \end{matrix}\right\} \amp = M_2D \pm M_3M_2</mrow>
+            <mrow>\amp = \sqrt{\frac{3p}{5} \left(\frac{4h}{15} - \frac{p}{2}\right)} \pm \frac{1}{10} \sqrt{ph},</mrow>
+            <intertext>and</intertext>
+            <mrow>\left.\begin{matrix} MD \\ MD' \end{matrix}\right\} \amp = MM_2 \mp M_2D</mrow>
+            <mrow>\amp = \frac{2}{5} \sqrt{ph} \mp \sqrt{\frac{3p}{5} \left(\frac{4h}{15} - \frac{p}{2}\right)}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Now, from the property of the parabola,
+        <md>
+            <mrow>\cot U \amp = 2MD/p,</mrow>
+            <mrow>\cot T_1 \amp = 2MD'/p,</mrow>
+            <intertext>so that</intertext>
+            <mrow>\frac{p}{2} \cot \left\{\begin{matrix} U \\ T_1 \end{matrix}\right\} \amp = \frac{2}{5} \sqrt{ph} \mp \sqrt{\frac{3p}{5} \left(\frac{4h}{15} - \frac{p}{2}\right)},</mrow>
+            <intertext>or</intertext>
+            <mrow>5 \sqrt{p} \cot \left\{\begin{matrix} U \\ T_1 \end{matrix}\right\} \amp = 4 \sqrt{h} \mp \sqrt{16h - 30p},</mrow>
+        </md>
+        which agrees with the result <xref ref="floating-bodies-2-p10n-eq-5" text="custom">(5)</xref> above.
+    </p>
+
+    <p>
+        To find the corresponding ratio of the specific gravities, or <m>k^2/h^2</m>, we have to use equations <xref ref="floating-bodies-2-p10n-eq-2" text="custom">(2)</xref> and <xref ref="floating-bodies-2-p10n-eq-5" text="custom">(5)</xref> and to express <m>k</m> in terms of <m>h</m> and <m>p</m>.
+    </p>
+
+    <!-- page 300 (PDF 492) -->
+    <p>
+        Equation <xref ref="floating-bodies-2-p10n-eq-2" text="custom">(2)</xref> gives, on the substitution in it of the value of <m>\cot \theta</m> contained in <xref ref="floating-bodies-2-p10n-eq-5" text="custom">(5)</xref>,
+        <md>
+            <mrow>\sqrt{k} \amp = \sqrt{h} - \tfrac{1}{10} \left(4 \sqrt{h} \pm \sqrt{16h - 30p}\right)</mrow>
+            <mrow>\amp = \tfrac{3}{5} \sqrt{h} \mp \tfrac{1}{10} \sqrt{16h - 30p},</mrow>
+        </md>
+        whence we obtain, by squaring,
+        <md>
+            <!-- Original: (6), the tag after a dotted leader -->
+            <mrow xml:id="floating-bodies-2-p10n-eq-6">k = \tfrac{13}{25} h - \tfrac{3}{10} p \mp \tfrac{3}{25} \sqrt{h\,(16h - 30p)} \tag{6}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        The lower sign corresponds to the angle <m>U</m> and the upper to the angle <m>T_1</m>, and, in order to verify the results of Archimedes, we have simply to show that the two values of <m>k</m> are equal to <m>Q_1Q_3</m>, <m>P_1P_3</m> respectively.
+    </p>
+
+    <p>
+        Now it is easily seen that
+        <md>
+            <mrow>Q_1Q_3 \amp = h/2 - MD^2/p + 2M_3D^2/p,</mrow>
+            <mrow>P_1P_3 \amp = h/2 - MD'^2/p + 2M_3D'^2/p.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore, using the values of <m>MD</m>, <m>MD'</m>, <m>M_3D</m>, <m>M_3D'</m> above found, we have
+        <md>
+            <mrow>\left.\begin{matrix} Q_1Q_3 \\ P_1P_3 \end{matrix}\right\} \amp = \frac{h}{2} + \frac{3}{5} \left(\frac{4h}{15} - \frac{p}{2}\right) - \frac{7h}{50} \pm \frac{6}{5} \sqrt{\frac{3h}{5} \left(\frac{4h}{15} - \frac{p}{2}\right)}</mrow>
+            <mrow>\amp = \tfrac{13}{25} h - \tfrac{3}{10} p \pm \tfrac{3}{25} \sqrt{h\,(16h - 30p)},</mrow>
+        </md>
+        which are the values of <m>k</m> given in <xref ref="floating-bodies-2-p10n-eq-6" text="custom">(6)</xref> above.]
     </p>
 </chapter>
