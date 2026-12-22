@@ -1,8 +1,785 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: V. On the problems known as νεύσεις -->
+<!-- Original: V. On the problems known as νεύσεις (heading printed in capitals, ΝΕΥΣΕΙΣ) -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>On the problems known as νεύσεις</title>
+    <title>On the problems known as <foreign xml:lang="grc">νεύσεις</foreign></title>
+
+    <introduction>
+    <!-- page c (PDF 104) -->
     <p>
-        Not yet transcribed (printed pages c-cxxii).
+        The word <foreign xml:lang="grc">νεῦσις</foreign>, commonly <foreign xml:lang="la"><em>inclinatio</em></foreign> in Latin, is difficult to translate satisfactorily, but its meaning will be gathered from some general remarks by Pappus having reference to the two Books of Apollonius entitled <foreign xml:lang="grc">νεύσεις</foreign> (now lost). Pappus says<!-- Original: footnote * --><fn>Pappus (ed. Hultsch) VII. p. 670.</fn>, <q>A line is said to <em>verge</em> (<foreign xml:lang="grc">νεύειν</foreign>) towards a point if, being produced, it reach the point,</q> and he gives, among particular cases of the general form of the problem, the following.
     </p>
+
+    <p>
+        <q>Two lines being given in position, to place between them a straight line given in length and verging towards a given point.</q>
+    </p>
+
+    <p>
+        <q>If there be given in position (1) a semicircle and a straight line at right angles to the base, or (2) two semicircles with their bases in a straight line, to place between the two lines a straight line given in length and verging towards a corner (<foreign xml:lang="grc">γωνίαν</foreign>) of a semicircle.</q>
+    </p>
+
+    <p>
+        Thus a straight line has to be laid across two lines or curves so that it passes through a given point and the intercept on it between the lines or curves is equal to a given length<!-- Original: footnote † --><fn>In the German translation of Zeuthen's work, <pubtitle>Die Lehre von den Kegelschnitten im Altertum</pubtitle><!-- a speck over the first e of "Kegelschnitten" on the page -->, <foreign xml:lang="grc">νεῦσις</foreign> is translated by <q><foreign xml:lang="de">Einschiebung</foreign>,</q> or as we might say <q>insertion,</q> but this fails to express the condition that the required line must pass through a given point, just as <foreign xml:lang="la"><em>inclinatio</em></foreign> (and for that matter the Greek term itself) fails to express the other requirement that the intercept on the line must be of given length.</fn>.
+    </p>
+    </introduction>
+
+    <!-- Original: § 1 -->
+    <section xml:id="ch5-section-1">
+        <title/>
+
+        <p>
+            The following allusions to particular <foreign xml:lang="grc">νεύσεις</foreign> are found in Archimedes. The proofs of Props. 5, 6, 7 of the book <xref ref="spirals" text="custom">On Spirals</xref><!-- XREF: On spirals, Props. 5, 6, 7 (entry spirals) --> use respectively three particular cases of the general theorem that,
+            <!-- page ci (PDF 105) -->
+            <em>if <m>A</m> be any point on a circle and <m>BC</m> any diameter, it is possible to draw through <m>A</m> a straight line, meeting the circle again in <m>P</m> and <m>BC</m> produced in <m>R</m>, such that the intercept <m>PR</m> is equal to any given length.</em> In each particular case the fact is merely stated as true without any explanation or proof, and
+        </p>
+
+        <!-- Original: unnumbered figure, page ci (PDF 105); printed within the sentence above, between "any given" and "length" -->
+        <figure xml:id="ch5-figure-1">
+            <caption/>
+            <image source="ch5-figure-1" width="38%">
+                <description><p>A circle with horizontal diameter <m>BC</m>, centre <m>O</m>, and a point <m>D</m> on <m>BC</m> just right of <m>O</m>. <m>A</m> is a point at the top of the circle, with a dotted line from <m>A</m> down through <m>D</m>. <m>BC</m> is produced to the right to <m>R</m>, and a straight line from <m>A</m> to <m>R</m> meets the circle again at <m>P</m>. <m>OP</m> is dotted. Further dotted lines run from <m>B</m> and from <m>D</m> to a point at the bottom of the circle.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            (1) Prop. 5<!-- XREF: On spirals, Prop. 5 (entry spirals) --> assumes the case where the tangent at <m>A</m> is parallel to <m>BC</m>,
+        </p>
+
+        <p>
+            (2) Prop. 6<!-- XREF: On spirals, Prop. 6 (entry spirals) --> the case where the points <m>A</m>, <m>P</m> in the figure are interchanged,
+        </p>
+
+        <p>
+            (3) Prop. 7<!-- XREF: On spirals, Prop. 7 (entry spirals) --> the case where <m>A</m>, <m>P</m> are in the relative positions shown in the figure.
+        </p>
+
+        <p>
+            Again, (4) Props. 8 and 9<!-- XREF: On spirals, Props. 8, 9 (entry spirals) --> each assume (as before, without proof, and without giving any solution of the implied problem) that, <em>if <m>AE</m>, <m>BC</m> be two chords of a circle intersecting at right angles in a point <m>D</m> such that <m>BD > DC</m>, then it is possible to draw through <m>A</m> another line <m>ARP</m>, meeting <m>BC</m> in <m>R</m> and the circle again in <m>P</m>, such that <m>PR = DE</m>.</em>
+        </p>
+
+        <!-- Original: unnumbered figure, page ci (PDF 105), set at the right of the paragraph above and the next -->
+        <figure xml:id="ch5-figure-2">
+            <caption/>
+            <image source="ch5-figure-2" width="28%">
+                <description><p>A circle with a horizontal chord <m>BC</m> above its centre and a vertical chord <m>AE</m> cutting it at right angles at <m>D</m>, near <m>C</m>; <m>A</m> is at the top and <m>E</m> at the bottom. <m>O</m> marks the middle of <m>BC</m>. A line from <m>A</m> crosses <m>BC</m> at <m>R</m>, between <m>O</m> and <m>D</m>, and meets the circle again at <m>P</m> on the lower left.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Lastly, with the assumptions in Props. 5, 6, 7<!-- XREF: On spirals, Props. 5, 6, 7 (entry spirals) --> should be compared Prop. 8 of the <xref ref="book-of-lemmas" text="custom"><foreign xml:lang="la"><em>Liber Assumptorum</em></foreign></xref><!-- XREF: Book of lemmas, Prop. 8 (entry book-of-lemmas) -->, which may well be due to Archimedes, whatever may be said of the composition of the whole book. This proposition proves that, <em>if in the first figure <m>APR</m> is so drawn that <m>PR</m> is equal to the radius <m>OP</m>, then the arc <m>AB</m> is three times the arc <m>PC</m>.</em> In other words, if an arc <m>AB</m> of a circle be taken subtending any angle at the centre <m>O</m>, an arc equal to one-third of the given arc can be found, <em>i.e. the given angle can be trisected</em>, <em>if only <m>APR</m> can be drawn through <m>A</m> in such a manner
+            <!-- page cii (PDF 106) -->
+            that the intercept <m>PR</m> between the circle and <m>BO</m> produced is equal to the radius of the circle.</em> Thus the <em>trisection of an angle</em> is reduced to a <foreign xml:lang="grc">νεῦσις</foreign> exactly similar to those assumed as possible in Props. 6, 7<!-- XREF: On spirals, Props. 6, 7 (entry spirals) --> of the book <xref ref="spirals" text="custom">On Spirals</xref>.
+        </p>
+
+        <p>
+            The <foreign xml:lang="grc">νεύσεις</foreign> so referred to by Archimedes are not, in general, capable of solution by means of the straight line and circle alone, as may be easily shown. Suppose in the first figure that <m>x</m> represents the unknown length <m>OR</m>, where <m>O</m> is the middle point of <m>BC</m>, and that <m>k</m> is the given length to which <m>PR</m> is to be equal; also let <m>OD = a</m>, <m>AD = b</m>, <m>BC = 2c</m>. Then, whether <m>BC</m> be a diameter or (more generally) any chord of the circle, we have
+            <md>
+                <mrow>AR \,.\, RP = BR \,.\, RC,</mrow>
+            </md>
+            and therefore
+            <md>
+                <mrow>k \sqrt{b^2 + (x - a)^2} = x^2 - c^2.</mrow>
+            </md>
+            The resulting equation, after rationalisation, is an equation of the fourth degree in <m>x</m>; or, if we denote the length of <m>AR</m> by <m>y</m>, we have, for the determination of <m>x</m> and <m>y</m>, the two equations
+            <md>
+                <mrow xml:id="ch5-eq-alpha">\left.\begin{aligned} y^2 \amp = (x - a)^2 + b^2 \\ ky \amp = x^2 - c^2 \end{aligned}\right\} \tag{$\alpha$}</mrow>
+            </md>
+            In other words, if we have a rectangular system of coordinate axes, the values of <m>x</m> and <m>y</m> satisfying the conditions of the problem can be determined as the coordinates of the points of intersection of a certain rectangular hyperbola and a certain parabola.
+        </p>
+
+        <p>
+            In one particular case, that namely in which <m>D</m> coincides with <m>O</m> the middle point of <m>BC</m>, or in which <m>A</m> is one extremity of the diameter bisecting <m>BC</m> at right angles, <m>a = 0</m>, and the equations reduce to the single equation
+            <md>
+                <mrow>y^2 - ky = b^2 + c^2,</mrow>
+            </md>
+            which is a quadratic and can be geometrically solved by the traditional method of application of areas; for, if <m>u</m> be substituted for <m>y - k</m>, so that <m>u = AP</m>, the equation becomes
+            <md>
+                <mrow>u\,(k + u) = b^2 + c^2,</mrow>
+            </md>
+            and we have simply <q>to apply to a straight line of length <m>k</m> a rectangle exceeding by a square figure and equal to a given area <m>(b^2 + c^2)</m>.</q>
+        </p>
+
+        <p>
+            The other <foreign xml:lang="grc">νεῦσις</foreign> referred to in Props. 8 and 9<!-- XREF: On spirals, Props. 8, 9 (entry spirals) --> can be solved in the more general form where <m>k</m>, the given length to which <m>PR</m> is to be equal, has any value within a certain maximum and is not
+            <!-- page ciii (PDF 107) -->
+            necessarily equal to <m>DE</m>, in exactly the same manner; and the two equations corresponding to <xref ref="ch5-eq-alpha" text="custom">(α)</xref> will be for the second figure
+            <md>
+                <mrow xml:id="ch5-eq-beta">\left.\begin{aligned} y^2 \amp = (a - x)^2 + b^2 \\ ky \amp = c^2 - x^2 \end{aligned}\right\} \tag{$\beta$}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Here, again, the problem can be solved by the ordinary method of application of areas in the particular case where <m>AE</m> is the diameter bisecting <m>BC</m> at right angles; and it is interesting to note that this particular case appears to be assumed in a fragment of Hippocrates' <pubtitle>Quadrature of lunes</pubtitle> preserved in a quotation by Simplicius<!-- Original: footnote * --><fn>Simplicius, <pubtitle>Comment. in Aristot. Phys.</pubtitle> pp. 61<mdash/>68 (ed. Diels). The whole quotation is reproduced by Bretschneider, <pubtitle>Die Geometrie und die Geometer vor Euklides</pubtitle>, pp. 109<mdash/>121. As regards the assumed construction see particularly p. 64 and p. xxiv of Diels' edition; cf. Bretschneider, pp. 114, 115, and Zeuthen, <pubtitle>Die Lehre von den Kegelschnitten im Altertum</pubtitle>, pp. 269, 270.</fn> from Eudemus' History of Geometry, while Hippocrates flourished probably as early as 450 B.C.
+        </p>
+
+        <p xml:id="ch5-p-classes-of-problems">
+            Accordingly we find that Pappus distinguishes different classes of <foreign xml:lang="grc">νεύσεις</foreign> corresponding to his classification of geometrical problems in general. According to him, the Greeks distinguished three kinds of problems, some being <em>plane</em>, others <em>solid</em>, and others <em>linear</em>. He proceeds thus<!-- Original: footnote † --><fn>Pappus IV. pp. 270<mdash/>272.</fn>: <q>Those which can be solved by means of a straight line and a circumference of a circle may properly be called <em>plane</em> (<foreign xml:lang="grc">ἐπίπεδα</foreign>); for the lines by means of which such problems are solved have their origin in a plane. Those however which are solved by using for their discovery (<foreign xml:lang="grc">εὕρεσιν</foreign>) one or more of the sections of the cone have been called <em>solid</em> (<foreign xml:lang="grc">στερεά</foreign>); for the construction requires the use of surfaces of solid figures, namely, those of cones. There remains a third kind of problem, that which is called <em>linear</em> (<foreign xml:lang="grc">γραμμικόν</foreign>); for other lines [curves] besides those mentioned are assumed for the construction whose origin is more complicated and less natural, as they are generated from more irregular surfaces and intricate movements.</q> Among other instances of the <em>linear</em> class of curves Pappus mentions spirals, the curves known as <em>quadratrices</em>, conchoids and cissoids. He adds that <q>it seems to be a grave error which geometers fall into whenever any one discovers the solution of a plane problem by means of conics or linear curves, or generally solves it by means of a foreign kind, as is the case, for example, (1) with the problem in the fifth Book of the Conics of Apollonius relating to the parabola<!-- footnote mark ‡ printed here; PreTeXt allows no fn inside q, so the footnote follows the closing quotation mark -->,
+            <!-- page civ (PDF 108) -->
+            and (2) when Archimedes assumes in his work on the spiral a <foreign xml:lang="grc">νεῦσις</foreign> of a solid character with reference to a circle; for it is possible without calling in the aid of anything solid to find the [proof of the] theorem given by the latter [Archimedes], that is, to prove that the circumference of the circle arrived at in the first revolution is equal to the straight line drawn at right angles to the initial line to meet the tangent to the spiral.</q><!-- Original: footnote ‡ (mark printed after "parabola" above) --><fn>Cf. <pubtitle>Apollonius of Perga</pubtitle>, pp. cxxviii. cxxix.</fn>
+        </p>
+
+        <p>
+            The <q>solid <foreign xml:lang="grc">νεῦσις</foreign></q> referred to in this passage is that assumed to be possible in Props. 8 and 9<!-- XREF: On spirals, Props. 8, 9 (entry spirals) --> of the book <xref ref="spirals" text="custom">On Spirals</xref>, and is mentioned again by Pappus in another place where he shows how to solve the problem by means of conics<!-- Original: footnote * --><fn>Pappus IV. p. 298 sq.</fn>. This solution will be given later, but, when Pappus objects to the procedure of Archimedes as unorthodox, the objection appears strained if we consider what precisely it is that Archimedes assumes. It is not the actual solution which is assumed, but only its <em>possibility</em>; and its possibility can be perceived without any use of conics. For in the particular case it is only necessary, as a condition of possibility, that <m>DE</m> in the second figure above should not be the <em>maximum</em> length which the intercept <m>PR</m> could have as <m>APR</m> revolves about <m>A</m> from the position <m>ADE</m> in the direction of the centre of the circle; and that <m>DE</m> is not the maximum length which <m>PR</m> can have is almost self-evident. In fact, if <m>P</m>, instead of moving along the circle, moved along the straight line through <m>E</m> parallel to <m>BC</m>, and if <m>ARP</m> moved from the position <m>ADE</m> in the direction of the centre, the length of <m>PR</m> would continually increase, and <foreign xml:lang="la"><em>a fortiori</em></foreign>, so long as <m>P</m> is on the arc of the circle cut off by the parallel through <m>E</m> to <m>BC</m>, <m>PR</m> must be greater in length than <m>DE</m>; and on the other hand, as <m>ARP</m> moves further in the direction of <m>B</m>, it must sometime intercept a length <m>PR</m> equal to <m>DE</m> before <m>P</m> reaches <m>B</m>, when <m>PR</m> vanishes. Since, then, Archimedes' method merely depends upon the theoretical possibility of a solution of the <foreign xml:lang="grc">νεῦσις</foreign>, and this possibility could be inferred from quite elementary considerations, he had no occasion to use conic sections for the purpose immediately in view, and he cannot fairly be said to have solved a plane problem by the use of conics.
+        </p>
+
+        <p>
+            At the same time we may safely assume that Archimedes was in possession of a solution of the <foreign xml:lang="grc">νεῦσις</foreign> referred to. But there is no evidence to show how he solved it, whether by means of conics, or otherwise. That he would have been <em>able</em> to effect the solution,
+            <!-- page cv (PDF 109) -->
+            as Pappus does, by the use of conics cannot be doubted. A precedent for the introduction of conics where a <q>solid problem</q> had to be solved was at hand in the determination of two mean proportionals between two unequal straight lines by Menaechmus, the inventor of the conic sections, who used for the purpose the intersections of a parabola and a rectangular hyperbola. The solution of the cubic equation on which the proposition <xref ref="sphere-cylinder-2" text="custom">On the Sphere and Cylinder</xref> II. 4<!-- XREF: On the sphere and cylinder, Book II, Prop. 4 (entry sphere-cylinder-2) --> depends is also effected by means of the intersections of a parabola with a rectangular hyperbola in the fragment given by Eutocius and by him assumed to be the work of Archimedes himself<!-- Original: footnote * --><fn>See note to <xref ref="sphere-cylinder-2" text="custom">On the Sphere and Cylinder</xref>, II. 4<!-- XREF: On the sphere and cylinder, Book II, Prop. 4, the note on Eutocius' fragment (entry sphere-cylinder-2) -->.</fn>.
+        </p>
+
+        <p>
+            Whenever a problem did not admit of solution by means of the straight line and circle, its solution, where possible, by means of conics was of the greatest theoretical importance. First, the possibility of such a solution enabled the problem to be classified as a <q>solid problem</q>; hence the importance attached by Pappus to solution by means of conics. But, secondly, the method had other great advantages, particularly in view of the requirement that the solution of a problem should be accompanied by a <foreign xml:lang="grc">διορισμός</foreign> giving the criterion for the possibility of a real solution. Often too the <foreign xml:lang="grc">διορισμός</foreign> involved (as frequently in Apollonius) the determination of the number of solutions as well as the limits for their possibility. Thus, in any case where the solution of a problem depended on the intersections of two conics, the theory of conics afforded an effective means of investigating <foreign xml:lang="grc">διορισμοί</foreign>.
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="ch5-section-2">
+        <title/>
+
+        <p>
+            But though the solution of <q>solid problems</q> by means of conics had such advantages, it was not the only method open to Archimedes. An alternative would be the use of some mechanical construction such as was often used by the Greek geometers and is recognised by Pappus himself as a legitimate substitute for conics, which are not easy to draw in a plane<!-- Original: footnote † --><fn>Pappus III. p. 54.</fn>. Thus in Apollonius' solution of the problem of the two mean proportionals as given by Eutocius a ruler is supposed to be moved about a point until the points at which the ruler crosses two given straight lines at right angles are equidistant from a certain other fixed point; and the same construction is also given under Heron's name. Another version of Apollonius' solution is that given by Ioannes Philoponus, which assumes that, given a circle with diameter <m>OC</m> and two
+            <!-- page cvi (PDF 110) -->
+            straight lines <m>OD</m>, <m>OE</m> through <m>O</m> and at right angles to one another, a line can be drawn through <m>C</m>, meeting the circle again in <m>F</m> and the two lines in <m>D</m>, <m>E</m> respectively, such that the intercepts <m>CD</m>, <m>FE</m> are equal. This solution was no doubt discovered by means of the intersection of the circle with a rectangular hyperbola drawn with <m>OD</m>, <m>OE</m> as asymptotes and passing through <m>C</m>; and this supposition accords with Pappus' statement that Apollonius solved the problem by means of the sections of the cone<!-- Original: footnote * --><fn>Pappus III. p. 56.</fn>. The equivalent mechanical construction is given by Eutocius as that of Philo Byzantinus, who turns a ruler about <m>C</m> until <m>CD</m>, <m>FE</m> are equal<!-- Original: footnote † --><fn>For fuller details see <pubtitle>Apollonius of Perga</pubtitle>, pp. cxxv<mdash/>cxxvii.</fn>.
+        </p>
+
+        <p>
+            Now clearly a similar method could be used for the purpose of effecting a <foreign xml:lang="grc">νεῦσις</foreign>. We have only to suppose a ruler (or any object with a straight edge) with two marks made on it at a distance equal to the given length which the problem requires to be intercepted between two curves by a line passing through the fixed point; then, if the ruler be so moved that it always passes through the fixed point, while one of the marked points on it follows the course of one of the curves, it is only necessary to move the ruler until the second marked point falls on the other curve. Some such operation as this may have led Nicomedes to the discovery of his curve, the conchoid, which he introduced (according to Pappus) into his doubling of the cube, and by which he also trisected an angle (according to the same authority). From the fact that Nicomedes is said to have spoken disrespectfully of Eratosthenes' mechanical solution of the duplication problem, and therefore must have lived later than Eratosthenes, it is concluded that his date must have been subsequent to 200 B.C., while on the other hand he must have written earlier than 70 B.C., since Geminus knew the name of the curve about that date; Tannery places him between Archimedes and Apollonius<!-- Original: footnote ‡ --><fn><pubtitle>Bulletin des Sciences Mathématiques</pubtitle>, 2e<!-- printed with a superior e: 2^e --> série VII. p. 284.</fn>. While therefore there appears to be no evidence of the use, before the time of Nicomedes, of such a mechanical method of solving a <foreign xml:lang="grc">νεῦσις</foreign>, the interval between Archimedes and the discovery of the conchoid can hardly have been very long. As a matter of fact, the conchoid of Nicomedes can be used to solve not only all the <foreign xml:lang="grc">νεύσεις</foreign> mentioned in Archimedes but any case of such a problem where one of the curves is a straight
+            <!-- page cvii (PDF 111) -->
+            line. Both Pappus and Eutocius attribute to Nicomedes the invention of a machine for drawing his conchoid. <m>AB</m> is supposed to be a ruler with a slot in it parallel to its length, <m>FE</m> a second ruler at right angles to the first with a fixed peg in it, <m>C</m>. This peg moves in a slot made in a third ruler parallel to its length, while this ruler has a fixed peg on it, <m>D</m>, in a straight line with the slot in which <m>C</m> moves; and the peg <m>D</m> can move along the slot in <m>AB</m>. If then the ruler <m>PD</m> moves so that the peg <m>D</m> describes the length of the slot in <m>AB</m> on each side of <m>F</m>, the extremity of the ruler, <m>P</m>, describes the curve which is called a conchoid. Nicomedes called the straight line <m>AB</m> the <em>ruler</em> (<foreign xml:lang="grc">κανών</foreign>), the fixed point <m>C</m> the <em>pole</em> (<foreign xml:lang="grc">πόλος</foreign>), and the length <m>PD</m> the <em>distance</em> (<foreign xml:lang="grc">διάστημα</foreign>); and the fundamental property of the curve, which in polar coordinates would now be denoted by the equation <m>r = a + b \sec \theta</m>, is that, if any radius vector be drawn from <m>C</m> to the curve, as <m>CP</m>, the length intercepted on the radius vector between the curve and the straight line <m>AB</m> is constant. Thus any <foreign xml:lang="grc">νεῦσις</foreign> in which one of the two given lines is a straight line can be solved by means of the intersection of the other line with a certain conchoid whose pole is the fixed point to which the required straight line must verge (<foreign xml:lang="grc">νεύειν</foreign>). In practice Pappus tells us that the conchoid was not always actually drawn, but that <q>some,</q> for greater convenience, moved the ruler about the fixed point until by trial the intercept was made equal to the given length<!-- Original: footnote * --><fn>Pappus IV. p. 246.</fn>.
+        </p>
+
+        <!-- Original: unnumbered figure, page cvii (PDF 111); printed within the sentence above, between "AB is supposed to be" and "a ruler" -->
+        <figure xml:id="ch5-figure-3">
+            <caption/>
+            <image source="ch5-figure-3" width="45%">
+                <description><p>Nicomedes' machine for drawing the conchoid. A long horizontal ruler <m>AB</m> with a slot along its length; a second ruler hangs from its middle at right angles, running down to <m>E</m>, with a dotted line from <m>F</m>, on the slot of <m>AB</m>, down to a peg <m>C</m>. A third, slanting ruler with a slot along its length passes over the peg <m>C</m> and has a peg <m>D</m> in the slot of <m>AB</m>; its pointed upper end <m>P</m> lies on a wavy curve, the conchoid, drawn above the ruler <m>AB</m>. A dotted line runs from <m>P</m> through <m>D</m> to <m>C</m>.</p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="ch5-section-3">
+        <title/>
+
+        <p>
+            The following is the way in which Pappus applies conic sections to the solution of the <foreign xml:lang="grc">νεῦσις</foreign> referred to in Props. 8, 9<!-- XREF: On spirals, Props. 8, 9 (entry spirals) --> of the book <xref ref="spirals" text="custom">On Spirals</xref>. He begins with two lemmas.
+        </p>
+
+        <!-- page cviii (PDF 112) -->
+        <!-- Original: lemma (1), unheaded, page cviii (PDF 112) -->
+        <lemma xml:id="ch5-lemma-hyperbola">
+            <title>(1)</title>
+            <statement>
+                <p>
+                    If from a given point <m>A</m> any straight line be drawn meeting a straight line <m>BC</m> given in position in <m>R</m>, and if <m>RQ</m> be drawn perpendicular to <m>BC</m> and bearing a given ratio to <m>AR</m>, the locus of <m>Q</m> is a <em>hyperbola</em>.
+                </p>
+            </statement>
+        </lemma>
+
+        <!-- Original: unnumbered figure, page cviii (PDF 112) -->
+        <figure xml:id="ch5-figure-4">
+            <caption/>
+            <image source="ch5-figure-4" width="45%">
+                <description><p>A circle with a horizontal chord <m>BC</m> and a vertical chord through <m>A</m> near <m>C</m>, meeting <m>BC</m> at <m>D</m> and the circle again at <m>E</m>; <m>A''</m> is marked just above <m>A</m> and <m>A'</m> just below <m>D</m>. <m>O</m> is the middle of <m>BC</m>, and <m>R</m> a point on <m>BC</m> to its right. A line from <m>A</m> through <m>R</m> runs to <m>P</m> on the circle at the lower left. From <m>R</m> a perpendicular runs down to <m>Q</m>, and <m>QN</m> is drawn across to <m>N</m> on <m>AE</m>; from <m>O</m> a perpendicular runs down to <m>N'</m> and <m>K</m>, with a short line through <m>K</m> and <m>Q</m>. A curve from <m>B</m> passes through <m>Q</m> and <m>A'</m> and out of the circle past <m>C</m>, with another curve from <m>Q</m> up to <m>A'</m>.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            For draw <m>AD</m> perpendicular to <m>BC</m>, and on <m>AD</m> produced take <m>A'</m> such that
+            <md>
+                <mrow>QR : RA = A'D : DA = (\text{the given ratio}).</mrow>
+            </md>
+            Measure <m>DA''</m> along <m>DA</m> equal to <m>DA'</m>.
+        </p>
+
+        <p>
+            Then, if <m>QN</m> be perpendicular to <m>AN</m>,
+            <md>
+                <mrow>(AR^2 - AD^2) : (QR^2 - A'D^2) = (\text{const.}),</mrow>
+            </md>
+            or
+            <md>
+                <mrow>QN^2 : A'N \,.\, A''N = (\text{const.})</mrow>
+            </md>
+        </p>
+
+        <!-- Original: lemma (2), unheaded, page cviii (PDF 112) -->
+        <lemma xml:id="ch5-lemma-parabola">
+            <title>(2)</title>
+            <statement>
+                <p>
+                    If <m>BC</m> be given in length, and if <m>RQ</m>, a straight line drawn at right angles to <m>BC</m> from any point <m>R</m> on it, be such that
+                    <md>
+                        <mrow>BR \,.\, RC = k \,.\, RQ,</mrow>
+                    </md>
+                    where <m>k</m> is a straight line of given length, then the locus of <m>Q</m> is a <em>parabola</em>.
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            Let <m>O</m> be the middle point of <m>BC</m>, and let <m>OK</m> be drawn at right angles to it and of such length that
+            <md>
+                <mrow>OC^2 = k \,.\, KO.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Draw <m>QN'</m> perpendicular to <m>OK</m>.
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>QN'^2 = OR^2 \amp = OC^2 - BR \,.\, RC</mrow>
+                <mrow>\amp = k \,.\, (KO - RQ), \text{ by hypothesis,}</mrow>
+                <mrow>\amp = k \,.\, KN'.</mrow>
+            </md>
+        </p>
+
+        <!-- page cix (PDF 113) -->
+        <p>
+            In the particular case referred to by Archimedes (with the slight generalisation that the given length <m>k</m> to which <m>PR</m> is to be equal is not necessarily equal to <m>DE</m>) we have
+        </p>
+
+        <p>
+            (1) the given ratio <m>RQ : AR</m> is unity, or <m>RQ = AR</m>, whence <m>A''</m> coincides with <m>A</m>, and, by the <xref ref="ch5-lemma-hyperbola" text="custom">first lemma</xref>,
+            <md>
+                <mrow>QN^2 = AN \,.\, A'N,</mrow>
+            </md>
+            so that <m>Q</m> lies on a <em>rectangular hyperbola</em>.
+        </p>
+
+        <p>
+            (2) <m>BR \,.\, RC = AR \,.\, RP = k \,.\, AR = k \,.\, RQ</m>, and, by the <xref ref="ch5-lemma-parabola" text="custom">second lemma</xref>, <m>Q</m> lies on a certain <em>parabola</em>.
+        </p>
+
+        <p>
+            If now we take <m>O</m> as origin, <m>OC</m> as axis of <m>x</m> and <m>OK</m> as axis of <m>y</m>, and if we put <m>OD = a</m>, <m>AD = b</m>, <m>BC = 2c</m>, the hyperbola and parabola determining the position of <m>Q</m> are respectively denoted by the equations
+            <md>
+                <mrow>(a - x)^2 = y^2 - b^2,</mrow>
+                <mrow>c^2 - x^2 = ky,</mrow>
+            </md>
+            which correspond exactly to the equations <xref ref="ch5-eq-beta" text="custom">(β)</xref> above obtained by purely algebraical methods.
+        </p>
+
+        <p>
+            Pappus says nothing of the <foreign xml:lang="grc">διορισμός</foreign> which is necessary to the complete solution of the generalised problem, the <foreign xml:lang="grc">διορισμός</foreign> namely which determines the <em>maximum</em> value of <m>k</m> for which the solution is possible. This maximum value would of course correspond to the case in which the rectangular hyperbola and the parabola touch one another. Zeuthen has shown<!-- Original: footnote * --><fn>Zeuthen, <pubtitle>Die Lehre von den Kegelschnitten im Altertum</pubtitle>, pp. 273<mdash/>5.</fn> that the corresponding value of <m>k</m> can be determined by means of the intersection of two other hyperbolas or of a hyperbola and a parabola, and there is no doubt that Apollonius, with his knowledge of conics, and in accordance with his avowed object in giving the properties useful and necessary for <foreign xml:lang="grc">διορισμοί</foreign>, would have been able to work out this particular <foreign xml:lang="grc">διορισμός</foreign> by means of conics; but there is no evidence to show that Archimedes investigated it by the aid of conics, or indeed at all, it being clear, as shown above, that it was not necessary for his immediate purpose.
+        </p>
+
+        <p>
+            This chapter may fitly conclude with a description of (1) some important applications of <foreign xml:lang="grc">νεύσεις</foreign> given by Pappus, and (2) certain particular cases of the same class of problems which are <em>plane</em>, that is, can be solved by the aid of the straight line and circle only, and which were (according to Pappus) shown by the Greek geometers to be of that character.
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="ch5-section-4">
+        <title/>
+
+        <!-- page cx (PDF 114) -->
+        <p>
+            One of the two important applications of <sq>solid</sq> <foreign xml:lang="grc">νεύσεις</foreign> was discovered by Nicomedes, the inventor of the conchoid, who introduced that curve for solving a <foreign xml:lang="grc">νεῦσις</foreign> to which he reduced the problem of <em>doubling the cube</em><!-- Original: footnote * --><fn>Pappus IV. p. 242 sq. and III. p. 58 sq.; Eutocius on Archimedes, <xref ref="sphere-cylinder-2" text="custom">On the Sphere and Cylinder</xref>, II. 1<!-- XREF: On the sphere and cylinder, Book II, Prop. 1 (entry sphere-cylinder-2) --> (Vol. III. p. 114 sq.)</fn> or (what amounts to the same thing) the <em>finding of two mean proportionals between two given unequal straight lines.</em>
+        </p>
+
+        <p>
+            Let the given unequal straight lines be placed at right angles as <m>CL</m>, <m>LA</m>. Complete the parallelogram <m>ABCL</m>, and bisect <m>AB</m> at <m>D</m>, and <m>BC</m> at <m>E</m>. Join <m>LD</m> and produce it to meet <m>CB</m> produced in <m>H</m>. From <m>E</m> draw <m>EF</m> at right angles to <m>BC</m>, and take a point <m>F</m> on <m>EF</m> such that <m>CF</m> is equal to <m>AD</m>. Join <m>HF</m>, and through <m>C</m> draw <m>CG</m> parallel to <m>HF</m>. If we produce <m>BC</m> to <m>K</m>, the straight lines <m>CG</m>, <m>CK</m> form an angle, and we now draw from the given point <m>F</m> a straight line <m>FGK</m>, meeting <m>CG</m>, <m>CK</m> in <m>G</m>, <m>K</m> respectively, such that the intercept <m>GK</m> is equal to <m>AD</m> or <m>FC</m>. (This is the <foreign xml:lang="grc">νεῦσις</foreign> to which the problem is reduced, and it can be solved by means of a conchoid with <m>F</m> as pole.)
+        </p>
+
+        <!-- Original: unnumbered figure, page cx (PDF 114); printed within the sentence above, between "the straight lines CG, CK" and "form an angle" -->
+        <figure xml:id="ch5-figure-5">
+            <caption/>
+            <image source="ch5-figure-5" width="34%">
+                <description><p>A rectangle <m>ABCL</m> standing upright, with <m>A</m> at the upper left, <m>L</m> upper right, <m>C</m> lower right and <m>B</m> lower left. <m>BA</m> is produced upwards to <m>M</m>, and <m>D</m> is the middle of <m>AB</m>. The line from <m>L</m> through <m>D</m> meets <m>CB</m> produced to the left at <m>H</m>. <m>BC</m> is produced to the right to <m>K</m>, and <m>MLK</m> is a straight line. <m>E</m> is the middle of <m>BC</m>, and <m>F</m> lies below <m>E</m> on a perpendicular; <m>H</m> is joined to <m>F</m>, <m>C</m> to <m>F</m>, and a line from <m>C</m> parallel to <m>HF</m> meets <m>FK</m> at <m>G</m>.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Join <m>KL</m> and produce it to meet <m>BA</m> produced in <m>M</m>.
+        </p>
+
+        <p>
+            Then shall <m>CK</m>, <m>AM</m> be the required mean proportionals between <m>CL</m>, <m>LA</m>, or
+            <md>
+                <mrow>CL : CK = CK : AM = AM : AL.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We have, by Eucl. II. 6,
+            <md>
+                <mrow>BK \,.\, KC + CE^2 = EK^2.</mrow>
+            </md>
+            If we add <m>EF^2</m> to each side,
+            <md>
+                <mrow>BK \,.\, KC + CF^2 = FK^2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, by parallels,
+            <md>
+                <mrow>MA : AB \amp = ML : LK</mrow>
+                <mrow>\amp = BC : CK;</mrow>
+            </md>
+            <!-- page cxi (PDF 115) -->
+            and, since <m>AB = 2AD</m>, and <m>BC = \frac{1}{2} HC</m>,
+            <md>
+                <mrow>MA : AD \amp = HC : CK</mrow>
+                <mrow>\amp = FG : GK, \text{ by parallels,}</mrow>
+            </md>
+            whence, <foreign xml:lang="la"><em>componendo</em></foreign>,
+            <md>
+                <mrow>MD : AD = FK : GK.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But <m>GK = AD</m>; therefore <m>MD = FK</m>, and <m>MD^2 = FK^2</m>.
+        </p>
+
+        <p>
+            Again,
+            <md>
+                <mrow>MD^2 = BM \,.\, MA + AD^2,</mrow>
+            </md>
+            and
+            <md>
+                <mrow>FK^2 = BK \,.\, KC + CF^2, \text{ from above,}</mrow>
+            </md>
+            while
+            <md>
+                <mrow>MD^2 = FK^2, \text{ and } AD^2 = CF^2;</mrow>
+            </md>
+            therefore
+            <md>
+                <mrow>BM \,.\, MA = BK \,.\, KC.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>CK : MA \amp = BM : BK</mrow>
+                <mrow>\amp \left.\begin{aligned} \amp = MA : AL \\ \amp = LC : CK \end{aligned}\right\}, \text{ by parallels,}</mrow>
+            </md>
+            that is,
+            <md>
+                <mrow>LC : CK = CK : MA = MA : AL.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 5 -->
+    <section xml:id="ch5-section-5">
+        <title/>
+
+        <p>
+            The second important problem which can be reduced to a <sq>solid</sq> <foreign xml:lang="grc">νεῦσις</foreign> is the <em>trisection of any angle.</em> One method of reducing it to a <foreign xml:lang="grc">νεῦσις</foreign> has been mentioned above as following from Prop. 8 of the <xref ref="book-of-lemmas" text="custom"><foreign xml:lang="la"><em>Liber Assumptorum</em></foreign></xref><!-- XREF: Book of lemmas, Prop. 8 (entry book-of-lemmas) -->. This method is not mentioned by Pappus, who describes (IV. p. 272 sq.) another way of effecting the reduction, introducing it with the words, <q>The earlier geometers, when they sought to solve the aforesaid problem about the [trisection of the] angle, a problem by nature <sq>solid,</sq> by <sq>plane</sq> methods, were unable to discover the solution; for they were not yet accustomed to the use of the sections of the cone, and were for that reason at a loss. Later, however, they trisected an angle by means of conics, having used for the discovery of it the following <foreign xml:lang="grc">νεῦσις</foreign>.</q>
+        </p>
+
+        <p>
+            The <foreign xml:lang="grc">νεῦσις</foreign> is thus enunciated: Given a rectangle <m>ABCD</m>, let it be required to draw through <m>A</m> a straight line <m>AQR</m>, meeting <m>CD</m> in <m>Q</m> and <m>BC</m> produced in <m>R</m>, such that the intercept <m>QR</m> is equal to a given length, <m>k</m> suppose.
+        </p>
+
+        <p>
+            Suppose the problem solved, <m>QR</m> being equal to <m>k</m>. Draw <m>DP</m> parallel to <m>QR</m> and <m>RP</m> parallel to <m>CD</m>, meeting in <m>P</m>. Then, in the parallelogram <m>DR</m>, <m>DP = QR = k</m>.
+        </p>
+
+        <p>
+            Hence <m>P</m> lies on a <em>circle</em> with centre <m>D</m> and radius <m>k</m>.
+        </p>
+
+        <p>
+            Again, by Eucl. I. 43 relating to the complements of the parallelograms about the diagonal of the complete parallelogram,
+            <md>
+                <mrow>BC \,.\, CD \amp = BR \,.\, QD</mrow>
+                <mrow>\amp = PR \,.\, RB;</mrow>
+            </md>
+            <!-- page cxii (PDF 116) -->
+            and, since <m>BC \,.\, CD</m> is given, it follows that <m>P</m> lies on a <em>rectangular hyperbola</em> with <m>BR</m>, <m>BA</m> as asymptotes and passing through <m>D</m>.
+        </p>
+
+        <!-- Original: unnumbered figure, page cxii (PDF 116) -->
+        <figure xml:id="ch5-figure-6">
+            <caption/>
+            <image source="ch5-figure-6" width="40%">
+                <description><p>A rectangle <m>ABCD</m> drawn with <m>B</m> at the upper left, <m>A</m> lower left, <m>D</m> lower right and <m>C</m> upper right; <m>BC</m> is produced to the right through <m>R</m>, and <m>AD</m> a little beyond <m>D</m>. A line from <m>A</m> crosses <m>CD</m> at <m>Q</m> and meets <m>BC</m> produced at <m>R</m>. From <m>R</m> a vertical line runs down to <m>P</m>, and <m>D</m> is joined to <m>P</m>. A dotted horizontal line runs through <m>P</m> across the rectangle. An arc of the circle with centre <m>D</m> passes through <m>P</m>, and a branch of the hyperbola passes through <m>D</m> and <m>P</m>.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Therefore, to effect the construction, we have only to draw this rectangular hyperbola and the circle with centre <m>D</m> and radius equal to <m>k</m>. The intersection of the two curves gives the point <m>P</m>, and <m>R</m> is determined by drawing <m>PR</m> parallel to <m>DC</m>. Thus <m>AQR</m> is found.
+        </p>
+
+        <p>
+            [Though Pappus makes <m>ABCD</m> a <em>rectangle</em>, the construction applies equally if <m>ABCD</m> is any parallelogram.]
+        </p>
+
+        <p>
+            Now suppose <m>ABC</m> to be any acute angle which it is required to trisect. Let <m>AC</m> be perpendicular to <m>BC</m>. Complete the parallelogram <m>ADBC</m>, and produce <m>DA</m>.
+        </p>
+
+        <p>
+            Suppose the problem solved, and let the angle <m>CBE</m> be one-third of the angle <m>ABC</m>. Let <m>BE</m> meet <m>AC</m> in <m>E</m> and <m>DA</m> produced in <m>F</m>. Bisect <m>EF</m> in <m>H</m>, and join <m>AH</m>.
+        </p>
+
+        <p>
+            Then, since the angle <m>ABE</m> is equal to twice the angle <m>EBC</m> and, by parallels, the angles <m>EBC</m>, <m>EFA</m> are equal,
+            <md>
+                <mrow>\angle ABE = 2 \angle AFH = \angle AHB.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>AB = AH = HF,</mrow>
+            </md>
+            and
+            <md>
+                <mrow>EF \amp = 2HF</mrow>
+                <mrow>\amp = 2AB.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered figure, page cxii (PDF 116) -->
+        <figure xml:id="ch5-figure-7">
+            <caption/>
+            <image source="ch5-figure-7" width="47%">
+                <description><p>A rectangle <m>ADBC</m> standing upright, with <m>D</m> at the upper left, <m>A</m> upper right, <m>C</m> lower right and <m>B</m> lower left; <m>DA</m> is produced far to the right to <m>F</m>. <m>A</m> is joined to <m>B</m>. A line from <m>B</m> crosses <m>AC</m> at <m>E</m> and meets <m>DA</m> produced at <m>F</m>; <m>H</m> is its middle point between <m>E</m> and <m>F</m>, and <m>A</m> is joined to <m>H</m>. A dotted line from <m>C</m> runs parallel to <m>BF</m> up to a point <m>P</m> below <m>F</m>, and <m>FP</m> is dotted.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Hence, in order to trisect the angle <m>ABC</m>, we have only to solve the following <foreign xml:lang="grc">νεῦσις</foreign>: <em>Given the rectangle <m>ADBC</m> whose diagonal
+            <!-- page cxiii (PDF 117) -->
+            is <m>AB</m>, to draw through <m>B</m> a straight line <m>BEF</m>, meeting <m>AC</m> in <m>E</m> and <m>DA</m> produced in <m>F</m>, such that <m>EF</m> may be equal to twice <m>AB</m></em>; and this <foreign xml:lang="grc">νεῦσις</foreign> is solved in the manner just shown.
+        </p>
+
+        <p>
+            These methods of doubling the cube and trisecting any acute angle are seen to depend upon the application of one and the same <foreign xml:lang="grc">νεῦσις</foreign>, which may be stated in its most general form thus. <em>Given any two straight lines forming an angle and any fixed point which is not on either line, it is required to draw through the fixed point a straight line such that the portion of it intercepted between the fixed lines is equal to a given length.</em> If <m>AE</m>, <m>AC</m> be the fixed lines and <m>B</m> the fixed point, let the parallelogram <m>ACBD</m> be completed, and suppose that <m>BQR</m>, meeting <m>CA</m> in <m>Q</m> and <m>AE</m> in <m>R</m>, satisfies the conditions of the problem, so that <m>QR</m> is equal to the given length. If then the parallelogram <m>CQRP</m> is completed, we may regard <m>P</m> as an auxiliary point to be determined in order that the problem may be solved; and we have seen that <m>P</m> can be found as one of the points of intersection of (1) a circle with centre <m>C</m> and radius equal to <m>k</m>, the given length, and (2) the hyperbola which passes through <m>C</m> and has <m>DE</m>, <m>DB</m> for its asymptotes.
+        </p>
+
+        <!-- Original: unnumbered figure, page cxiii (PDF 117); printed within the sentence above, between "If AE, AC be" and "the fixed lines" -->
+        <figure xml:id="ch5-figure-8">
+            <caption/>
+            <image source="ch5-figure-8" width="38%">
+                <description><p>Two straight lines meeting at <m>A</m>: one horizontal, running from <m>D</m> through <m>A</m> and <m>R</m> to <m>E</m>, and one slanting, running from above <m>A</m> down through <m>Q</m> to <m>C</m>. <m>B</m> is the fixed point at the lower left, and <m>ACBD</m> is a parallelogram with <m>BD</m> parallel to <m>CA</m> and <m>BC</m> parallel to <m>DA</m>. The line <m>BQR</m> crosses <m>CA</m> at <m>Q</m> and meets <m>DE</m> at <m>R</m>. <m>CQRP</m> is a parallelogram, with <m>P</m> to the lower right of <m>R</m>.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            It remains only to consider some particular cases of the problem which do not require conics for their solution, but are <sq>plane</sq> problems requiring only the use of the straight line and circle.
+        </p>
+    </section>
+
+    <!-- Original: § 6 -->
+    <section xml:id="ch5-section-6">
+        <title/>
+
+        <p>
+            We know from Pappus that Apollonius occupied himself, in his two Books of <foreign xml:lang="grc">νεύσεις</foreign>, with problems of that type which were capable of solution by <sq><em>plane</em></sq> methods. As a matter of fact, the above <foreign xml:lang="grc">νεῦσις</foreign> reduces to a <sq>plane</sq> problem in the particular case where <m>B</m> lies on one of the bisectors of the angle between the two given straight lines, or (in other words) where the parallelogram <m>ACBD</m> is a rhombus or a square. Accordingly we find Pappus enunciating, as one of the <sq>plane</sq> cases which had
+            <!-- page cxiv (PDF 118) -->
+            been singled out for proof on account of their greater utility for many purposes, the following<!-- Original: footnote * --><fn>Pappus VII. p. 670.</fn>: Given a rhombus with one side produced, to fit into the exterior angle a straight line given in length and verging to the opposite angle; and he gives later on, in his lemmas to Apollonius' work, a theorem bearing on the problem with regard to the rhombus, and (after a preliminary lemma) a solution of the <foreign xml:lang="grc">νεῦσις</foreign> with reference to a square.
+        </p>
+
+        <p>
+            The question therefore arises, how did the Greek geometers discover these and other particular cases, where a problem which is in general <sq>solid,</sq> and therefore requires the use of conics (or a mechanical equivalent), becomes <sq>plane</sq>? Zeuthen is of opinion that they were probably discovered as the result of a study of the general solution by means of conics<!-- Original: footnote † --><fn><q><foreign xml:lang="de">Mit dieser selben Aufgabe ist nämlich ein wichtiges Beispiel dafür verknüpft, dass man bemüht war solche Fälle zu entdecken, in denen Aufgaben, zu deren Lösung im allgemeinen Kegelschnitte erforderlich sind, sich mittels Zirkel und Lineal lösen lassen. Da nun das Studium der allgemeinen Lösung durch Kegelschnitte das beste Mittel gewährt solche Fälle zu entdecken, so ist es ziemlich wahrscheinlich, dass man wirklich diesen Weg eingeschlagen hat.</foreign></q> Zeuthen, <foreign xml:lang="la"><em>op. cit.</em></foreign> p. 280.</fn>. I do not feel convinced of this, for the following reasons.
+        </p>
+
+        <p>
+            (1) The authenticated instances appear to be very rare in which we should be justified in assuming that the Greeks used the properties of conics, in the same way as we should combine and transform two Cartesian equations of the second degree, for the purpose of proving that the intersections of two conics also lie on certain circles or straight lines. It is true that we may reasonably infer that Apollonius discovered by a method of this sort his solution of the problem of doubling the cube where, in place of the parabola and rectangular hyperbola used by Menaechmus, he employs the same hyperbola along with the <em>circle</em> which passes through the points common to the hyperbola and parabola<!-- Original: footnote ‡ --><fn><pubtitle>Apollonius of Perga</pubtitle>, p. cxxv, cxxvi.</fn>; but in the only propositions contained in his conics which offer an opportunity for making a similar reduction<!-- Original: footnote § --><fn><foreign xml:lang="la"><em>Ibid.</em></foreign> p. cxxviii and pp. 182, 186 (<pubtitle>Conics</pubtitle>, V. 58, 62<!-- As printed: no closing parenthesis --></fn>, Apollonius does not make it, and is blamed by Pappus for not doing so. In the propositions referred to the feet of the normals to a parabola drawn from a given point are determined as the intersections of the parabola with a certain rectangular hyperbola, and Pappus objects
+            <!-- page cxv (PDF 119) -->
+            to this method as an instance of discovering the solution of a <sq>plane</sq> problem by means of conics<!-- Original: footnote * --><fn>Pappus IV. p. 270. Cf. <xref ref="ch5-p-classes-of-problems" text="custom">p. ciii</xref> above.</fn>, the objection having reference to the use of a <em>hyperbola</em> where the same points could be obtained as the intersections of the parabola with a certain <em>circle.</em> Now the proof of this latter fact would present no difficulty to Apollonius, and Pappus must have been aware that it would not; if therefore he objects in the circumstances to the use of the hyperbola, it is at least arguable that he would equally have objected had Apollonius brought in the hyperbola and used its properties for the purpose of proving the problem to be <sq>plane</sq> in the particular case.
+        </p>
+
+        <p>
+            (2) The solution of the general problem by means of conics brings in the auxiliary point <m>P</m> and the straight line <m>CP</m>. We should therefore naturally expect to find some trace of these in the particular solutions of the <foreign xml:lang="grc">νεῦσις</foreign> for a rhombus and square; but they do not appear in the corresponding demonstrations and figures given by Pappus.
+        </p>
+
+        <p>
+            Zeuthen considers that the <foreign xml:lang="grc">νεῦσις</foreign> with reference to a square was probably shown to be <sq>plane</sq> by means of the same investigation which showed that the more general case of the rhombus was also capable of solution with the help of the straight line and circle only, i.e. by a systematic study of the general solution by means of conics. This supposition seems to him more probable than the view that the discovery of the plane construction for the square may have been accidental; for (he says) if the same problem is treated solely by the aid of elementary geometrical expedients, the discovery that it is <sq>plane</sq> is by no means a simple matter<!-- Original: footnote † --><fn><q><foreign xml:lang="de">Die Ausführbarkeit kann dann auf die zuerst angedeutete Weise gefunden sein, die den allgemeinen Fall, wo der Winkel zwischen den gegebenen Geraden beliebig ist, in sich begreift. Dies scheint mir viel wahrscheinlicher als die Annahme, dass die Entdeckung dieser ebenen Konstruction zufällig sein sollte; denn wenn man dieselbe Aufgabe nur mittels rein elementar-geometrischer Hülfsmittel behandelt, so liegt die Entdeckung, dass sie eben ist, ziemlich fern.</foreign></q> Zeuthen, <foreign xml:lang="la"><em>op. cit.</em></foreign> p. 282.</fn>. Here, again, I am not convinced by Zeuthen's argument, as it seems to me that a simpler explanation is possible of the way in which the Greeks were led to the discovery that the particular <foreign xml:lang="grc">νεύσεις</foreign> were plane. They knew in the first place that the trisection of a <em>right angle</em> was a <sq>plane</sq> problem, and therefore that <em>half a right angle</em> could be trisected by means of the straight line and circle. It followed
+            <!-- page cxvi (PDF 120) -->
+            therefore that the corresponding <foreign xml:lang="grc">νεῦσις</foreign>, i.e. that for a square, was a <sq>plane</sq> problem in the particular case where the given length to which the required intercept was to be equal was double of the diagonal of the square. This fact would naturally suggest the question whether the problem was still plane if <m>k</m> had any other value; and, when once this question was thoroughly investigated, the proof that the problem was <sq>plane,</sq> and the solution of it, could hardly have evaded for long the pursuit of geometers so ingenious as the Greeks. This will, I think, be clear when the solution given by Pappus and reproduced below is examined. Again, after it had been proved that the <foreign xml:lang="grc">νεῦσις</foreign> with reference to a square was <sq>plane,</sq> what more natural than the further inquiry as to whether the intermediate case between that of the square and parallelogram, that of the rhombus, might perhaps be a <sq>plane</sq> problem?
+        </p>
+
+        <p>
+            As regards the actual solution of the plane <foreign xml:lang="grc">νεύσεις</foreign> with respect to the rhombus and square, i.e. the cases in general where the fixed point <m>B</m> lies on one of the bisectors of the angles between the two given straight lines, Zeuthen says that only in one of the cases have we a positive statement that the Greeks solved the <foreign xml:lang="grc">νεῦσις</foreign> by means of the circle and ruler, the case, namely, where <m>ACBD</m> is a <em>square</em><!-- Original: footnote * --><fn><q><foreign xml:lang="de">Indessen besitzen wir doch nur in einem einzelnen hierher gehörigen Falle eine positive Angabe darüber, dass die Griechen die Einschiebung mittels Zirkel und Lineal ausgeführt haben, wenn nämlich die gegebenen Geraden zugleich rechte Winkel bilden, <m>AIBC</m> also ein Quadrat wird.</foreign></q> Zeuthen, <foreign xml:lang="la"><em>op. cit.</em></foreign> p. 281.</fn>. This appears to be a misapprehension, for not only does Pappus mention the case of the rhombus as one of the plane <foreign xml:lang="grc">νεύσεις</foreign> which the Greeks had solved, but it is clear, from a proposition given by him later, how it was actually solved. The proposition is stated by Pappus to be <q>involved</q> (<foreign xml:lang="grc">παραθεωρούμενον</foreign>, meaning presumably <q>the subject of concurrent investigation</q>) in the 8th problem of Apollonius' first Book of <foreign xml:lang="grc">νεύσεις</foreign>, and is enunciated in the following form<!-- Original: footnote † --><fn>Pappus VII. p. 778.</fn>.
+        </p>
+
+        <!-- Original: unheaded proposition (italic), page cxvi (PDF 120), printed in the paragraph above -->
+        <theorem xml:id="ch5-theorem-rhombus">
+            <statement>
+                <p>
+                    Given a rhombus <m>AD</m> with diameter <m>BC</m> produced to <m>E</m>, if <m>EF</m> be a mean proportional between <m>BE</m>, <m>EC</m>, and if a circle be described with centre <m>E</m> and radius <m>EF</m> cutting <m>CD</m> in <m>K</m> and <m>AC</m> produced in <m>H</m>, <m>BKH</m> shall be a straight line.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The proof is as follows.
+        </p>
+
+        <p>
+            Let the circle cut <m>AC</m> in <m>L</m>, and join <m>HE</m>, <m>KE</m>, <m>LE</m>. Let <m>LK</m> meet <m>BC</m> in <m>M</m>.
+        </p>
+
+        <!-- page cxvii (PDF 121) -->
+        <p>
+            Since, from the property of the rhombus, the angles <m>LCM</m>, <m>KCM</m> are equal, and therefore <m>CL</m>, <m>CK</m> make equal angles with the diameter <m>FG</m> of the circle, it follows that <m>CL = CK</m>.
+        </p>
+
+        <!-- Original: unnumbered figure, page cxvii (PDF 121) -->
+        <figure xml:id="ch5-figure-9">
+            <caption/>
+            <image source="ch5-figure-9" width="54%">
+                <description><p>A rhombus <m>ABDC</m>, leaning to the right, with <m>A</m> at the upper left, <m>B</m> lower left, <m>D</m> lower right and <m>C</m> upper right; its diameter <m>BC</m> is produced to <m>E</m> and on to <m>G</m>. <m>AC</m> is produced to the right through <m>L</m>, <m>C</m> and <m>H</m>. A circle with centre <m>E</m> passes through <m>F</m> (on <m>BC</m>, with <m>FG</m> a diameter), <m>L</m> and <m>H</m> (on <m>AC</m> produced) and <m>K</m> (on <m>CD</m>). <m>BKH</m> is drawn as a straight line. <m>E</m> is joined to <m>L</m>, <m>K</m> and <m>H</m>; <m>LK</m> meets <m>BC</m> at <m>M</m>. Dotted lines run from <m>E</m> down to <m>N</m> on <m>KH</m>, and from <m>M</m> across to <m>N</m>.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Also <m>EK = EL</m>, and <m>CE</m> is common to the triangles <m>ECK</m>, <m>ECL</m>. Therefore the said triangles are equal in all respects, and
+            <md>
+                <mrow>\angle CKE = \angle CLE = \angle CHE.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, by hypothesis,
+            <md>
+                <mrow>EB : EF = EF : EC,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>EB : EK = EK : EC \qquad (\text{since } EF = EK),</mrow>
+            </md>
+            and the angle <m>CEK</m> is common to the triangles <m>BEK</m>, <m>KEC</m>; therefore the triangles <m>BEK</m>, <m>KEC</m> are similar, and
+            <md>
+                <mrow>\angle CBK \amp = \angle CKE</mrow>
+                <mrow>\amp = \angle CHE, \text{ from above.}</mrow>
+            </md>
+            Again,
+            <md>
+                <mrow>\angle HCE = \angle ACB = \angle BCK.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus in the triangles <m>CBK</m>, <m>CHE</m> two angles are equal respectively;
+            therefore
+            <md>
+                <mrow>\angle CEH = \angle CKB.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But, since <m>\angle CKE = \angle CHE</m>, from above, the points <m>K</m>, <m>C</m>, <m>E</m>, <m>H</m> are concyclic.
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\angle CEH + \angle CKH = (\text{two right angles}).</mrow>
+            </md>
+            Accordingly, since
+            <md>
+                <mrow>\angle CEH = \angle CKB,</mrow>
+            </md>
+            <md>
+                <mrow>\angle CKH + \angle CKB = (\text{two right angles}),</mrow>
+            </md>
+            and <m>BKH</m> is a straight line.
+        </p>
+
+        <!-- page cxviii (PDF 122) -->
+        <p>
+            Now the form of the proposition at once suggests that, in the 8th problem referred to, Apollonius had simply given a construction involving the drawing of a circle cutting <m>CD</m> and <m>AC</m> produced in the points <m>K</m>, <m>H</m> respectively, and Pappus' proof that <m>BKH</m> is a straight line is intended to prove that <em><m>HK</m> verges towards <m>B</m></em>, or (in other words) to verify that the construction given by Apollonius <em>solves a certain <foreign xml:lang="grc">νεῦσις</foreign> requiring <m>BKH</m> to be drawn so that <m>KH</m> is equal to a given length.</em>
+        </p>
+
+        <p>
+            The analysis leading to the construction must have been worked out somewhat as follows.
+        </p>
+
+        <p>
+            Suppose <m>BKH</m> drawn so that <m>KH</m> is equal to the given length <m>k</m>. Bisect <m>KH</m> at <m>N</m>, and draw <m>NE</m> at right angles to <m>KH</m> meeting <m>BC</m> produced in <m>E</m>.
+        </p>
+
+        <p>
+            Draw <m>KM</m> perpendicular to <m>BC</m> and produce it to meet <m>CA</m> in <m>L</m>. Then, from the property of the rhombus, the triangles <m>KCM</m>, <m>LCM</m> are equal in all respects.
+        </p>
+
+        <p>
+            Therefore <m>KM = ML</m>; and accordingly, if <m>MN</m> be joined, <m>MN</m>, <m>LH</m> are parallel.
+        </p>
+
+        <p>
+            Now, since the angles at <m>M</m>, <m>N</m> are right, a circle can be described about <m>EMKN</m>.
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>\angle CEK \amp = \angle MNK, \text{ in the same segment,}</mrow>
+                <mrow>\amp = \angle CHK, \text{ by parallels.}</mrow>
+            </md>
+            Hence a circle can be described about <m>CEHK</m>. It follows that
+            <md>
+                <mrow>\angle BCD \amp = \angle CEK + \angle CKE</mrow>
+                <mrow>\amp = \angle CHK + \angle CHE</mrow>
+                <mrow>\amp = \angle EHK = \angle EKH.<!-- the page shows a dot over this = (a speck); read as = --></mrow>
+            </md>
+            Therefore the triangles <m>EKH</m>, <m>DBC</m> are similar.
+        </p>
+
+        <p>
+            Lastly,
+            <md>
+                <mrow>\angle CKN = \angle CBK + \angle BCK;</mrow>
+            </md>
+            and, subtracting from these equals the equal angles <m>EKN</m>, <m>BCK</m> respectively, we have
+            <md>
+                <mrow>\angle EKC = \angle EBK.</mrow>
+            </md>
+            Hence the triangles <m>EBK</m>, <m>EKC</m> are similar, and
+            <md>
+                <mrow>BE : EK = EK : EC,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>BE \,.\, EC = EK^2.</mrow>
+            </md>
+            But, by similar triangles, <m>EK : KH = DC : CB</m>, and the ratio <m>DC : CB</m> is given, while <m>KH</m> is also given <m>(= k)</m>.
+            <!-- page cxix (PDF 123) -->
+            Therefore <m>EK</m> is given, and, in order to find <m>E</m>, we have only, in the Greek phrase, to <q>apply to <m>BC</m> a rectangle exceeding by a square figure and equal to the given area <m>EK^2</m>.</q>
+        </p>
+
+        <p>
+            Thus the construction given by Apollonius was clearly the following<!-- Original: footnote * --><fn>This construction was suggested to me by a careful examination of Pappus' proposition without other aid; but it is no new discovery. Samuel Horsley gives the same construction in his restoration of <pubtitle>Apollonii Pergaei Inclinationum libri duo</pubtitle> (Oxford, 1770); he explains, however, that he went astray in consequence of a mistake in the figure given in the MSS.<!-- printed in small capitals: mss. -->, and was unable to deduce the construction from Pappus's proposition until he was recalled to the right track by a solution of the same problem by Hugo d'Omerique. This solution appears in a work entitled, <pubtitle>Analysis geometrica, sive nova et vera methodus resolvendi tam problemata geometrica quam arithmeticas quaestiones</pubtitle>, published at Cadiz in 1698. D'Omerique's construction, which is practically identical with that of Apollonius, appears to have been evolved by means of an independent analysis of his own, since he makes no reference to Pappus, as he does in other cases where Pappus is drawn upon (e.g. when giving the construction for the case of the square attributed by Pappus to one Heraclitus). The construction differs from that given above only in the fact that the circle is merely used to determine the point <m>K</m>, after which <m>BK</m> is joined and produced to meet <m>AC</m> in <m>H</m>. Of other solutions of the same problem two may here be mentioned. (1) The solution contained in Marino Ghetaldi's posthumous work <pubtitle>De Resolutione et Compositione Mathematica Libri quinque</pubtitle> (Rome, 1630), and included among the solutions of other problems all purporting to be solved <q><foreign xml:lang="la">methodo qua antiqui utebantur</foreign>,</q> is, though geometrical, entirely different from that above given, being effected by means of a reduction of the problem to a simpler plane <foreign xml:lang="grc">νεῦσις</foreign> of the same character as that assumed by Hippocrates in his <pubtitle>Quadrature of lunes</pubtitle>. (2) Christian Huygens (<pubtitle>De circuli magnitudine inventa; accedunt problematum quorundam illustrium constructiones</pubtitle>, Lugduni Batavorum, 1654) gave a rather complicated solution, which may be described as a generalisation of Heraclitus' solution in the case of a square.</fn>.
+        </p>
+
+        <p>
+            <em>If <m>k</m> be the given length, take a straight line <m>p</m> such that</em>
+            <md>
+                <mrow>p : k = AB : BC.</mrow>
+            </md>
+            <em>Apply to <m>BC</m> a rectangle exceeding by a square figure and equal to the area <m>p^2</m>. Let <m>BE \,.\, EC</m> be this rectangle, and with <m>E</m> as centre and radius equal to <m>p</m> describe a circle cutting <m>AC</m> produced in <m>H</m> and <m>CD</m> in <m>K</m>.</em>
+        </p>
+
+        <p>
+            <m>HK</m> is then equal to <m>k</m>, and verges towards <m>B</m>, as proved by Pappus; the problem is therefore solved.
+        </p>
+
+        <p>
+            The construction used by Apollonius for the <sq>plane</sq> <foreign xml:lang="grc">νεῦσις</foreign> with reference to the rhombus having been thus restored by means of the theorem given by Pappus, we are enabled to understand the purpose
+            <!-- page cxx (PDF 124) -->
+            for which Pappus, while still on the subject of the <q>8th problem</q> of Apollonius, adds a solution for the particular case of the <em>square</em> (which he calls a <q>problem after Heraclitus</q>) with an introductory lemma. It seems clear that Apollonius did not treat the case of the square separately from the rhombus because the solution for the rhombus was equally applicable to the square, and this supposition is confirmed by the fact that, in setting out the main problems discussed in the <foreign xml:lang="grc">νεύσεις</foreign>, Pappus only mentions the rhombus and not the square. Being however acquainted with a solution by one Heraclitus of the <foreign xml:lang="grc">νεῦσις</foreign> relating to a square which was not on the same lines as that of Apollonius, while it was not applicable to the case of the rhombus, Pappus adds it as an alternative method for the square which is worth noting<!-- Original: footnote * --><fn>This view of the matter receives strong support from the following facts. In Pappus' summary (p. 670) of the contents of the <foreign xml:lang="grc">νεύσεις</foreign> of Apollonius <q>two cases</q> of the <foreign xml:lang="grc">νεῦσις</foreign> with reference to the rhombus are mentioned last among the particular problems given in the first of the two Books. As we have seen, one case (that given above) was the subject of the <q>8th problem</q> of Apollonius, and it is equally clear that the other case was dealt with in the <q>9th problem.</q> The other case is clearly that in which the line to be drawn through <m>B</m>, instead of crossing the exterior angle of the rhombus at <m>C</m>, lies across the angle <m>C</m> itself, i.e. meets <m>CA</m>, <m>CD</m> both produced. In the former case the solution of the problem is always possible whatever be the length of <m>k</m>; but in the second case clearly the problem is not capable of solution if <m>k</m>, the given length, is less than a certain minimum. Hence the problem requires a <foreign xml:lang="grc">διορισμός</foreign> to determine the minimum length of <m>k</m>. Accordingly we find Pappus giving, after the interposition of the case of the square, a <q>lemma useful for the <foreign xml:lang="grc">διορισμός</foreign> of the 9th problem,</q> which proves that, if <m>CH = CK</m> and <m>B</m> be the middle point of <m>HK</m>, then <m>HK</m> is the least straight line which can be drawn through <m>B</m> to meet <m>CH</m>, <m>CK</m>. Pappus adds that the <foreign xml:lang="grc">διορισμός</foreign> for the rhombus is then evident; if <m>HK</m> be the line drawn through <m>B</m> perpendicular to <m>CB</m> and meeting <m>CA</m>, <m>CD</m> produced in <m>H</m>, <m>K</m>, then, in order that the problem may admit of solution, the given length <m>k</m> must be not less than <m>HK</m>.<!-- the figure printed in this footnote (beside "The other case is clearly ... Accordingly we find Pappus giving, after") follows the paragraph as ch5-figure-10, since PreTeXt allows no figure in a footnote --></fn>. This is no doubt the explanation of the heading to the lemma prefixed to Heraclitus' problem which Hultsch found so much difficulty in explaining and put in brackets as an interpolation by a writer who misunderstood the figure and the object of the theorem. The words mean <q>Lemma useful for the [problem] with reference to squares taking the place of the rhombus</q> (literally <q>having the same property as the rhombus</q>), i.e. a lemma useful for Heraclitus' solution of the
+            <!-- page cxxi (PDF 125) -->
+            <foreign xml:lang="grc">νεῦσις</foreign> in the particular case of a square<!-- Original: footnote * --><fn>Hultsch translates the words <foreign xml:lang="grc">λῆμμα χρήσιμον εἰς τὸ ἐπὶ τετραγώνων ποιούντων τὰ αὐτὰ τῷ ῥόμβῳ</foreign> (p. 780) thus, <q><foreign xml:lang="la">Lemma utile ad <em>problema</em> de quadratis quorum summa rhombo aequalis est</foreign>,</q> and has a note in his Appendix (p. 1260) explaining what he supposes to be meant. The <sq>squares</sq> he takes to be the given square and the square on the given length of the intercept, and the rhombus to be one for which he indicates a construction but which is not shown in Pappus' figure. Thus he is obliged to translate <foreign xml:lang="grc">τῷ ῥόμβῳ</foreign> as <q><em>a</em> rhombus,</q> which is one objection to his interpretation, while <q>whose squares are equal</q> scarcely seems a possible rendering of <foreign xml:lang="grc">ποιούντων τὰ αὐτά</foreign>.</fn>. The lemma is as follows.
+        </p>
+
+        <!-- Original: unnumbered figure, page cxx (PDF 124), printed inside the footnote * of that page, at the right of its text -->
+        <figure xml:id="ch5-figure-10">
+            <caption/>
+            <image source="ch5-figure-10" width="17%">
+                <description><p>A rhombus <m>ABDC</m> with <m>A</m> and <m>C</m> on a horizontal line at the top, <m>B</m> and <m>D</m> on a horizontal line below them, and the diagonal <m>BC</m> drawn. <m>CA</m> is produced to the left to <m>H</m>, and <m>CD</m> is produced downwards to <m>K</m>; the straight line <m>HK</m> passes through <m>B</m>.</p></description>
+            </image>
+        </figure>
+
+        <!-- Original: unheaded lemma (italic), page cxxi (PDF 125) -->
+        <lemma xml:id="ch5-lemma-square">
+            <statement>
+                <p>
+                    <m>ABCD</m> being a square, suppose <m>BHE</m> drawn so as to meet <m>CD</m> in <m>H</m> and <m>AD</m> produced in <m>E</m>, and let <m>EF</m> be drawn perpendicular to <m>BE</m> meeting <m>BC</m> produced in <m>F</m>. To prove that
+                    <md>
+                        <mrow>CF^2 = BC^2 + HE^2.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            Suppose <m>EG</m> drawn parallel to <m>DC</m> meeting <m>CF</m> in <m>G</m>. Then since <m>BEF</m> is a right angle, the angles <m>HBC</m>, <m>FEG</m> are equal.
+        </p>
+
+        <!-- Original: unnumbered figure, page cxxi (PDF 125) -->
+        <figure xml:id="ch5-figure-11">
+            <caption/>
+            <image source="ch5-figure-11" width="37%">
+                <description><p>A square <m>ABCD</m> with <m>A</m> at the upper left, <m>D</m> upper right, <m>C</m> lower right and <m>B</m> lower left. <m>AD</m> is produced to the right to <m>E</m>, and <m>BC</m> to <m>G</m> and <m>F</m>, with <m>EG</m> vertical. The line <m>BE</m> crosses <m>CD</m> at <m>H</m>, and <m>E</m> is joined to <m>F</m>. A semicircle on <m>BF</m> as diameter passes through <m>E</m>, above <m>D</m>.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Therefore the triangles <m>BCH</m>, <m>EGF</m> are equal in all respects, and
+            <md>
+                <mrow>EF = BH.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now
+            <md>
+                <mrow>BF^2 = BE^2 + EF^2,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>BC \,.\, BF + BF \,.\, FC = BH \,.\, BE + BE \,.\, EH + EF^2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But, the angles <m>HCF</m>, <m>HEF</m> being right, the points <m>C</m>, <m>H</m>, <m>E</m>, <m>F</m> are concyclic, and therefore
+            <md>
+                <mrow>BC \,.\, BF = BH \,.\, BE.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Subtracting these equals, we have
+            <md>
+                <mrow>BF \,.\, FC \amp = BE \,.\, EH + EF^2</mrow>
+                <mrow>\amp = BE \,.\, EH + BH^2</mrow>
+                <mrow>\amp = BH \,.\, HE + EH^2 + BH^2</mrow>
+                <mrow>\amp = EB \,.\, BH + EH^2</mrow>
+                <mrow>\amp = FB \,.\, BC + EH^2.</mrow>
+            </md>
+        </p>
+
+        <!-- page cxxii (PDF 126) -->
+        <p>
+            Take away the common part <m>BC \,.\, CF</m>, and
+            <md>
+                <mrow>CF^2 = BC^2 + EH^2.</mrow>
+            </md>
+            Heraclitus' analysis and construction are now as follows.
+        </p>
+
+        <p>
+            Suppose that we have drawn <m>BHE</m> so that <m>HE</m> has a given length <m>k</m>.
+        </p>
+
+        <p>
+            Since
+            <md>
+                <mrow>CF^2 = BC^2 + EH^2, \text{ or } BC^2 + k^2,</mrow>
+            </md>
+            and <m>BC</m> and <m>k</m> are both given,
+            <md>
+                <mrow>CF \text{ is given, and therefore } BF \text{ is given.}</mrow>
+            </md>
+            Thus the semicircle on <m>BF</m> as diameter is given, and therefore also <m>E</m>, its intersection with the given line <m>ADE</m>; hence <m>BE</m> is given.
+        </p>
+
+        <p>
+            To effect the construction, we first find a square equal to the sum of the given square and the square on <m>k</m>. We then produce <m>BC</m> to <m>F</m> so that <m>CF</m> is equal to the side of the square so found. If a semicircle be now described on <m>BF</m> as diameter, it will pass above <m>D</m> (since <m>CF > CD</m>, and therefore <m>BC \,.\, CF > CD^2</m>), and will therefore meet <m>AD</m> produced in some point <m>E</m>.
+        </p>
+
+        <p>
+            Join <m>BE</m> meeting <m>CD</m> in <m>H</m>.
+        </p>
+
+        <p>
+            Then <m>HE = k</m>, and the problem is solved.
+        </p>
+    </section>
 </chapter>
