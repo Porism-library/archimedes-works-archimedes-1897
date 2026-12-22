@@ -133,7 +133,7 @@
             </md>
         </p>
         <p>
-            Now the perimeter of any polygon inscribed in the great circle is less than <m>\tfrac{44}{7}CO</m>. [Cf. <pubtitle>Measurement of a circle</pubtitle>, Prop. 3.]<!-- XREF: Measurement of a circle, Proposition 3 (measurement-circle-proposition-3) -->
+            Now the perimeter of any polygon inscribed in the great circle is less than <m>\tfrac{44}{7}CO</m>. [Cf. <pubtitle>Measurement of a circle</pubtitle>, <xref ref="measurement-circle-proposition-3" text="custom">Prop. 3</xref>.]
         </p>
         <p>
             Therefore

@@ -1,0 +1,10 @@
+entry: sand-reckoner
+decisions:
+  - pdf_page: 417
+    where: "p. 225, 'Now the perimeter of any polygon inscribed in the great circle is less than 44/7 CO. [Cf. Measurement of a circle, Prop. 3.]'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "Measurement of a circle is already transcribed with xml:id measurement-circle-proposition-3, so the XREF placeholder comment was replaced by an xref on 'Prop. 3'; printed words unchanged."
+summary: "The single finding was real: a cross-reference to an already-transcribed proposition left as an XREF comment; it is now an xref. No other changes."
