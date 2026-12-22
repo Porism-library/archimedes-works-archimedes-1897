@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Publication file.  The numbering mimics the original's levels where PreTeXt allows it. -->
+<publication>
+    <source>
+        <directories generated="../generated-assets"/>
+    </source>
+    <common>
+        <!-- Web pages: one page per chapter (or article), or one page per section, chosen per book. -->
+        <!-- PreTeXt counts parts as a level, so in a book with parts every level here is one higher. -->
+        <chunking level="2"/>
+    </common>
+    <numbering>
+        <divisions level="3"/>
+        <blocks level="2"/>
+        <equations level="2"/>
+        <figures level="2" distinct="yes"/>
+        <footnotes level="0"/>
+    </numbering>
+    <html>
+        <!-- A link at the foot of every page; xsl/porism-html.xsl adds the page and its entry to it. -->
+        <feedback href="https://github.com/porism-library/archimedes-works-archimedes-1897/issues/new?template=report.yml">Report a problem</feedback>
+    </html>
+    <latex>
+        <page>
+            <!-- Count the running head inside the 9in text block, so it sits a full inch below the page edge. -->
+            <geometry>includehead, top=1in, bottom=1in</geometry>
+        </page>
+    </latex>
+</publication>
