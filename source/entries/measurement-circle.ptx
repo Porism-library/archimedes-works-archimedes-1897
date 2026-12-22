@@ -1,7 +1,503 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="measurement-circle" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 91 (PDF 283) -->
     <title>Measurement of a circle</title>
+
+    <!-- Original: Proposition 1. -->
+    <proposition xml:id="measurement-circle-proposition-1">
+        <statement>
+            <p>
+                The area of any circle is equal to a right-angled triangle in which one of the sides about the right angle is equal to the radius, and the other to the circumference, of the circle.
+            </p>
+        </statement>
+    </proposition>
+
     <p>
-        Not yet transcribed (printed pages 91-98).
+        Let <m>ABCD</m> be the given circle, <m>K</m> the triangle described.
+    </p>
+
+    <!-- Original: unnumbered figure, page 91 (PDF 283) -->
+    <figure xml:id="measurement-circle-figure-squares">
+        <caption/>
+        <image source="measurement-circle-figure-1" width="75%">
+            <description>
+                <p>
+                    A circle through A, B, C, D with the inscribed square ABCD and centre O, the circumscribed square with corner T, the points of contact E and H on its sides next to T, the tangent FAG at A, the perpendicular ON from O on AE, and the sides of inscribed and circumscribed polygons. Below, a long right-angled triangle K.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then, if the circle is not equal to <m>K</m>, it must be either greater or less.
+    </p>
+    <p>
+        I. If possible, let the circle be greater than <m>K</m>.
+    </p>
+    <p>
+        Inscribe a square <m>ABCD</m>, bisect the arcs <m>AB</m>, <m>BC</m>, <m>CD</m>, <m>DA</m>, then bisect (if necessary) the halves, and so on, until the sides of the inscribed polygon whose angular points are the points of division subtend segments whose sum is less than the excess of the area of the circle over <m>K</m>.
+    </p>
+    <!-- page 92 (PDF 284) -->
+    <p>
+        Thus the area of the polygon is greater than <m>K</m>.
+    </p>
+    <p>
+        Let <m>AE</m> be any side of it, and <m>ON</m> the perpendicular on <m>AE</m> from the centre <m>O</m>.
+    </p>
+    <p>
+        Then <m>ON</m> is less than the radius of the circle and therefore less than one of the sides about the right angle in <m>K</m>. Also the perimeter of the polygon is less than the circumference of the circle, i.e. less than the other side about the right angle in <m>K</m>.
+    </p>
+    <p>
+        Therefore the area of the polygon is less than <m>K</m>; which is inconsistent with the hypothesis.
+    </p>
+    <p>
+        Thus the area of the circle is not greater than <m>K</m>.
+    </p>
+    <p>
+        II. If possible, let the circle be less than <m>K</m>.
+    </p>
+    <p>
+        Circumscribe a square, and let two adjacent sides, touching the circle in <m>E</m>, <m>H</m>, meet in <m>T</m>. Bisect the arcs between adjacent points of contact and draw the tangents at the points of bisection. Let <m>A</m> be the middle point of the arc <m>EH</m>, and <m>FAG</m> the tangent at <m>A</m>.
+    </p>
+    <p>
+        Then the angle <m>TAG</m> is a right angle.
+    </p>
+    <p>
+        Therefore
+        <md>
+            <mrow>TG \amp \gt GA</mrow>
+            <mrow>\amp \gt GH.</mrow>
+        </md>
+    </p>
+    <p>
+        It follows that the triangle <m>FTG</m> is greater than half the area <m>TEAH</m>.
+    </p>
+    <p>
+        Similarly, if the arc <m>AH</m> be bisected and the tangent at the point of bisection be drawn, it will cut off from the area <m>GAH</m> more than one-half.
+    </p>
+    <p>
+        Thus, by continuing the process, we shall ultimately arrive at a circumscribed polygon such that the spaces intercepted between it and the circle are together less than the excess of <m>K</m> over the area of the circle.
+    </p>
+    <p>
+        Thus the area of the polygon will be less than <m>K</m>.
+    </p>
+    <p>
+        Now, since the perpendicular from <m>O</m> on any side of the polygon is equal to the radius of the circle, while the perimeter of the polygon is greater than the circumference of the circle, it follows that the area of the polygon is greater than the triangle <m>K</m>; which is impossible.
+    </p>
+    <!-- page 93 (PDF 285) -->
+    <p>
+        Therefore the area of the circle is not less than <m>K</m>.
+    </p>
+    <p>
+        Since then the area of the circle is neither greater nor less than <m>K</m>, it is equal to it.
+    </p>
+
+    <!-- Original: Proposition 2. -->
+    <proposition xml:id="measurement-circle-proposition-2">
+        <statement>
+            <p>
+                The area of a circle is to the square on its diameter as 11 to 14.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        [The text of this proposition is not satisfactory, and Archimedes cannot have placed it before <xref ref="measurement-circle-proposition-3" text="custom">Proposition 3</xref>, as the approximation depends upon the result of that proposition.]
+    </p>
+
+    <!-- Original: Proposition 3. -->
+    <proposition xml:id="measurement-circle-proposition-3">
+        <statement>
+            <p>
+                The ratio of the circumference of any circle to its diameter is less than <m>3\tfrac{1}{7}</m> but greater than <m>3\tfrac{10}{71}</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        [In view of the interesting questions arising out of the arithmetical content of this proposition of Archimedes, it is necessary, in reproducing it, to distinguish carefully the actual steps set out in the text as we have it from the intermediate steps (mostly supplied by Eutocius) which it is convenient to put in for the purpose of making the proof easier to follow. Accordingly all the steps not actually appearing in the text have been enclosed in square brackets, in order that it may be clearly seen how far Archimedes omits actual calculations and only gives results. It will be observed that he gives two fractional approximations to <m>\sqrt{3}</m> (one being less and the other greater than the real value) without any explanation as to how he arrived at them; and in like manner approximations to the square roots of several large numbers which are not complete squares are merely stated. These various approximations and the machinery of Greek arithmetic in general will be found discussed in the Introduction, <xref ref="ch4" text="custom">Chapter IV</xref>.]
+    </p>
+    <p>
+        I. Let <m>AB</m> be the diameter of any circle, <m>O</m> its centre, <m>AC</m> the tangent at <m>A</m>; and let the angle <m>AOC</m> be one-third of a right angle.
+    </p>
+    <!-- page 94 (PDF 286) -->
+    <p>
+        Then
+        <!-- Original: (1) -->
+        <md xml:id="measurement-circle-equation-i-1">
+            OA : AC\,[= \sqrt{3} : 1] \gt 265 : 153, \tag{1}
+        </md>
+        and
+        <!-- Original: (2) -->
+        <md xml:id="measurement-circle-equation-i-2">
+            OC : CA\,[= 2 : 1] = 306 : 153. \tag{2}
+        </md>
+    </p>
+    <p>
+        <em>First,</em> draw <m>OD</m> bisecting the angle <m>AOC</m> and meeting <m>AC</m> in <m>D</m>.
+    </p>
+    <p>
+        Now
+        <md>
+            <mrow>CO : OA = CD : DA, \qquad \text{[Eucl. VI. 3]}</mrow>
+        </md>
+        so that
+        <md>
+            <mrow>[CO + OA : OA = CA : DA,\ \text{or}]</mrow>
+        </md>
+        <md>
+            <mrow>CO + OA : CA = OA : AD.</mrow>
+        </md>
+    </p>
+    <p>
+        Therefore [by <xref ref="measurement-circle-equation-i-1" text="custom">(1)</xref> and <xref ref="measurement-circle-equation-i-2" text="custom">(2)</xref>]
+        <!-- Original: (3) -->
+        <md xml:id="measurement-circle-equation-i-3">
+            OA : AD \gt 571 : 153. \tag{3}
+        </md>
+    </p>
+    <p>
+        Hence
+        <md>
+            <mrow>OD^2 : AD^2 \amp \,[= (OA^2 + AD^2) : AD^2</mrow>
+            <mrow>\amp \gt (571^2 + 153^2) : 153^2]</mrow>
+            <mrow>\amp \gt 349450 : 23409,</mrow>
+        </md>
+        so that
+        <!-- Original: (4) -->
+        <md xml:id="measurement-circle-equation-i-4">
+            OD : DA \gt 591\tfrac{1}{8} : 153. \tag{4}
+        </md>
+    </p>
+
+    <!-- Original: unnumbered figure, page 94 (PDF 286) -->
+    <figure xml:id="measurement-circle-figure-tangent">
+        <caption/>
+        <image source="measurement-circle-figure-2" width="85%">
+            <description>
+                <p>
+                    A vertical tangent line through A, carrying the points C, D, E, F, G, A, H from top to bottom, with an arc of the circle through A; the centre O on the horizontal line AOB, and the lines OC, OD, OE, OF, OG and OH drawn from O to the tangent.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        <em>Secondly,</em> let <m>OE</m> bisect the angle <m>AOD</m>, meeting <m>AD</m> in <m>E</m>.
+    </p>
+    <p>
+        [Then
+        <md>
+            <mrow>DO : OA = DE : EA,</mrow>
+        </md>
+        so that
+        <md>
+            <mrow>DO + OA : DA = OA : AE.]</mrow>
+        </md>
+    </p>
+    <p>
+        Therefore
+        <md>
+            <mrow>OA : AE \amp \,[\gt (591\tfrac{1}{8} + 571) : 153,\ \text{by (3) and (4)}]</mrow>
+            <!-- Original: (5) -->
+            <mrow xml:id="measurement-circle-equation-i-5">\amp \gt 1162\tfrac{1}{8} : 153. \tag{5}</mrow>
+        </md>
+    </p>
+    <!-- page 95 (PDF 287) -->
+    <p>
+        [It follows that
+        <md>
+            <mrow>OE^2 : EA^2 \amp \gt \{(1162\tfrac{1}{8})^2 + 153^2\} : 153^2</mrow>
+            <mrow>\amp \gt (1350534\tfrac{33}{64} + 23409) : 23409</mrow>
+            <mrow>\amp \gt 1373943\tfrac{33}{64} : 23409.]</mrow>
+        </md>
+    </p>
+    <p>
+        Thus
+        <!-- Original: (6) -->
+        <md xml:id="measurement-circle-equation-i-6">
+            OE : EA \gt 1172\tfrac{1}{8} : 153. \tag{6}
+        </md>
+    </p>
+    <p>
+        <em>Thirdly,</em> let <m>OF</m> bisect the angle <m>AOE</m> and meet <m>AE</m> in <m>F</m>.
+    </p>
+    <p>
+        We thus obtain the result [corresponding to <xref ref="measurement-circle-equation-i-3" text="custom">(3)</xref> and <xref ref="measurement-circle-equation-i-5" text="custom">(5)</xref> above] that
+        <md>
+            <mrow>OA : AF \amp \,[\gt (1162\tfrac{1}{8} + 1172\tfrac{1}{8}) : 153]</mrow>
+            <!-- Original: (7) -->
+            <mrow xml:id="measurement-circle-equation-i-7">\amp \gt 2334\tfrac{1}{4} : 153. \tag{7}</mrow>
+        </md>
+    </p>
+    <p>
+        [Therefore
+        <md>
+            <mrow>OF^2 : FA^2 \amp \gt \{(2334\tfrac{1}{4})^2 + 153^2\} : 153^2</mrow>
+            <mrow>\amp \gt 5472132\tfrac{1}{16} : 23409.]</mrow>
+        </md>
+    </p>
+    <p>
+        Thus
+        <!-- Original: (8) -->
+        <md xml:id="measurement-circle-equation-i-8">
+            OF : FA \gt 2339\tfrac{1}{4} : 153. \tag{8}
+        </md>
+    </p>
+    <p>
+        <em>Fourthly,</em> let <m>OG</m> bisect the angle <m>AOF</m>, meeting <m>AF</m> in <m>G</m>.
+    </p>
+    <p>
+        We have then
+        <md>
+            <mrow>OA : AG \amp \,[\gt (2334\tfrac{1}{4} + 2339\tfrac{1}{4}) : 153,\ \text{by means of (7) and (8)}]</mrow>
+            <mrow>\amp \gt 4673\tfrac{1}{2} : 153.</mrow>
+        </md>
+    </p>
+    <p>
+        Now the angle <m>AOC</m>, which is one-third of a right angle, has been bisected four times, and it follows that
+        <md>
+            <mrow>\angle AOG = \tfrac{1}{48}\ \text{(a right angle)}.</mrow>
+        </md>
+    </p>
+    <p>
+        Make the angle <m>AOH</m> on the other side of <m>OA</m> equal to the angle <m>AOG</m>, and let <m>GA</m> produced meet <m>OH</m> in <m>H</m>.
+    </p>
+    <p>
+        Then
+        <md>
+            <mrow>\angle GOH = \tfrac{1}{24}\ \text{(a right angle)}.</mrow>
+        </md>
+    </p>
+    <p>
+        Thus <m>GH</m> is one side of a regular polygon of 96 sides circumscribed to the given circle.
+    </p>
+    <p>
+        And, since
+        <md>
+            <mrow>OA : AG \gt 4673\tfrac{1}{2} : 153,</mrow>
+        </md>
+        while
+        <md>
+            <mrow>AB = 2OA, \quad GH = 2AG,</mrow>
+        </md>
+        it follows that
+        <md>
+            <mrow>AB : \text{(perimeter of polygon of 96 sides)} \amp \,[\gt 4673\tfrac{1}{2} : 153 \times 96]</mrow>
+            <mrow>\amp \gt 4673\tfrac{1}{2} : 14688.</mrow>
+        </md>
+    </p>
+    <!-- page 96 (PDF 288) -->
+    <p>
+        But
+        <md>
+            <mrow>\frac{14688}{4673\frac{1}{2}} \amp = 3 + \frac{667\frac{1}{2}}{4673\frac{1}{2}}</mrow>
+            <mrow>\amp \left[\lt 3 + \frac{667\frac{1}{2}}{4672\frac{1}{2}}\right]</mrow>
+            <mrow>\amp \lt 3\tfrac{1}{7}.</mrow>
+        </md>
+    </p>
+    <p>
+        Therefore the circumference of the circle (being less than the perimeter of the polygon) is <em>a fortiori</em> less than <m>3\tfrac{1}{7}</m> times the diameter <m>AB</m>.
+    </p>
+    <p>
+        II. Next let <m>AB</m> be the diameter of a circle, and let <m>AC</m>, meeting the circle in <m>C</m>, make the angle <m>CAB</m> equal to one-third of a right angle. Join <m>BC</m>.
+    </p>
+    <p>
+        Then
+        <md>
+            <mrow>AC : CB\,[= \sqrt{3} : 1] \lt 1351 : 780.</mrow>
+        </md>
+    </p>
+    <p>
+        <em>First,</em> let <m>AD</m> bisect the angle <m>BAC</m> and meet <m>BC</m> in <m>d</m> and the circle in <m>D</m>. Join <m>BD</m>.
+    </p>
+    <p>
+        Then
+        <md>
+            <mrow>\angle BAD \amp = \angle dAC</mrow>
+            <mrow>\amp = \angle dBD,</mrow>
+        </md>
+        and the angles at <m>D</m>, <m>C</m> are both right angles.
+    </p>
+    <p>
+        It follows that the triangles <m>ADB</m>, <m>[ACd]</m>, <m>BDd</m> are similar.
+    </p>
+
+    <!-- Original: unnumbered figure, page 96 (PDF 288) -->
+    <figure xml:id="measurement-circle-figure-semicircle">
+        <caption/>
+        <image source="measurement-circle-figure-3" width="80%">
+            <description>
+                <p>
+                    A semicircle on the diameter BA with centre O; on the arc, from C down towards B, the points C, D, E, F, G. The lines AC, AD, AE, AF, AG are drawn from A; BC is joined, and AD meets BC in d. The lines BD, BE, BF, BG are joined.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>AD : DB \amp = BD : Dd</mrow>
+            <mrow>\amp [= AC : Cd]</mrow>
+            <mrow>\amp = AB : Bd \qquad \text{[Eucl. VI. 3]}</mrow>
+            <mrow>\amp = AB + AC : Bd + Cd</mrow>
+            <mrow>\amp = AB + AC : BC</mrow>
+        </md>
+        or
+        <md>
+            <mrow>BA + AC : BC = AD : DB.</mrow>
+        </md>
+    </p>
+    <!-- page 97 (PDF 289) -->
+    <p>
+        [But
+        <md>
+            <mrow>AC : CB \lt 1351 : 780,\ \text{from above,}</mrow>
+        </md>
+        while
+        <md>
+            <mrow>BA : BC \amp = 2 : 1</mrow>
+            <mrow>\amp = 1560 : 780.]</mrow>
+        </md>
+    </p>
+    <p>
+        Therefore
+        <!-- Original: (1) -->
+        <md xml:id="measurement-circle-equation-ii-1">
+            AD : DB \lt 2911 : 780. \tag{1}
+        </md>
+    </p>
+    <p>
+        [Hence
+        <md>
+            <mrow>AB^2 : BD^2 \amp \lt (2911^2 + 780^2) : 780^2</mrow>
+            <mrow>\amp \lt 9082321 : 608400.]</mrow>
+        </md>
+    </p>
+    <p>
+        Thus
+        <!-- Original: (2) -->
+        <md xml:id="measurement-circle-equation-ii-2">
+            AB : BD \lt 3013\tfrac{3}{4} : 780. \tag{2}
+        </md>
+    </p>
+    <p>
+        <em>Secondly,</em> let <m>AE</m> bisect the angle <m>BAD</m>, meeting the circle in <m>E</m>; and let <m>BE</m> be joined.
+    </p>
+    <p>
+        Then we prove, in the same way as before, that
+        <md>
+            <mrow>AE : EB \amp \,[= BA + AD : BD</mrow>
+            <mrow>\amp \lt (3013\tfrac{3}{4} + 2911) : 780,\ \text{by (1) and (2)}]</mrow>
+            <mrow>\amp \lt 5924\tfrac{3}{4} : 780</mrow>
+            <mrow>\amp \lt 5924\tfrac{3}{4} \times \tfrac{4}{13} : 780 \times \tfrac{4}{13}</mrow>
+            <!-- Original: (3) -->
+            <mrow xml:id="measurement-circle-equation-ii-3">\amp \lt 1823 : 240. \tag{3}</mrow>
+        </md>
+    </p>
+    <p>
+        [Hence
+        <md>
+            <mrow>AB^2 : BE^2 \amp \lt (1823^2 + 240^2) : 240^2</mrow>
+            <mrow>\amp \lt 3380929 : 57600.]</mrow>
+        </md>
+    </p>
+    <p>
+        Therefore
+        <!-- Original: (4) -->
+        <md xml:id="measurement-circle-equation-ii-4">
+            AB : BE \lt 1838\tfrac{9}{11} : 240. \tag{4}
+        </md>
+    </p>
+    <p>
+        <em>Thirdly,</em> let <m>AF</m> bisect the angle <m>BAE</m>, meeting the circle in <m>F</m>.
+    </p>
+    <p>
+        Thus
+        <md>
+            <mrow>AF : FB \amp \,[= BA + AE : BE</mrow>
+            <mrow>\amp \lt 3661\tfrac{9}{11} : 240,\ \text{by (3) and (4)}]</mrow>
+            <mrow>\amp \lt 3661\tfrac{9}{11} \times \tfrac{11}{40} : 240 \times \tfrac{11}{40}</mrow>
+            <!-- Original: (5) -->
+            <mrow xml:id="measurement-circle-equation-ii-5">\amp \lt 1007 : 66. \tag{5}</mrow>
+        </md>
+    </p>
+    <p>
+        [It follows that
+        <md>
+            <mrow>AB^2 : BF^2 \amp \lt (1007^2 + 66^2) : 66^2</mrow>
+            <mrow>\amp \lt 1018405 : 4356.]</mrow>
+        </md>
+    </p>
+    <p>
+        Therefore
+        <!-- Original: (6) -->
+        <md xml:id="measurement-circle-equation-ii-6">
+            AB : BF \lt 1009\tfrac{1}{6} : 66. \tag{6}
+        </md>
+    </p>
+    <p>
+        <em>Fourthly,</em> let the angle <m>BAF</m> be bisected by <m>AG</m> meeting the circle in <m>G</m>.
+    </p>
+    <p>
+        Then
+        <md>
+            <mrow>AG : GB \amp \,[= BA + AF : BF]</mrow>
+            <mrow>\amp \lt 2016\tfrac{1}{6} : 66,\ \text{by (5) and (6)}.</mrow>
+        </md>
+    </p>
+    <!-- page 98 (PDF 290) -->
+    <p>
+        [And
+        <md>
+            <mrow>AB^2 : BG^2 \amp \lt \{(2016\tfrac{1}{6})^2 + 66^2\} : 66^2</mrow>
+            <mrow>\amp \lt 4069284\tfrac{1}{36} : 4356.]</mrow>
+        </md>
+    </p>
+    <p>
+        Therefore
+        <md>
+            <mrow>AB : BG \lt 2017\tfrac{1}{4} : 66,</mrow>
+        </md>
+        whence
+        <!-- Original: (7) -->
+        <md xml:id="measurement-circle-equation-ii-7">
+            BG : AB \gt 66 : 2017\tfrac{1}{4}. \tag{7}
+        </md>
+    </p>
+    <p>
+        [Now the angle <m>BAG</m> which is the result of the fourth bisection of the angle <m>BAC</m>, or of one-third of a right angle, is equal to one-fortyeighth of a right angle.
+    </p>
+    <p>
+        Thus the angle subtended by <m>BG</m> at the centre is
+        <md>
+            <mrow>\tfrac{1}{24}\ \text{(a right angle)}.]</mrow>
+        </md>
+    </p>
+    <p>
+        Therefore <m>BG</m> is a side of a regular inscribed polygon of 96 sides.
+    </p>
+    <p>
+        It follows from <xref ref="measurement-circle-equation-ii-7" text="custom">(7)</xref> that
+        <md>
+            <mrow>\text{(perimeter of polygon)} : AB \amp \,[\gt 96 \times 66 : 2017\tfrac{1}{4}]</mrow>
+            <mrow>\amp \gt 6336 : 2017\tfrac{1}{4}.</mrow>
+        </md>
+    </p>
+    <p>
+        And
+        <md>
+            <mrow>\frac{6336}{2017\frac{1}{4}} \gt 3\tfrac{10}{71}.</mrow>
+        </md>
+    </p>
+    <p>
+        Much more then is the circumference of the circle greater than <m>3\tfrac{10}{71}</m> times the diameter.
+    </p>
+    <p>
+        Thus the ratio of the circumference to the diameter
+        <md>
+            <mrow>\lt 3\tfrac{1}{7}\ \text{but} \gt 3\tfrac{10}{71}.</mrow>
+        </md>
     </p>
 </chapter>
