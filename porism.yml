@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: archimedes-works-archimedes-1897
+scan: {provider: internet-archive, provider_id: "worksofarchimede00arch", sha256: 146476e580719fa8388194da7ecbbeb8be23170e00960ff4e8d2858e56a82a7e}
