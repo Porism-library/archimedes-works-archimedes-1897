@@ -1,7 +1,747 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: ON THE EQUILIBRIUM OF PLANES / OR / THE CENTRES OF GRAVITY OF PLANES. / BOOK I. (followed by a short rule) -->
 <chapter xml:id="equilibrium-planes-1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On the equilibrium of planes or the centres of gravity of planes, Book I</title>
+
+    <!-- page 189 (PDF 381) -->
+    <!-- Original: the postulates, a numbered list 1-7 inside one quotation; "POSTULATE" in small capitals -->
+    <p xml:id="equilibrium-planes-1-postulates">
+        <lq/>I postulate the following:
+        <ol marker="1.">
+            <li xml:id="equilibrium-planes-1-post-1">
+                Equal weights at equal distances are in equilibrium, and equal weights at unequal distances are not in equilibrium but incline towards the weight which is at the greater distance.
+            </li>
+            <li xml:id="equilibrium-planes-1-post-2">
+                If, when weights at certain distances are in equilibrium, something be added to one of the weights, they are not in equilibrium but incline towards that weight to which the addition was made.
+            </li>
+            <li xml:id="equilibrium-planes-1-post-3">
+                Similarly, if anything be taken away from one of the weights, they are not in equilibrium but incline towards the weight from which nothing was taken.
+            </li>
+            <li xml:id="equilibrium-planes-1-post-4">
+                When equal and similar plane figures coincide if applied to one another, their centres of gravity similarly coincide.
+            </li>
+            <li xml:id="equilibrium-planes-1-post-5">
+                In figures which are unequal but similar the centres of gravity will be similarly situated. By points similarly situated in relation to similar figures I mean points such that, if straight lines be drawn from them to the equal angles, they make equal angles with the corresponding sides.
+            </li>
+            <!-- page 190 (PDF 382) -->
+            <li xml:id="equilibrium-planes-1-post-6">
+                If magnitudes at certain distances be in equilibrium, (other) magnitudes equal to them will also be in equilibrium at the same distances.
+            </li>
+            <li xml:id="equilibrium-planes-1-post-7">
+                In any figure whose perimeter is concave in (one and) the same direction the centre of gravity must be within the figure.<rq/>
+            </li>
+        </ol>
+    </p>
+
+    <!-- Original: Proposition 1. -->
+    <proposition xml:id="equilibrium-planes-1-prop-1">
+        <statement>
+            <p>
+                Weights which balance at equal distances are equal.
+            </p>
+        </statement>
+    </proposition>
+
     <p>
-        Not yet transcribed (printed pages 189-202).
+        For, if they are unequal, take away from the greater the difference between the two. The remainders will then not balance [<xref ref="equilibrium-planes-1-post-3" text="custom"><em>Post.</em> 3</xref>]; which is absurd.
+    </p>
+
+    <p>
+        Therefore the weights cannot be unequal.
+    </p>
+
+    <!-- Original: Proposition 2. -->
+    <proposition xml:id="equilibrium-planes-1-prop-2">
+        <statement>
+            <p>
+                Unequal weights at equal distances will not balance but will incline towards the greater weight.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For take away from the greater the difference between the two. The equal remainders will therefore balance [<xref ref="equilibrium-planes-1-post-1" text="custom"><em>Post.</em> 1</xref>]. Hence, if we add the difference again, the weights will not balance but incline towards the greater [<xref ref="equilibrium-planes-1-post-2" text="custom"><em>Post.</em> 2</xref>].
+    </p>
+
+    <!-- Original: Proposition 3. -->
+    <proposition xml:id="equilibrium-planes-1-prop-3">
+        <statement>
+            <p>
+                Unequal weights will balance at unequal distances, the greater weight being at the lesser distance.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>A</m>, <m>B</m> be two unequal weights (of which <m>A</m> is the greater) balancing about <m>C</m> at distances <m>AC</m>, <m>BC</m> respectively.
+    </p>
+
+    <figure xml:id="equilibrium-planes-1-fig-1">
+        <caption/>
+        <image source="equilibrium-planes-1-figure-1" width="74%">
+            <description>
+                <p>Two upright rectangles standing for the weights, a larger one on the left and a narrower one on the right. A horizontal line runs from the point <m>A</m>, inside the left rectangle, to the point <m>B</m>, inside the right rectangle; the point <m>C</m> is marked on it with a short tick, nearer to <m>A</m> than to <m>B</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then shall <m>AC</m> be less than <m>BC</m>. For, if not, take away from <m>A</m> the weight <m>(A - B.)</m><!-- As printed: the period stands inside the parenthesis. --> The remainders will then incline
+        <!-- page 191 (PDF 383) -->
+        towards <m>B</m> [<xref ref="equilibrium-planes-1-post-3" text="custom"><em>Post.</em> 3</xref>]. But this is impossible, for (1) if <m>AC = CB</m>, the equal remainders will balance, or (2) if <m>AC > CB</m>, they will incline towards <m>A</m> at the greater distance [<xref ref="equilibrium-planes-1-post-1" text="custom"><em>Post.</em> 1</xref>].
+    </p>
+
+    <p>
+        Hence <m>AC \lt CB</m>.
+    </p>
+
+    <p>
+        <em>Conversely</em>, if the weights balance, and <m>AC \lt CB</m>, then <m>A > B</m>.
+    </p>
+
+    <!-- Original: Proposition 4. -->
+    <proposition xml:id="equilibrium-planes-1-prop-4">
+        <statement>
+            <p>
+                If two equal weights have not the same centre of gravity, the centre of gravity of both taken together is at the middle point of the line joining their centres of gravity.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        [Proved from <xref ref="equilibrium-planes-1-prop-3" text="custom">Prop. 3</xref> by <em>reductio ad absurdum</em>. Archimedes assumes that the centre of gravity of both together is on the straight line joining the centres of gravity of each, saying that this had been proved before (<foreign xml:lang="grc">προδέδεικται</foreign>). The allusion is no doubt to the lost treatise <pubtitle>On levers</pubtitle> (<foreign xml:lang="grc">περὶ ζυγῶν</foreign>).]
+    </p>
+
+    <!-- Original: Proposition 5. -->
+    <proposition xml:id="equilibrium-planes-1-prop-5">
+        <statement>
+            <p>
+                If three equal magnitudes have their centres of gravity on a straight line at equal distances, the centre of gravity of the system will coincide with that of the middle magnitude.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        [This follows immediately from <xref ref="equilibrium-planes-1-prop-4" text="custom">Prop. 4</xref>.]
+    </p>
+
+    <!-- Original: Cor 1. (as printed, with no period after "Cor") -->
+    <corollary xml:id="equilibrium-planes-1-prop-5-cor-1">
+        <statement>
+            <p>
+                The same is true of any odd number of magnitudes if those which are at equal distances from the middle one are equal, while the distances between their centres of gravity are equal.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Cor. 2. -->
+    <corollary xml:id="equilibrium-planes-1-prop-5-cor-2">
+        <statement>
+            <p>
+                If there be an even number of magnitudes with their centres of gravity situated at equal distances on one straight line, and if the two middle ones be equal, while those which are equidistant from them (on each side) are equal respectively, the centre of gravity of the system is the middle point of the line joining the centres of gravity of the two middle ones.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- page 192 (PDF 384) -->
+    <!-- Original: Propositions 6, 7. -->
+    <proposition xml:id="equilibrium-planes-1-prop-6-7">
+        <statement>
+            <p>
+                Two magnitudes, whether commensurable [<xref ref="equilibrium-planes-1-prop-6" text="custom">Prop. 6</xref>] or incommensurable [<xref ref="equilibrium-planes-1-prop-7" text="custom">Prop. 7</xref>], balance at distances reciprocally proportional to the magnitudes.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: I. (the case of Prop. 6) -->
+    <p xml:id="equilibrium-planes-1-prop-6">
+        I. Suppose the magnitudes <m>A</m>, <m>B</m> to be commensurable, and the points <m>A</m>, <m>B</m> to be their centres of gravity. Let <m>DE</m> be a straight line so divided at <m>C</m> that
+        <md>
+            <mrow>A : B = DC : CE.</mrow>
+        </md>
+    </p>
+
+    <p>
+        We have then to prove that, if <m>A</m> be placed at <m>E</m> and <m>B</m> at <m>D</m>, <m>C</m> is the centre of gravity of the two taken together.<!-- The page shows "the" with a broken e. -->
+    </p>
+
+    <figure xml:id="equilibrium-planes-1-fig-2">
+        <caption/>
+        <image source="equilibrium-planes-1-figure-2" width="67%">
+            <description>
+                <p>Above, three rectangles in a row: a large square labelled <m>A</m>, a slightly narrower rectangle labelled <m>B</m>, and a small narrow upright rectangle labelled <m>O</m>. Below, a horizontal line <m>LK</m> with the points <m>L</m>, <m>E</m>, <m>C</m>, <m>H</m>, <m>D</m>, <m>K</m> marked on it from left to right, <m>E</m>, <m>C</m> and <m>D</m> labelled above the line and <m>L</m>, <m>H</m> and <m>K</m> below. Under the line, a short segment labelled <m>N</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Since <m>A</m>, <m>B</m> are commensurable, so are <m>DC</m>, <m>CE</m>. Let <m>N</m> be a common measure of <m>DC</m>, <m>CE</m>. Make <m>DH</m>, <m>DK</m> each equal to <m>CE</m>, and <m>EL</m> (on <m>CE</m> produced) equal to <m>CD</m>. Then <m>EH = CD</m>, since <m>DH = CE</m>. Therefore <m>LH</m> is bisected at <m>E</m>, as <m>HK</m> is bisected at <m>D</m>.
+    </p>
+
+    <p>
+        Thus <m>LH</m>, <m>HK</m> must each contain <m>N</m> an even number of times.
+    </p>
+
+    <p>
+        Take a magnitude <m>O</m> such that <m>O</m> is contained as many times in <m>A</m> as <m>N</m> is contained in <m>LH</m>, whence
+        <md>
+            <mrow>A : O \amp = LH : N.</mrow>
+            <intertext>But</intertext>
+            <mrow>B : A \amp = CE : DC</mrow>
+            <mrow>\amp = HK : LH.</mrow>
+        </md>
+        Hence, <em>ex aequali</em>, <m>B : O = HK : N</m>, or <m>O</m> is contained in <m>B</m> as many times as <m>N</m> is contained in <m>HK</m>.
+    </p>
+
+    <p>
+        Thus <m>O</m> is a common measure of <m>A</m>, <m>B</m>.
+    </p>
+
+    <!-- page 193 (PDF 385) -->
+    <p>
+        Divide <m>LH</m>, <m>HK</m> into parts each equal to <m>N</m>, and <m>A</m>, <m>B</m> into parts each equal to <m>O</m>. The parts of <m>A</m> will therefore be equal in number to those of <m>LH</m>, and the parts of <m>B</m> equal in number to those of <m>HK</m>. Place one of the parts of <m>A</m> at the middle point of each of the parts <m>N</m> of <m>LH</m>, and one of the parts of <m>B</m> at the middle point of each of the parts <m>N</m> of <m>HK</m>.
+    </p>
+
+    <p>
+        Then the centre of gravity of the parts of <m>A</m> placed at equal distances on <m>LH</m> will be at <m>E</m>, the middle point of <m>LH</m> [<xref ref="equilibrium-planes-1-prop-5-cor-2" text="custom">Prop. 5, Cor. 2</xref>], and the centre of gravity of the parts of <m>B</m> placed at equal distances along <m>HK</m> will be at <m>D</m>, the middle point of <m>HK</m>.
+    </p>
+
+    <p>
+        Thus we may suppose <m>A</m> itself applied at <m>E</m>, and <m>B</m> itself applied at <m>D</m>.
+    </p>
+
+    <p>
+        But the system formed by the parts <m>O</m> of <m>A</m> and <m>B</m> together is a system of equal magnitudes even in number and placed at equal distances along <m>LK</m>. And, since <m>LE = CD</m>, and <m>EC = DK</m>, <m>LC = CK</m>, so that <m>C</m> is the middle point of <m>LK</m>. Therefore <m>C</m> is the centre of gravity of the system ranged along <m>LK</m>.
+    </p>
+
+    <p>
+        Therefore <m>A</m> acting at <m>E</m> and <m>B</m> acting at <m>D</m> balance about the point <m>C</m>.
+    </p>
+
+    <!-- Original: II. (the case of Prop. 7) -->
+    <p xml:id="equilibrium-planes-1-prop-7">
+        II. Suppose the magnitudes to be incommensurable, and let them be <m>(A + a)</m> and <m>B</m> respectively. Let <m>DE</m> be a line divided at <m>C</m> so that
+        <md>
+            <mrow>(A + a) : B = DC : CE.</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="equilibrium-planes-1-fig-3">
+        <caption/>
+        <image source="equilibrium-planes-1-figure-3" width="69%">
+            <description>
+                <p>Above, a horizontal line <m>DE</m> with the point <m>C</m> marked on it by a tick, nearer to <m>E</m> than to <m>D</m>. Below, on the left, a rectangle labelled <m>B</m>; on the right, a wider rectangle divided by an upright line into a narrow strip labelled <m>a</m> and a larger part labelled <m>A</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then, if <m>(A + a)</m> placed at <m>E</m> and <m>B</m> placed at <m>D</m> do not balance about <m>C</m>, <m>(A + a)</m> is either too great to balance <m>B</m>, or not great enough.
+    </p>
+
+    <p>
+        Suppose, if possible, that <m>(A + a)</m> is too great to balance <m>B</m>. Take from <m>(A + a)</m> a magnitude <m>a</m> smaller than the deduction which would make the remainder balance <m>B</m>, but such that the remainder <m>A</m> and the magnitude <m>B</m> are commensurable.
+    </p>
+
+    <!-- page 194 (PDF 386) -->
+    <p>
+        Then, since <m>A</m>, <m>B</m> are commensurable, and
+        <md>
+            <mrow>A : B \lt DC : CE,</mrow>
+        </md>
+        <m>A</m> and <m>B</m> will not balance [<xref ref="equilibrium-planes-1-prop-6" text="custom">Prop. 6</xref>], but <m>D</m> will be depressed.
+    </p>
+
+    <p>
+        But this is impossible, since the deduction <m>a</m> was an insufficient deduction from <m>(A + a)</m> to produce equilibrium, so that <m>E</m> was still depressed.
+    </p>
+
+    <p>
+        Therefore <m>(A + a)</m> is not too great to balance <m>B</m>; and similarly it may be proved that <m>B</m> is not too great to balance <m>(A + a)</m>.
+    </p>
+
+    <p>
+        Hence <m>(A + a)</m>, <m>B</m> taken together have their centre of gravity at <m>C</m>.
+    </p>
+
+    <!-- Original: Proposition 8. -->
+    <proposition xml:id="equilibrium-planes-1-prop-8">
+        <statement>
+            <p>
+                If <m>AB</m> be a magnitude whose centre of gravity is <m>C</m>, and <m>AD</m> a part of it whose centre of gravity is <m>F</m>, then the centre of gravity of the remaining part will be a point <m>G</m> on <m>FC</m> produced such that
+                <md>
+                    <mrow>GC : CF = (AD) : (DE).</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <figure xml:id="equilibrium-planes-1-fig-4">
+        <caption/>
+        <image source="equilibrium-planes-1-figure-4" width="58%">
+            <description>
+                <p>A long horizontal rectangle with corners <m>A</m> at the upper left, <m>E</m> at the upper right and <m>B</m> at the lower right. An upright line divides it at <m>D</m>, on the lower side, into a smaller left part and a larger right part. A horizontal line inside the rectangle runs from <m>F</m>, in the left part, through <m>C</m> and <m>G</m> to <m>H</m>, in the right part.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        For, if the centre of gravity of the remainder <m>(DE)</m> be not <m>G</m>, let it be a point <m>H</m>. Then an absurdity follows at once from <xref ref="equilibrium-planes-1-prop-6-7" text="custom">Props. 6, 7</xref>.
+    </p>
+
+    <!-- Original: Proposition 9. -->
+    <proposition xml:id="equilibrium-planes-1-prop-9">
+        <statement>
+            <p>
+                The centre of gravity of any parallelogram lies on the straight line joining the middle points of opposite sides.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>ABCD</m> be a parallelogram, and let <m>EF</m> join the middle points of the opposite sides <m>AD</m>, <m>BC</m>.
+    </p>
+
+    <p>
+        If the centre of gravity does not lie on <m>EF</m>, suppose it to be <m>H</m>, and draw <m>HK</m> parallel to <m>AD</m> or <m>BC</m> meeting <m>EF</m> in <m>K</m>.
+    </p>
+
+    <!-- page 195 (PDF 387) -->
+    <p>
+        Then it is possible, by bisecting <m>ED</m>, then bisecting the halves, and so on continually, to arrive at a length <m>EL</m> less than <m>KH</m>. Divide both <m>AE</m> and <m>ED</m> into parts each equal to <m>EL</m>, and through the points of division draw parallels to <m>AB</m> or <m>CD</m>.
+    </p>
+
+    <!-- The figure is printed inside the paragraph above, between "less" and "than KH". -->
+    <figure xml:id="equilibrium-planes-1-fig-5">
+        <caption/>
+        <image source="equilibrium-planes-1-figure-5" width="51%">
+            <description>
+                <p>A parallelogram <m>ABCD</m>, leaning to the right, with <m>A</m> at the upper left, <m>D</m> at the upper right, <m>C</m> at the lower right and <m>B</m> at the lower left. <m>E</m> is the middle point of <m>AD</m> and <m>F</m> that of <m>BC</m>, and <m>L</m> is a point of <m>AD</m> just to the right of <m>E</m>. Lines parallel to <m>AB</m> divide the figure into eight narrow equal parallelograms, one of them through <m>E</m> and <m>F</m>. A short horizontal line <m>KH</m> runs from <m>K</m>, on <m>EF</m>, to <m>H</m>, to the right of it.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        We have then a number of equal and similar parallelograms, and, if any one be applied to any other, their centres of gravity coincide [<xref ref="equilibrium-planes-1-post-4" text="custom"><em>Post.</em> 4</xref>]. Thus we have an even number of equal magnitudes whose centres of gravity lie at equal distances along a straight line. Hence the centre of gravity of the whole parallelogram will lie on the line joining the centres of gravity of the two middle parallelograms [<xref ref="equilibrium-planes-1-prop-5-cor-2" text="custom">Prop. 5, Cor. 2</xref>].
+    </p>
+
+    <p>
+        But this is impossible, for <m>H</m> is outside the middle parallelograms.
+    </p>
+
+    <p>
+        Therefore the centre of gravity cannot but lie on <m>EF</m>.
+    </p>
+
+    <!-- Original: Proposition 10. -->
+    <proposition xml:id="equilibrium-planes-1-prop-10">
+        <statement>
+            <p>
+                The centre of gravity of a parallelogram is the point of intersection of its diagonals.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For, by the last proposition, the centre of gravity lies on each of the lines which bisect opposite sides. Therefore it is at the point of their intersection; and this is also the point of intersection of the diagonals.
+    </p>
+
+    <!-- Original: "Alternative proof." in italics, on a line of its own at the paragraph indent -->
+    <p>
+        <em>Alternative proof.</em>
+    </p>
+
+    <p>
+        Let <m>ABCD</m> be the given parallelogram, and <m>BD</m> a diagonal. Then the triangles <m>ABD</m>, <m>CDB</m> are equal and similar, so that [<xref ref="equilibrium-planes-1-post-4" text="custom"><em>Post.</em> 4</xref>], if one be applied to the other, their centres of gravity will fall one upon the other.
+    </p>
+
+    <!-- page 196 (PDF 388) -->
+    <p>
+        Suppose <m>F</m> to be the centre of gravity of the triangle <m>ABD</m>. Let <m>G</m> be the middle point of <m>BD</m>. Join <m>FG</m> and produce it to <m>H</m>, so that <m>FG = GH</m>.
+    </p>
+
+    <p>
+        If we then apply the triangle <m>ABD</m> to the triangle <m>CDB</m> so that <m>AD</m> falls on <m>CB</m> and <m>AB</m> on <m>CD</m>, the point <m>F</m> will fall on <m>H</m>.
+    </p>
+
+    <!-- The figure is set to the right of the two paragraphs above. -->
+    <figure xml:id="equilibrium-planes-1-fig-6">
+        <caption/>
+        <image source="equilibrium-planes-1-figure-6" width="46%">
+            <description>
+                <p>A parallelogram <m>ABCD</m>, leaning to the right, with <m>A</m> at the upper left, <m>D</m> at the upper right, <m>C</m> at the lower right and <m>B</m> at the lower left, and its diagonal <m>BD</m>. A short line from <m>F</m>, above the diagonal, crosses it at <m>G</m> and ends at <m>H</m>, below it.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        But [by <xref ref="equilibrium-planes-1-post-4" text="custom"><em>Post.</em> 4</xref>] <m>F</m> will fall on the centre of gravity of <m>CDB</m>. Therefore <m>H</m> is the centre of gravity of <m>CDB</m>.
+    </p>
+
+    <p>
+        Hence, since <m>F</m>, <m>H</m> are the centres of gravity of the two equal triangles, the centre of gravity of the whole parallelogram is at the middle point of <m>FH</m>, i.e. at the middle point of <m>BD</m>, which is the intersection of the two diagonals.
+    </p>
+
+    <!-- Original: Proposition 11. -->
+    <proposition xml:id="equilibrium-planes-1-prop-11">
+        <statement>
+            <p>
+                If <m>abc</m>, <m>ABC</m> be two similar triangles, and <m>g</m>, <m>G</m> two points in them similarly situated with respect to them respectively, then, if <m>g</m> be the centre of gravity of the triangle <m>abc</m>, <m>G</m> must be the centre of gravity of the triangle <m>ABC</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Suppose <m>ab : bc : ca = AB : BC : CA</m>.
+    </p>
+
+    <figure xml:id="equilibrium-planes-1-fig-7">
+        <caption/>
+        <image source="equilibrium-planes-1-figure-7" width="71%">
+            <description>
+                <p>Two similar triangles side by side. On the left, a small triangle <m>abc</m>, with <m>a</m> at the top and <m>b</m>, <m>c</m> at the base, and a point <m>g</m> inside it joined to <m>a</m>, <m>b</m> and <m>c</m>. On the right, a larger triangle <m>ABC</m>, with <m>A</m> at the top and <m>B</m>, <m>C</m> at the base; a point <m>G</m> inside it is joined to <m>A</m>, <m>B</m> and <m>C</m>, and a second point <m>H</m>, above and to the left of <m>G</m>, is also joined to <m>A</m>, <m>B</m> and <m>C</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The proposition is proved by an obvious <em>reductio ad absurdum</em>. For, if <m>G</m> be not the centre of gravity of the triangle <m>ABC</m>, suppose <m>H</m> to be its centre of gravity.
+    </p>
+
+    <p>
+        <xref ref="equilibrium-planes-1-post-5" text="custom"><em>Post.</em> 5</xref> requires that <m>g</m>, <m>H</m> shall be similarly situated with respect to the triangles respectively; and this leads at once to the absurdity that the angles <m>HAB</m>, <m>GAB</m> are equal.
+    </p>
+
+    <!-- page 197 (PDF 389) -->
+    <!-- Original: Proposition 12. -->
+    <proposition xml:id="equilibrium-planes-1-prop-12">
+        <statement>
+            <p>
+                Given two similar triangles <m>abc</m>, <m>ABC</m>, and <m>d</m>, <m>D</m> the middle points of <m>bc</m>, <m>BC</m> respectively, then, if the centre of gravity of <m>abc</m> lie on <m>ad</m>, that of <m>ABC</m> will lie on <m>AD</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>g</m> be the point on <m>ad</m> which is the centre of gravity of <m>abc</m>.
+    </p>
+
+    <figure xml:id="equilibrium-planes-1-fig-8">
+        <caption/>
+        <image source="equilibrium-planes-1-figure-8" width="71%">
+            <description>
+                <p>Two similar triangles side by side. On the left, a small triangle <m>abc</m>, with <m>a</m> at the top and <m>b</m>, <m>c</m> at the base; <m>d</m> is the middle point of <m>bc</m>, the line <m>ad</m> is drawn, and the point <m>g</m> on it is joined to <m>b</m> and <m>c</m>. On the right, a larger triangle <m>ABC</m>, with <m>A</m> at the top and <m>B</m>, <m>C</m> at the base; <m>D</m> is the middle point of <m>BC</m>, the line <m>AD</m> is drawn, and the point <m>G</m> on it is joined to <m>B</m> and <m>C</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Take <m>G</m> on <m>AD</m> such that
+        <md>
+            <mrow>ad : ag = AD : AG,</mrow>
+        </md>
+        and join <m>gb</m>, <m>gc</m>, <m>GB</m>, <m>GC</m>.
+    </p>
+
+    <p>
+        Then, since the triangles are similar, and <m>bd</m>, <m>BD</m> are the halves of <m>bc</m>, <m>BC</m> respectively,
+        <md>
+            <mrow>ab : bd = AB : BD,</mrow>
+        </md>
+        and the angles <m>abd</m>, <m>ABD</m> are equal.
+    </p>
+
+    <p>
+        Therefore the triangles <m>abd</m>, <m>ABD</m> are similar, and
+        <md>
+            <mrow>\angle bad = \angle BAD.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Also
+        <md>
+            <mrow>ba : ad = BA : AD,</mrow>
+            <intertext>while, from above,</intertext>
+            <mrow>ad : ag = AD : AG.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore <m>ba : ag = BA : AG</m>, while the angles <m>bag</m>, <m>BAG</m> are equal.
+    </p>
+
+    <p>
+        Hence the triangles <m>bag</m>, <m>BAG</m> are similar, and
+        <md>
+            <mrow>\angle abg = \angle ABG.</mrow>
+        </md>
+    </p>
+
+    <p>
+        And, since the angles <m>abd</m>, <m>ABD</m> are equal, it follows that
+        <md>
+            <mrow>\angle gbd = \angle GBD.</mrow>
+        </md>
+        In exactly the same manner we prove that
+        <md>
+            <mrow>\angle gac = \angle GAC,</mrow>
+            <mrow>\angle acg = \angle ACG,</mrow>
+            <mrow>\angle gcd = \angle GCD.</mrow>
+        </md>
+    </p>
+
+    <!-- page 198 (PDF 390) -->
+    <p>
+        Therefore <m>g</m>, <m>G</m> are similarly situated with respect to the triangles respectively; whence [<xref ref="equilibrium-planes-1-prop-11" text="custom">Prop. 11</xref>] <m>G</m> is the centre of gravity of <m>ABC</m>.
+    </p>
+
+    <!-- Original: Proposition 13. -->
+    <proposition xml:id="equilibrium-planes-1-prop-13">
+        <statement>
+            <p>
+                In any triangle the centre of gravity lies on the straight line joining any angle to the middle point of the opposite side.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>ABC</m> be a triangle and <m>D</m> the middle point of <m>BC</m>. Join <m>AD</m>. Then shall the centre of gravity lie on <m>AD</m>.
+    </p>
+
+    <p>
+        For, if possible, let this not be the case, and let <m>H</m> be the centre of gravity. Draw <m>HI</m> parallel to <m>CB</m> meeting <m>AD</m> in <m>I</m>.
+    </p>
+
+    <p>
+        Then, if we bisect <m>DC</m>, then bisect the halves, and so on, we shall at length arrive at a length, as <m>DE</m>, less than <m>HI</m>.
+    </p>
+
+    <figure xml:id="equilibrium-planes-1-fig-9">
+        <caption/>
+        <image source="equilibrium-planes-1-figure-9" width="71%">
+            <description>
+                <p>A triangle <m>ABC</m> with <m>A</m> at the top and the base <m>BC</m> horizontal. The base is divided into equal lengths, among them <m>BF</m>, and the points <m>D</m>, <m>E</m> are marked on it; through the points of division lines parallel to <m>DA</m> run up to the sides. Horizontal lines <m>MN</m>, <m>LP</m>, <m>KQ</m>, parallel to <m>BC</m>, join points <m>M</m>, <m>L</m>, <m>K</m> on <m>BA</m> to points <m>N</m>, <m>P</m>, <m>Q</m> on <m>AC</m>, so that the parallels form a series of small parallelograms, with <m>R</m>, <m>S</m>, <m>T</m> marking corners of some of them on the left. Inside, a short horizontal line <m>IH</m>; below <m>I</m>, the point <m>O</m>, from which a line through <m>H</m> runs out beyond the side <m>AC</m> to <m>V</m> and on to <m>X</m>. <m>CV</m> is drawn parallel to <m>DA</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Divide both <m>BD</m> and <m>DC</m> into lengths each equal to <m>DE</m>, and through the points of division draw lines each parallel to <m>DA</m> meeting <m>BA</m> and <m>AC</m> in points as <m>K</m>, <m>L</m>, <m>M</m> and <m>N</m>, <m>P</m>, <m>Q</m> respectively.
+    </p>
+
+    <p>
+        Join <m>MN</m>, <m>LP</m>, <m>KQ</m>, which lines will then be each parallel to <m>BC</m>.
+    </p>
+
+    <p>
+        We have now a series of parallelograms as <m>FQ</m>, <m>TP</m>, <m>SN</m>, and <m>AD</m> bisects opposite sides in each. Thus the centre of gravity of each parallelogram lies on <m>AD</m> [<xref ref="equilibrium-planes-1-prop-9" text="custom">Prop. 9</xref>], and therefore the centre of gravity of the figure made up of them all lies on <m>AD</m>.
+    </p>
+
+    <!-- page 199 (PDF 391) -->
+    <p>
+        Let the centre of gravity of all the parallelograms taken together be <m>O</m>. Join <m>OH</m> and produce it; also draw <m>CV</m> parallel to <m>DA</m> meeting <m>OH</m> produced in <m>V</m>.
+    </p>
+
+    <p>
+        Now, if <m>n</m> be the number of parts into which <m>AC</m> is divided,
+        <md>
+            <mrow>\triangle ADC : (\text{sum of triangles on } AN, NP, \dots) \amp</mrow>
+            <mrow>\amp = AC^2 : (AN^2 + NP^2 + \dots)</mrow>
+            <mrow>\amp = n^2 : n</mrow>
+            <mrow>\amp = n : 1</mrow>
+            <mrow>\amp = AC : AN.</mrow>
+        </md>
+        Similarly
+        <md>
+            <mrow>\triangle ABD : (\text{sum of triangles on } AM, ML, \dots) = AB : AM.</mrow>
+            <intertext>And</intertext>
+            <mrow>AC : AN = AB : AM.</mrow>
+        </md>
+        It follows that
+        <md>
+            <mrow>\triangle ABC : (\text{sum of all the small } \triangle\text{s}) \amp = CA : AN</mrow>
+            <mrow>\amp > VO : OH, \text{ by parallels.}</mrow>
+        </md>
+        Suppose <m>OV</m> produced to <m>X</m> so that
+        <md>
+            <mrow>\triangle ABC : (\text{sum of small } \triangle\text{s}) = XO : OH,</mrow>
+        </md>
+        whence, <em>dividendo</em>,
+        <md>
+            <mrow>(\text{sum of parallelograms}) : (\text{sum of small } \triangle\text{s}) = XH : HO.</mrow>
+        </md>
+        Since then the centre of gravity of the triangle <m>ABC</m> is at <m>H</m>, and the centre of gravity of the part of it made up of the parallelograms is at <m>O</m>, it follows from <xref ref="equilibrium-planes-1-prop-8" text="custom">Prop. 8</xref> that the centre of gravity of the remaining portion consisting of all the small triangles taken together is at <m>X</m>.
+    </p>
+
+    <p>
+        But this is impossible, since all the triangles are on one side of the line through <m>X</m> parallel to <m>AD</m>.
+    </p>
+
+    <p>
+        Therefore the centre of gravity of the triangle cannot but lie on <m>AD</m>.
+    </p>
+
+    <!-- Original: "Alternative proof." in italics, on a line of its own at the paragraph indent -->
+    <p>
+        <em>Alternative proof.</em>
+    </p>
+
+    <p>
+        Suppose, if possible, that <m>H</m>, not lying on <m>AD</m>, is the centre of gravity of the triangle <m>ABC</m>. Join <m>AH</m>, <m>BH</m>, <m>CH</m>. Let <m>E</m>, <m>F</m> be the middle points of <m>CA</m>, <m>AB</m> respectively, and join <m>DE</m>, <m>EF</m>, <m>FD</m>. Let <m>EF</m> meet <m>AD</m> in <m>M</m>.
+    </p>
+
+    <!-- page 200 (PDF 392) -->
+    <p>
+        Draw <m>FK</m>, <m>EL</m> parallel to <m>AH</m> meeting <m>BH</m>, <m>CH</m> in <m>K</m>, <m>L</m> respectively. Join <m>KD</m>, <m>HD</m>, <m>LD</m>, <m>KL</m>. Let <m>KL</m> meet <m>DH</m> in <m>N</m>, and join <m>MN</m>.
+    </p>
+
+    <figure xml:id="equilibrium-planes-1-fig-10">
+        <caption/>
+        <image source="equilibrium-planes-1-figure-10" width="51%">
+            <description>
+                <p>A triangle <m>ABC</m> with <m>A</m> at the top and the base <m>BC</m> horizontal; <m>D</m> is the middle point of <m>BC</m>, <m>E</m> of <m>CA</m> and <m>F</m> of <m>AB</m>, and <m>AD</m>, <m>DE</m>, <m>EF</m>, <m>FD</m> are drawn, <m>EF</m> meeting <m>AD</m> at <m>M</m>. A point <m>H</m> inside the triangle, off <m>AD</m>, is joined to <m>A</m>, <m>B</m>, <m>C</m> and <m>D</m>. From <m>F</m> and <m>E</m> short lines parallel to <m>AH</m> meet <m>BH</m> at <m>K</m> and <m>CH</m> at <m>L</m>; the horizontal line <m>KL</m> meets <m>DH</m> at <m>N</m>, and <m>K</m>, <m>L</m> are joined to <m>D</m>. <m>MN</m> is drawn.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Since <m>DE</m> is parallel to <m>AB</m>, the triangles <m>ABC</m>, <m>EDC</m> are similar.
+    </p>
+
+    <p>
+        And, since <m>CE = EA</m>, and <m>EL</m> is parallel to <m>AH</m>, it follows that <m>CL = LH</m>. And <m>CD = DB</m>. Therefore <m>BH</m> is parallel to <m>DL</m>.
+    </p>
+
+    <p>
+        Thus in the similar and similarly situated triangles <m>ABC</m>, <m>EDC</m> the straight lines <m>AH</m>, <m>BH</m> are respectively parallel to <m>EL</m>, <m>DL</m>; and it follows that <m>H</m>, <m>L</m> are similarly situated with respect to the triangles respectively.
+    </p>
+
+    <p>
+        But <m>H</m> is, by hypothesis, the centre of gravity of <m>ABC</m>. Therefore <m>L</m> is the centre of gravity of <m>EDC</m>. [<xref ref="equilibrium-planes-1-prop-11" text="custom">Prop. 11</xref>]<!-- The reference is set flush right at the end of the line. -->
+    </p>
+
+    <p>
+        Similarly the point <m>K</m> is the centre of gravity of the triangle <m>FBD</m>.
+    </p>
+
+    <p>
+        And the triangles <m>FBD</m>, <m>EDC</m> are equal, so that the centre of gravity of both together is at the middle point of <m>KL</m>, i.e. at the point <m>N</m>.
+    </p>
+
+    <p>
+        The remainder of the triangle <m>ABC</m>, after the triangles <m>FBD</m>, <m>EDC</m> are deducted, is the parallelogram <m>AFDE</m>, and the centre of gravity of this parallelogram is at <m>M</m>, the intersection of its diagonals.
+    </p>
+
+    <p>
+        It follows that the centre of gravity of the whole triangle <m>ABC</m> must lie on <m>MN</m>; that is, <m>MN</m> must pass through <m>H</m>, which is impossible (since <m>MN</m> is parallel to <m>AH</m>).
+    </p>
+
+    <p>
+        Therefore the centre of gravity of the triangle <m>ABC</m> cannot but lie on <m>AD</m>.
+    </p>
+
+    <!-- page 201 (PDF 393) -->
+    <!-- Original: Proposition 14. (only the words from "the centre of gravity" on are italic; "It follows at once from the last proposition that" is roman) -->
+    <proposition xml:id="equilibrium-planes-1-prop-14">
+        <statement>
+            <p>
+                It follows at once from the last proposition that the centre of gravity of any triangle is at the intersection of the lines drawn from any two angles to the middle points of the opposite sides respectively.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: Proposition 15. -->
+    <proposition xml:id="equilibrium-planes-1-prop-15">
+        <statement>
+            <p>
+                If <m>AD</m>, <m>BC</m> be the two parallel sides of a trapezium <m>ABCD</m>, <m>AD</m> being the smaller, and if <m>AD</m>, <m>BC</m> be bisected at <m>E</m>, <m>F</m> respectively, then the centre of gravity of the trapezium is at a point <m>G</m> on <m>EF</m> such that
+                <md>
+                    <mrow>GE : GF = (2BC + AD) : (2AD + BC).</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Produce <m>BA</m>, <m>CD</m> to meet at <m>O</m>. Then <m>FE</m> produced will also pass through <m>O</m>, since <m>AE = ED</m>, and <m>BF = FC</m>.
+    </p>
+
+    <figure xml:id="equilibrium-planes-1-fig-11">
+        <caption/>
+        <image source="equilibrium-planes-1-figure-11" width="66%">
+            <description>
+                <p>A trapezium <m>ABCD</m> with the short side <m>AD</m> at the top and the long side <m>BC</m> at the bottom; <m>BA</m> and <m>CD</m> produced meet at <m>O</m> above. <m>E</m> is the middle point of <m>AD</m> and <m>F</m> that of <m>BC</m>, and the line <m>OEF</m> is drawn. The diagonal <m>BD</m> is drawn, and two lines parallel to <m>BC</m> cross the trapezium: <m>RS</m>, from <m>R</m> on <m>BA</m> to <m>S</m> on <m>CD</m>, and lower down <m>PQ</m>, from <m>P</m> to <m>Q</m>; <m>RS</m> meets <m>BD</m> at <m>M</m> and <m>EF</m> at <m>V</m>, <m>PQ</m> meets <m>BD</m> at <m>L</m> and <m>EF</m> at <m>W</m>. <m>BE</m> and <m>DF</m> are drawn, meeting <m>RS</m> at <m>K</m> and <m>PQ</m> at <m>H</m>, and <m>KH</m> crosses <m>EF</m> at <m>G</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Now the centre of gravity of the triangle <m>OAD</m> will lie on <m>OE</m>, and that of the triangle <m>OBC</m> will lie on <m>OF</m>. [<xref ref="equilibrium-planes-1-prop-13" text="custom">Prop. 13</xref>]<!-- The reference is set flush right at the end of the line. -->
+    </p>
+
+    <p>
+        It follows that the centre of gravity of the remainder, the trapezium <m>ABCD</m>, will also lie on <m>OF</m>. [<xref ref="equilibrium-planes-1-prop-8" text="custom">Prop. 8</xref>]<!-- The reference is set flush right at the end of the line. -->
+    </p>
+
+    <p>
+        Join <m>BD</m>, and divide it at <m>L</m>, <m>M</m> into three equal parts. Through <m>L</m>, <m>M</m> draw <m>PQ</m>, <m>RS</m> parallel to <m>BC</m> meeting <m>BA</m> in <m>P</m>, <m>R</m>, <m>FE</m> in <m>W</m>, <m>V</m>, and <m>CD</m> in <m>Q</m>, <m>S</m> respectively.
+    </p>
+
+    <p>
+        Join <m>DF</m>, <m>BE</m> meeting <m>PQ</m> in <m>H</m> and <m>RS</m> in <m>K</m> respectively.
+    </p>
+
+    <p>
+        Now, since
+        <md>
+            <mrow>BL \amp = \tfrac{1}{3} BD,</mrow>
+            <mrow>FH \amp = \tfrac{1}{3} FD.</mrow>
+        </md>
+        <!-- page 202 (PDF 394) -->
+        Therefore <m>H</m> is the centre of gravity of the triangle <m>DBC</m><!-- Original: footnote * --><fn>This easy deduction from <xref ref="equilibrium-planes-1-prop-14" text="custom">Prop. 14</xref> is assumed by Archimedes without proof.</fn>.
+    </p>
+
+    <p>
+        Similarly, since <m>EK = \tfrac{1}{3} BE</m>, it follows that <m>K</m> is the centre of gravity of the triangle <m>ADB</m>.
+    </p>
+
+    <p>
+        Therefore the centre of gravity of the triangles <m>DBC</m>, <m>ADB</m> together, i.e. of the trapezium, lies on the line <m>HK</m>.
+    </p>
+
+    <p>
+        But it also lies on <m>OF</m>.
+    </p>
+
+    <p>
+        Therefore, if <m>OF</m>, <m>HK</m> meet in <m>G</m>, <m>G</m> is the centre of gravity of the trapezium.
+    </p>
+
+    <p>
+        Hence [<xref ref="equilibrium-planes-1-prop-6-7" text="custom">Props. 6, 7</xref>]
+        <md>
+            <mrow>\triangle DBC : \triangle ABD \amp = KG : GH</mrow>
+            <mrow>\amp = VG : GW.</mrow>
+            <intertext>But</intertext>
+            <mrow>\triangle DBC : \triangle ABD \amp = BC : AD.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>BC : AD = VG : GW.</mrow>
+        </md>
+        It follows that
+        <md>
+            <mrow>(2BC + AD) : (2AD + BC) \amp = (2VG + GW) : (2GW + VG)</mrow>
+            <mrow>\amp = EG : GF.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: "Q. E. D." in small capitals, set flush right -->
+    <p>
+        Q.E.D.
     </p>
 </chapter>
