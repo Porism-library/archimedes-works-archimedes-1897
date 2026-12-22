@@ -1328,11 +1328,11 @@
         </md>
     </p>
 
-    <!-- Original: Proposition 23.  The heading is followed by roman text (the construction); the result is stated in italics only at the end ("Hence the surface of the sphere is greater ..."). The first paragraph stands as the statement, which PreTeXt sets in italics. -->
+    <!-- Original: Proposition 23.  The heading is followed by roman text (the construction); the result is stated in italics only at the end ("Hence the surface of the sphere is greater ..."). The first paragraph stands as the statement, which PreTeXt sets in italics; its roman words are marked em so that they come out upright as printed (as in Prop. 6). -->
     <proposition xml:id="sphere-cylinder-1-prop-23">
         <statement>
             <p>
-                Take a great circle <m>ABC\dots</m> of a sphere, and inscribe in it a regular polygon whose sides are a multiple of four in number. Let <m>AA'</m>, <m>MM'</m> be diameters at right angles and joining opposite angular points of the polygon.
+                <em>Take a great circle <m>ABC\dots</m> of a sphere, and inscribe in it a regular polygon whose sides are a multiple of four in number. Let <m>AA'</m>, <m>MM'</m> be diameters at right angles and joining opposite angular points of the polygon.</em>
             </p>
         </statement>
     </proposition>
@@ -1520,11 +1520,11 @@
     </p>
 
     <!-- page 35 (PDF 227) -->
-    <!-- Original: Proposition 28.  As in Prop. 23, there is no enunciation in italics: the heading is followed by roman text (the construction), and the results are printed in italics within the text ("The circumscribed figure will thus be greater than the sphere itself"; "the surface of the figure circumscribed ... is greater than that of the sphere itself").  The first paragraph stands as the statement. -->
+    <!-- Original: Proposition 28.  As in Prop. 23, there is no enunciation in italics: the heading is followed by roman text (the construction), and the results are printed in italics within the text ("The circumscribed figure will thus be greater than the sphere itself"; "the surface of the figure circumscribed ... is greater than that of the sphere itself").  The first paragraph stands as the statement, its roman words marked em so that they come out upright. -->
     <proposition xml:id="sphere-cylinder-1-prop-28">
         <statement>
             <p>
-                Let a regular polygon, whose sides are a multiple of four in number, be circumscribed about a great circle of a given sphere, as <m>AB\dots A'\dots B'A</m>; and about the polygon describe another circle, which will therefore have the same centre as the great circle of the sphere. Let <m>AA'</m> bisect the polygon and cut the sphere in <m>a</m>, <m>a'</m>.
+                <em>Let a regular polygon, whose sides are a multiple of four in number, be circumscribed about a great circle of a given sphere, as <m>AB\dots A'\dots B'A</m>; and about the polygon describe another circle, which will therefore have the same centre as the great circle of the sphere. Let <m>AA'</m> bisect the polygon and cut the sphere in <m>a</m>, <m>a'</m>.</em>
             </p>
         </statement>
     </proposition>
@@ -2124,13 +2124,13 @@
         This latter cone is less than a cone with height equal to <m>OA</m> and with base equal to the circle whose radius is <m>AL</m>, because the height <m>p</m> is less than <m>OA</m>, while the surface of the solid is less than a circle with radius <m>AL</m>. [<xref ref="sphere-cylinder-1-prop-37" text="custom">Prop. 37</xref>]
     </p>
 
-    <!-- Original: Proposition 39.  As in Props. 23 and 28, there is no enunciation in italics: the heading is followed by roman text (the construction), and the result is printed in italics further on ("The surface of the solid figure so circumscribed about the sector ..."). The first paragraph stands as the statement. -->
+    <!-- Original: Proposition 39.  As in Props. 23 and 28, there is no enunciation in italics: the heading is followed by roman text (the construction), and the result is printed in italics further on ("The surface of the solid figure so circumscribed about the sector ..."). The first paragraph stands as the statement, its roman words marked em so that they come out upright. -->
     <proposition xml:id="sphere-cylinder-1-prop-39">
         <statement>
             <p>
-                Let <m>lal'</m> be a segment of a great circle of a sphere, being less than a semicircle. Let <m>O</m> be the centre of the sphere, and join <m>Ol</m>, <m>Ol'</m>. Suppose a polygon circumscribed about the sector <m>Olal'</m> such that its sides, excluding the two radii, are <m>2n</m> in number
+                <em>Let <m>lal'</m> be a segment of a great circle of a sphere, being less than a semicircle. Let <m>O</m> be the centre of the sphere, and join <m>Ol</m>, <m>Ol'</m>. Suppose a polygon circumscribed about the sector <m>Olal'</m> such that its sides, excluding the two radii, are <m>2n</m> in number
                 <!-- page 48 (PDF 240) -->
-                and all equal, as <m>LK</m>, <m>\dots BA</m>, <m>AB'</m>, <m>\dots K'L'</m>; and let <m>OA</m> be that radius of the great circle which bisects the segment <m>lal'</m>.
+                and all equal, as <m>LK</m>, <m>\dots BA</m>, <m>AB'</m>, <m>\dots K'L'</m>; and let <m>OA</m> be that radius of the great circle which bisects the segment <m>lal'</m>.</em>
             </p>
         </statement>
     </proposition>
@@ -2268,17 +2268,17 @@
         And the surface of the figure is greater than a circle with radius equal to <m>al</m> [<xref ref="sphere-cylinder-1-prop-40" text="custom">Prop. 40</xref>], while the heights <m>Oa</m>, <m>ON</m> are equal.
     </p>
 
-    <!-- Original: Proposition 41.  As in Props. 23, 28 and 39, there is no enunciation in italics: the heading is followed by roman text (the construction), and the results are printed in italics after "Then (1)".  The construction stands as the statement. -->
+    <!-- Original: Proposition 41.  As in Props. 23, 28 and 39, there is no enunciation in italics: the heading is followed by roman text (the construction), and the results are printed in italics after "Then (1)".  The construction stands as the statement, its roman words marked em so that they come out upright. -->
     <proposition xml:id="sphere-cylinder-1-prop-41">
         <statement>
             <p>
-                Let <m>lal'</m> be a segment of a great circle of a sphere which is less than a semicircle.
+                <em>Let <m>lal'</m> be a segment of a great circle of a sphere which is less than a semicircle.</em>
             </p>
             <p>
-                Suppose a polygon inscribed in the sector <m>Olal'</m> such that the sides <m>lk</m>, <m>\dots ba</m>, <m>ab'</m>, <m>\dots k'l'</m> are <m>2n</m> in number and all equal. Let a similar polygon be circumscribed about the sector so that its sides are parallel to those of the first polygon; and draw the circle circumscribing the outer polygon.
+                <em>Suppose a polygon inscribed in the sector <m>Olal'</m> such that the sides <m>lk</m>, <m>\dots ba</m>, <m>ab'</m>, <m>\dots k'l'</m> are <m>2n</m> in number and all equal. Let a similar polygon be circumscribed about the sector so that its sides are parallel to those of the first polygon; and draw the circle circumscribing the outer polygon.</em>
             </p>
             <p>
-                Now let the polygons and circles revolve together about <m>OaA</m>, the radius bisecting the segment <m>lal'</m>.
+                <em>Now let the polygons and circles revolve together about <m>OaA</m>, the radius bisecting the segment <m>lal'</m>.</em>
             </p>
         </statement>
     </proposition>
@@ -2488,7 +2488,7 @@
             <mrow>\amp \lt \beta : \gamma, \textit{ a fortiori},</mrow>
             <mrow>\amp \lt S : R, \text{ by hypothesis.}</mrow>
         </md>
-        <!-- Original: footnote *, its mark printed in the display after "a fortiori"; PreTeXt allows no footnote in a display, so it hangs here. --><fn>Cf. <xref ref="sphere-cylinder-1-fn-eutocius" text="custom">note on Prop. 34, p. 42</xref>.<!-- The page prints "p. 42.." with a second, stray point. --></fn>
+        <!-- Original: footnote *, its mark printed in the display after "a fortiori"; PreTeXt allows no footnote in a display, so it hangs here. --><fn>Cf. <xref ref="sphere-cylinder-1-fn-eutocius" text="custom">note on Prop. 34, p. 42</xref>..<!-- So printed: "p. 42.." with a second, stray point. --></fn>
         [<xref ref="sphere-cylinder-1-prop-41" text="custom">Prop. 41</xref>]<!-- The reference is printed at the right of the first line of the display. -->
     </p>
     <p>

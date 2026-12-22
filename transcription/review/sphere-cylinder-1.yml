@@ -1,0 +1,46 @@
+entry: sphere-cylinder-1
+decisions:
+  - pdf_page: 222
+    pdf_pages: [222, 227, 239, 240, 242]
+    where: "Props. 23, 28, 39, 41: the construction set as the statement"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "The page prints the constructions of Props. 23, 28, 39 (PDF 239-240) and 41 in roman, but the statement made them italic. A proposition needs a statement, so the text stays there and is wrapped in em, the device this file already uses in Prop. 6, so that it comes out upright. The comments now say so."
+  - pdf_page: 229
+    where: "Prop. 30, \"circum-scribing\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints \"circum-scribing\" (hyphenated at the line end). \"circumseribing\" is OCR damage in the text layer, not on the page."
+  - pdf_page: 240
+    where: "Prop. 39, \"the circle circumscribing the polygon\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The same word, printed correctly. The check came from OCR c/e confusion in the text layer."
+  - pdf_page: 241
+    where: "Prop. 40, \"the circle circumscribing the revolving polygon\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The same word, printed correctly. The check came from OCR c/e confusion in the text layer."
+  - pdf_page: 242
+    where: "Prop. 41, \"draw the circle circumscribing the outer polygon\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The scan clearly reads \"circumscribing\"."
+  - pdf_page: 247
+    where: "Prop. 44, footnote *"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints \"p. 42..\" with a doubled point. It is now kept as printed, with a comment saying so."
+summary: "Two real findings were fixed: four roman constructions had been set in italics as statements (now upright through em), and a doubled full stop in a footnote is now kept as printed. The four \"circumscribing\" checks were OCR artefacts: the word is printed correctly on the page. Nothing is left open."
