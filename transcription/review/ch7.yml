@@ -1,0 +1,3 @@
+entry: ch7
+decisions: []
+summary: "The only findings file present (findings-claude.yml) reports no findings, and a check of PDF 146 against the transcription found nothing wrong, so ch7.ptx is unchanged. No second reviewer's file and no findings-checks.yml were found."
