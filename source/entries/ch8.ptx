@@ -2,7 +2,902 @@
 <!-- Original: VIII. The terminology of Archimedes -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The terminology of Archimedes</title>
-    <p>
-        Not yet transcribed (printed pages clv-clxxxvi).
-    </p>
+
+    <!-- page clv (PDF 159) -->
+    <introduction>
+        <p>
+            So far as the language of Archimedes is that of Greek geometry in general, it must necessarily have much in common with that of Euclid and Apollonius, and it is therefore inevitable that the present chapter should repeat many of the explanations of terms of general application which I have already given in the corresponding chapter of my edition of Apollonius' <pubtitle>Conics</pubtitle><!-- Original: footnote * --><fn><pubtitle>Apollonius of Perga</pubtitle>, pp. clvii<mdash/>clxx.</fn>. But I think it will be best to make this chapter so far as possible complete and self-contained, even at the cost of some slight repetition, which will however be relieved (1) by the fact that all the particular phrases quoted by way of illustration will be taken from the text of Archimedes instead of Apollonius, and (2) by the addition of a large amount of entirely different matter corresponding to the great variety of subjects dealt with by Archimedes as compared with the limitation of the work of Apollonius to the one subject of conics.
+        </p>
+
+        <p>
+            One element of difficulty in the present case arises out of the circumstance that, whereas Archimedes wrote in the Doric dialect, the original language has been in some books completely, and in others partially, transformed into the ordinary dialect of Greek. Uniformity of dialect cannot therefore be preserved in the quotations about to be made; but I have thought it best, when explaining single words, to use the ordinary form, and, when illustrating their use by quoting phrases or sentences, to give the latter as they appear in Heiberg's text, whether in Doric or Attic in the particular case. Lest the casual reader should imagine the paroxytone words <foreign xml:lang="grc">εὐθείαι, διαμέτροι, πεσείται, πεσούνται, ἐσσείται, δυνάνται, ἁπτέται, καλείσθαι, κείσθαι</foreign> and the like to be misprints, I add that the quotations in Doric from Heiberg's text have the unfamiliar Doric accents.
+        </p>
+
+        <p>
+            I shall again follow the plan of grouping the various technical
+            <!-- page clvi (PDF 160) -->
+            terms under certain general headings, which will enable the Greek term corresponding to each expression in the ordinary mathematical phraseology of the present day to be readily traced wherever such a Greek equivalent exists.
+        </p>
+    </introduction>
+
+    <section xml:id="ch8-points-and-lines">
+        <title>Points and lines</title>
+
+        <p>
+            A <em>point</em> is <foreign xml:lang="grc">σημεῖον</foreign>, <em>the point</em> <m>B</m> <foreign xml:lang="grc">τὸ Β σημεῖον</foreign> or <foreign xml:lang="grc">τὸ Β</foreign> simply; <em>a point on</em> (a line or curve) <foreign xml:lang="grc">σημεῖον ἐπί</foreign> (with gen.) or <foreign xml:lang="grc">ἐν</foreign>; <em>a point raised above</em> (a plane) <foreign xml:lang="grc">σημεῖον μετέωρον</foreign>; <em>any two points whatever being taken</em> <foreign xml:lang="grc">δύο σημείων λαμβανομένων ὁποιωνοῦν</foreign>.
+        </p>
+
+        <p>
+            <em>At</em> a point (e.g. of an angle) <foreign xml:lang="grc">πρός</foreign> (with dat.), <em>having its vertex at the centre of the sphere</em> <foreign xml:lang="grc">κορυφὴν ἔχων πρὸς τῷ κέντρῳ τῆς σφαίρας</foreign>; of lines meeting <em>in</em> a point, touching or dividing <em>at</em> a point, etc., <foreign xml:lang="grc">κατά</foreign> (with acc.), thus <m>AE</m> <em>is bisected at</em> <m>Z</m> is <foreign xml:lang="grc">ἁ ΑΕ δίχα τεμνέται κατὰ τὸ Ζ</foreign>; of a point falling <em>on</em> or being placed <em>on</em> another <foreign xml:lang="grc">ἐπί</foreign> or <foreign xml:lang="grc">κατά</foreign> (with acc.), thus <m>Z</m> <em>will fall on</em> <m>\Gamma</m>, <foreign xml:lang="grc">τὸ μὲν Ζ ἐπὶ τὸ Γ πεσείται</foreign>, <em>so that</em> <m>E</m> <em>lies on</em> <m>\Delta</m>, <foreign xml:lang="grc">ὥστε τὸ μὲν Ε κατὰ τὸ Δ κείσθαι</foreign>.
+        </p>
+
+        <p>
+            Particular points are <em>extremity</em> <foreign xml:lang="grc">πέρας</foreign>, <em>vertex</em> <foreign xml:lang="grc">κορυφή</foreign>, <em>centre</em> <foreign xml:lang="grc">κέντρον</foreign>, <em>point of division</em> <foreign xml:lang="grc">διαίρεσις</foreign>, <em>point of meeting</em> <foreign xml:lang="grc">σύμπτωσις</foreign>, <em>point of section</em> <foreign xml:lang="grc">τομή</foreign>, <em>point of bisection</em> <foreign xml:lang="grc">διχοτομία</foreign>, <em>the middle point</em> <foreign xml:lang="grc">τὸ μέσον</foreign>; <em>the points of division</em> <m>H</m>, <m>I</m>, <m>K</m>, <foreign xml:lang="grc">τὰ τῶν διαιρεσίων σαμεῖα τὰ Η, Ι, Κ</foreign>; <em>let</em> <m>B</m> <em>be its middle point</em> <foreign xml:lang="grc">μέσον δὲ αὐτᾶς ἔστω τὸ Β</foreign>; <em>the point of section in which (a circle) cuts</em> <foreign xml:lang="grc">ἁ τομά, καθ' ἃν τέμνει</foreign>.
+        </p>
+
+        <p>
+            A <em>line</em> is <foreign xml:lang="grc">γραμμή</foreign>, a <em>curved line</em> <foreign xml:lang="grc">καμπύλη γραμμή</foreign>, a <em>straight line</em> <foreign xml:lang="grc">εὐθεῖα</foreign> with or without <foreign xml:lang="grc">γραμμή</foreign>. <em>The straight line</em> <m>\Theta IK\Lambda</m>, <foreign xml:lang="grc">ἁ ΘΙΚΛ εὐθεῖα</foreign>; but sometimes the older expression is used, <em>the straight line on which</em> (<foreign xml:lang="grc">ἐπί</foreign> with gen. or dat. of the pronoun) <em>are placed certain letters</em>, thus <em>let it be the straight line</em> <m>M</m>, <foreign xml:lang="grc">ἔστω ἐφ' ᾇ τὸ Μ</foreign>, <em>other straight lines</em> <m>K</m>, <m>\Lambda</m>, <foreign xml:lang="grc">ἄλλαι γραμμαί, ἐφ' ἃν τὰ Κ, Λ</foreign>. <em>The straight lines between the points</em> <foreign xml:lang="grc">αἱ μεταξὺ τῶν σημείων εὐθεῖαι</foreign>, <em>of the lines which have the same extremities the straight line is the least</em> <foreign xml:lang="grc">τῶν τὰ αὐτὰ πέρατα ἐχουσῶν γραμμῶν ἐλαχίστην εἶναι τὴν εὐθεῖαν</foreign>, <em>straight lines cutting one another</em> <foreign xml:lang="grc">εὐθείαι τεμνούσαι ἀλλάλας</foreign>.
+        </p>
+
+        <p>
+            For points in relation to lines we have such expressions as the following: <em>the points</em> <m>\Gamma</m>, <m>\Theta</m>, <m>M</m> <em>are on a straight line</em> <foreign xml:lang="grc">ἐπ' εὐθείας ἐστὶ τὰ Γ, Θ, Μ σαμεῖα</foreign>, <em>the point of bisection of the straight line containing the centres of the middle magnitudes</em> <foreign xml:lang="grc">ἁ διχοτομία τᾶς εὐθείας τᾶς ἐχούσας τὰ κέντρα τῶν μέσων μεγεθέων</foreign>. A very characteristic phrase for <em>at a point which divides the straight line in such a proportion that<ellipsis/></em> is <foreign xml:lang="grc">ἐπὶ τᾶς εὐθείας διαιρεθείσας ὥστε<ellipsis/></foreign>; similarly <foreign xml:lang="grc">ἐπὶ τᾶς ΧΕ
+            <!-- page clvii (PDF 161) -->
+            τμαθείσας οὕτως, ὥστε</foreign>. <em>A certain point will be on the straight line<ellipsis/> dividing it so that<ellipsis/></em> <foreign xml:lang="grc">ἐσσείται ἐπὶ τᾶς εὐθείας<ellipsis/>διαιρέον οὕτως τὰν εἰρημέναν εὐθεῖαν, ὥστε<ellipsis/>.</foreign>
+        </p>
+
+        <p>
+            The middle point of a line is often elegantly denoted by an adjective in agreement; thus <em>at the middle point of the segment</em> <foreign xml:lang="grc">ἐπὶ μέσου τοῦ τμάματος</foreign>, (<em>a line</em>) <em>drawn from</em> <m>\Gamma</m> <em>to the middle point of</em> <m>EB</m>, <foreign xml:lang="grc">ἀπὸ τοῦ Γ ἐπὶ μέσαν τὰν ΕΒ ἀχθεῖσα</foreign>, <em>drawn to the middle point of the base</em> <foreign xml:lang="grc">ἐπὶ μέσαν τὰν βάσιν ἀγομένα</foreign>.
+        </p>
+
+        <p>
+            A straight line produced is <em>the</em> (<em>straight line</em>) <em>in the same straight line with it</em> <foreign xml:lang="grc">ἡ ἐπ' εὐθείας αὐτῇ</foreign>. <em>In the same straight line with the axis</em> <foreign xml:lang="grc">ἐπὶ τᾶς αὐτᾶς εὐθείας τῷ ἄξονι</foreign>. Of a straight line falling <em>on</em> another line <foreign xml:lang="grc">κατά</foreign> (with gen.) is used, e.g. <foreign xml:lang="grc">πίπτουσι κατ' αὐτῆς</foreign>; <foreign xml:lang="grc">ἐπί</foreign> (with acc.) is also used of a straight line <em>placed on</em> another, thus <em>if</em> <m>EH</m> <em>be placed on</em> <m>B\Delta</m>, <foreign xml:lang="grc">τεθείσας τᾶς ΕΗ ἐπὶ τὰν ΒΔ</foreign>.
+        </p>
+
+        <p>
+            For lines passing through points we find the following expressions: <em>will pass through</em> <m>N</m>, <foreign xml:lang="grc">ἥξει διὰ τοῦ Ν</foreign>; <em>will pass through the centre</em> <foreign xml:lang="grc">διὰ τοῦ κέντρου πορεύσεται</foreign>, <em>will fall through</em> <m>\Theta</m> <foreign xml:lang="grc">πεσείται διὰ τοῦ Θ</foreign>, <em>verging towards</em> <m>B</m> <foreign xml:lang="grc">νεύουσα ἐπὶ τὸ Β</foreign>, <em>pass through the same point</em> <foreign xml:lang="grc">ἐπὶ τὸ αὐτὸ σαμεῖον ἐρχόνται</foreign>; <em>the diagonals of the parallelogram fall</em> (<em>i.e. meet</em>) <em>at</em> <m>\Theta</m>, <foreign xml:lang="grc">κατὰ δὲ τὸ Θ αἱ διαμέτροι τοῦ παραλληλογράμμου πίπτοντι</foreign>; <m>EZ</m> (<em>passes</em>) <em>through the points bisecting</em> <m>AB</m>, <m>\Gamma\Delta</m>, <foreign xml:lang="grc">ἐπὶ δὲ τὰν διχοτομίαν τᾶν ΑΒ, ΓΔ ἁ ΕΖ</foreign>. The verb <foreign xml:lang="grc">εἰμί</foreign> is also used of <em>passing through</em>, thus <foreign xml:lang="grc">ἐσσείται δὴ αὐτὰ διὰ τοῦ Θ</foreign>.
+        </p>
+
+        <p>
+            For lines in relation to other lines we have <em>perpendicular to</em> <foreign xml:lang="grc">κάθετος ἐπί</foreign> (with acc.), <em>parallel to</em> <foreign xml:lang="grc">παράλληλος</foreign> with dat. or <foreign xml:lang="grc">παρά</foreign> (with acc.); <em>let</em> <m>K\Lambda</m> <em>be</em> (<em>drawn</em>) <em>from</em> <m>K</m> <em>parallel to</em> <m>\Gamma\Delta</m>, <foreign xml:lang="grc">ἀπὸ τοῦ Κ παρὰ τὰν ΓΔ ἔστω ἁ ΚΛ</foreign>.
+        </p>
+
+        <p>
+            <em>Lines meeting one another</em> <foreign xml:lang="grc">συμπίπτουσαι ἀλλήλαις</foreign>; <em>the point in which</em> <m>ZH</m>, <m>MN</m> <em>produced meet one another and</em> <m>A\Gamma</m>, <foreign xml:lang="grc">τὸ σημεῖον, καθ' ὃ συμβάλλουσιν ἐκβαλλόμεναι αἱ ΖΗ, ΜΝ ἀλλήλαις τε καὶ τῇ ΑΓ</foreign>; <em>so as to meet the tangent</em> <foreign xml:lang="grc">ὥστε ἐμπεσεῖν τᾷ ἐπιψαυούσᾳ</foreign>, <em>let straight lines be drawn parallel to</em> <m>A\Gamma</m> <em>to meet the section of the cone</em> <foreign xml:lang="grc">ἄχθων εὐθείαι παρὰ τὰν ΑΓ ἔστε ποτὶ τὰν τοῦ κώνου τομάν</foreign>, <em>to draw a straight line to meet its circumference</em> <foreign xml:lang="grc">ποτὶ τὰν περιφέρειαν αὐτοῦ ποτιβαλεῖν εὐθεῖαν</foreign>, <em>the line drawn to meet</em> <foreign xml:lang="grc">ἁ ποτιπεσοῦσα</foreign>, <em>let</em> <m>AE</m>, <m>A\Delta</m> <em>be drawn from the point</em> <m>A</m> <em>to meet the spiral and produced to meet the circumference of the circle</em> <foreign xml:lang="grc">ποτιπιπτόντων ἀπὸ τοῦ Α σαμείου ποτὶ τὰν ἕλικα αἱ ΑΕ, ΑΔ καὶ ἐκπιπτόντων ποτὶ τὰν τοῦ κύκλου περιφέρειαν</foreign>; <em>until it meets</em> <m>\Theta A</m> <em>in</em> <m>O</m>, <foreign xml:lang="grc">ἔστε κα συμπέσῃ τᾷ ΘΑ κατὰ τὸ Ο</foreign><!-- the iota subscript of συμπέσῃ is faint on the page --> (of a circle).
+        </p>
+
+        <!-- page clviii (PDF 162) -->
+        <p>
+            (<em>The straight line</em>) <em>will fall outside</em> (<em>i.e. will extend beyond</em>) <m>P</m>, <foreign xml:lang="grc">ἐκτὸς τοῦ Ρ πεσεῖται</foreign>; <em>will fall within the section of the figure</em> <foreign xml:lang="grc">ἐντὸς πεσούνται τᾶς τοῦ σχήματος τομᾶς</foreign>.
+        </p>
+
+        <p>
+            <em>The</em> (<em>perpendicular</em>) <em>distance between</em> (<em>two parallel lines</em>) <m>AZ</m>, <m>BH</m>, <foreign xml:lang="grc">τὸ διάστημα τᾶν ΑΖ, ΒΗ</foreign>. Other ways of expressing <em>distances</em> are the following: <em>the magnitudes equidistant from the middle one</em> <foreign xml:lang="grc">τὰ ἴσον ἀπέχοντα ἀπὸ τοῦ μέσου μεγέθεα</foreign>, <em>are at equal distances from one another</em> <foreign xml:lang="grc">ἴσα ἀπ' ἀλλάλων διέστακεν</foreign>; <em>the segments</em> (<em>lengths</em>) <em>on</em> <m>\Lambda H</m> <em>equal to</em> <m>N</m>, <foreign xml:lang="grc">τὰ ἐν τᾷ ΛΗ τμάματα ἰσομεγέθεα τᾷ Ν</foreign>; <em>greater by one segment</em> <foreign xml:lang="grc">ἑνὶ τμάματι μείζων</foreign>.
+        </p>
+
+        <p>
+            The word <foreign xml:lang="grc">εὐθεῖα</foreign> itself is also often used in the sense of <em>distance</em>; cf. the terms <foreign xml:lang="grc">πρώτη εὐθεῖα</foreign> etc. in the book <xref ref="spirals" text="custom"><pubtitle>On Spirals</pubtitle></xref>, also <foreign xml:lang="grc">ἁ εὐθεῖα ἁ μεταξὺ τοῦ κέντρου τοῦ ἁλίου καὶ τοῦ κέντρου τᾶς γᾶς</foreign> <em>the distance between the centre of the sun and the centre of the earth</em>.
+        </p>
+
+        <p>
+            The word for <em>join</em> is <foreign xml:lang="grc">ἐπιζευγνύω</foreign> or <foreign xml:lang="grc">ἐπιζεύγνυμι</foreign>; <em>the straight line joining the points of contact</em> <foreign xml:lang="grc">ἁ τὰς ἁφὰς ἐπιζευγνύουσα εὐθεῖα</foreign>, <m>B\Delta</m> <em>when joined</em> <foreign xml:lang="grc">ἁ ΒΔ ἐπιζευχθεῖσα</foreign>; <em>let</em> <m>EZ</m> <em>join the points of bisection of</em> <m>A\Delta</m>, <m>B\Gamma</m>, <foreign xml:lang="grc">ἁ δὲ ΕΖ ἐπιζευγνυέτω τὰς διχοτομίας τᾶν ΑΔ, ΒΓ</foreign>. In one case the word seems to be used in the sense of <em>drawing</em> simply, <foreign xml:lang="grc">εἴ κα εὐθεῖα ἐπιζευχθῇ γραμμὰ ἐν ἐπιπέδῳ</foreign>.
+        </p>
+    </section>
+
+    <section xml:id="ch8-angles">
+        <title>Angles</title>
+
+        <p>
+            An <em>angle</em> is <foreign xml:lang="grc">γωνία</foreign>, the three kinds of angles are <em>right</em> <foreign xml:lang="grc">ὀρθή</foreign>, <em>acute</em> <foreign xml:lang="grc">ὀξεῖα</foreign>, <em>obtuse</em> <foreign xml:lang="grc">ἀμβλεῖα</foreign>; <em>right-angled</em> etc. <foreign xml:lang="grc">ὀρθογώνιος, ὀξυγώνιος, ἀμβλυγώνιος</foreign>; <em>equiangular</em> <foreign xml:lang="grc">ἰσογώνιος</foreign>; <em>with an even number of angles</em> <foreign xml:lang="grc">ἀρτιόγωνος</foreign> or <foreign xml:lang="grc">ἀρτιογώνιος</foreign>.
+        </p>
+
+        <p>
+            <em>At right angles to</em> <foreign xml:lang="grc">ὀρθὸς πρός</foreign> (with acc.) or <foreign xml:lang="grc">πρὸς ὀρθάς</foreign> (with dat. following); thus <em>if a line be erected at right angles to the plane</em> <foreign xml:lang="grc">γραμμᾶς ἀνεστακούσας ὀρθᾶς ποτὶ τὸ ἐπίπεδον</foreign>, <em>the planes are at right angles to one another</em> <foreign xml:lang="grc">ὀρθὰ ποτ' ἄλλαλά ἐντι τὰ ἐπίπεδα</foreign>, <em>being at right angles to</em> <m>AB\Gamma</m>, <foreign xml:lang="grc">πρὸς ὀρθὰς ὢν τῷ ΑΒΓ</foreign>; <m>K\Gamma</m>, <m>\Xi\Lambda</m> <em>are at right angles to one another</em> <foreign xml:lang="grc">ποτ' ὀρθάς ἐντι ἀλλάλαις αἱ ΚΓ, ΞΛ</foreign>, <em>to cut at right angles</em> <foreign xml:lang="grc">τέμνειν πρὸς ὀρθάς</foreign>. The expression <em>making right angles with</em> is also used, e.g. <foreign xml:lang="grc">ὀρθὰς ποιοῦσα γωνίας ποτὶ τὰν ΑΒ</foreign>.
+        </p>
+
+        <p>
+            The complete expression for <em>the angle contained by the lines</em> <m>AH</m>, <m>A\Gamma</m> is <foreign xml:lang="grc">ἁ γωνία ἁ περιεχομένα ὑπὸ τᾶν ΑΗ, ΑΓ</foreign>; but there are a great variety of shorter expressions, <foreign xml:lang="grc">γωνία</foreign> itself being often understood; thus <em>the angles</em> <m>\Delta</m>, <m>E</m>, <m>A</m>, <m>B</m>, <foreign xml:lang="grc">αἱ Δ, Ε, Α, Β γωνίαι</foreign>; <em>the angle at</em> <m>\Theta</m>, <foreign xml:lang="grc">ἁ ποτὶ τῷ Θ</foreign>; <em>the angle contained by</em> <m>A\Delta</m>, <m>\Delta Z</m>, <foreign xml:lang="grc">ἁ γωνία ἁ ὑπὸ τᾶν ΑΔ, ΔΖ</foreign>; <em>the angle</em> <m>\Delta H\Gamma</m>, <foreign xml:lang="grc">ἡ ὑπὸ τῶν ΔΗΓ γωνία, ἡ ὑπὸ ΔΗΓ</foreign> (with or without <foreign xml:lang="grc">γωνία</foreign>).
+        </p>
+
+        <!-- page clix (PDF 163) -->
+        <p>
+            <em>Making the angle</em> <m>K</m> <em>equal to the angle</em> <m>\Theta</m>, <foreign xml:lang="grc">γωνίαν ποιοῦσα τὰν Κ ἴσαν τᾷ Θ</foreign>; the <em>angle into which the sun fits and which has its vertex at the eye</em> <foreign xml:lang="grc">γωνία, εἰς ἃν ὁ ἅλιος ἐναρμόζει τὰν κορυφὰν ἔχουσαν ποτὶ τᾷ ὄψει</foreign>; <em>of the sides subtending the right angle</em> (hypotenuses) <foreign xml:lang="grc">τᾶν ὑπὸ τὰν ὀρθὰν γωνίαν ὑποτεινουσᾶν</foreign>, <em>they subtend the same angle</em> <foreign xml:lang="grc">ἐντὶ ὑπὸ τὰν αὐτὰν γωνίαν</foreign>.
+        </p>
+
+        <p>
+            If a line through an angular point of a polygon divides it exactly symmetrically, <em>the opposite angles of the polygon</em>, <foreign xml:lang="grc">αἱ ἀπεναντίον γωνίαι τοῦ πολυγώνου</foreign>, are those answering to each other on each side of the bisecting line.
+        </p>
+    </section>
+
+    <section xml:id="ch8-planes-and-plane-figures">
+        <title>Planes and plane figures</title>
+
+        <p>
+            A <em>plane</em> <foreign xml:lang="grc">ἐπίπεδον</foreign>; <em>the plane through</em> <m>B\Delta</m>, <foreign xml:lang="grc">τὸ ἐπίπεδον τὸ κατὰ τὴν ΒΔ</foreign>, or <foreign xml:lang="grc">τὸ διὰ τῆς ΒΔ</foreign>, <em>plane of the base</em> <foreign xml:lang="grc">ἐπίπεδον τῆς βάσεως</foreign>, <em>plane</em> (i.e. <em>base</em>) <em>of the cylinder</em> <foreign xml:lang="grc">ἐπίπεδον τοῦ κυλίνδρου</foreign>; <em>cutting plane</em> <foreign xml:lang="grc">ἐπίπεδον τέμνον</foreign>, <em>tangent plane</em> <foreign xml:lang="grc">ἐπίπεδον ἐπιψαῦον</foreign>; the <em>intersection</em> of planes is their <em>common section</em> <foreign xml:lang="grc">κοινὴ τομή</foreign>.
+        </p>
+
+        <p>
+            <em>In the same plane as the circle</em> <foreign xml:lang="grc">ἐν τῷ αὐτῷ ἐπιπέδῳ τῷ κύκλῳ</foreign>.
+        </p>
+
+        <p>
+            <em>Let a plane be erected on</em> <m>\Pi Z</m> <em>at right angles to the plane in which</em> <m>AB</m>, <m>\Gamma\Delta</m> <em>are</em> <foreign xml:lang="grc">ἀπὸ τᾶς ΠΖ ἐπίπεδον ἀνεστακέτω ὀρθὸν ποτὶ τὸ ἐπίπεδον τό, ἐν ᾧ ἐντι αἱ ΑΒ, ΓΔ</foreign>.
+        </p>
+
+        <p>
+            <em>The plane surface</em> <foreign xml:lang="grc">ἡ ἐπίπεδος (ἐπιφάνεια)</foreign>, <em>a plane segment</em> <foreign xml:lang="grc">ἐπίπεδον τμῆμα</foreign>, <em>a plane figure</em> <foreign xml:lang="grc">σχῆμα ἐπίπεδον</foreign>.
+        </p>
+
+        <p>
+            A <em>rectilineal figure</em> <foreign xml:lang="grc">εὐθύγραμμον (σχῆμα)</foreign>, a <em>side</em> <foreign xml:lang="grc">πλευρά</foreign>, <em>perimeter</em> <foreign xml:lang="grc">ἡ περίμετρος</foreign>, <em>similar</em> <foreign xml:lang="grc">ὅμοιος</foreign>, <em>similarly situated</em> <foreign xml:lang="grc">ὁμοίως κείμενος</foreign>.
+        </p>
+
+        <p>
+            To <em>coincide with</em> (when one figure is applied to another), <foreign xml:lang="grc">ἐφαρμόζειν</foreign> followed by the dative or <foreign xml:lang="grc">ἐπί</foreign> (with acc.); <em>one part coincides with the other</em> <foreign xml:lang="grc">ἐφαρμόζει τὸ ἕτερον μέρος ἐπὶ τὸ ἕτερον</foreign>; <em>the plane through</em> <m>NZ</m> <em>coincides with the plane through</em> <m>A\Gamma</m>, <foreign xml:lang="grc">τὸ ἐπίπεδον τὸ κατὰ τὰν ΝΖ ἐφαρμόζει τῷ ἐπιπέδῳ τῷ κατὰ τὰν ΑΓ</foreign>. The passive is also used; <em>if equal and similar plane figures coincide with one another</em> <foreign xml:lang="grc">τῶν ἴσων καὶ ὁμοίων σχημάτων ἐπιπέδων ἐφαρμοζομένων ἐπ' ἄλλαλα</foreign>.
+        </p>
+    </section>
+
+    <section xml:id="ch8-triangles">
+        <title>Triangles</title>
+
+        <p>
+            A <em>triangle</em> is <foreign xml:lang="grc">τρίγωνον</foreign>, the <em>triangles bounded by</em> (their three sides) <foreign xml:lang="grc">τὰ περιεχόμενα τρίγωνα ὑπὸ τῶν<ellipsis/>.</foreign> A <em>right-angled triangle</em> <foreign xml:lang="grc">τρίγωνον ὀρθογώνιον</foreign>, <em>one of the sides about the right angle</em> <foreign xml:lang="grc">μία τῶν περὶ τὴν ὀρθήν</foreign>. <em>The triangle through the axis</em> (of a cone) <foreign xml:lang="grc">τὸ διὰ τοῦ ἄξονος τρίγωνον</foreign>.
+        </p>
+
+    </section>
+
+    <!-- page clx (PDF 164) -->
+    <section xml:id="ch8-quadrilaterals">
+        <title>Quadrilaterals</title>
+
+        <p>
+            A <em>quadrilateral</em> is a <em>four-sided</em> figure (<foreign xml:lang="grc">τετράπλευρον</foreign>) as distinguished from a <em>four-angled</em> figure, <foreign xml:lang="grc">τετράγωνον</foreign>, which means a <em>square</em>. A <em>trapezium</em>, <foreign xml:lang="grc">τραπέζιον</foreign>, is in one place more precisely described as a <em>trapezium having its two sides parallel</em> <foreign xml:lang="grc">τραπέζιον τὰς δύο πλευρὰς ἔχον παραλλάλους ἀλλάλαις</foreign>.
+        </p>
+
+        <p>
+            A <em>parallelogram</em> <foreign xml:lang="grc">παραλληλόγραμμον</foreign>; for a parallelogram <em>on</em> a straight line as base <foreign xml:lang="grc">ἐπί</foreign> (with gen.) is used, thus <em>the parallelograms on them are of equal height</em> <foreign xml:lang="grc">ἐστὶν ἰσούψη τὰ παραλληλόγραμμα τὰ ἐπ' αὐτῶν</foreign>. A <em>diagonal</em> of a parallelogram is <foreign xml:lang="grc">διάμετρος</foreign>, <em>the opposite sides of the parallelogram</em> <foreign xml:lang="grc">αἱ κατ' ἐναντίον τοῦ παραλληλογράμμου πλευραί</foreign>.
+        </p>
+    </section>
+
+    <section xml:id="ch8-rectangles">
+        <title>Rectangles</title>
+
+        <p>
+            The word generally used for a <em>rectangle</em> is <foreign xml:lang="grc">χωρίον</foreign> (<em>space</em> or <em>area</em>) without any further description. As in the case of angles, the <em>rectangles contained by straight lines</em> are generally expressed more shortly than by the phrase <foreign xml:lang="grc">τὰ περιεχόμενα χωρία ὑπό</foreign>; either <foreign xml:lang="grc">χωρίον</foreign> may be omitted or both <foreign xml:lang="grc">χωρίον</foreign> and <foreign xml:lang="grc">περιεχόμενον</foreign>, thus <em>the rectangle</em> <m>A\Gamma</m>, <m>\Gamma E</m> may be any of the following, <foreign xml:lang="grc">τὸ ὑπὸ τῶν ΑΓ, ΓΕ, τὸ ὑπὸ ΑΓ, ΓΕ, τὸ ὑπὸ ΑΓΕ</foreign>, and <em>the rectangle under</em> <m>\Theta K</m>, <m>AH</m> is <foreign xml:lang="grc">τὸ ὑπὸ τῆς ΘΚ καὶ τῆς ΑΗ</foreign>. <em>Rectangles</em> <m>\Theta</m>, <m>I</m>, <m>K</m>, <m>\Lambda</m>, <foreign xml:lang="grc">χωρία ἐν οἷς τὰ</foreign> (or <foreign xml:lang="grc">ἐφ' ὧν ἕκαστον τῶν</foreign>) <foreign xml:lang="grc">Θ, Ι, Κ, Λ</foreign>.
+        </p>
+
+        <p>
+            To <em>apply</em> a rectangle to a straight line (in the technical sense) is <foreign xml:lang="grc">παραβάλλειν</foreign>, and <foreign xml:lang="grc">παραπίπτω</foreign> is generally used in place of the passive; the participle <foreign xml:lang="grc">παρακείμενος</foreign> is also used in the sense of <em>applied to</em>. In each case applying <em>to</em> a straight line is expressed by <foreign xml:lang="grc">παρά</foreign> (with acc.). Examples are, <em>areas which we can apply to a given straight line</em> (i.e. which we can transform into a rectangle of the same area) <foreign xml:lang="grc">χωρία, ἃ δυνάμεθα παρὰ τὰν δοθεῖσαν εὐθεῖαν παραβαλεῖν</foreign>, <em>let a rectangle be applied to each of them</em> <foreign xml:lang="grc">παραπεπτωκέτω παρ' ἑκάσταν αὐτᾶν χωρίον</foreign>; <em>if there be applied to each of them a rectangle exceeding by a square figure, and the sides of the excesses exceed each other by an equal amount</em> (i.e. form an arithmetical progression) <foreign xml:lang="grc">εἴ κα παρ' ἑκάσταν αὐτᾶν παραπέσῃ τι χωρίον ὑπερβάλλον εἴδει τετραγώνῳ, ἔωντι δὲ αἱ πλευραὶ τῶν ὑπερβλημάτων τῷ ἴσῳ ἀλλάλαν ὑπερεχούσαι</foreign><!-- the iota subscript of παραπέσῃ is not visible on the page; read as the grammar has it -->.
+        </p>
+
+        <p>
+            The <em>rectangle applied</em> is <foreign xml:lang="grc">παράβλημα</foreign>.
+        </p>
+    </section>
+
+    <section xml:id="ch8-squares">
+        <title>Squares</title>
+
+        <p>
+            A <em>square</em> is <foreign xml:lang="grc">τετράγωνον</foreign>, a square <em>on</em> a straight line is a square (erected) <em>from</em> it (<foreign xml:lang="grc">ἀπό</foreign>). <em>The square on</em> <m>\Gamma\Xi</m>, <foreign xml:lang="grc">τὸ ἀπὸ τᾶς ΓΞ τετράγωνον</foreign>,
+            <!-- page clxi (PDF 165) -->
+            is shortened into <foreign xml:lang="grc">τὸ ἀπὸ τᾶς ΓΞ</foreign>, or <foreign xml:lang="grc">τὸ ἀπὸ ΓΞ</foreign> simply. <em>The square next in order to it</em> (when there are a number of squares in a row) is <foreign xml:lang="grc">τὸ παρ' αὐτῷ τετράγωνον</foreign> or <foreign xml:lang="grc">τὸ ἐχόμενον τετράγωνον</foreign>.
+        </p>
+
+        <p>
+            With reference to squares, a most important part is played by the word <foreign xml:lang="grc">δύναμις</foreign> and the various parts of the verb <foreign xml:lang="grc">δύναμαι</foreign>. <foreign xml:lang="grc">δύναμις</foreign> expresses a <em>square</em> (literally a <em>power</em>); thus in Diophantus it is used throughout as the technical term for the square of the unknown quantity in an algebraical equation, i.e. for <m>x^2</m>. In geometrical language it is the dative singular <foreign xml:lang="grc">δυνάμει</foreign> which is mostly used; thus a straight line is said to be <em>potentially equal</em>, <foreign xml:lang="grc">δυνάμει ἴσα</foreign>, to a certain rectangle where the meaning is that <em>the square on the straight line is equal</em> to the rectangle; similarly for <em>the square on</em> <m>BA</m> <em>is less than double the square on</em> <m>AK</m> we have <foreign xml:lang="grc">ἡ ΒΑ ἐλάσσων ἐστὶν ἢ διπλασίων δυνάμει τῆς ΑΚ</foreign>. The verb <foreign xml:lang="grc">δύνασθαι</foreign> (with or without <foreign xml:lang="grc">ἴσον</foreign>) has the sense of <em>being</em> <foreign xml:lang="grc">δυνάμει ἴσα</foreign>, and, when <foreign xml:lang="grc">δύνασθαι</foreign> is used alone, it is followed by the accusative; thus <em>the square</em> (<em>on a straight line</em>) <em>is equal to the rectangle contained by<ellipsis/></em> is (<foreign xml:lang="grc">εὐθεῖα</foreign>) <foreign xml:lang="grc">ἴσον δύναται τῷ περιεχομένῳ ὑπό<ellipsis/></foreign>; <em>let the square on the radius be equal to the rectangle</em> <m>B\Delta</m>, <m>\Delta Z</m>, <foreign xml:lang="grc">ἡ ἐκ τοῦ κέντρου δυνάσθω τὸ ὑπὸ τῶν ΒΔΖ</foreign>, (<em>the difference</em>) <em>by which the square on</em> <m>Z\Gamma</m> <em>is greater than the square on half the other diameter</em> <foreign xml:lang="grc">ᾧ μεῖζον δυνάται ἁ ΖΓ τᾶς ἡμισείας τᾶς ἑτέρας διαμέτρου</foreign>.
+        </p>
+
+        <p>
+            A <em>gnomon</em> is <foreign xml:lang="grc">γνώμων</foreign>, and its <em>breadth</em> (<foreign xml:lang="grc">πλάτος</foreign>) is the breadth of each end; <em>a gnomon of breadth equal to</em> <m>BI</m>, <foreign xml:lang="grc">γνώμων πλάτος ἔχων ἴσον τᾷ ΒΙ</foreign>, (<em>a gnomon</em>) <em>whose breadth is greater by one segment than the breadth of the gnomon last taken away</em> <foreign xml:lang="grc">οὗ πλάτος ἑνὶ τμάματι μεῖζον τοῦ πλάτεος τοῦ πρὸ αὐτοῦ ἀφαιρουμένου γνώμονος</foreign>.
+        </p>
+    </section>
+
+    <section xml:id="ch8-polygons">
+        <title>Polygons</title>
+
+        <p>
+            A <em>polygon</em> is <foreign xml:lang="grc">πολύγωνον</foreign>, an <em>equilateral</em> polygon is <foreign xml:lang="grc">ἰσόπλευρον</foreign>, a polygon <em>of an even number of sides</em> or <em>angles</em> <foreign xml:lang="grc">ἀρτιόπλευρον</foreign> or <foreign xml:lang="grc">ἀρτιόγωνον</foreign>; a polygon <em>with all its sides equal except</em> <m>B\Delta</m>, <m>\Delta A</m>, <foreign xml:lang="grc">ἴσας ἔχον τὰς πλευρὰς χωρὶς τῶν ΒΔΑ</foreign>; a polygon <em>with its sides, excluding the base, equal and even in number</em> <foreign xml:lang="grc">τὰς πλευρὰς ἔχον χωρὶς τῆς βάσεως ἴσας καὶ ἀρτίους</foreign>; <em>an equilateral polygon the number of whose sides is measured by four</em> <foreign xml:lang="grc">πολύγωνον ἰσόπλευρον, οὗ αἱ πλευραὶ ὑπὸ τετράδος μετροῦνται</foreign>, <em>let the number of its sides be measured by four</em> <foreign xml:lang="grc">τὸ πλῆθος τῶν πλευρῶν μετρείσθω ὑπὸ τετράδος</foreign>. A <em>chiliagon</em> <foreign xml:lang="grc">χιλιάγωνον</foreign>.
+        </p>
+
+        <p>
+            <em>The straight lines subtending two sides of the polygon</em> (i.e. joining angles next but one to each other) <foreign xml:lang="grc">αἱ ὑπὸ δύο πλευρὰς τοῦ πολυγώνου
+            <!-- page clxii (PDF 166) -->
+            ὑποτείνουσαι</foreign>, <em>the straight line subtending one less than half the number of the sides</em> <foreign xml:lang="grc">ἡ ὑποτείνουσα τὰς μιᾷ ἐλάσσονας τῶν ἡμίσεων</foreign>.
+        </p>
+    </section>
+
+    <section xml:id="ch8-circles">
+        <title>Circles</title>
+
+        <p>
+            A <em>circle</em> is <foreign xml:lang="grc">κύκλος</foreign>, <em>the circle</em> <m>\Psi</m> is <foreign xml:lang="grc">ὁ Ψ κύκλος</foreign> or <foreign xml:lang="grc">ὁ κύκλος ἐν ᾧ τὸ Ψ</foreign>, <em>let the given circle be that drawn below</em> <foreign xml:lang="grc">ἔστω ὁ δοθεὶς κύκλος ὁ ὑποκείμενος</foreign>.
+        </p>
+
+        <p>
+            The <em>centre</em> is <foreign xml:lang="grc">κέντρον</foreign>, the <em>circumference</em> <foreign xml:lang="grc">περιφέρεια</foreign>, the former word having doubtless been suggested by something <em>stuck in</em> and the latter by something, e.g. a cord stretched tight, <em>carried round</em> the centre as a fixed point and describing a circle with its other extremity. Accordingly <foreign xml:lang="grc">περιφέρεια</foreign> is used for a circular <em>arc</em> as well as for the whole circumference; thus <em>the arc</em> <m>B\Lambda</m> is <foreign xml:lang="grc">ἡ ΒΛ περιφέρεια</foreign>, <em>the</em> (<em>part of the</em>) <em>circumference of the circle cut off by the same</em> (<em>straight line</em>) <foreign xml:lang="grc">ἡ τοῦ κύκλου περιφέρεια ἡ ὑπὸ τῆς αὐτῆς ἀποτεμνομένη</foreign>. Though the circumference of a circle is also sometimes called its <em>perimeter</em> (<foreign xml:lang="grc">ἡ περίμετρος</foreign>) in the treatises <xref ref="sphere-cylinder-1" text="custom"><pubtitle>On the Sphere and Cylinder</pubtitle></xref> and on the <xref ref="measurement-circle" text="custom"><pubtitle>Measurement of a Circle</pubtitle></xref>, the word does not seem to have been used by Archimedes himself in this sense; he speaks, however, in the <xref ref="sand-reckoner" text="custom"><pubtitle>Sand-reckoner</pubtitle></xref> of the <em>perimeter of the earth</em> (<foreign xml:lang="grc">περίμετρος τᾶς γᾶς</foreign>).
+        </p>
+
+        <p>
+            The <em>radius</em> is <foreign xml:lang="grc">ἡ ἐκ τοῦ κέντρου</foreign> simply, and this expression without the article is used as a predicate as if it were one word; thus <em>the circle whose radius is</em> <m>\Theta E</m> is <foreign xml:lang="grc">ὁ κύκλος οὗ ἐκ τοῦ κέντρου ἁ ΘΕ</foreign>; <m>BE</m> <em>is a radius of the circle</em> <foreign xml:lang="grc">ἡ δὲ ΒΕ ἐκ τοῦ κέντρου ἐστὶ τοῦ κύκλου</foreign>.
+        </p>
+
+        <p>
+            A <em>diameter</em> is <foreign xml:lang="grc">διάμετρος</foreign>, <em>the circle on</em> <m>\Delta E</m> <em>as diameter</em> <foreign xml:lang="grc">ὁ περὶ διάμετρον τὴν ΔΕ κύκλος</foreign>.
+        </p>
+
+        <p>
+            For drawing a <em>chord</em> of a circle there is no special technical term, but we find such phrases as the following: <foreign xml:lang="grc">ἐὰν εἰς τὸν κύκλον εὐθεῖα γραμμὴ ἐμπέσῃ</foreign> <em>if in a circle a straight line be placed</em>, and the <em>chord</em> is then <em>the straight line so placed</em> <foreign xml:lang="grc">ἡ ἐμπεσοῦσα</foreign>, or quite commonly <foreign xml:lang="grc">ἡ ἐν τῷ κύκλῳ (εὐθεῖα)</foreign> simply. For <em>the chord subtending one</em> 656<em>th part of the circumference of a circle</em> we have the following interesting phrase, <foreign xml:lang="grc">ἁ ὑποτείνουσα ἓν τμᾶμα διαιρεθείσας τᾶς τοῦ ΑΒΓ κύκλου περιφερείας ἐς χνϛʹ</foreign>.
+        </p>
+
+        <p>
+            A <em>segment of a circle</em> is <foreign xml:lang="grc">τμῆμα κύκλου</foreign>; sometimes, to distinguish it from a segment of a <em>sphere</em>, it is called a <em>plane segment</em> <foreign xml:lang="grc">τμῆμα ἐπίπεδον</foreign>. A semicircle is <foreign xml:lang="grc">ἡμικύκλιον</foreign>; <em>a segment less than a semicircle cut off by</em> <m>AB</m>, <foreign xml:lang="grc">τμῆμα ἔλασσον ἡμικυκλίου ὃ ἀποτέμνει ἡ ΑΒ</foreign>. <em>The segments on</em> <m>AE</m>, <m>EB</m> (<em>as bases</em>) are <foreign xml:lang="grc">τὰ ἐπὶ τῶν ΑΕ, ΕΒ τμήματα</foreign>; but <em>the semicircle on</em> <m>ZH</m> <em>as diameter</em> is <foreign xml:lang="grc">τὸ
+            <!-- page clxiii (PDF 167) -->
+            ἡμικύκλιον τὸ περὶ διάμετρον τὰν ΖΗ</foreign> or <foreign xml:lang="grc">τὸ ἡμικύκλιον τὸ περὶ τὰν ΖΗ</foreign> simply. The expression <em>the angle of the semicircle</em>, <foreign xml:lang="grc">ἁ τοῦ ἡμικυκλίου (γωνία)</foreign>, is used of the (right) angle contained by the diameter and the arc (or tangent) at one extremity of it.
+        </p>
+
+        <p>
+            A <em>sector</em> of a circle is <foreign xml:lang="grc">τομεύς</foreign> or, when it is necessary to distinguish it from what Archimedes calls a <sq>solid sector,</sq> <foreign xml:lang="grc">ἐπίπεδος τομεὺς κύκλου</foreign> a <em>plane sector of a circle</em>. <em>The sector including the right angle</em> (at the centre) is <foreign xml:lang="grc">ὁ τομεὺς ὁ τὰν ὀρθὰν γωνίαν περιέχων</foreign>. Either of the radii bounding a sector is called a <em>side</em> of it, <foreign xml:lang="grc">πλευρά</foreign>; <em>each of the sectors</em> (<em>is</em>) <em>equal to the sector which has a side common</em> (<em>with it</em>) <foreign xml:lang="grc">ἕκαστος τῶν τομέων ἴσος τῷ κοινὰν ἔχοντι πλευρὰν τομεῖ</foreign>; a sector is sometimes regarded as <em>described on</em> one of the bounding radii as a side, thus <em>similar sectors have been described on all</em> (<em>the straight lines</em>) <foreign xml:lang="grc">ἀναγεγραφάται ἀπὸ πασᾶν ὁμοίοι τομέες</foreign>.
+        </p>
+
+        <p>
+            Of polygons <em>inscribed in</em> or <em>circumscribed about</em> a circle <foreign xml:lang="grc">ἐγγράφειν εἰς</foreign> or <foreign xml:lang="grc">ἐν</foreign> and <foreign xml:lang="grc">περιγράφειν περί</foreign> (with acc.) are used; we also find <foreign xml:lang="grc">περιγεγραμμένος</foreign> used with the simple dative, thus <foreign xml:lang="grc">τὸ περιγεγραμμένον σχῆμα τῷ τομεῖ</foreign> is <em>the figure circumscribed to the sector</em>. A polygon is said to be <em>inscribed in a segment of a circle</em> when the base of the segment is one side and the other sides subtend arcs making up the circumference; thus <em>let a polygon be inscribed on</em> <m>A\Gamma</m> <em>in the segment</em> <m>AB\Gamma</m>, <foreign xml:lang="grc">ἐπὶ τῆς ΑΓ πολύγωνον ἐγγεγράφθω εἰς τὸ ΑΒΓ τμῆμα</foreign>. A regular polygon is said to be <em>inscribed in a sector</em> when the two radii are two of the sides and the other sides are all equal to one another, and a similar polygon is said to be <em>circumscribed about a sector</em> when the equal sides are formed by the tangents to the arc which are respectively parallel to the equal sides of the inscribed polygon and the remaining two sides are the bounding radii produced to meet the adjacent tangents. Of a circle <em>circumscribed to a polygon</em> <foreign xml:lang="grc">περιλαμβάνειν</foreign> is also used; thus <foreign xml:lang="grc">πολύγωνον κύκλος περιγεγραμμένος περιλαμβανέτω περὶ τὸ αὐτὸ κέντρον γινόμενος</foreign>, as we might say <em>let a circumscribed circle be drawn with the same centre going round the polygon</em>. Similarly <em>the circle</em> <m>AB\Gamma\Delta</m> <em>containing the polygon</em> <foreign xml:lang="grc">ὁ ΑΒΓΔ κύκλος ἔχων τὸ πολύγωνον</foreign>.
+        </p>
+
+        <p>
+            When a polygon is inscribed in a circle, the <em>segments left over</em> between the sides of the polygon and the subtended arcs are <foreign xml:lang="grc">περιλειπόμενα τμήματα</foreign>; when a polygon is circumscribed to the circle, the spaces between the two are variously called <foreign xml:lang="grc">τὰ περιλειπόμενα τῆς περιγραφῆς τμήματα, τὰ περιλειπόμενα σχήματα, τὰ περιλείμματα</foreign> or <foreign xml:lang="grc">τὰ ἀπολείμματα</foreign>.
+        </p>
+    </section>
+
+    <!-- page clxiv (PDF 168) -->
+    <section xml:id="ch8-spheres">
+        <title>Spheres, etc.</title>
+
+        <p>
+            In connexion with a <em>sphere</em> (<foreign xml:lang="grc">σφαῖρα</foreign>) a number of terms are used on the analogy of the older and similar terms connected with the circle. Thus the <em>centre</em> is <foreign xml:lang="grc">κέντρον</foreign>, the <em>radius</em> <foreign xml:lang="grc">ἡ ἐκ τοῦ κέντρου</foreign>, the <em>diameter</em> <foreign xml:lang="grc">ἡ διάμετρος</foreign>. Two <em>segments</em>, <foreign xml:lang="grc">τμήματα σφαίρας</foreign> or <foreign xml:lang="grc">τμήματα σφαιρικά</foreign>, are formed when a sphere is cut by a plane; a <em>hemisphere</em> is <foreign xml:lang="grc">ἡμισφαίριον</foreign>; <em>the segment of the sphere at</em> <m>\Gamma</m>, <foreign xml:lang="grc">τὸ κατὰ τὸ Γ τμῆμα τῆς σφαίρας</foreign>; <em>the segment on the side of</em> <m>AB\Gamma</m>, <foreign xml:lang="grc">τὸ ἀπὸ ΑΒΓ τμῆμα</foreign>; <em>the segment including the circumference</em> <m>B\Lambda\Delta</m>, <foreign xml:lang="grc">τὸ κατὰ τὴν ΒΛΔ περιφέρειαν τμῆμα</foreign>. The curved <em>surface</em> of a sphere or segment is <foreign xml:lang="grc">ἐπιφάνεια</foreign>; thus <em>of spherical segments bounded by equal surfaces the hemisphere is greatest</em> is <foreign xml:lang="grc">τῶν τῇ ἴσῃ ἐπιφανείᾳ περιεχομένων σφαιρικῶν τμημάτων μεῖζόν ἐστι τὸ ἡμισφαίριον</foreign><!-- the iota subscripts of τῇ ἴσῃ are not visible on the page; read as the grammar has it -->. The terms <em>base</em> (<foreign xml:lang="grc">βάσις</foreign>), <em>vertex</em> (<foreign xml:lang="grc">κορυφή</foreign>) and <em>height</em> (<foreign xml:lang="grc">ὕψος</foreign>) are also used with reference to a segment of a sphere.
+        </p>
+
+        <p>
+            Another term borrowed from the geometry of the circle is the word <em>sector</em> (<foreign xml:lang="grc">τομεύς</foreign>) qualified with the adjective <foreign xml:lang="grc">στερεός</foreign> (solid). A <em>solid sector</em> (<foreign xml:lang="grc">τομεὺς στερεός</foreign>) is defined by Archimedes as the figure bounded by a cone which has its vertex at the centre of a sphere and the part of the surface of the sphere within the cone. <em>The segment of the sphere included in the sector</em> is <foreign xml:lang="grc">τὸ τμῆμα τῆς σφαίρας τὸ ἐν τῷ τομεῖ</foreign> or <foreign xml:lang="grc">τὸ κατὰ τὸν τομέα</foreign>.
+        </p>
+
+        <p>
+            A <em>great circle of a sphere</em> is <foreign xml:lang="grc">ὁ μέγιστος κύκλος τῶν ἐν τῇ σφαίρᾳ</foreign> and often <foreign xml:lang="grc">ὁ μέγιστος κύκλος</foreign> alone.
+        </p>
+
+        <p>
+            <em>Let a sphere be cut by a plane not through the centre</em> <foreign xml:lang="grc">τετμήσθω σφαῖρα μὴ διὰ τοῦ κέντρου ἐπιπέδῳ</foreign>; <em>a sphere cut by a plane through the centre in the circle</em> <m>EZH\Theta</m>, <foreign xml:lang="grc">σφαῖρα ἐπιπέδῳ τετμημένη διὰ τοῦ κέντρου κατὰ τὸν ΕΖΗΘ κύκλον</foreign>.
+        </p>
+    </section>
+
+    <section xml:id="ch8-prisms-and-pyramids">
+        <title>Prisms and pyramids</title>
+
+        <p>
+            A <em>prism</em> is <foreign xml:lang="grc">πρῖσμα</foreign>, a <em>pyramid</em> <foreign xml:lang="grc">πυραμίς</foreign>. As usual, <foreign xml:lang="grc">ἀναγράφειν ἀπό</foreign> is used of describing a prism or pyramid on a rectilineal figure as base; thus <em>let a prism be described on the rectilineal figure</em> (<em>as base</em>) <foreign xml:lang="grc">ἀναγεγράφθω ἀπὸ τοῦ εὐθυγράμμου πρῖσμα</foreign>, <em>on the polygon circumscribed about the circle</em> <m>A</m> <em>let a pyramid be set up</em> <foreign xml:lang="grc">ἀπὸ τοῦ περὶ τὸν Α κύκλον περιγεγραμμένου πολυγώνου πυραμὶς ἀνεστάτω ἀναγεγραμμένη</foreign>. <em>A pyramid with an equilateral base</em> <m>AB\Gamma</m> is <foreign xml:lang="grc">πυραμὶς ἰσόπλευρον ἔχουσα βάσιν τὸ ΑΒΓ</foreign>.
+        </p>
+
+        <p>
+            The <em>surface</em> is, as usual, <foreign xml:lang="grc">ἐπιφάνεια</foreign> and, when any particular face or a base is excluded, some qualifying phrase has to be used.
+            <!-- page clxv (PDF 169) -->
+            Thus <em>the surface of the prism consisting of the parallelograms</em> (i.e. excluding the bases) <foreign xml:lang="grc">ἡ ἐπιφάνεια τοῦ πρίσματος ἡ ἐκ τῶν παραλληλογράμμων συγκειμένη</foreign>; <em>the surface</em> (<em>of a pyramid</em>) <em>excluding the base</em> or <em>the triangle</em> <m>AE\Gamma</m>, <foreign xml:lang="grc">ἡ ἐπιφάνεια χωρὶς τῆς βάσεως</foreign> or <foreign xml:lang="grc">τοῦ ΑΕΓ τριγώνου</foreign>.
+        </p>
+
+        <p>
+            <em>The triangles bounding the pyramid</em> <foreign xml:lang="grc">τὰ περιέχοντα τρίγωνα τὴν πυραμίδα</foreign> (as distinct from the base, which may be polygonal).
+        </p>
+    </section>
+
+    <section xml:id="ch8-cones-and-solid-rhombi">
+        <title>Cones and solid rhombi</title>
+
+        <p>
+            The <pubtitle>Elements</pubtitle> of Euclid only introduce <em>right</em> cones, which are simply called <em>cones</em> without the qualifying adjective. A <em>cone</em> is there defined as the surface described by the revolution of a right-angled triangle about one of the sides containing the right angle. Archimedes does not define a cone, but generally describes a right cone as an <em>isosceles cone</em> (<foreign xml:lang="grc">κῶνος ἰσοσκελής</foreign>), though once he calls it <em>right</em> (<foreign xml:lang="grc">ὀρθός</foreign>). J. H. T. Müller rightly observes that the term <em>isosceles</em> applied to a cone was suggested by the analogy of the isosceles triangle, but I doubt whether such a cone was thought of (as he supposes) as one which could be described by making an isosceles triangle revolve about the perpendicular from the vertex on the base; it seems more natural to connect it with the use of the word <em>side</em> (<foreign xml:lang="grc">πλευρά</foreign>) by which Archimedes designates a generator of the cone, a right cone being thus directly regarded as a cone having all its <em>legs equal</em>. The latter supposition would also accord better with the term <em>scalene cone</em> (<foreign xml:lang="grc">κῶνος σκαληνός</foreign>) by which Apollonius denotes an oblique circular cone; such a cone could not of course be described by the revolution of a scalene <em>triangle</em>. An oblique circular cone is simply a <em>cone</em> for Archimedes, and he does not define it; but, while he speaks of <em>finding</em> a cone with a given vertex and passing through every point on a given <sq>section of an acute-angled cone</sq> [ellipse], he regards the <em>finding</em> of the cone as being equivalent to finding the <em>circular sections</em>, and we may therefore conclude that he would have defined the cone in practically the same way as Apollonius does, namely as the surface described by a straight line always passing through a fixed point and moving round the circumference of any circle not in the same plane with the point.
+        </p>
+
+        <p>
+            The <em>vertex</em> of a cone is, as usual, <foreign xml:lang="grc">κορυφή</foreign>, the <em>base</em> <foreign xml:lang="grc">βάσις</foreign>, the <em>axis</em> <foreign xml:lang="grc">ἄξων</foreign> and the <em>height</em> <foreign xml:lang="grc">ὕψος</foreign>; <em>the cones are of the same height</em> <foreign xml:lang="grc">εἰσὶν οἱ κῶνοι ὑπὸ τὸ αὐτὸ ὕψος</foreign>. A <em>generator</em> is called a <em>side</em> (<foreign xml:lang="grc">πλευρά</foreign>); <em>if a
+            <!-- page clxvi (PDF 170) -->
+            cone be cut by a plane meeting all the generators of the cone</em> <foreign xml:lang="grc">εἴ κα κῶνος ἐπιπέδῳ τμαθῇ συμπίπτοντι πάσαις ταῖς τοῦ κώνου πλευραῖς</foreign><!-- the iota subscript of τμαθῇ is not visible on the page; read as the grammar has it -->.
+        </p>
+
+        <p>
+            <em>The surface of the cone excluding the base</em> <foreign xml:lang="grc">ἡ ἐπιφάνεια τοῦ κώνου χωρὶς τῆς βάσεως</foreign>; <em>the conical surface between</em> (<em>two generators</em>) <m>A\Delta</m>, <m>\Delta B</m>, <foreign xml:lang="grc">κωνικὴ ἐπιφάνεια ἡ μεταξὺ τῶν ΑΔΒ</foreign>.
+        </p>
+
+        <p>
+            There is no special name for what we call a <em>frustum of a cone</em> or the portion intercepted between two planes parallel to the base; the surface of such a frustum is simply <em>the surface of the cone between the parallel planes</em> <foreign xml:lang="grc">ἡ ἐπιφάνεια τοῦ κώνου μεταξὺ τῶν παραλλήλων ἐπιπέδων</foreign>.
+        </p>
+
+        <p>
+            A curious term is <em>segment of a cone</em> (<foreign xml:lang="grc">ἀπότμαμα κώνου</foreign>), which is used of the portion of any circular cone, right or oblique, cut off towards the vertex by any plane which makes an elliptic and not a circular section. With reference to a <em>segment of a cone</em> the <em>axis</em> (<foreign xml:lang="grc">ἄξων</foreign>) is defined as the straight line drawn from the vertex of the cone to the centre of the elliptic base.
+        </p>
+
+        <p>
+            As usual, <foreign xml:lang="grc">ἀναγράφειν ἀπὸ</foreign> is used of <em>describing</em> a cone <em>on</em> a circle as base. Similarly, a very common phrase is <foreign xml:lang="grc">ἀπὸ τοῦ κύκλου κῶνος ἔστω</foreign> <em>let there be a cone on the circle</em> (<em>as base</em>).
+        </p>
+
+        <p>
+            A <em>solid rhombus</em> (<foreign xml:lang="grc">ῥόμβος στερεός</foreign>) is the figure made up of two cones having their base common, their vertices on opposite sides of it, and their axes in one straight line. A <em>rhombus made up of isosceles cones</em> <foreign xml:lang="grc">ῥόμβος ἐξ ἰσοσκελῶν κώνων συγκείμενος</foreign>, and the two cones are spoken of as <em>the cones bounding the rhombus</em> <foreign xml:lang="grc">οἱ κῶνοι οἱ περιέχοντες τὸν ῥόμβον</foreign>.
+        </p>
+    </section>
+
+    <section xml:id="ch8-cylinders">
+        <title>Cylinders</title>
+
+        <p>
+            A <em>right cylinder</em> is <foreign xml:lang="grc">κύλινδρος ὀρθός</foreign>, and the following terms apply to the cylinder as to the cone: <em>base</em> <foreign xml:lang="grc">βάσις</foreign>, <em>one base or the other</em> <foreign xml:lang="grc">ἡ ἑτέρα βάσις</foreign>, <em>of which the circle</em> <m>AB</m> <em>is a base and</em> <m>\Gamma\Delta</m> <em>opposite to it</em> <foreign xml:lang="grc">οὗ βάσις μὲν ὁ ΑΒ κύκλος, ἀπεναντίον δὲ ὁ ΓΔ</foreign>; <em>axis</em> <foreign xml:lang="grc">ἄξων</foreign>, <em>height</em> <foreign xml:lang="grc">ὕψος</foreign>, <em>generator</em> <foreign xml:lang="grc">πλευρά</foreign>. <em>The cylindrical surface cut off by</em> (<em>two generators</em>) <m>A\Gamma</m>, <m>B\Delta</m>, <foreign xml:lang="grc">ἡ ἀποτεμνομένη κυλινδρικὴ ἐπιφάνεια ὑπὸ τῶν ΑΓ, ΒΔ</foreign>; <em>the surface of the cylinder adjacent to the circumference</em> <m>AB\Gamma</m>, <foreign xml:lang="grc">ἡ ἐπιφάνεια τοῦ κυλίνδρου ἡ κατὰ τὴν ΑΒΓ περιφέρειαν</foreign> denotes the surface of the cylinder between the two generators drawn through the extremities of the arc.
+        </p>
+
+        <p>
+            A <em>frustum of a cylinder</em> <foreign xml:lang="grc">τόμος κυλίνδρου</foreign> is a portion of a cylinder intercepted between two parallel sections which are elliptic and not circular, and the <em>axis</em> (<foreign xml:lang="grc">ἄξων</foreign>) of it is the straight line
+            <!-- page clxvii (PDF 171) -->
+            joining the centres of the two sections, which is in the same straight line with the axis of the <em>cylinder</em>.
+        </p>
+    </section>
+
+    <section xml:id="ch8-conic-sections">
+        <title>Conic Sections</title>
+
+        <introduction>
+            <p>
+                General terms are <foreign xml:lang="grc">κωνικὰ στοιχεῖα</foreign>, <em>elements of conics</em>, <foreign xml:lang="grc">τὰ κωνικά</foreign> (<em>the theory of</em>) <em>conics</em>. <em>Any conic section</em> <foreign xml:lang="grc">κώνου τομὴ ὁποιαοῦν</foreign>. <em>Chords</em> are simply <foreign xml:lang="grc">εὐθείαι ἐν τᾷ τοῦ κώνου τομᾷ ἀγμέναι</foreign>. Archimedes never uses the word <em>axis</em> (<foreign xml:lang="grc">ἄξων</foreign>) with reference to a conic; the axes are with him <em>diameters</em> (<foreign xml:lang="grc">διάμετροι</foreign>), and <foreign xml:lang="grc">διάμετρος</foreign>, when it has reference to a complete conic, is used in this sense exclusively. A <em>tangent</em> is <foreign xml:lang="grc">ἐπιψαύουσα</foreign> or <foreign xml:lang="grc">ἐφαπτομένη</foreign> (with gen.).
+            </p>
+
+            <p>
+                The separate conic sections are still denoted by the old names; a parabola is a <em>section of a right-angled cone</em> <foreign xml:lang="grc">ὀρθογωνίου κώνου τομή</foreign>, a hyperbola a <em>section of an obtuse-angled cone</em> <foreign xml:lang="grc">ἀμβλυγωνίου κώνου τομή</foreign>, and an ellipse a <em>section of an acute-angled cone</em> <foreign xml:lang="grc">ὀξυγωνίου κώνου τομή</foreign>.
+            </p>
+        </introduction>
+
+        <subsection xml:id="ch8-parabola">
+            <title>The parabola</title>
+
+            <p>
+                Only the <em>axis</em> of a complete parabola is called a <em>diameter</em>, and the other diameters are simply <em>lines parallel to the diameter</em>. Thus <em>parallel to the diameter or itself the diameter</em> is <foreign xml:lang="grc">παρὰ τὰν διάμετρον ἢ αὐτὰ διάμετρος</foreign>; <m>\Delta Z</m> <em>is parallel to the diameter</em> <foreign xml:lang="grc">ἁ ΔΖ παρὰ τὰν διάμετρόν ἐστι</foreign>. Once the term <em>principal</em> or <em>original</em> (<em>diameter</em>) is used, <foreign xml:lang="grc">ἀρχικά</foreign> (sc. <foreign xml:lang="grc">διάμετρος</foreign>).
+            </p>
+
+            <p>
+                A <em>segment</em> of a parabola is <foreign xml:lang="grc">τμῆμα</foreign>, which is more fully described as <em>the segment bounded by a straight line and a section of a right-angled cone</em> <foreign xml:lang="grc">τμᾶμα τὸ περιεχόμενον ὑπό τε εὐθείας καὶ ὀρθογωνίου κώνου τομᾶς</foreign>. The word <foreign xml:lang="grc">διάμετρος</foreign> is again used with reference to a segment of a parabola in the sense of our word <em>axis</em>; Archimedes defines the <em>diameter</em> of any segment as <em>the line bisecting all the straight lines</em> (<em>chords</em>) <em>drawn parallel to its base</em> <foreign xml:lang="grc">τὰν δίχα τέμνουσαν τὰς εὐθείας πάσας τὰς παρὰ τὰν βάσιν αὐτοῦ ἀγομένας</foreign>.
+            </p>
+
+            <p>
+                The part of a parabola included between two parallel chords is called a <em>frustum</em> <foreign xml:lang="grc">τόμος</foreign> (<foreign xml:lang="grc">ἀπὸ ὀρθογωνίου κώνου τομᾶς ἀφαιρούμενος</foreign>), the two chords are its <em>lesser</em> and <em>greater</em> base (<foreign xml:lang="grc">ἐλάσσων</foreign> and <foreign xml:lang="grc">μείζων βάσις</foreign>) respectively, and the line joining the middle points of the two chords is the <em>diameter</em> (<foreign xml:lang="grc">διάμετρος</foreign>) of the frustum.
+            </p>
+
+            <p>
+                What we call the <em>latus rectum</em> of a parabola is in Archimedes <em>the line which is double of the line drawn as far as the axis</em> <foreign xml:lang="grc">ἁ διπλασία τᾶς μέχρι τοῦ ἄξονος</foreign>. In this expression the <em>axis</em> (<foreign xml:lang="grc">ἄξων</foreign>) is the axis
+                <!-- page clxviii (PDF 172) -->
+                of the <em>right-angled cone</em> from which the curve was originally derived by means of a section perpendicular to a generator<!-- Original: footnote * --><fn>Cf. <pubtitle>Apollonius of Perga</pubtitle>, pp. xxiv, xxv.</fn>. Or, again, the equivalent of our word <em>parameter</em> (<foreign xml:lang="grc">παρ' ἃν δυνάνται αἱ ἀπὸ τᾶς τομᾶς</foreign>) is used by Archimedes as by Apollonius, meaning the straight line to which the rectangle which has its breadth equal to the abscissa of a point and is equal to the square of the ordinate must be applied as base. The full phrase states that the ordinates <em>have their squares equal to the rectangles applied to the line equal to</em> <m>N</m> (<em>or the parameter</em>) <em>which have as their breadth the lines which they</em> (<em>the ordinates</em>) <em>cut off from</em> <m>\Delta Z</m> (<em>the diameter</em>) <em>towards the extremity</em> <m>\Delta</m>, <foreign xml:lang="grc">δυνάνται τὰ παρὰ τὰν ἴσαν τᾷ Ν παραπίπτοντα πλάτος ἔχοντα, ἃς αὐταὶ ἀπολαμβάνοντι ἀπὸ τᾶς ΔΖ ποτὶ τὸ Δ πέρας</foreign>.
+            </p>
+
+            <p>
+                Ordinates are the <em>lines drawn from the section to the diameter</em> (<em>of the segment</em>) <em>parallel to the base</em> (<em>of the segment</em>) <foreign xml:lang="grc">αἱ ἀπὸ τᾶς τομᾶς ἐπὶ τὰν ΔΖ ἀγομέναι παρὰ τὰν ΑΕ</foreign>, or simply <foreign xml:lang="grc">αἱ ἀπὸ τᾶς τομᾶς</foreign>. Once also the regular phrase <em>drawn ordinate-wise</em> <foreign xml:lang="grc">τεταγμένως κατηγμένη</foreign> is used to describe an ordinate, as in Apollonius.
+            </p>
+        </subsection>
+
+        <subsection xml:id="ch8-hyperbola">
+            <title>The hyperbola</title>
+
+            <p>
+                What we call the asymptotes (<foreign xml:lang="grc">αἱ ἀσύμπτωτοι</foreign> in Apollonius) are in Archimedes <em>the lines</em> (<em>approaching</em>) <em>nearest to the section of the obtuse-angled cone</em> <foreign xml:lang="grc">αἱ ἔγγιστα τᾶς τοῦ ἀμβλυγωνίου κώνου τομᾶς</foreign>.
+            </p>
+
+            <p>
+                The <em>centre</em> is not described as such, but it is <em>the point at which the lines nearest</em> (<em>to the curve</em>) <em>meet</em> <foreign xml:lang="grc">τὸ σαμεῖον, καθ' ὃ αἱ ἔγγιστα συμπίπτοντι</foreign>.
+            </p>
+
+            <p>
+                <em>This is a property of the sections of obtuse-angled cones</em> <foreign xml:lang="grc">τοῦτο γάρ ἐστιν ἐν ταῖς τοῦ ἀμβλυγωνίου κώνου τομαῖς σύμπτωμα</foreign>.
+            </p>
+        </subsection>
+
+        <subsection xml:id="ch8-ellipse">
+            <title>The ellipse</title>
+
+            <p>
+                The major and minor axes are the <em>greater and lesser diameters</em> <foreign xml:lang="grc">μείζων</foreign> and <foreign xml:lang="grc">ἐλάσσων διάμετρος</foreign>. <em>Let the greater diameter be</em> <m>A\Gamma</m>, <foreign xml:lang="grc">διάμετρος δὲ (αὐτᾶς) ἁ μὲν μείζων ἔστω ἐφ' ἇς τὰ Α, Γ</foreign>. <em>The rectangle contained by the diameters</em> (<em>axes</em>) <foreign xml:lang="grc">τὸ περιεχόμενον ὑπὸ τᾶν διαμέτρων</foreign>. One axis is called <em>conjugate</em> (<foreign xml:lang="grc">συζυγής</foreign>) to the other: thus <em>let the straight line</em> <m>N</m> <em>be equal to half of the other diameter which is conjugate to</em> <m>AB</m>, <foreign xml:lang="grc">ἁ δὲ Ν εὐθεῖα ἴσα ἔστω τᾷ ἡμισείᾳ τᾶς ἑτέρας διαμέτρου, ἅ ἐστι συζυγὴς τᾷ ΑΒ</foreign>.
+            </p>
+
+            <p>
+                The <em>centre</em> is here <foreign xml:lang="grc">κέντρον</foreign>.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- page clxix (PDF 173) -->
+    <section xml:id="ch8-conoids-and-spheroids">
+        <title>Conoids and Spheroids</title>
+
+        <p>
+            There is a remarkable similarity between the language in which Archimedes describes the genesis of his solids of revolution and that used by Euclid in defining the sphere. Thus Euclid says: <em>when, the diameter of a semicircle remaining fixed, the semicircle revolves and returns to the same position from which it began to move, the included figure is a sphere</em> <foreign xml:lang="grc">σφαῖρά ἐστιν, ὅταν ἡμικυκλίου μενούσης τῆς διαμέτρου περιενεχθὲν τὸ ἡμικύκλιον εἰς τὸ αὐτὸ πάλιν ἀποκατασταθῇ, ὅθεν ἤρξατο φέρεσθαι, τὸ περιληφθὲν σχῆμα</foreign>; and he proceeds to state that the <em>axis of the sphere is the fixed straight line about which the semicircle turns</em> <foreign xml:lang="grc">ἄξων δὲ τῆς σφαίρας ἐστὶν ἡ μένουσα εὐθεῖα, περὶ ἣν τὸ ἡμικύκλιον στρέφεται</foreign>. Compare with this e.g. Archimedes' definition of the <em>right-angled conoid</em> (paraboloid of revolution): <em>if a section of a right-angled cone, with its diameter</em> (<em>axis</em>) <em>remaining fixed, revolves and returns to the position from which it started, the figure included by the section of the right-angled cone is called a right-angled conoid, and its axis is defined as the diameter which has remained fixed</em>, <foreign xml:lang="grc">εἴ κα ὀρθογωνίου κώνου τομὰ μενούσας τᾶς διαμέτρου περιενεχθεῖσα ἀποκατασταθῇ πάλιν, ὅθεν ὥρμασεν, τὸ περιλαφθὲν σχῆμα ὑπὸ τᾶς τοῦ ὀρθογωνίου κώνου τομᾶς ὀρθογώνιον κωνοειδὲς καλείσθαι, καὶ ἄξονα μὲν αὐτοῦ τὰν μεμενακοῦσαν διάμετρον καλείσθαι</foreign>, and it will be seen that the several phrases used are practically identical with those of Euclid, except that <foreign xml:lang="grc">ὥρμασεν</foreign> takes the place of <foreign xml:lang="grc">ἤρξατο φέρεσθαι</foreign>; and even the latter phrase occurs in Archimedes' description of the genesis of the spiral later on.
+        </p>
+
+        <p>
+            The words <em>conoid</em> <foreign xml:lang="grc">κωνοειδὲς (σχῆμα)</foreign> and <em>spheroid</em> <foreign xml:lang="grc">σφαιροειδὲς (σχῆμα)</foreign> are simply adapted from <foreign xml:lang="grc">κῶνος</foreign> and <foreign xml:lang="grc">σφαῖρα</foreign>, meaning that the respective figures have the <em>appearance</em> (<foreign xml:lang="grc">εἶδος</foreign>) of, or resemble, cones and spheres; and in this respect the names are perhaps more satisfactory than <em>paraboloid</em>, <em>hyperboloid</em> and <em>ellipsoid</em>, which can only be said to resemble the respective conics in a different sense. But when <foreign xml:lang="grc">κωνοειδές</foreign> is qualified by the adjective <em>right-angled</em> <foreign xml:lang="grc">ὀρθογώνιον</foreign> to denote the paraboloid of revolution, and by <foreign xml:lang="grc">ἀμβλυγώνιον</foreign> <em>obtuse-angled</em> to denote the hyperboloid of revolution, the expressions are less logical, as the solids do not resemble <em>right-angled</em> and <em>obtuse-angled</em> cones respectively; in fact, since the angle between the asymptotes of the generating hyperbola may be acute, a hyperboloid of revolution would in that case more resemble an <em>acute</em>-angled cone. The terms <em>right-angled</em> and <em>obtuse-angled</em>
+            <!-- page clxx (PDF 174) -->
+            were merely transferred to the conoids from the names for the respective conics without any more thought of their meaning.
+        </p>
+
+        <p>
+            It is unnecessary to give separately the definition of each conoid and spheroid; the phraseology is in all cases the same as that given above for the paraboloid. But it may be remarked that Archimedes does not mention the <em>conjugate axis</em> of a hyperbola or the figure obtained by causing a hyperbola to revolve about that axis; the <em>conjugate axis</em> of a hyperbola first appears in Apollonius, who was apparently the first to conceive of the two branches of a hyperbola as one curve. Thus there is only one <em>obtuse-angled conoid</em> in Archimedes, whereas there are two kinds of spheroids according as the revolution takes place about the <em>greater diameter</em> (axis) or <em>lesser diameter</em> of the generating <em>section of an acute-angled cone</em> (ellipse); the spheroid is in the former case <em>oblong</em> (<foreign xml:lang="grc">παραμᾶκες σφαιροειδές</foreign>) and in the latter case <em>flat</em> (<foreign xml:lang="grc">ἐπιπλατὺ σφαιροειδές</foreign>).
+        </p>
+
+        <p>
+            A special feature is, however, to be observed in the description of the <em>obtuse-angled conoid</em> (hyperboloid of revolution), namely that the asymptotes of the hyperbola are supposed to revolve about the axis at the same time as the curve, and Archimedes explains that <em>they will include an isosceles cone</em> (<foreign xml:lang="grc">κῶνον ἰσοσκελέα περιλαψοῦνται</foreign>), which he thereupon defines as the cone <em>enveloping the conoid</em> (<foreign xml:lang="grc">περιέχων τὸ κωνοειδές</foreign>). Also in a <em>spheroid</em> the term <em>diameter</em> (<foreign xml:lang="grc">διάμετρος</foreign>) is appropriated to <em>the straight line drawn through the centre at right angles to the axis</em> (<foreign xml:lang="grc">ἁ διὰ τοῦ κέντρου ποτ' ὀρθὰς ἀγομένα τῷ ἄξονι</foreign>). The <em>centre</em> of a spheroid is <em>the middle point of the axis</em> <foreign xml:lang="grc">τὸ μέσον τοῦ ἄξονος</foreign>.
+        </p>
+
+        <p>
+            The following terms are used of all the conoids and spheroids. The <em>vertex</em> (<foreign xml:lang="grc">κορυφή</foreign>) is <em>the point at which the axis meets the surface</em> <foreign xml:lang="grc">τὸ σαμεῖον, καθ' ὃ ἅπτεται ὁ ἄξων τᾶς ἐπιφανείας</foreign>, the spheroid having of course two vertices. A <em>segment</em> (<foreign xml:lang="grc">τμᾶμα</foreign>) is a part cut off by a plane, and the <em>base</em> (<foreign xml:lang="grc">βάσις</foreign>) of the segment is defined as <em>the plane</em> (<em>figure</em>) <em>included by the section of the conoid</em> (or <em>spheroid</em>) <em>in the cutting plane</em> <foreign xml:lang="grc">τὸ ἐπίπεδον τὸ περιλαφθὲν ὑπὸ τᾶς τοῦ κωνοειδέος</foreign> (or <foreign xml:lang="grc">σφαιροειδέος</foreign>) <foreign xml:lang="grc">τομᾶς ἐν τῷ ἀποτέμνοντι ἐπιπέδῳ</foreign>. The <em>vertex of a segment</em> is <em>the point at which the tangent plane</em> parallel to the base of the segment <em>meets</em> the surface, <foreign xml:lang="grc">τὸ σαμεῖον, καθ' ὃ ἅπτεται τὸ ἐπίπεδον τὸ ἐπιψαῦον (τοῦ κωνοειδέος)</foreign>. The <em>axis</em> (<foreign xml:lang="grc">ἄξων</foreign>) of a segment is differently defined for the three surfaces; (<em>a</em>) in the paraboloid it is <em>the straight line cut off within the segment from the line drawn through the vertex of the
+            <!-- page clxxi (PDF 175) -->
+            segment parallel to the axis of the conoid</em> <foreign xml:lang="grc">ἁ ἐναπολαφθεῖσα εὐθεῖα ἐν τῷ τμάματι ἀπὸ τᾶς ἀχθείσας διὰ τᾶς κορυφᾶς τοῦ τμάματος παρὰ τὸν ἄξονα τοῦ κωνοειδέος</foreign>, (<em>b</em>) in the hyperboloid it is the straight line cut off within the segment from <em>the line drawn through the vertex of the segment and the vertex of the cone enveloping the conoid</em> <foreign xml:lang="grc">ἀπὸ τᾶς ἀχθείσας διὰ τᾶς κορυφᾶς τοῦ τμάματος καὶ τᾶς κορυφᾶς τοῦ κώνου τοῦ περιέχοντος τὸ κωνοειδές</foreign>, (<em>c</em>) in the spheroid it is the part similarly cut off <em>from the straight line joining the vertices of the two segments</em> into which the base divides the spheroid, <foreign xml:lang="grc">ἀπὸ τᾶς εὐθείας τᾶς τὰς κορυφὰς αὐτῶν (τῶν τμαμάτων) ἐπιζευγνυούσας</foreign>.
+        </p>
+
+        <p>
+            Archimedes does not use the word <em>centre</em> with respect to the hyperboloid of revolution, but calls the centre the <em>vertex of the enveloping cone</em>. Also the <em>axis</em> of a hyperboloid or a segment is only that part of it which is within the surface. The distance between the <em>vertex</em> of the hyperboloid or segment and the <em>vertex of the enveloping cone</em> is <em>the line adjacent to the axis</em> <foreign xml:lang="grc">ἁ ποτεοῦσα τῷ ἄξονι</foreign>.
+        </p>
+
+        <p>
+            The following are miscellaneous expressions. <em>The part intercepted within the conoid of the intersection of the planes</em> <foreign xml:lang="grc">ἁ ἐναπολαφθεῖσα ἐν τῷ κωνοειδεῖ τᾶς γενομένας τομᾶς τῶν ἐπιπέδων</foreign>, (<em>the plane</em>) <em>will have cut the spheroid through its axis</em> <foreign xml:lang="grc">τετμακὸς ἐσσείται τὸ σφαιροειδὲς διὰ τοῦ ἄξονος</foreign>, <em>so that the section it makes will be a conic section</em> <foreign xml:lang="grc">ὥστε τὰν τομὰν ποιήσει κώνου τομάν</foreign>, <em>let two segments be cut off in any manner</em> <foreign xml:lang="grc">ἀποτετμάσθω δύο τμάματα ὡς ἔτυχεν</foreign> or <em>by planes drawn in any manner</em> <foreign xml:lang="grc">ἐπιπέδοις ὁπωσοῦν ἀγμένοις</foreign>.
+        </p>
+
+        <p>
+            <em>Half the spheroid</em> <foreign xml:lang="grc">τὸ ἁμίσεον τοῦ σφαιροειδέος</foreign>, <em>half the line joining the vertices of the segments</em> (<em>of a spheroid</em>), i.e. what we should call a semi-diameter, <foreign xml:lang="grc">ἁ ἡμισέα αὐτᾶς τᾶς ἐπιζευγνυούσας τὰς κορυφὰς τῶν τμαμάτων</foreign>.
+        </p>
+    </section>
+
+    <section xml:id="ch8-spiral">
+        <title>The spiral</title>
+
+        <p>
+            We have already had, in the conoids and spheroids, instances of the evolution of figures by the motion of curves about an axis. The same sort of motion is used for the construction of solid figures inscribed in and circumscribed about a sphere, a circle and an inscribed or circumscribed polygon being made to revolve about a diameter passing through an angular point of the polygon and dividing it and the circle symmetrically. In this case, in Archimedes' phrase, <em>the angular points of the polygon will move along the circumferences of circles</em>, <foreign xml:lang="grc">αἱ γωνίαι κατὰ κύκλων περιφερειῶν ἐνεχθήσονται</foreign> (or
+            <!-- page clxxii (PDF 176) -->
+            <foreign xml:lang="grc">οἰσθήσονται</foreign>) and <em>the sides will move on certain cones</em>, or <em>on the surface of a cone</em> <foreign xml:lang="grc">κατά τινων κώνων ἐνεχθήσονται</foreign> or <foreign xml:lang="grc">κατ' ἐπιφανείας κώνου</foreign>; and sometimes the angular points or the points of contact of the sides of a circumscribed polygon are said to <em>describe circles</em> <foreign xml:lang="grc">γράφουσι κύκλους</foreign>. <em>The solid figure so formed</em> is <foreign xml:lang="grc">τὸ γενηθὲν στερεὸν σχῆμα</foreign>, and <em>let the sphere by its revolution make a figure</em> <foreign xml:lang="grc">περιενεχθεῖσα ἡ σφαῖρα ποιείτω σχῆμά τι</foreign>.
+        </p>
+
+        <p>
+            For the construction of the spiral, however, we have a new element introduced, that of <em>time</em>, and we have two different uniform motions combined; <em>if a straight line in a plane turn uniformly about one extremity which remains fixed, and return to the position from which it started and if, at the same time as the line is revolving, a point move at a uniform rate along the line starting from the fixed extremity, the point will describe a spiral in the plane</em><!-- the c of "describe" is filled in on the page and looks like o -->, <foreign xml:lang="grc">εἴ κα εὐθεῖα<ellipsis/>ἐν ἐπιπέδῳ<ellipsis/>μένοντος τοῦ ἑτέρου πέρατος αὐτᾶς ἰσοταχέως περιενεχθεῖσα ἀποκατασταθῇ πάλιν, ὅθεν ὥρμασεν, ἅμα δὲ τᾷ γραμμᾷ περιαγομένᾳ φερήται τι σαμεῖον ἰσοταχέως αὐτὸ ἑαυτῷ κατὰ τᾶς εὐθείας ἀρξάμενον ἀπὸ τοῦ μένοντος πέρατος, τὸ σαμεῖον ἕλικα γράψει ἐν τῷ ἐπιπέδῳ</foreign>.
+        </p>
+
+        <p>
+            The <em>spiral</em> (<em>described</em>) <em>in the first</em>, <em>second</em>, or <em>any turn</em> is <foreign xml:lang="grc">ἁ ἕλιξ ἁ ἐν τᾷ πρώτᾳ, δευτέρᾳ</foreign>, or <foreign xml:lang="grc">ὁποιᾳοῦν περιφορᾷ γεγραμμένα</foreign>, and the turns other than any particular ones are <em>the other spirals</em> <foreign xml:lang="grc">αἱ ἄλλαι ἕλικες</foreign>.
+        </p>
+
+        <p>
+            The <em>distance traversed</em> by the point along the line in any time is <foreign xml:lang="grc">ἁ εὐθεῖα ἁ διανυσθεῖσα</foreign>, and <em>the times in which the point moved over the distances</em> <foreign xml:lang="grc">οἱ χρόνοι, ἐν οἷς τὸ σαμεῖον τὰς γραμμὰς ἐπορεύθη</foreign>; <em>in the time in which the revolving line reaches</em> <m>A\Gamma</m> <em>from</em> <m>AB</m>, <foreign xml:lang="grc">ἐν ᾧ χρόνῳ ἁ περιαγομένα γραμμὰ ἀπὸ τᾶς ΑΒ ἐπὶ τὰν ΑΓ ἀφικνεῖται</foreign>.
+        </p>
+
+        <p>
+            The <em>origin of the spiral</em> is <foreign xml:lang="grc">ἀρχὰ τᾶς ἕλικος</foreign>, <em>the initial line</em> <foreign xml:lang="grc">ἀρχὰ τᾶς περιφορᾶς</foreign>. The distance described by the point along the line in the first complete revolution is <foreign xml:lang="grc">εὐθεῖα πρώτα</foreign> (<em>first distance</em>), that described during the second revolution the <em>second distance</em> <foreign xml:lang="grc">εὐθεῖα δευτέρα</foreign>, and so on, the distances being <em>called by the number of the revolutions</em> <foreign xml:lang="grc">ὁμωνύμως ταῖς περιφοραῖς</foreign>. The <em>first area</em>, <foreign xml:lang="grc">χωρίον πρῶτον</foreign>, is <em>the area bounded by the spiral described in the first revolution and by the <sq>first distance</sq></em> <foreign xml:lang="grc">τὸ χωρίον τὸ περιλαφθὲν ὑπό τε τᾶς ἕλικος τᾶς ἐν τᾷ πρώτᾳ περιφορᾷ γραφείσας καὶ τᾶς εὐθείας, ἅ ἐστιν πρώτα</foreign>; the <em>second area</em> is that bounded by the spiral in the second turn and the <sq>second distance,</sq> and so on. <em>The area added by the spiral in any turn</em> is <foreign xml:lang="grc">τὸ χωρίον τὸ ποτιλαφθὲν ὑπὸ τᾶς ἕλικος ἔν τινι περιφορᾷ</foreign>.
+        </p>
+
+        <p>
+            The <em>first circle</em>, <foreign xml:lang="grc">κύκλος πρῶτος</foreign>, is the circle described with the <sq>first distance</sq> as radius and the origin as centre, the <em>second circle</em>
+            <!-- page clxxiii (PDF 177) -->
+            that with the origin as centre and twice the <sq>first distance</sq> as radius, and so on.
+        </p>
+
+        <p>
+            <em>Together with as many times the whole of the circumference of the circle as</em> (<em>is represented by</em>) <em>the number less by one than</em> (<em>that of</em>) <em>the revolutions</em> <foreign xml:lang="grc">μεθ' ὅλας τᾶς τοῦ κύκλου περιφερείας τοσαυτάκις λαμβανομένας, ὅσος ἐστὶν ὁ ἑνὶ ἐλάσσων ἀριθμὸς τᾶν περιφορᾶν</foreign>, <em>the circle called by the number corresponding to that of the revolutions</em> <foreign xml:lang="grc">ὁ κύκλος ὁ κατὰ τὸν αὐτὸν ἀριθμὸν λεγόμενος ταῖς περιφοραῖς</foreign>.
+        </p>
+
+        <p>
+            With reference to any radius vector, the side which is in the direction of the revolution is <em>forward</em> <foreign xml:lang="grc">τὰ προαγούμενα</foreign>, the other <em>backward</em> <foreign xml:lang="grc">τὰ ἑπόμενα</foreign>.
+        </p>
+    </section>
+
+    <section xml:id="ch8-tangents">
+        <title>Tangents, etc.</title>
+
+        <p>
+            Though the word <foreign xml:lang="grc">ἅπτομαι</foreign> is sometimes used in Archimedes of a line <em>touching</em> a curve, its general meaning is not to <em>touch</em> but simply to <em>meet</em>; e.g. the axis of a conoid or spheroid <em>meets</em> (<foreign xml:lang="grc">ἅπτεται</foreign>) the surface in the vertex. (The word is also often used elsewhere than in Archimedes of points <em>lying on</em> a locus; e.g. in Pappus, p. 664, <em>the point will lie on a straight line given in position</em> <foreign xml:lang="grc">ἅψεται τὸ σημεῖον θέσει δεδομένης εὐθείας</foreign>.)
+        </p>
+
+        <p>
+            To <em>touch</em> a curve or surface is generally <foreign xml:lang="grc">ἐφάπτεσθαι</foreign> or <foreign xml:lang="grc">ἐπιψαύειν</foreign> (with gen.). A <em>tangent</em> is <foreign xml:lang="grc">ἐφαπτομένη</foreign> or <foreign xml:lang="grc">ἐπιψαύουσα</foreign> (sc. <foreign xml:lang="grc">εὐθεῖα</foreign>) and a <em>tangent plane</em> <foreign xml:lang="grc">ἐπιψαῦον ἐπίπεδον</foreign>. <em>Let tangents be drawn to the circle</em> <m>AB\Gamma</m>, <foreign xml:lang="grc">τοῦ ΑΒΓ κύκλου ἐφαπτόμεναι ἤχθωσαν</foreign>; <em>if straight lines be drawn touching the circles</em> <foreign xml:lang="grc">ἐὰν ἀχθῶσίν τινες ἐπιψαύουσαι τῶν κύκλων</foreign>. The full phrase of <em>touching without cutting</em> is sometimes found in Archimedes; <em>if a plane touch</em> (<em>any of</em>) <em>the conoidal figures without cutting the conoid</em> <foreign xml:lang="grc">εἴ κα τῶν κωνοειδέων σχημάτων ἐπίπεδον ἐφαπτήται μὴ τέμνον τὸ κωνοειδές</foreign>. The simple word <foreign xml:lang="grc">ψαύειν</foreign> is occasionally used (participially), <em>the tangent planes</em> <foreign xml:lang="grc">τὰ ἐπίπεδα τὰ ψαύοντα</foreign>.
+        </p>
+
+        <p>
+            To touch <em>at</em> a point is expressed by <foreign xml:lang="grc">κατά</foreign> (with acc.); <em>the points at which the sides<ellipsis/>touch</em> (or <em>meet</em>) <em>the circle</em> <foreign xml:lang="grc">σημεῖα, καθ' ἃ ἅπτονται τοῦ κύκλου αἱ πλευραί<ellipsis/>.</foreign> <em>Let them touch the circle at the middle points of the circumferences cut off by the sides of the inscribed polygon</em> <foreign xml:lang="grc">ἐπιψαυέτωσαν τοῦ κύκλου κατὰ μέσα τῶν περιφερειῶν τῶν ἀποτεμνομένων ὑπὸ τοῦ ἐγγεγραμμένου πολυγώνου πλευρῶν</foreign>.
+        </p>
+
+        <p>
+            The distinction between <foreign xml:lang="grc">ἐπιψαύειν</foreign> and <foreign xml:lang="grc">ἅπτομαι</foreign> is well brought out in the following sentence; <em>but that the planes touching the spheroid meet its surface at one point only we shall prove</em> <foreign xml:lang="grc">ὅτι δὲ
+            <!-- page clxxiv (PDF 178) -->
+            τὰ ἐπιψαύοντα ἐπίπεδα τοῦ σφαιροειδέος καθ' ἓν μόνον ἁπτόνται σαμεῖον τᾶς ἐπιφανείας αὐτοῦ δειξοῦμες</foreign>.
+        </p>
+
+        <p>
+            <em>The point of contact</em> <foreign xml:lang="grc">ἡ ἁφή</foreign>.
+        </p>
+
+        <p>
+            Tangents <em>drawn from</em> (a point) <foreign xml:lang="grc">ἀγμέναι ἀπό</foreign>; we find also the elliptical expression <foreign xml:lang="grc">ἀπὸ τοῦ Ξ ἐφαπτέσθω ἡ ΟΞΤ</foreign>, <em>let</em> <m>O\Xi\Pi</m> <em>be the tangent from</em> <m>\Xi</m>, where, in the particular case, <m>\Xi</m> is on the circle.<!-- As printed: the Greek has ΟΞΤ, the English ΟΞΠ. -->
+        </p>
+    </section>
+
+    <section xml:id="ch8-constructions">
+        <title>Constructions</title>
+
+        <p>
+            The richness of the Greek language in expressions for constructions is forcibly illustrated by the variety of words which may be used (with different shades of meaning) for <em>drawing</em> a line. Thus we have in the first place <foreign xml:lang="grc">ἄγω</foreign> and the compounds <foreign xml:lang="grc">διάγω</foreign> (of drawing a line <em>through</em> a figure, with <foreign xml:lang="grc">εἰς</foreign> or <foreign xml:lang="grc">ἐν</foreign> following, of <em>producing</em> a plane <em>beyond</em> a figure, or of drawing a line <em>in</em> a plane), <foreign xml:lang="grc">κατάγω</foreign> (used of drawing an ordinate <em>down</em> from a point on a conic), <foreign xml:lang="grc">προσάγω</foreign> (of drawing a line <em>to meet</em> another). As an alternative to <foreign xml:lang="grc">προσάγω</foreign>, <foreign xml:lang="grc">προσβάλλω</foreign> is also used; and <foreign xml:lang="grc">προσπίπτω</foreign> may take the place of the passive of either verb. To <em>produce</em> is <foreign xml:lang="grc">ἐκβάλλω</foreign>, and the same word is also used of a plane drawn <em>through</em> a point or <em>through</em> a straight line; an alternative for the passive is supplied by <foreign xml:lang="grc">ἐκπίπτω</foreign>. Moreover <foreign xml:lang="grc">πρόσκειμαι</foreign> is an alternative word for <em>being produced</em> (literally <em>being added</em>).
+        </p>
+
+        <p>
+            In the vast majority of cases constructions are expressed by the elegant use of the perfect imperative passive (with which may be classed such forms as <foreign xml:lang="grc">γεγονέτω</foreign> from <foreign xml:lang="grc">γίγνομαι</foreign>, <foreign xml:lang="grc">ἔστω</foreign> from <foreign xml:lang="grc">εἰμί</foreign>, and <foreign xml:lang="grc">κείσθω</foreign> from <foreign xml:lang="grc">κεῖμαι</foreign>), or occasionally the aorist imperative passive. The great variety of the forms used will be understood from the following specimens. <em>Let</em> <m>B\Gamma</m> <em>be made</em> (or <em>supposed</em>) <em>equal to</em> <m>\Delta</m>, <foreign xml:lang="grc">κείσθω τῷ Δ ἴσον τὸ ΒΓ</foreign>; <em>let it be drawn</em> <foreign xml:lang="grc">ἤχθω</foreign>, <em>let a straight line be drawn in it</em> (a chord of a circle) <foreign xml:lang="grc">διήχθω τις εἰς αὐτὸν εὐθεῖα</foreign>, <em>let</em> <m>KM</m> <em>be drawn equal to<ellipsis/></em> <foreign xml:lang="grc">ἴση κατήχθω ἡ ΚΜ</foreign>, <em>let it be joined</em> <foreign xml:lang="grc">ἐπεζεύχθω</foreign>, <em>let</em> <m>K\Lambda</m> <em>be drawn to meet</em> <foreign xml:lang="grc">προσβεβλήσθω ἡ ΚΛ</foreign>, <em>let them be produced</em> <foreign xml:lang="grc">ἐκβεβλήσθωσαν</foreign>, <em>suppose them found</em> <foreign xml:lang="grc">εὑρήσθωσαν</foreign>, <em>let a circle be set out</em> <foreign xml:lang="grc">ἐκκείσθω κύκλος</foreign>, <em>let it be taken</em> <foreign xml:lang="grc">εἰλήφθω</foreign>, <em>let</em> <m>K</m>, <m>H</m> <em>be taken</em> <foreign xml:lang="grc">ἔστωσαν εἰλημμέναι αἱ Κ, Η</foreign>, <em>let a circle</em> <m>\Psi</m> <em>be taken</em> <foreign xml:lang="grc">λελάφθω κύκλος ἐν ᾧ τὸ Ψ</foreign>, <em>let it be cut</em> <foreign xml:lang="grc">τετμήσθω</foreign>, <em>let it be divided</em> <foreign xml:lang="grc">διαιρήσθω (διῃρήσθω)</foreign>; <em>let one cone be cut by a plane parallel to the base and produce the section</em> <m>EZ</m>, <foreign xml:lang="grc">τμηθήτω ὁ ἕτερος κῶνος ἐπιπέδῳ παραλλήλῳ τῇ βάσει καὶ ποιείτω τομὴν τὴν ΕΖ</foreign>, <em>let</em> <m>TZ</m> <em>be cut off</em> <foreign xml:lang="grc">ἀπολελάφθω ἁ ΤΖ</foreign>; <em>let</em> (<em>such an angle</em>) <em>be left and let it be</em> <m>NH\Gamma</m>, <foreign xml:lang="grc">λελείφθω καὶ ἔστω ἡ ὑπὸ ΝΗΓ</foreign>, <em>let a figure be made</em> <foreign xml:lang="grc">γεγενήσθω
+            <!-- page clxxv (PDF 179) -->
+            σχῆμα</foreign>, <em>let the sector be made</em> <foreign xml:lang="grc">ἔστω γεγενημένος ὁ τομεύς</foreign>, <em>let cones be described on the circles</em> (<em>as bases</em>) <foreign xml:lang="grc">ἀναγεγράφθωσαν ἀπὸ τῶν κύκλων κῶνοι, ἀπὸ τοῦ κύκλου κῶνος ἔστω</foreign>, <em>let it be inscribed</em> or <em>circumscribed</em> <foreign xml:lang="grc">ἐγγεγράφθω</foreign> (or <foreign xml:lang="grc">ἐγγεγραμμένον ἔστω</foreign>), <foreign xml:lang="grc">περιγεγράφθω</foreign>; let <em>an area</em> (<em>equal to that</em>) <em>of</em> <m>AB</m> <em>be applied to</em> <m>\Lambda H</m>, <foreign xml:lang="grc">παραβεβλήσθω παρὰ τὰν ΛΗ τὸ χωρίον τοῦ ΑΒ</foreign>; <em>let a segment of a circle be described on</em> <m>\Theta K</m>, <foreign xml:lang="grc">ἐπὶ τῆς ΘΚ κύκλου τμῆμα ἐφεστάσθω</foreign>, <em>let the circle be completed</em> <foreign xml:lang="grc">ἀναπεπληρώσθω ὁ κύκλος</foreign>, <em>let</em> <m>N\Xi</m> (<em>a parallelogram</em>) <em>be completed</em> <foreign xml:lang="grc">συμπεπληρώσθω τὸ ΝΞ</foreign>, <em>let it be made</em> <foreign xml:lang="grc">πεποιήσθω</foreign>, <em>let the rest of the construction be the same as before</em> <foreign xml:lang="grc">τὰ ἄλλα κατεσκευάσθω τὸν αὐτὸν τρόπον τοῖς πρότερον</foreign>. <em>Suppose it done</em> <foreign xml:lang="grc">γεγονέτω</foreign>.
+        </p>
+
+        <p>
+            Another method is to use the passive imperative of <foreign xml:lang="grc">νοέω</foreign> (<em>let it be conceived</em>). <em>Let straight lines be conceived to be drawn</em> <foreign xml:lang="grc">νοείσθωσαν εὐθεῖαι ἠγμέναι</foreign>, <em>let the sphere be conceived to be cut</em> <foreign xml:lang="grc">νοείσθω ἡ σφαῖρα τετμημένη</foreign>, <em>let a figure</em> (<em>generated</em>) <em>from the inscribed polygon be conceived as inscribed in the sphere</em> <foreign xml:lang="grc">ἀπὸ τοῦ πολυγώνου τοῦ ἐγγραφομένου νοείσθω τι εἰς τὴν σφαῖραν ἐγγραφὲν σχῆμα</foreign>. Sometimes the participle for <em>drawn</em> is left out; thus <foreign xml:lang="grc">ἀπ' αὐτοῦ νοείσθω ἐπιφάνεια</foreign> <em>let a surface be conceived</em> (<em>generated</em>) <em>from it</em>.
+        </p>
+
+        <p>
+            The active is much more rarely used; but we find (1) <foreign xml:lang="grc">ἐάν</foreign> with subjunctive, <em>if we cut</em> <foreign xml:lang="grc">ἐὰν τέμωμεν</foreign>, <em>if we draw</em> <foreign xml:lang="grc">ἐὰν ἀγάγωμεν</foreign>, <em>if you produce</em> <foreign xml:lang="grc">ἐὰν ἐκβαλῇς</foreign>; (2) the participle, <em>it is possible to inscribe<ellipsis/>and</em> (<em>ultimately</em>) <em>to leave</em> <foreign xml:lang="grc">δυνατόν ἐστιν ἐγγράφοντα<ellipsis/>λείπειν</foreign>, <em>if we continually circumscribe polygons, bisecting the remaining circumferences and drawing tangents, we shall</em> (<em>ultimately</em>) <em>leave</em> <foreign xml:lang="grc">ἀεὶ δὴ περιγράφοντες πολύγωνα δίχα τεμνομένων τῶν περιλειπομένων περιφερειῶν καὶ ἀγομένων ἐφαπτομένων λείψομεν</foreign>, <em>it is possible, if we take the area<ellipsis/>, to inscribe</em> <foreign xml:lang="grc">λαβόντα</foreign> (or <foreign xml:lang="grc">λαμβάνοντα</foreign>) <foreign xml:lang="grc">τὸ χωρίον<ellipsis/>δυνατόν ἐστιν<ellipsis/>ἐγγράψαι</foreign>; (3) the first person singular, <em>I take two straight lines</em> <foreign xml:lang="grc">λαμβάνω δύο εὐθείας</foreign>, <em>I took a straight line</em> <foreign xml:lang="grc">ἔλαβόν τινα εὐθεῖαν</foreign>; <em>I draw</em> <m>\Theta M</m> <em>from</em> <m>\Theta</m> <em>parallel to</em> <m>AZ</m>, <foreign xml:lang="grc">ἄγω ἀπὸ τοῦ Θ τὰν ΘΜ παράλληλον τᾷ ΑΖ</foreign>, <em>having drawn</em> <m>\Gamma K</m> <em>perpendicular, I cut off</em> <m>AK</m> <em>equal to</em> <m>\Gamma K</m> <foreign xml:lang="grc">ἀγαγὼν κάθετον τὰν ΓΚ τᾷ ΓΚ ἴσαν ἀπέλαβον τὰν ΑΚ</foreign>, <em>I inscribed a solid figure<ellipsis/>and circumscribed another</em> <foreign xml:lang="grc">ἐνέγραψα σχῆμα στερεὸν<ellipsis/>καὶ ἄλλο περιέγραψα</foreign>.
+        </p>
+
+        <p>
+            The genitive of the passive participle is used absolutely, <foreign xml:lang="grc">εὑρεθέντος δή</foreign> <em>it being supposed found</em>, <foreign xml:lang="grc">ἐγγραφέντος δή</foreign> (<em>the figure</em>) <em>being inscribed</em>.
+        </p>
+
+        <p>
+            <em>To make a figure similar to one</em> (<em>and equal to another</em>) <foreign xml:lang="grc">ὁμοιῶσαι</foreign>, <em>to find experimentally</em> <foreign xml:lang="grc">ὀργανικῶς λαβεῖν</foreign>, <em>to cut into unequal parts</em> <foreign xml:lang="grc">εἰς ἄνισα τέμνειν</foreign>.
+        </p>
+    </section>
+
+    <!-- page clxxvi (PDF 180) -->
+    <section xml:id="ch8-operations">
+        <title>Operations (addition, subtraction, etc.)</title>
+
+        <!-- Original: 1. Addition, and sums, of magnitudes. -->
+        <subsection xml:id="ch8-addition">
+            <title>Addition, and sums, of magnitudes</title>
+
+            <p>
+                To <em>add</em> is <foreign xml:lang="grc">προστίθημι</foreign>, for the passive of which <foreign xml:lang="grc">πρόσκειμαι</foreign> is often used; thus <em>one segment being added</em> <foreign xml:lang="grc">ἑνὸς τμάματος ποτιτεθέντος</foreign>, <em>the added</em> (<em>straight line</em>) <foreign xml:lang="grc">ἁ ποτικειμένα</foreign>, <em>let the common</em> <m>HA</m>, <m>Z\Gamma</m> <em>be added</em> <foreign xml:lang="grc">κοιναὶ προσκείσθωσαν αἱ ΗΑ, ΖΓ</foreign>; the words are generally followed by <foreign xml:lang="grc">πρός</foreign> (with acc. of the thing added <em>to</em>), but sometimes by the dative, <em>that to which the addition was made</em> <foreign xml:lang="grc">ᾧ ποτετέθη</foreign>.
+            </p>
+
+            <p>
+                For <em>being added together</em> we have <foreign xml:lang="grc">συντίθεσθαι</foreign>; thus <em>being added to itself</em> <foreign xml:lang="grc">συντιθέμενον αὐτὸ ἑαυτῷ</foreign>, <em>added together</em> <foreign xml:lang="grc">ἐς τὸ αὐτὸ συντεθέντα</foreign>, <em>added to itself</em> (<em>continually</em>) <foreign xml:lang="grc">ἐπισυντιθέμενον ἑαυτῷ</foreign>.
+            </p>
+
+            <p>
+                <em>Sums</em> are commonly expressed for two magnitudes by <foreign xml:lang="grc">συναμφότερος</foreign> used in the following different ways; <em>the sum of</em> <m>BA</m>, <m>A\Lambda</m> <foreign xml:lang="grc">συναμφότερος ἡ ΒΑΛ</foreign>, <em>the sum of</em> <m>\Delta\Gamma</m>, <m>\Gamma B</m> <foreign xml:lang="grc">συναμφότερος ἡ ΔΓ, ΓΒ</foreign>, <em>the sum of the area and the circle</em> <foreign xml:lang="grc">τὸ συναμφότερον ὅ τε κύκλος καὶ τὸ χωρίον</foreign>. Again for <em>sums</em> in general we have such expressions as <em>the line which is equal to both the radii</em> <foreign xml:lang="grc">ἡ ἴση ἀμφοτέραις ταῖς ἐκ τοῦ κέντρου</foreign>, <em>the line equal to</em> (<em>the sum of</em>) <em>all the lines joining</em> <foreign xml:lang="grc">ἡ ἴση πάσαις ταῖς ἐπιζευγνυούσαις</foreign>. Also <em>all the circles</em> <foreign xml:lang="grc">οἱ πάντες κύκλοι</foreign> means <em>the sum of</em> all the circles; and <foreign xml:lang="grc">σύγκειται ἐκ</foreign> is used for <em>is equal to the sum of</em> (two other magnitudes).
+            </p>
+
+            <p>
+                To denote <em>plus</em> <foreign xml:lang="grc">μετά</foreign> (with gen.) and <foreign xml:lang="grc">σύν</foreign> are used; <em>together with the bases</em> <foreign xml:lang="grc">μετὰ τῶν βάσεων</foreign>, <em>together with half the base of the segment</em> <foreign xml:lang="grc">σὺν τῇ ἡμισείᾳ τῆς τοῦ τμήματος βάσεως</foreign>; <foreign xml:lang="grc">τε</foreign> and <foreign xml:lang="grc">καί</foreign> also express the same thing, and the participle of <foreign xml:lang="grc">προσλαμβάνω</foreign> gives another way of describing <em>having something added to it</em>; thus <em>the squares on</em> (<em>all</em>) <em>the lines equal to the greatest together with the square on the greatest<ellipsis/></em> is <foreign xml:lang="grc">τὰ τετράγωνα τὰ ἀπὸ τᾶν ἰσᾶν τᾷ μεγίστᾳ ποτιλαμβάνοντα τό τε ἀπὸ τᾶς μεγίστας τετράγωνον<ellipsis/>.</foreign>
+            </p>
+        </subsection>
+
+        <!-- Original: 2. Subtraction and differences. -->
+        <subsection xml:id="ch8-subtraction">
+            <title>Subtraction and differences</title>
+
+            <p>
+                To <em>subtract from</em> is <foreign xml:lang="grc">ἀφαιρεῖν ἀπό</foreign>; <em>if</em> (<em>the rhombus</em>) <em>be conceived as taken away</em> <foreign xml:lang="grc">ἐὰν νοηθῇ ἀφῃρημένος</foreign>, <em>let the segments be subtracted</em> <foreign xml:lang="grc">ἀφαιρεθέντων τὰ τμήματα</foreign>. Terms common to each side in an equation are <foreign xml:lang="grc">κοινά</foreign>; <em>the squares are common to both</em> (<em>sides</em>) <foreign xml:lang="grc">κοινά ἐντι ἑκατέρων τὰ τετράγωνα</foreign>. Then <em>let the common area be subtracted</em> is <foreign xml:lang="grc">κοινὸν ἀφῃρήσθω τὸ χωρίον</foreign>, and so on; the remainder is denoted by the adjective <foreign xml:lang="grc">λοιπός</foreign>, e.g. <em>the conical surface remaining</em> <foreign xml:lang="grc">λοιπὴ ἡ κωνικὴ ἐπιφάνεια</foreign>.
+            </p>
+
+            <p>
+                The <em>difference</em> or <em>excess</em> is <foreign xml:lang="grc">ὑπεροχή</foreign>, or more fully the <em>excess by
+                <!-- page clxxvii (PDF 181) -->
+                which</em> (<em>one magnitude</em>) <em>exceeds</em> (<em>another</em>) <foreign xml:lang="grc">ὑπεροχή, ᾗ ὑπερέχει<ellipsis/></foreign> or <foreign xml:lang="grc">ὑπεροχά, ᾇ μείζων ἐστί<ellipsis/>.</foreign> The <em>excess</em> is also expressed by means of the verb <foreign xml:lang="grc">ὑπερέχειν</foreign> alone; <em>let the difference by which the said triangles exceed the triangle</em> <m>A\Delta\Gamma</m> <em>be</em> <m>\Theta</m>, <foreign xml:lang="grc">ᾧ δὴ ὑπερέχει τὰ εἰρημένα τρίγωνα τοῦ ΑΔΓ τριγώνου ἔστω τὸ Θ</foreign>, <em>to exceed by less than the excess of the cone</em> <m>\Psi</m> <em>over the half of the spheroid</em> <foreign xml:lang="grc">ὑπερέχειν ἐλάσσονι ἢ ᾧ</foreign> (or <foreign xml:lang="grc">ἁλίκῳ</foreign>) <foreign xml:lang="grc">ὑπερέχει ὁ Ψ κῶνος τοῦ ἡμίσεος τοῦ σφαιροειδέος</foreign> (where <foreign xml:lang="grc">ᾧ ὑπερέχει</foreign> may also be omitted). Again the <em>excess</em> may be <foreign xml:lang="grc">ᾧ μείζων ἐστί</foreign>. The opposite to <foreign xml:lang="grc">ὑπερέχει</foreign> is <foreign xml:lang="grc">λείπεται</foreign> (with gen.).
+            </p>
+
+            <p>
+                <em>Equal to twice a certain excess</em> <foreign xml:lang="grc">ἴσα δυσὶν ὑπεροχαῖς</foreign>, with which <em>equal to one excess</em>, <foreign xml:lang="grc">ἴσα μιᾷ ὑπεροχᾷ</foreign>, is contrasted.
+            </p>
+
+            <p>
+                The following sentence practically states the equivalent of an algebraical equation; <em>the rectangle under</em> <m>ZH</m>, <m>\Xi\Delta</m> <em>exceeds the rectangle under</em> <m>ZE</m>, <m>E\Delta</m> <em>by the</em> (<em>sum of</em>) <em>the rectangle contained by</em> <m>\Xi\Delta</m>, <m>EH</m> <em>and the rectangle under</em> <m>ZE</m>, <m>\Xi E</m>, <foreign xml:lang="grc">ὑπερέχει τὸ ὑπὸ τᾶν ΖΗ, ΞΔ τοῦ ὑπὸ τᾶν ΖΕ, ΕΔ τῷ τε ὑπὸ τᾶν ΞΔ, ΕΗ περιεχομένῳ καὶ τῷ ὑπὸ τᾶν ΖΕ, ΞΕ</foreign>. Similarly <em>twice</em> <m>PH</m> <em>together with</em> <m>\Pi\Sigma</m> <em>is</em> (<em>equal to</em>) <em>the sum of</em> <m>\Sigma P</m>, <m>P\Pi</m>, <foreign xml:lang="grc">δύο μὲν αἱ ΡΗ μετὰ τᾶς ΠΣ συναμφότερός ἐστιν ἁ ΣΡΠ</foreign>.
+            </p>
+        </subsection>
+
+        <!-- Original: 3. Multiplication. -->
+        <subsection xml:id="ch8-multiplication">
+            <title>Multiplication</title>
+
+            <p>
+                To <em>multiply</em> is <foreign xml:lang="grc">πολλαπλασιάζω</foreign>; <em>multiply one another</em> (of numbers) <foreign xml:lang="grc">πολλαπλασιάζειν ἀλλάλους</foreign>; to multiply <em>by</em> a number is expressed by the dative; <em>let</em> <m>\Delta</m> <em>be multiplied by</em> <m>\Theta</m> <foreign xml:lang="grc">πεπολλαπλασιάσθω ὁ Δ τῷ Θ</foreign>.
+            </p>
+
+            <p>
+                Multiplied <em>into</em> is sometimes <foreign xml:lang="grc">ἐπί</foreign> (with acc.); thus <em>the rectangle</em> <m>H\Theta</m>, <m>\Theta A</m> <em>into</em> <m>\Theta A</m> (i.e. a solid figure) is <foreign xml:lang="grc">τὸ ὑπὸ τῶν ΗΘ, ΘΑ ἐπὶ τὴν ΘΑ</foreign>.
+            </p>
+        </subsection>
+
+        <!-- Original: 4. Division. -->
+        <subsection xml:id="ch8-division">
+            <title>Division</title>
+
+            <p>
+                To <em>divide</em> <foreign xml:lang="grc">διαιρεῖν</foreign>; <em>let it be divided into three equal parts at the points</em> <m>K</m>, <m>\Theta</m>, <foreign xml:lang="grc">διῃρήσθω εἰς τρία ἴσα κατὰ τὰ Κ, Θ σαμεῖα</foreign>; <em>to be divisible by</em> <foreign xml:lang="grc">μετρεῖσθαι ὑπό</foreign>.
+            </p>
+        </subsection>
+    </section>
+
+    <section xml:id="ch8-proportions">
+        <title>Proportions</title>
+
+        <p>
+            A <em>ratio</em> is <foreign xml:lang="grc">λόγος</foreign>, <em>proportional</em> is expressed by the phrase <em>in proportion</em> <foreign xml:lang="grc">ἀνάλογον</foreign>, and a <em>proportion</em> is <foreign xml:lang="grc">ἀναλογία</foreign>. We find in Archimedes some uses of the verb <foreign xml:lang="grc">λέγω</foreign> which seem to throw light on the definition found in Euclid of the <em>relation</em> or <em>ratio</em> between two magnitudes. One passage (<xref ref="conoids-spheroids" text="custom"><pubtitle>On Conoids and Spheroids</pubtitle></xref>, Prop. 1<!-- XREF: On conoids and spheroids, Prop. 1 (entry conoids-spheroids) -->) says <em>if the terms similarly placed have, two and two, the same ratio and the first magnitudes</em> are taken in relation to <em>some other magnitudes in any ratios whatever</em> <foreign xml:lang="grc">εἴ κα κατὰ δύο τὸν αὐτὸν λόγον ἔχωντι
+            <!-- page clxxviii (PDF 182) -->
+            τὰ ὁμοίως τεταγμένα, λεγήται δὲ τὰ πρῶτα μεγέθεα ποτί τινα ἄλλα μεγέθεα<ellipsis/>ἐν λόγοις ὁποιοισοῦν</foreign>, <em>if</em> <m>A</m>, <m>B</m><ellipsis/> <em>be in relation to</em> <m>N</m>, <m>\Xi</m><ellipsis/> <em>but</em> <m>Z</m> <em>be not in relation to anything</em> (i.e. has no term corresponding to it) <foreign xml:lang="grc">εἴ κα<ellipsis/> τὰ μὲν Α, Β,<ellipsis/> λεγώνται ποτὶ τὰ Ν, Ξ,<ellipsis/> τὸ δὲ Ζ μηδὲ ποθ' ἓν λεγήται</foreign>.
+        </p>
+
+        <p>
+            A <em>mean proportional between</em> is <foreign xml:lang="grc">μέση ἀνάλογον τῶν<ellipsis/></foreign>, <em>is a mean proportional between</em> <foreign xml:lang="grc">μέσον λόγον ἔχει τῆς<ellipsis/>καὶ τῆς<ellipsis/></foreign>, <em>two mean proportionals</em> <foreign xml:lang="grc">δύο μέσαι ἀνάλογον</foreign> with or without <foreign xml:lang="grc">κατὰ τὸ συνεχές</foreign> <em>in continued proportion</em>.
+        </p>
+
+        <p>
+            <em>If three straight lines be proportional</em> <foreign xml:lang="grc">ἐὰν τρεῖς εὐθεῖαι ἀνάλογον ὦσι</foreign>, <em>a fourth proportional</em> <foreign xml:lang="grc">τετάρτα ἀνάλογον</foreign>, <em>if four straight lines be proportional in continued proportion</em> <foreign xml:lang="grc">εἴ κα τέσσαρες γραμμαὶ ἀνάλογον ἔωντι ἐν τᾷ συνεχεῖ ἀναλογίᾳ</foreign>, <em>at the point dividing</em> (<em>the line</em>) <em>in the said proportion</em> <foreign xml:lang="grc">κατὰ τὰν ἀνάλογον τομὰν τᾷ εἰρημένᾳ</foreign>.
+        </p>
+
+        <p>
+            The <em>ratio of one straight line to</em> another is e.g. <foreign xml:lang="grc">ὁ τῆς ΡΛ πρὸς ΛΧ λόγος</foreign> or <foreign xml:lang="grc">ὁ (λόγος), ὃν ἔχει ἡ ΡΛ πρὸς τὴν ΛΧ</foreign>; <em>the ratio of the bases</em> <foreign xml:lang="grc">ὁ τῶν βασίων λόγος</foreign>; <em>has the ratio of</em> 5 <em>to</em> 2 <foreign xml:lang="grc">λόγον ἔχει, ὃν πέντε πρὸς δύο</foreign>.
+        </p>
+
+        <p>
+            For <em>having the same ratio as</em> we find the following constructions. <em>Have the same ratio to one another as the bases</em> <foreign xml:lang="grc">τὸν αὐτὸν ἔχοντι λόγον ποτ' ἀλλάλους ταῖς βάσεσιν</foreign>, <em>as the squares on the radii</em> <foreign xml:lang="grc">ὃν αἱ ἐκ τῶν κέντρων δυνάμει</foreign>; <m>T\Delta</m> <em>has to</em> <m>PZ</m> <em>the</em> (<em>linear</em>) <em>ratio which the square on</em> <m>T\Delta</m> <em>has to the square on</em> <m>H</m>, <foreign xml:lang="grc">ὃν ἔχει λόγον ἡ ΤΔ πρὸς τὴν Η δυνάμει, τοῦτον ἔχει τὸν λόγον ἡ ΤΔ πρὸς ΡΖ μήκει</foreign>. <em>Is divided in the same ratio</em> <foreign xml:lang="grc">εἰς τὸν αὐτὸν λόγον τέτμηται</foreign>, or simply <foreign xml:lang="grc">ὁμοίως</foreign>; <em>will divide the diameter in the proportion of the successive odd numbers, unity corresponding to the</em> (<em>part</em>) <em>adjacent to the vertex of the segment</em> <foreign xml:lang="grc">τὰν διάμετρον τεμοῦντι εἰς τοὺς τῶν ἑξῆς περισσῶν ἀριθμῶν λόγους, ἑνὸς λεγομένου ποτὶ τᾷ κορυφᾷ τοῦ τμάματος</foreign>.
+        </p>
+
+        <p>
+            To <em>have a less</em> (or <em>greater</em>) <em>ratio than</em> is <foreign xml:lang="grc">ἔχειν λόγον ἐλάσσονα</foreign> (or <foreign xml:lang="grc">μείζονα</foreign>) with the genitive of the second ratio or a phrase introduced by <foreign xml:lang="grc">ἤ</foreign>; <em>to have a less ratio than the greater magnitude has to the less</em>, <foreign xml:lang="grc">ἔχειν λόγον ἐλάσσονα ἢ τὸ μεῖζον μέγεθος πρὸς τὸ ἔλασσον</foreign>.
+        </p>
+
+        <p>
+            For <em>duplicate</em>, <em>triplicate</em> etc. ratios we have the following expressions: <em>has the triplicate ratio of the same ratio</em> <foreign xml:lang="grc">τριπλασίονα λόγον ἔχει τοῦ αὐτοῦ λόγου</foreign>, <em>has the duplicate ratio of</em> <m>E\Lambda</m> <em>to</em> <m>AK</m> <foreign xml:lang="grc">διπλασίονα λόγον ἔχει ἤπερ ἡ ΕΛ πρὸς ΑΚ</foreign>, <em>are in the triplicate ratio of the diameters in the bases</em> <foreign xml:lang="grc">ἐν τριπλασίονι λόγῳ εἰσὶ τῶν ἐν ταῖς βάσεσι διαμέτρων</foreign>, <em>sesquialterate ratio</em> <foreign xml:lang="grc">ἡμιόλιος λόγος</foreign>. With these expressions must be contrasted the use of <em>double</em>, <em>quadruple</em> etc.
+            <!-- page clxxix (PDF 183) -->
+            <em>ratio</em> in the sense of a simple multiple by 2, 4 etc., e.g. <em>if any number of areas be placed in order, each being four times the next</em> <foreign xml:lang="grc">εἴ κα χωρία τεθέωντι ἑξῆς ὁποσαοῦν ἐν τῷ τετραπλασίονι λόγῳ</foreign>.
+        </p>
+
+        <p>
+            The ordinary expression for a proportion is <em>as</em> <m>A</m> <em>is to</em> <m>B</m> <em>so is</em> <m>\Gamma</m> <em>to</em> <m>\Delta</m>, <foreign xml:lang="grc">ὡς ἡ Α πρὸς τὴν Β, οὕτως ἡ Γ πρὸς τὴν Δ</foreign>. <em>Let</em> <m>\Delta E</m> <em>be made so that</em> <m>\Delta E</m> <em>is to</em> <m>\Gamma E</m> <em>as the sum of</em> <m>\Theta A</m>, <m>AE</m> <em>is to</em> <m>AE</m>, <foreign xml:lang="grc">πεποιήσθω, ὡς συναμφότερος ἡ ΘΑ, ΑΕ πρὸς τὴν ΑΕ, οὕτως ἡ ΔΕ πρὸς ΓΕ</foreign>. <em>The antecedents</em> are <foreign xml:lang="grc">τὰ ἡγούμενα</foreign>, <em>the consequents</em> <foreign xml:lang="grc">τὰ ἑπόμενα</foreign>.
+        </p>
+
+        <p>
+            For <em>reciprocally proportional</em> the parts of <foreign xml:lang="grc">ἀντιπέπονθα</foreign> are used; the <em>bases are reciprocally proportional to the heights</em> <foreign xml:lang="grc">ἀντιπεπόνθασιν αἱ βάσεις ταῖς ὕψεσιν</foreign>, <em>to be reciprocally in the same proportion</em> <foreign xml:lang="grc">ἀντιπεπονθέμεν κατὰ τὸν αὐτὸν λόγον</foreign>.
+        </p>
+
+        <p>
+            A <em>ratio compounded of</em> is <foreign xml:lang="grc">λόγος συνημμένος</foreign> (or <foreign xml:lang="grc">συγκείμενος</foreign>) <foreign xml:lang="grc">ἔκ τε τοῦ<ellipsis/>καὶ τοῦ<ellipsis/></foreign>; <em>the ratio of</em> <m>P\Lambda</m> <em>to</em> <m>\Lambda X</m> <em>is equal to that compounded of</em> <foreign xml:lang="grc">ὁ τῆς ΡΛ πρὸς ΛΧ λόγος συνῆπται ἐκ<ellipsis/>.</foreign> Two other expressions for compounded ratios are <foreign xml:lang="grc">ὁ τοῦ ἀπὸ ΑΘ πρὸς τὸ ἀπὸ ΒΘ καὶ ὁ</foreign> (or <foreign xml:lang="grc">προσλαβὼν τὸν</foreign>) <foreign xml:lang="grc">τῆς ΑΘ πρὸς ΘΒ</foreign>, <em>the ratio of the square on</em> <m>A\Theta</m> <em>to the square on</em> <m>B\Theta</m> <em>multiplied by the ratio of</em> <m>A\Theta</m> <em>to</em> <m>\Theta B</m>.
+        </p>
+
+        <p>
+            The technical terms for transforming such a proportion as <m>a : b = c : d</m> are as follows:
+            <ol>
+                <li>
+                    <p>
+                        <foreign xml:lang="grc">ἐναλλάξ</foreign> <em>alternately</em> (usually called <em>permutando</em> or <em>alternando</em>) means transforming the proportion into <m>a : c = b : d</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <foreign xml:lang="grc">ἀνάπαλιν</foreign> <em>reversely</em> (usually <em>invertendo</em>), <m>b : a = d : c</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <foreign xml:lang="grc">σύνθεσις λόγου</foreign> is <em>composition of a ratio</em> by which the ratio <m>a : b</m> becomes <m>a + b : b</m>. The corresponding Greek term to <em>componendo</em> is <foreign xml:lang="grc">συνθέντι</foreign>, which means no doubt literally <q>to one who has compounded,</q> i.e. <q>if we compound,</q> the ratios. Thus <foreign xml:lang="grc">συνθέντι</foreign> denotes the inference that <m>a + b : b = c + d : d</m>. <foreign xml:lang="grc">κατὰ σύνθεσιν</foreign> is also used in the same sense by Archimedes.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <foreign xml:lang="grc">διαίρεσις λόγου</foreign> signifies the <em>division of a ratio</em> in the sense of <em>separation</em> or <em>subtraction</em> by which <m>a : b</m> becomes <m>a - b : b</m>. Similarly <foreign xml:lang="grc">διελόντι</foreign> (or <foreign xml:lang="grc">κατὰ διαίρεσιν</foreign>) denotes the inference that <m>a - b : b = c - d : d</m>. The translation <em>dividendo</em> is therefore somewhat misleading.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <foreign xml:lang="grc">ἀναστροφὴ λόγου</foreign> <em>conversion of a ratio</em> and <foreign xml:lang="grc">ἀναστρέψαντι</foreign> correspond respectively to the ratio <m>a : a - b</m> and to the inference that <m>a : a - b = c : c - d</m>.
+                    </p>
+                </li>
+                <li>
+                    <!-- page clxxx (PDF 184) -->
+                    <p>
+                        <foreign xml:lang="grc">δι' ἴσου</foreign> <em>ex aequali</em> (sc. <em>distantia</em>) is applied e.g. to the inference from the proportions
+                        <md>
+                            <mrow>a : b : c : d \text{ etc.} = A : B : C : D \text{ etc.}</mrow>
+                        </md>
+                        that
+                        <md>
+                            <mrow>a : d = A : D.</mrow>
+                        </md>
+                        When this dividing-out of ratios takes place between proportions with corresponding terms placed crosswise, it is described as <foreign xml:lang="grc">δι' ἴσου ἐν τῇ τεταραγμένῃ ἀναλογίᾳ</foreign>, <em>ex aequali in disturbed proportion</em> or <foreign xml:lang="grc">ἀνομοίως τῶν λόγων τεταγμένων</foreign> <em>the ratios being dissimilarly placed</em>; this is the case e.g. when we have two proportions
+                        <md>
+                            <mrow>a : b = B : C,</mrow>
+                            <mrow>b : c = A : B,</mrow>
+                        </md>
+                        and we infer that
+                        <md>
+                            <mrow>a : c = A : C.</mrow>
+                        </md>
+                    </p>
+                </li>
+            </ol>
+        </p>
+    </section>
+
+    <section xml:id="ch8-arithmetical-terms">
+        <title>Arithmetical terms</title>
+
+        <p>
+            Whole <em>multiples</em> of any magnitude are generally described as <em>the double</em> of, <em>the triple</em> of etc., <foreign xml:lang="grc">ὁ διπλάσιος, ὁ τριπλάσιος κ.τ.λ.</foreign>, following the gender of the particular magnitude; thus <em>the</em> (<em>surface which is</em>) <em>four times the greatest circle in the sphere</em> <foreign xml:lang="grc">ἡ τετραπλασία τοῦ μεγίστου κύκλου τῶν ἐν τῇ σφαίρᾳ</foreign>; <em>five times the sum of</em> <m>AB</m>, <m>BE</m> <em>together with ten times the sum of</em> <m>\Gamma B</m>, <m>B\Delta</m>, <foreign xml:lang="grc">ἁ πενταπλασία συναμφοτέρου τᾶς ΑΒ, ΒΕ μετὰ τᾶς δεκαπλασίας συναμφοτέρου τᾶς ΓΒ, ΒΔ</foreign>. <em>The same multiple as</em> <foreign xml:lang="grc">τοσαυταπλασίων<ellipsis/>ὁσαπλασίων ἐστί</foreign>, or <foreign xml:lang="grc">ἰσάκις πολλαπλασίων<ellipsis/>καί</foreign>. The general word for a multiple of is <foreign xml:lang="grc">πολλαπλάσιος</foreign> or <foreign xml:lang="grc">πολλαπλασίων</foreign>, which may be qualified by any expression denoting the <em>number of times</em> multiplied; thus <em>multiplied by the same number</em> <foreign xml:lang="grc">πολλαπλάσιος τῷ αὐτῷ ἀριθμῷ</foreign>, <em>multiples according to the successive numbers</em> <foreign xml:lang="grc">πολλαπλάσια κατὰ τοὺς ἑξῆς ἀριθμούς</foreign>.
+        </p>
+
+        <p>
+            Another method is to use the adverbial forms <em>twice</em> <foreign xml:lang="grc">δίς</foreign>, <em>thrice</em> <foreign xml:lang="grc">τρίς</foreign>, etc., which are either followed by the nominative, e.g. <em>twice</em> <m>E\Delta</m> <foreign xml:lang="grc">δὶς ἡ ΕΔ</foreign>, or constructed with a participle, e.g. <em>twice taken</em> <foreign xml:lang="grc">δὶς λαμβανόμενος</foreign> or <foreign xml:lang="grc">δὶς εἰρημένος</foreign>; <em>together with twice the whole circumference of the circle</em> <foreign xml:lang="grc">μεθ' ὅλας τᾶς τοῦ κύκλου περιφερείας δὶς λαμβανομένας</foreign>. Similarly <em>the same number of times</em> (<em>the said circumference</em>) <em>as is expressed by the number one less than</em> (<em>that of</em>) <em>the revolutions</em> <foreign xml:lang="grc">τοσαυτάκις λαμβανομένας, ὅσος ἐστὶν ὁ ἑνὶ ἐλάσσων ἀριθμὸς τᾶν περιφορᾶν</foreign>. An interesting phrase is the following, <em>as many times as the line</em> <m>\Gamma\Delta</m> <em>is contained</em> (literally <em>added together</em>) <em>in</em> <m>A\Delta</m>, <em>so many times let the time</em> <m>ZH</m> <em>be contained in the time</em> <m>\Lambda H</m>, <foreign xml:lang="grc">ὁσάκις συγκεῖται ἁ ΓΔ
+            <!-- page clxxxi (PDF 185) -->
+            γραμμὰ ἐν τᾷ ΑΔ, τοσαυτάκις συγκείσθω ὁ χρόνος ὁ ΖΗ ἐν τῷ χρόνῳ τῷ ΛΗ</foreign>.
+        </p>
+
+        <p>
+            <em>Submultiples</em> are denoted by the ordinal number followed by <foreign xml:lang="grc">μέρος</foreign>; <em>one-seventh</em> is <foreign xml:lang="grc">ἕβδομον μέρος</foreign> and so on, <em>one-half</em> being however <foreign xml:lang="grc">ἥμισυς</foreign>. When the denominator is a large number, a circumlocutory phrase is used; thus <em>less than</em> <m>\frac{1}{164}</m><em>th part of a right angle</em> <foreign xml:lang="grc">ἐλάττων ἢ διαιρεθείσας τᾶς ὀρθᾶς εἰς ρξδʹ τούτων ἓν μέρος</foreign>.
+        </p>
+
+        <p>
+            When the numerator of a fraction is not unity, it is expressed by the ordinal number, and the denominator by a compound substantive denoting such and such a submultiple; e.g. <em>two-thirds</em> <foreign xml:lang="grc">δύο τριταμόρια</foreign>, <em>three-fifths</em> <foreign xml:lang="grc">τρία πεμπταμόρια</foreign>.
+        </p>
+
+        <p>
+            There are two improper fractions which have special names, thus <em>one-and-a-half of</em> is <foreign xml:lang="grc">ἡμιόλιος</foreign>, <em>one-and-a-third of</em> <foreign xml:lang="grc">ἐπίτριτος</foreign>. Where a number is partly integral and partly fractional, the integer is first stated and the fraction follows introduced by <foreign xml:lang="grc">καὶ ἔτι</foreign> or <foreign xml:lang="grc">καί</foreign> <em>and besides</em>. The phrases used to express the fact that <em>the circumference of a circle is less than</em> <m>3\frac{1}{7}</m> <em>but greater than</em> <m>3\frac{10}{71}</m> <em>times its diameter</em> deserve special notice; (1) <foreign xml:lang="grc">παντὸς κύκλου ἡ περίμετρος τῆς διαμέτρου τριπλασίων ἐστί, καὶ ἔτι ὑπερέχει ἐλάσσονι μὲν ἢ ἑβδόμῳ μέρει τῆς διαμέτρου, μείζονι δὲ ἢ δέκα ἑβδομηκοστομόνοις</foreign>, and (2) <foreign xml:lang="grc">τριπλασίων ἐστὶ καὶ ἐλάσσονι μὲν ἢ ἑβδόμῳ μέρει, μείζονι δὲ ἢ ιʹ οα″ μείζων</foreign>. We also have the phrase for the first part <foreign xml:lang="grc">ἐλάσσων ἢ τριπλασίων καὶ ἑβδόμῳ μέρει μείζων</foreign>.
+        </p>
+
+        <p>
+            To <em>measure</em> <foreign xml:lang="grc">μετρεῖν</foreign>, <em>common measure</em> <foreign xml:lang="grc">κοινὸν μέτρον</foreign>, <em>commensurable</em>, <em>incommensurable</em> <foreign xml:lang="grc">σύμμετρος, ἀσύμμετρος</foreign>.
+        </p>
+    </section>
+
+    <section xml:id="ch8-mechanical-terms">
+        <title>Mechanical terms</title>
+
+        <p>
+            <em>Mechanics</em> <foreign xml:lang="grc">τὰ μηχανικά</foreign>, <em>weight</em> <foreign xml:lang="grc">βάρος</foreign>; <em>centre of gravity</em> <foreign xml:lang="grc">κέντρον τοῦ βάρεος</foreign> with another genitive of the body or magnitude; in the plural we have either <foreign xml:lang="grc">τὰ κέντρα αὐτῶν τοῦ βάρεος</foreign> or <foreign xml:lang="grc">τὰ κέντρα τῶν βαρέων</foreign>. <foreign xml:lang="grc">κέντρον</foreign> is also used alone.
+        </p>
+
+        <p>
+            A <em>lever</em> <foreign xml:lang="grc">ζυγός</foreign> or <foreign xml:lang="grc">ζύγιον</foreign>, <em>the horizon</em> <foreign xml:lang="grc">ὁ ὁρίζων</foreign>; <em>in a vertical line</em> is represented by <em>perpendicularly</em> <foreign xml:lang="grc">κατὰ κάθετον</foreign>, thus <em>the point of suspension and the centre of gravity of the body suspended are in a vertical line</em> <foreign xml:lang="grc">κατὰ κάθετόν ἐστι τό τε σαμεῖον τοῦ κρεμαστοῦ καὶ τὸ κέντρον τοῦ βάρεος τοῦ κρεμαμένου</foreign>. Of suspension <em>from</em> or <em>at</em> <foreign xml:lang="grc">ἐκ</foreign> or <foreign xml:lang="grc">κατά</foreign> (with acc.) is used. <em>Let the triangle be suspended from the points</em> <m>B</m>, <m>\Gamma</m>, <foreign xml:lang="grc">κρεμάσθω τὸ τρίγωνον ἐκ τῶν Β, Γ σαμείων</foreign>; <em>if the suspension of the triangle</em> <m>B\Delta\Gamma</m> <em>at</em> <m>B</m>, <m>\Gamma</m> <em>be set free, and it be suspended at</em> <m>E</m>, <em>the triangle remains in its position</em> <foreign xml:lang="grc">εἴ κα τοῦ ΒΔΓ τριγώνου ἁ
+            <!-- page clxxxii (PDF 186) -->
+            μὲν κατὰ τὰ Β, Γ κρέμασις λυθῇ, κατὰ δὲ τὸ Ε κρεμασθῇ, μένει τὸ τρίγωνον, ὡς νῦν ἔχει</foreign>.
+        </p>
+
+        <p>
+            To <em>incline towards</em> <foreign xml:lang="grc">ῥέπειν ἐπί</foreign> (acc.); <em>to be in equilibrium</em> <foreign xml:lang="grc">ἰσορροπεῖν</foreign>, <em>they will be in equilibrium with</em> <m>\Delta</m> <em>held fast</em> <foreign xml:lang="grc">κατεχομένου τοῦ Δ ἰσορροπήσει</foreign>, <em>they will be in equilibrium at</em> <m>\Delta</m> (i.e. will balance about <m>\Delta</m>) <foreign xml:lang="grc">κατὰ τὸ Δ ἰσορροπησοῦντι</foreign>; <m>AB</m> <em>is too great to balance</em> <m>\Gamma</m> <foreign xml:lang="grc">μεῖζόν ἐστι τὸ ΑΒ ἢ ὥστε ἰσορροπεῖν τῷ Γ</foreign>. The adjective for <em>in equilibrium</em> is <foreign xml:lang="grc">ἰσορρεπής</foreign>; <em>let it be in equilibrium with the triangle</em> <m>\Gamma\Delta H</m>, <foreign xml:lang="grc">ἰσορρεπὲς ἔστω τῷ ΓΔΗ τριγώνῳ</foreign>. To balance <em>at certain distances</em> (from the point of support or the centre of gravity of a system) is <foreign xml:lang="grc">ἀπό τινων μακέων ἰσορροπεῖν</foreign>.
+        </p>
+    </section>
+
+    <section xml:id="ch8-theorems-problems">
+        <title>Theorems, problems, etc.</title>
+
+        <p>
+            A <em>theorem</em> <foreign xml:lang="grc">θεώρημα</foreign> (from <foreign xml:lang="grc">θεωρεῖν</foreign> to <em>investigate</em>); a <em>problem</em> <foreign xml:lang="grc">πρόβλημα</foreign>, with which the following expressions may be compared, <em>the</em> (<em>questions</em>) <em>propounded concerning the figures</em> <foreign xml:lang="grc">τὰ προβεβλημένα περὶ τῶν σχημάτων</foreign>, <em>these things are propounded for investigation</em> <foreign xml:lang="grc">προβαλλέται τάδε θεωρήσαι</foreign>; also <foreign xml:lang="grc">πρόκειμαι</foreign> takes the place of the passive, <em>which it was proposed</em> (or <em>required</em>) <em>to find</em> <foreign xml:lang="grc">ὅπερ προέκειτο εὑρεῖν</foreign>.
+        </p>
+
+        <p>
+            Another similar word is <foreign xml:lang="grc">ἐπίταγμα</foreign>, <em>direction</em> or <em>requirement</em>; thus <em>the theorems and directions necessary for the proofs of them</em> <foreign xml:lang="grc">τὰ θεωρήματα καὶ τὰ ἐπιτάγματα τὰ χρείαν ἔχοντα εἰς τὰς ἀποδειξίας αὐτῶν</foreign>, <em>in order that the requirement may be fulfilled</em> <foreign xml:lang="grc">ὅπως γένηται τὸ ἐπιταχθέν</foreign> (or <foreign xml:lang="grc">ἐπίταγμα</foreign>). To <em>satisfy the requirement</em> is <foreign xml:lang="grc">ποιεῖν τὸ ἐπίταγμα</foreign> (either e.g. of lines in a figure, or of the person solving the problem).
+        </p>
+
+        <p>
+            After the setting out (<foreign xml:lang="grc">ἔκθεσις</foreign>) in any proposition there follows the short statement of what it is required to prove or to do. In the former case (that of a <em>theorem</em>) Archimedes uses one of three expressions <foreign xml:lang="grc">δεικτέον</foreign> <em>it is required to prove</em>, <foreign xml:lang="grc">λέγω</foreign> or <foreign xml:lang="grc">φαμὶ δή</foreign> <em>I assert</em> or <em>say</em>; and in the second case (that of a problem) <foreign xml:lang="grc">δεῖ δή</foreign> <em>it is required</em> (to do so and so).
+        </p>
+
+        <p>
+            In a problem the <em>analysis</em> <foreign xml:lang="grc">ἀνάλυσις</foreign> and <em>synthesis</em> <foreign xml:lang="grc">σύνθεσις</foreign> are distinguished, the latter being generally introduced with the words <em>the synthesis of the problem will be as follows</em> <foreign xml:lang="grc">συντεθήσεται τὸ πρόβλημα οὕτως</foreign>. The parts of the verb <foreign xml:lang="grc">ἀναλύειν</foreign> are similarly used; thus <em>the analysis and synthesis of each of these</em> (<em>problems</em>) <em>will be given at the end</em> <foreign xml:lang="grc">ἑκάτερα δὲ ταῦτα ἐπὶ τέλει ἀναλυθήσεταί τε καὶ συντεθήσεται</foreign>.
+        </p>
+
+        <!-- page clxxxiii (PDF 187) -->
+        <p>
+            A notable term in connexion with problems is the <foreign xml:lang="grc">διορισμός</foreign> (<em>determination</em>), which means the determination of the limits within which a solution is possible<!-- Original: footnote * --><fn>Cf. <pubtitle>Apollonius of Perga</pubtitle>, p. lxx, note.</fn>. If a solution is always possible, the problem <em>does not involve a</em> <foreign xml:lang="grc">διορισμός</foreign>, <foreign xml:lang="grc">οὐκ ἔχει διορισμόν</foreign>; otherwise it does involve it, <foreign xml:lang="grc">ἔχει διορισμόν</foreign>.
+        </p>
+    </section>
+
+    <section xml:id="ch8-data-and-hypotheses">
+        <title>Data and hypotheses</title>
+
+        <p>
+            For <em>given</em> some part of the verb <foreign xml:lang="grc">δίδωμι</foreign> is used, generally the participle <foreign xml:lang="grc">δοθείς</foreign>, but sometimes <foreign xml:lang="grc">δεδομένος</foreign> and once or twice <foreign xml:lang="grc">διδόμενος</foreign>. <em>Let a circle be given</em> <foreign xml:lang="grc">δεδόσθω κύκλος</foreign>, <em>given two unequal magnitudes</em> <foreign xml:lang="grc">δύο μεγεθῶν ἀνίσων δοθέντων</foreign>, <em>each of the two lines</em> <m>\Gamma\Delta</m>, <m>EZ</m> <em>is given</em> <foreign xml:lang="grc">ἐστὶν δοθεῖσα ἑκατέρα τῶν ΓΔ, ΕΖ</foreign>, <em>the same ratio as the given one</em> <foreign xml:lang="grc">λόγος ὁ αὐτὸς τῷ δοθέντι</foreign>. Similar expressions are <em>the assigned ratio</em> <foreign xml:lang="grc">ὁ ταχθεὶς λόγος</foreign>, <em>the given area</em> <foreign xml:lang="grc">τὸ προτεθὲν</foreign> (or <foreign xml:lang="grc">προκείμενον</foreign>) <foreign xml:lang="grc">χωρίον</foreign>.
+        </p>
+
+        <p>
+            <em>Given in position</em> <foreign xml:lang="grc">θέσει</foreign> simply (sc. <foreign xml:lang="grc">δεδομένη</foreign>).
+        </p>
+
+        <p>
+            Of <em>hypotheses</em> the parts of the verb <foreign xml:lang="grc">ὑποτίθεμαι</foreign> and (for the passive) <foreign xml:lang="grc">ὑπόκειμαι</foreign> are used; <em>with the same suppositions</em> <foreign xml:lang="grc">τῶν αὐτῶν ὑποκειμένων</foreign>, <em>let the said suppositions be made</em> <foreign xml:lang="grc">ὑποκείσθω τὰ εἰρημένα</foreign>, <em>we make these suppositions</em> <foreign xml:lang="grc">ὑποτιθέμεθα τάδε</foreign>.
+        </p>
+
+        <p>
+            Where in a <em>reductio ad absurdum</em> the original hypothesis is referred to, and generally where an earlier step is quoted, the past tense of the verb is used; <em>but it was not</em> (<em>so</em>) <foreign xml:lang="grc">οὐκ ἦν δέ</foreign>, <em>for it was less</em> <foreign xml:lang="grc">ἦν γὰρ ἐλάσσων</foreign>, <em>they were proved equal</em> <foreign xml:lang="grc">ἀπεδείχθησαν ἴσοι</foreign>, <em>for this has been proved to be possible</em> <foreign xml:lang="grc">δεδείκται γὰρ τοῦτο δυνατὸν ἐόν</foreign>. Where a hypothesis is thus quoted, the past tense of <foreign xml:lang="grc">ὑπόκειμαι</foreign> has various constructions after it, (1) an adjective or participle, <m>AZ</m>, <m>BH</m> <em>were supposed equal</em> <foreign xml:lang="grc">ἴσαι ὑπέκειντο αἱ ΑΖ, ΒΗ</foreign>, <em>it is by hypothesis a tangent</em> <foreign xml:lang="grc">ὑπέκειτο ἐπιψαύουσα</foreign>, (2) an infinitive, <em>for by hypothesis it does not cut</em> <foreign xml:lang="grc">ὑπέκειτο γὰρ μὴ τέμνειν</foreign>, <em>the axis is by hypothesis not at right angles to the parallel planes</em> <foreign xml:lang="grc">ὑπέκειτο ὁ ἄξων μὴ εἶμεν ὀρθὸς ποτὶ τὰ παράλλαλα ἐπίπεδα</foreign>, (3) <em>the plane is supposed to have been drawn through the centre</em> <foreign xml:lang="grc">τὸ ἐπίπεδον ὑπόκειται διὰ τοῦ κέντρου ἄχθαι</foreign>.
+        </p>
+
+        <p>
+            <em>Supposing it found</em> <foreign xml:lang="grc">εὑρεθέντος</foreign> absolutely. <em>Suppose it done</em> <foreign xml:lang="grc">γεγονέτω</foreign>.
+        </p>
+
+        <p>
+            The usual idiomatic use of <foreign xml:lang="grc">εἰ δὲ μή</foreign> after a negative statement may be mentioned; <em>it will not meet the surface in another point, otherwise<ellipsis/></em> <foreign xml:lang="grc">οὐ γὰρ ἁψέται κατ' ἄλλο σαμεῖον τᾶς ἐπιφανείας· εἰ δὲ μή<ellipsis/>.</foreign>
+        </p>
+    </section>
+
+    <!-- page clxxxiv (PDF 188) -->
+    <section xml:id="ch8-inferences">
+        <title>Inferences, and adaptation to different cases</title>
+
+        <p>
+            The usual equivalent for <em>therefore</em> is <foreign xml:lang="grc">ἄρα</foreign>; <foreign xml:lang="grc">οὖν</foreign> and <foreign xml:lang="grc">τοίνυν</foreign> are generally used in a somewhat weaker sense to mark the starting-point of an argument, thus <foreign xml:lang="grc">ἐπεὶ οὖν</foreign> may be translated as <em>since, then</em>. <em>Since</em> is <foreign xml:lang="grc">ἐπεί</foreign>, <em>because</em> <foreign xml:lang="grc">διότι</foreign>.
+        </p>
+
+        <p>
+            <foreign xml:lang="grc">πολλῷ μᾶλλον</foreign> <em>much more then</em> is apparently not used in Archimedes, who has <foreign xml:lang="grc">πολλῷ</foreign> alone; thus <em>much less then is the ratio of the circumscribed figure to the inscribed than that of</em> <m>K</m> <em>to</em> <m>H</m> <foreign xml:lang="grc">πολλῷ ἄρα τὸ περιγραφὲν πρὸς τὸ ἐγγραφὲν ἐλάσσονα λόγον ἔχει τοῦ, ὃν ἔχει ἡ Κ πρὸς Η</foreign>.
+        </p>
+
+        <p>
+            <foreign xml:lang="grc">διά</foreign> with the accusative is a common way of expressing the reason why; <em>because the cone is isosceles</em> <foreign xml:lang="grc">διὰ τὸ ἰσοσκελῆ εἶναι τὸν κῶνον</foreign>, <em>for the same reason</em> <foreign xml:lang="grc">διὰ ταὐτά</foreign>.
+        </p>
+
+        <p>
+            <foreign xml:lang="grc">διά</foreign> with the genitive expresses the <em>means</em> by which a proposition is proved; <em>by means of the construction</em> <foreign xml:lang="grc">διὰ τῆς κατασκευῆς</foreign>, <em>by the same means</em> <foreign xml:lang="grc">διὰ τῶν αὐτῶν</foreign>, <em>by the same method</em> <foreign xml:lang="grc">διὰ τοῦ αὐτοῦ τρόπου</foreign>.
+        </p>
+
+        <p>
+            <em>Whenever this is the case, the surface is greater</em> <foreign xml:lang="grc">ὅταν τοῦτο ᾖ, μείζων γίνεται ἡ ἐπιφάνεια<ellipsis/></foreign>, <em>if this is the case, the angle</em> <m>BA\Theta</m> <em>is equal<ellipsis/></em>, <foreign xml:lang="grc">εἰ δὲ τοῦτο, ἴσα ἐστὶν ἁ ὑπὸ ΒΑΘ γωνία<ellipsis/></foreign>, <em>which is the same thing as showing that<ellipsis/></em> <foreign xml:lang="grc">ὃ ταὐτόν ἐστι τῷ δεῖξαι, ὅτι<ellipsis/>.</foreign>
+        </p>
+
+        <p>
+            <em>Similarly for the sector</em> <foreign xml:lang="grc">ὁμοίως δὲ καὶ ἐπὶ τοῦ τομέως</foreign>, <em>the proof is the same as</em> (<em>that used to show</em>) <em>that</em> <foreign xml:lang="grc">ἁ αὐτὰ ἀπόδειξις ἅπερ καὶ ὅτι</foreign>, <em>the proof that<ellipsis/>is the same</em> <foreign xml:lang="grc">ἁ αὐτὰ ἀπόδειξίς ἐντι καὶ διότι<ellipsis/></foreign>, <em>the same argument holds for all rectilineal figures inscribed in the segments in the recognised manner</em> (see p. 204<!-- XREF: page 204 (PDF 396), On the equilibrium of planes II, the definition of a figure inscribed in a segment "in the recognised manner" before Prop. 2 (entry equilibrium-planes-2) -->) <foreign xml:lang="grc">ἐπὶ πάντων εὐθυγράμμων τῶν ἐγγραφομένων ἐς τὰ τμάματα γνωρίμως ὁ αὐτὸς λόγος</foreign>; <em>it will be possible, having proved it for a circle, to transfer the same argument in the case of the sector</em> <foreign xml:lang="grc">ἔσται ἐπὶ κύκλου δείξαντα μεταγαγεῖν τὸν ὅμοιον λόγον καὶ ἐπὶ τοῦ τομέως</foreign>; <em>the rest will be the same, but it will be the lesser of the diameters which will be intercepted within the spheroid</em> (<em>instead of the greater</em>) <foreign xml:lang="grc">τὰ μὲν ἄλλα τὰ αὐτὰ ἐσσείται, τᾶν δὲ διαμέτρων ἁ ἐλάσσων ἐσσείται ἁ ἐναπολαφθεῖσα ἐν τῷ σφαιροειδεῖ</foreign>; <em>it will make no difference whether<ellipsis/>or<ellipsis/></em><foreign xml:lang="grc">διοίσει δὲ οὐδέν, εἴτε<ellipsis/>εἴτε<ellipsis/>.</foreign>
+        </p>
+    </section>
+
+    <section xml:id="ch8-conclusions">
+        <title>Conclusions</title>
+
+        <p>
+            <em>The proposition is therefore obvious</em>, or <em>is proved</em> <foreign xml:lang="grc">δῆλον οὖν ἐστι</foreign> (or <foreign xml:lang="grc">δέδεικται</foreign>) <foreign xml:lang="grc">τὸ προτεθέν</foreign>; similarly <foreign xml:lang="grc">φανερὸν οὖν ἐστιν, ὃ ἔδει δεῖξαι</foreign>, and <foreign xml:lang="grc">ἔδει δὲ τοῦτο δεῖξαι</foreign>. <em>Which is absurd</em>, or <em>impossible</em> <foreign xml:lang="grc">ὅπερ ἄτοπον</foreign>, or <foreign xml:lang="grc">ἀδύνατον</foreign>.
+        </p>
+
+        <p>
+            A curious use of two negatives is contained in the following:
+            <!-- page clxxxv (PDF 189) -->
+            <foreign xml:lang="grc">οὐκ ἄρα οὐκ ἐστι κέντρον τοῦ βάρεος τοῦ ΔΕΖ τριγώνου τὸ Ν σαμεῖον. ἔστιν ἄρα</foreign>, <em>therefore it is not possible that the point</em> <m>N</m> <em>should not be the centre of gravity of the triangle</em> <m>\Delta EZ</m>. <em>It must therefore be so.</em>
+        </p>
+
+        <p>
+            <em>Thus a rhombus will have been formed</em> <foreign xml:lang="grc">ἔσται δὴ γεγονὼς ῥόμβος</foreign>; <em>two unequal straight lines have been found satisfying the requirement</em> <foreign xml:lang="grc">εὑρημέναι εἰσὶν ἄρα δύο εὐθεῖαι ἄνισοι ποιοῦσαι τὸ ἐπίταγμα</foreign>.
+        </p>
+    </section>
+
+    <section xml:id="ch8-direction">
+        <title>Direction, concavity, convexity</title>
+
+        <p>
+            <em>In the same direction</em> <foreign xml:lang="grc">ἐπὶ τὰ αὐτά</foreign>, <em>in the other direction</em> <foreign xml:lang="grc">ἐπὶ τὰ ἕτερα</foreign>, <em>concave in the same direction</em> <foreign xml:lang="grc">ἐπὶ τὰ αὐτὰ κοίλη</foreign>; <em>in the same direction as</em> <foreign xml:lang="grc">ἐπὶ τὰ αὐτά</foreign> with the dative or <foreign xml:lang="grc">ἐφ' ἅ</foreign>, thus <em>in the same direction as the vertex of the cone</em> <foreign xml:lang="grc">ἐπὶ τὰ αὐτὰ τᾷ τοῦ κώνου κορυφᾷ</foreign>, <em>drawn in the same direction as</em> (<em>that of</em>) <em>the convex side of it</em> <foreign xml:lang="grc">ἐπὶ τὰ αὐτὰ ἀγομέναι, ἐφ' ἅ ἐντι τὰ κυρτὰ αὐτοῦ</foreign>. For <em>on the same side of</em> <foreign xml:lang="grc">ἐπὶ τὰ αὐτά</foreign> is followed by the genitive, <em>they fall on the same side of the line</em> <foreign xml:lang="grc">ἐπὶ τὰ αὐτὰ πίπτουσι τῆς γραμμῆς</foreign>.
+        </p>
+
+        <p>
+            <em>On each side of</em> <foreign xml:lang="grc">ἐφ' ἑκάτερα</foreign> (with gen.); <em>on each side of the plane of the base</em> <foreign xml:lang="grc">ἐφ' ἑκάτερα τοῦ ἐπιπέδου τῆς βάσεως</foreign>.
+        </p>
+    </section>
+
+    <section xml:id="ch8-miscellaneous">
+        <title>Miscellaneous</title>
+
+        <p>
+            <em>Property</em> <foreign xml:lang="grc">σύμπτωμα</foreign>. <em>Proceeding thus continually</em>, <foreign xml:lang="grc">ἀεὶ τοῦτο ποιοῦντες, ἀεὶ τούτου γενομένου</foreign>, or <foreign xml:lang="grc">τούτου ἑξῆς γινομένου</foreign>. <em>In the elements</em> <foreign xml:lang="grc">ἐν τῇ στοιχειώσει</foreign>.
+        </p>
+
+        <p>
+            One special difference between our terminology and the Greek is that whereas we speak of <em>any</em> circle, <em>any</em> straight line and the like, the Greeks say <em>every</em> circle, <em>every</em> straight line, etc. Thus <em>any pyramid is one third part of the prism with the same base as the pyramid and equal height</em> <foreign xml:lang="grc">πᾶσα πυραμὶς τρίτον μέρος ἐστὶ τοῦ πρίσματος τοῦ τὰν αὐτὰν βάσιν ἔχοντος τᾷ πυραμίδι καὶ ὕψος ἴσον</foreign>. <em>I define the diameter of any segment as</em> <foreign xml:lang="grc">διάμετρον καλέω παντὸς τμάματος</foreign>. <em>To exceed any assigned</em> (<em>magnitude</em>) <em>of those which are comparable with one another</em> <foreign xml:lang="grc">ὑπερέχειν παντὸς τοῦ προτεθέντος τῶν πρὸς ἄλληλα λεγομένων</foreign>.
+        </p>
+
+        <p>
+            Another noteworthy difference is illustrated in the last sentence. The Greeks did not speak as we do of <em>a</em> given area, <em>a</em> given ratio etc., but of <em>the</em> given area, <em>the</em> given ratio, and the like. Thus <em>It is possible<ellipsis/>to leave certain segments less than a given area</em> <foreign xml:lang="grc">δυνατόν ἐστιν<ellipsis/>λείπειν τινα τμήματα, ἅπερ ἔσται ἐλάσσονα τοῦ προκειμένου χωρίου</foreign>; <em>to divide a given sphere by a plane so that the segments have to one another an assigned ratio</em> <foreign xml:lang="grc">τὰν δοθεῖσαν σφαῖραν ἐπιπέδῳ τεμεῖν, ὥστε τὰ τμάματα αὐτᾶς ποτ' ἄλλαλα τὸν ταχθέντα λόγον ἔχειν</foreign>.
+        </p>
+
+        <!-- page clxxxvi (PDF 190) -->
+        <p>
+            Magnitudes in <em>arithmetical progression</em> are said <em>to exceed each other by an equal</em> (<em>amount</em>); <em>if there be any number of magnitudes in arithmetical progression</em> <foreign xml:lang="grc">εἴ κα ἔωντι μεγέθεα ὁποσαοῦν τῷ ἴσῳ ἀλλάλων ὑπερέχοντα</foreign>. The <em>common difference</em> is the <em>excess</em> <foreign xml:lang="grc">ὑπεροχά</foreign>, and the terms collectively are spoken of as <em>the magnitudes exceeding by the equal</em> (<em>difference</em>) <foreign xml:lang="grc">τὰ τῷ ἴσῳ ὑπερέχοντα</foreign>. <em>The least term</em> is <foreign xml:lang="grc">τὸ ἐλάχιστον</foreign>, <em>the greatest term</em> <foreign xml:lang="grc">τὸ μέγιστον</foreign>. The <em>sum of the terms</em> is expressed by <foreign xml:lang="grc">πάντα τὰ τῷ ἴσῳ ὑπερέχοντα</foreign>.
+        </p>
+
+        <p>
+            Terms of a <em>geometrical progression</em> are simply <em>in</em> (<em>continued</em>) <em>proportion</em> <foreign xml:lang="grc">ἀνάλογον</foreign>, the <em>series</em> is then <foreign xml:lang="grc">ἡ ἀναλογία</foreign>, the <em>proportion</em>, and a term of the series is <foreign xml:lang="grc">τὶς τῶν ἐν τᾷ αὐτᾷ ἀναλογίᾳ</foreign>. <em>Numbers in geometrical progression beginning from unity</em> are <foreign xml:lang="grc">ἀριθμοὶ ἀνάλογον ἀπὸ μονάδος</foreign>. <em>Let the term</em> <m>\Lambda</m> <em>of the progression be taken which is distant the same number of terms from</em> <m>\Theta</m> <em>as</em> <m>\Delta</m> <em>is distant from unity</em> <foreign xml:lang="grc">λελάφθω ἐκ τᾶς ἀναλογίας ὁ Λ ἀπέχων ἀπὸ τοῦ Θ τοσούτους, ὅσους ὁ Δ ἀπὸ μονάδος ἀπέχει</foreign>.
+        </p>
+    </section>
 </chapter>
