@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Archimedes, The works of Archimedes, Cambridge, Cambridge University Press, 1897. -->
+<!-- Catalog record: books/archimedes-works-archimedes-1897.yml.  Scan: internet-archive worksofarchimede00arch. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-archimedes-works-archimedes-1897">
+        <title>The works of Archimedes</title>
+        <subtitle>Edited in modern notation with introductory chapters</subtitle>
+
+        <frontmatter>
+            <bibinfo>
+                <author><personname>Archimedes</personname></author>
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <!-- Original: Preface, printed pages v-ix -->
+            <xi:include href="entries/preface.ptx"/>
+            <!-- Original: List of the principal works consulted, printed pages xi-xii -->
+            <xi:include href="entries/works-consulted.ptx"/>
+        </frontmatter>
+
+        <!-- Original: Introduction -->
+        <part xml:id="introduction">
+            <title>Introduction</title>
+            <!-- Original: I. Archimedes, printed pages xv-xxii -->
+            <xi:include href="entries/ch1.ptx"/>
+            <!-- Original: II. Manuscripts and principal editions—order of composition—dialect—lost works, printed pages xxiii-xxxviii -->
+            <xi:include href="entries/ch2.ptx"/>
+            <!-- Original: III. The relation of Archimedes to his predecessors, printed pages xxxix-lxvii -->
+            <xi:include href="entries/ch3.ptx"/>
+            <!-- Original: IV. Arithmetic in Archimedes, printed pages lxviii-xcix -->
+            <xi:include href="entries/ch4.ptx"/>
+            <!-- Original: V. On the problems known as νεύσεις, printed pages c-cxxii -->
+            <xi:include href="entries/ch5.ptx"/>
+            <!-- Original: VI. Cubic equations, printed pages cxxiii-cxli -->
+            <xi:include href="entries/ch6.ptx"/>
+            <!-- Original: VII. Anticipations by Archimedes of the integral calculus, printed pages cxlii-cliv -->
+            <xi:include href="entries/ch7.ptx"/>
+            <!-- Original: VIII. The terminology of Archimedes, printed pages clv-clxxxvi -->
+            <xi:include href="entries/ch8.ptx"/>
+        </part>
+        <!-- Original: The works of Archimedes -->
+        <part xml:id="works">
+            <title>The works of Archimedes</title>
+            <!-- Original: On the sphere and cylinder, Book I, printed pages 1-55 -->
+            <xi:include href="entries/sphere-cylinder-1.ptx"/>
+            <!-- Original: On the sphere and cylinder, Book II, printed pages 56-90 -->
+            <xi:include href="entries/sphere-cylinder-2.ptx"/>
+            <!-- Original: Measurement of a circle, printed pages 91-98 -->
+            <xi:include href="entries/measurement-circle.ptx"/>
+            <!-- Original: On conoids and spheroids, printed pages 99-150 -->
+            <xi:include href="entries/conoids-spheroids.ptx"/>
+            <!-- Original: On spirals, printed pages 151-188 -->
+            <xi:include href="entries/spirals.ptx"/>
+            <!-- Original: On the equilibrium of planes or the centres of gravity of planes, Book I, printed pages 189-202 -->
+            <xi:include href="entries/equilibrium-planes-1.ptx"/>
+            <!-- Original: On the equilibrium of planes, Book II, printed pages 203-220 -->
+            <xi:include href="entries/equilibrium-planes-2.ptx"/>
+            <!-- Original: The Sand-reckoner, printed pages 221-232 -->
+            <xi:include href="entries/sand-reckoner.ptx"/>
+            <!-- Original: Quadrature of the parabola, printed pages 233-252 -->
+            <xi:include href="entries/quadrature-parabola.ptx"/>
+            <!-- Original: On floating bodies, Book I, printed pages 253-262 -->
+            <xi:include href="entries/floating-bodies-1.ptx"/>
+            <!-- Original: On floating bodies, Book II, printed pages 263-300 -->
+            <xi:include href="entries/floating-bodies-2.ptx"/>
+            <!-- Original: Book of lemmas, printed pages 301-318 -->
+            <xi:include href="entries/book-of-lemmas.ptx"/>
+            <!-- Original: The Cattle-problem, printed pages 319-326 -->
+            <xi:include href="entries/cattle-problem.ptx"/>
+        </part>
+
+    </book>
+</pretext>
