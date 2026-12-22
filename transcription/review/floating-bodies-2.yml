@@ -1,0 +1,3 @@
+entry: floating-bodies-2
+decisions: []
+summary: "The one findings file found (findings-claude.yml) reports no findings for PDF pages 455-492, so there was nothing to settle and the transcription is unchanged. No findings-codex.yml or findings-checks.yml was found. Bash was unavailable, so the folder could not be listed and ./scan could not be run, and no independent check against the scan was made."
