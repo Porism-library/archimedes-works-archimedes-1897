@@ -1,7 +1,436 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="cattle-problem" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The Cattle-problem</title>
-    <p>
-        Not yet transcribed (printed pages 319-326).
-    </p>
+
+    <introduction>
+        <!-- page 319 (PDF 511) -->
+        <p>
+            It is required to find the number of bulls and cows of each of four colours, or to find 8 unknown quantities.
+            The first part of the problem connects the unknowns by seven simple equations;
+            and the second part adds two more conditions to which the unknowns must be subject.
+        </p>
+
+        <!-- The printed ditto marks are set as „ -->
+        <p>
+            Let <m>W, w</m> be the numbers of white bulls and cows respectively,
+        </p>
+        <tabular>
+            <row>
+                <cell><m>X, x</m></cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>black</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+            </row>
+            <row>
+                <cell><m>Y, y</m></cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>yellow</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+            </row>
+            <row>
+                <cell><m>Z, z</m></cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>dappled</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+            </row>
+        </tabular>
+
+        <p>
+            <em>First part.</em>
+            <md>
+                <mrow xml:id="cattle-problem-eq-alpha">\text{(I)}\qquad W \amp = \left(\tfrac{1}{2} + \tfrac{1}{3}\right) X + Y \tag{\alpha},</mrow>
+                <mrow xml:id="cattle-problem-eq-beta">X \amp = \left(\tfrac{1}{4} + \tfrac{1}{5}\right) Z + Y \tag{\beta},</mrow>
+                <mrow xml:id="cattle-problem-eq-gamma">Z \amp = \left(\tfrac{1}{6} + \tfrac{1}{7}\right) W + Y \tag{\gamma},</mrow>
+                <mrow xml:id="cattle-problem-eq-delta">\text{(II)}\qquad w \amp = \left(\tfrac{1}{3} + \tfrac{1}{4}\right) (X + x) \tag{\delta},</mrow>
+                <mrow xml:id="cattle-problem-eq-epsilon">x \amp = \left(\tfrac{1}{4} + \tfrac{1}{5}\right) (Z + z) \tag{\epsilon},</mrow>
+                <mrow xml:id="cattle-problem-eq-zeta">z \amp = \left(\tfrac{1}{5} + \tfrac{1}{6}\right) (Y + y) \tag{\zeta},</mrow>
+                <mrow xml:id="cattle-problem-eq-eta">y \amp = \left(\tfrac{1}{6} + \tfrac{1}{7}\right) (W + w) \tag{\eta}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>Second part.</em>
+            <md>
+                <mrow xml:id="cattle-problem-eq-theta">W + X \amp = \text{a square} \tag{\theta},</mrow>
+                <mrow xml:id="cattle-problem-eq-iota">Y + Z \amp = \text{a triangular number} \tag{\iota}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 320 (PDF 512) -->
+        <p>
+            [There is an ambiguity in the language which expresses the condition <xref ref="cattle-problem-eq-theta" text="custom"><m>(\theta)</m></xref>.
+            Literally the lines mean
+            <q>When the white bulls joined in number with the black, they stood firm (<foreign xml:lang="grc">ἔμπεδον</foreign>) with depth and breadth of equal measurement (<foreign xml:lang="grc">ἰσόμετροι εἰς βάθος εἰς εὖρός τε</foreign>); and the plains of Thrinakia, far-stretching all ways, were filled with their multitude</q>
+            (reading, with Krumbiegel, <foreign xml:lang="grc">πλήθους</foreign> instead of <foreign xml:lang="grc">πλίνθου</foreign>).
+            Considering that, if the bulls were packed together so as to form a square <em>figure</em>,
+            the number of them need not be a square <em>number</em>, since a bull is longer than it is broad,
+            it is clear that one possible interpretation would be to take the <sq>square</sq> to be a square <em>figure</em>,
+            and to understand condition <xref ref="cattle-problem-eq-theta" text="custom"><m>(\theta)</m></xref> to be simply
+            <md>
+                <mrow>W + X = \text{a rectangle (i.e. a product of two factors).}</mrow>
+            </md>
+        </p>
+
+        <p>
+            The problem may therefore be stated in two forms:
+        </p>
+
+        <p>
+            (1) the simpler one in which, for the condition <xref ref="cattle-problem-eq-theta" text="custom"><m>(\theta)</m></xref>,
+            there is substituted the mere requirement that
+            <md>
+                <mrow>W + X = \text{a product of two whole numbers;}</mrow>
+            </md>
+        </p>
+
+        <p>
+            (2) the complete problem in which all the conditions have to be satisfied including the requirement <xref ref="cattle-problem-eq-theta" text="custom"><m>(\theta)</m></xref> that
+            <md>
+                <mrow>W + X = \text{a square number.}</mrow>
+            </md>
+        </p>
+
+        <p>
+            The simpler problem was solved by Jul. Fr. Wurm and may be called
+        </p>
+    </introduction>
+
+    <!-- Original: Wurm's Problem. (bold, unnumbered heading) -->
+    <section xml:id="cattle-problem-wurm">
+        <title>Wurm's Problem</title>
+
+        <p>
+            The solution of this is given (together with a discussion of the complete problem) by Amthor in the
+            <pubtitle>Zeitschrift für Math. u. Physik</pubtitle> (<em>Hist. litt. Abtheilung</em>), XXV. (1880), p. 156 sqq.
+        </p>
+
+        <p>
+            Multiply <xref ref="cattle-problem-eq-alpha" text="custom"><m>(\alpha)</m></xref> by 336,
+            <xref ref="cattle-problem-eq-beta" text="custom"><m>(\beta)</m></xref> by 280,
+            <xref ref="cattle-problem-eq-gamma" text="custom"><m>(\gamma)</m></xref> by 126, and add; thus
+            <md>
+                <mrow xml:id="cattle-problem-eq-alpha-p">297W = 742Y, \quad\text{or}\quad 3^3\cdot 11W = 2\cdot 7\cdot 53Y \tag{\alpha'}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then from <xref ref="cattle-problem-eq-gamma" text="custom"><m>(\gamma)</m></xref>
+            and <xref ref="cattle-problem-eq-beta" text="custom"><m>(\beta)</m></xref> we obtain
+            <md>
+                <mrow xml:id="cattle-problem-eq-beta-p">891Z \amp = 1580Y, \quad\text{or}\quad 3^4\cdot 11Z = 2^2\cdot 5\cdot 79Y \tag{\beta'},</mrow>
+                <intertext>and</intertext>
+                <mrow xml:id="cattle-problem-eq-gamma-p">99X \amp = 178Y, \quad\text{or}\quad 3^2\cdot 11X = 2\cdot 89Y \tag{\gamma'}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Again, if we multiply <xref ref="cattle-problem-eq-delta" text="custom"><m>(\delta)</m></xref> by 4800,
+            <xref ref="cattle-problem-eq-epsilon" text="custom"><m>(\epsilon)</m></xref> by 2800,
+            <xref ref="cattle-problem-eq-zeta" text="custom"><m>(\zeta)</m></xref> by 1260,
+            <xref ref="cattle-problem-eq-eta" text="custom"><m>(\eta)</m></xref> by 462, and add, we obtain
+            <md>
+                <mrow>4657w = 2800X + 1260Z + 462Y + 143W;</mrow>
+            </md>
+            <!-- page 321 (PDF 513) -->
+            and, by means of the values in <xref ref="cattle-problem-eq-alpha-p" text="custom"><m>(\alpha')</m></xref>,
+            <xref ref="cattle-problem-eq-beta-p" text="custom"><m>(\beta')</m></xref>,
+            <xref ref="cattle-problem-eq-gamma-p" text="custom"><m>(\gamma')</m></xref>, we derive
+            <md>
+                <mrow>297\cdot 4657w \amp = 2402120Y,</mrow>
+                <intertext>or</intertext>
+                <mrow xml:id="cattle-problem-eq-delta-p">3^3\cdot 11\cdot 4657w \amp = 2^3\cdot 5\cdot 7\cdot 23\cdot 373Y \tag{\delta'}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence, by means of <xref ref="cattle-problem-eq-eta" text="custom"><m>(\eta)</m></xref>,
+            <xref ref="cattle-problem-eq-zeta" text="custom"><m>(\zeta)</m></xref>,
+            <xref ref="cattle-problem-eq-epsilon" text="custom"><m>(\epsilon)</m></xref>, we have
+            <md>
+                <mrow xml:id="cattle-problem-eq-epsilon-p">3^2\cdot 11\cdot 4657y \amp = 13\cdot 46489Y \tag{\epsilon'},</mrow>
+                <mrow xml:id="cattle-problem-eq-zeta-p">3^3\cdot 4657z \amp = 2^2\cdot 5\cdot 7\cdot 761Y \tag{\zeta'},</mrow>
+                <intertext>and</intertext>
+                <mrow xml:id="cattle-problem-eq-eta-p">3^2\cdot 11\cdot 4657x \amp = 2\cdot 17\cdot 15991Y \tag{\eta'}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            And, since all the unknowns must be whole numbers, we see from the equations
+            <xref ref="cattle-problem-eq-alpha-p" text="custom"><m>(\alpha')</m></xref>,
+            <xref ref="cattle-problem-eq-beta-p" text="custom"><m>(\beta')</m></xref>,
+            &#x2026; <xref ref="cattle-problem-eq-eta-p" text="custom"><m>(\eta')</m></xref>
+            that <m>Y</m> must be divisible by <m>3^4\cdot 11\cdot 4657</m>, i.e. we may put
+            <md>
+                <mrow>Y = 3^4\cdot 11\cdot 4657n = 4149387n.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore the equations <xref ref="cattle-problem-eq-alpha-p" text="custom"><m>(\alpha')</m></xref>,
+            <xref ref="cattle-problem-eq-beta-p" text="custom"><m>(\beta')</m></xref>,&#x2026;<xref ref="cattle-problem-eq-eta-p" text="custom"><m>(\eta')</m></xref>
+            give the following values for all the unknowns in terms of <m>n</m>, viz.
+            <md>
+                <mrow xml:id="cattle-problem-eq-A">\left.\begin{array}{l@{\;}l@{\;}r}
+                    W = 2\cdot 3\cdot 7\cdot 53\cdot 4657n \amp = \amp 10366482n\\
+                    X = 2\cdot 3^2\cdot 89\cdot 4657n \amp = \amp 7460514n\\
+                    Y = 3^4\cdot 11\cdot 4657n \amp = \amp 4149387n\\
+                    Z = 2^2\cdot 5\cdot 79\cdot 4657n \amp = \amp 7358060n\\
+                    w = 2^3\cdot 3\cdot 5\cdot 7\cdot 23\cdot 373n \amp = \amp 7206360n\\
+                    x = 2\cdot 3^2\cdot 17\cdot 15991n \amp = \amp 4893246n\\
+                    y = 3^2\cdot 13\cdot 46489n \amp = \amp 5439213n\\
+                    z = 2^2\cdot 3\cdot 5\cdot 7\cdot 11\cdot 761n \amp = \amp 3515820n
+                \end{array}\right\} \tag{A}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If now <m>n = 1</m>, the numbers are the smallest which will satisfy the seven equations
+            <xref ref="cattle-problem-eq-alpha" text="custom"><m>(\alpha)</m></xref>,
+            <xref ref="cattle-problem-eq-beta" text="custom"><m>(\beta)</m></xref>,&#x2026;<xref ref="cattle-problem-eq-eta" text="custom"><m>(\eta)</m></xref>;
+            and we have next to find such an integral value for <m>n</m> that the equation
+            <xref ref="cattle-problem-eq-iota" text="custom"><m>(\iota)</m></xref> will be satisfied also.
+            [The modified equation <xref ref="cattle-problem-eq-theta" text="custom"><m>(\theta)</m></xref>
+            requiring that <m>W + X</m> must be a product of two factors is then simultaneously satisfied.]
+        </p>
+
+        <p>
+            Equation <xref ref="cattle-problem-eq-iota" text="custom"><m>(\iota)</m></xref> requires that
+            <md>
+                <mrow>Y + Z = \frac{q(q + 1)}{2},</mrow>
+            </md>
+            where <m>q</m> is some positive integer.
+        </p>
+
+        <!-- page 322 (PDF 514) -->
+        <p>
+            Putting for <m>Y</m>, <m>Z</m> their values as above ascertained, we have
+            <md>
+                <mrow>\frac{q(q + 1)}{2} \amp = (3^4\cdot 11 + 2^2\cdot 5\cdot 79)\cdot 4657n</mrow>
+                <mrow>\amp = 2471\cdot 4657n</mrow>
+                <mrow>\amp = 7\cdot 353\cdot 4657n.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now <m>q</m> is either even or odd, so that either <m>q = 2s</m>, or <m>q = 2s - 1</m>, and the equation becomes
+            <md>
+                <mrow>s(2s \pm 1) = 7\cdot 353\cdot 4657n.</mrow>
+            </md>
+        </p>
+
+        <p>
+            As <m>n</m> need not be a prime number, we suppose <m>n = u\cdot v</m>,
+            where <m>u</m> is the factor in <m>n</m> which divides <m>s</m> without a remainder
+            and <m>v</m> the factor which divides <m>2s \pm 1</m> without a remainder;
+            we then have the following sixteen alternative pairs of simultaneous equations:
+            <!-- Original: the pairs are labelled (1) to (8) at the left; the labels are kept as text in the array -->
+            <md>
+                <mrow>\begin{array}{l@{\qquad}r@{\;}r@{\qquad}r@{\;}r}
+                    \text{(1)} \amp s = \amp u, \amp 2s \pm 1 = \amp 7\cdot 353\cdot 4657v,\\
+                    \text{(2)} \amp s = \amp 7u, \amp 2s \pm 1 = \amp 353\cdot 4657v,\\
+                    \text{(3)} \amp s = \amp 353u, \amp 2s \pm 1 = \amp 7\cdot 4657v,\\
+                    \text{(4)} \amp s = \amp 4657u, \amp 2s \pm 1 = \amp 7\cdot 353v,\\
+                    \text{(5)} \amp s = \amp 7\cdot 353u, \amp 2s \pm 1 = \amp 4657v,\\
+                    \text{(6)} \amp s = \amp 7\cdot 4657u, \amp 2s \pm 1 = \amp 353v,\\
+                    \text{(7)} \amp s = \amp 353\cdot 4657u, \amp 2s \pm 1 = \amp 7v,\\
+                    \text{(8)} \amp s = \amp 7\cdot 353\cdot 4657u, \amp 2s \pm 1 = \amp v.
+                \end{array}</mrow>
+            </md>
+        </p>
+
+        <p>
+            In order to find the least value of <m>n</m> which satisfies all the conditions of the problem,
+            we have to choose from the various positive integral solutions of these pairs of equations
+            that particular one which gives the smallest value for the product <m>uv</m> or <m>n</m>.
+        </p>
+
+        <p>
+            If we solve the various pairs and compare the results, we find that it is the pair of equations
+            <md>
+                <mrow>s = 7u, \qquad 2s - 1 = 353\cdot 4657v,</mrow>
+            </md>
+            which leads to the solution we want; this solution is then
+            <md>
+                <mrow>u \amp = 117423, \qquad v = 1,</mrow>
+                <intertext>so that</intertext>
+                <mrow>n \amp = uv = 117423 = 3^3\cdot 4349,</mrow>
+            </md>
+            <!-- page 323 (PDF 515) -->
+            whence it follows that
+            <md>
+                <mrow>s \amp = 7u = 821961,</mrow>
+                <intertext>and</intertext>
+                <mrow>q \amp = 2s - 1 = 1643921.</mrow>
+            </md>
+            Thus
+            <md>
+                <mrow>Y + Z \amp = 2471\cdot 4657n</mrow>
+                <mrow>\amp = 2471\cdot 4657\cdot 117423</mrow>
+                <mrow>\amp = 1351238949081</mrow>
+                <mrow>\amp = \frac{1643921\cdot 1643922}{2},</mrow>
+            </md>
+            which is a triangular number, as required.
+        </p>
+
+        <p>
+            The number in equation <xref ref="cattle-problem-eq-theta" text="custom"><m>(\theta)</m></xref>
+            which has to be the product of two integers is now
+            <md>
+                <mrow>W + X \amp = 2\cdot 3\cdot (7\cdot 53 + 3\cdot 89)\cdot 4657n</mrow>
+                <mrow>\amp = 2^2\cdot 3\cdot 11\cdot 29\cdot 4657n</mrow>
+                <mrow>\amp = 2^2\cdot 3\cdot 11\cdot 29\cdot 4657\cdot 117423</mrow>
+                <mrow>\amp = 2^2\cdot 3^4\cdot 11\cdot 29\cdot 4657\cdot 4349</mrow>
+                <mrow>\amp = (2^2\cdot 3^4\cdot 4349)\cdot (11\cdot 29\cdot 4657)</mrow>
+                <mrow>\amp = 1409076\cdot 1485583,</mrow>
+            </md>
+            which is a rectangular number with nearly equal factors.
+        </p>
+
+        <p>
+            The solution is then as follows (substituting for <m>n</m> its value 117423):
+            <!-- The printed rule under the value of z, above the sum, is \underline -->
+            <md>
+                <mrow>\begin{array}{r@{\;=\;}r}
+                    W \amp 1217263415886\\
+                    X \amp 876035935422\\
+                    Y \amp 487233469701\\
+                    Z \amp 864005479380\\
+                    w \amp 846192410280\\
+                    x \amp 574579625058\\
+                    y \amp 638688708099\\
+                    z \amp \underline{412838131860}\\
+                    \text{and the sum} \amp 5916837175686
+                \end{array}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 324 (PDF 516) -->
+    <!-- Original: The complete problem. (bold, unnumbered heading) -->
+    <section xml:id="cattle-problem-complete">
+        <title>The complete problem</title>
+
+        <p>
+            In this case the seven original equations <xref ref="cattle-problem-eq-alpha" text="custom"><m>(\alpha)</m></xref>,
+            <xref ref="cattle-problem-eq-beta" text="custom"><m>(\beta)</m></xref>,&#x2026;<xref ref="cattle-problem-eq-eta" text="custom"><m>(\eta)</m></xref>
+            have to be satisfied, and the following further conditions must hold,
+            <md>
+                <mrow>W + X \amp = \text{a square number} = p^2, \text{ say,}</mrow>
+                <mrow>Y + Z \amp = \text{a triangular number} = \frac{q(q + 1)}{2}, \text{ say.}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Using the values found above <xref ref="cattle-problem-eq-A" text="custom">(A)</xref>, we have in the first place
+            <md>
+                <mrow>p^2 \amp = 2\cdot 3\cdot (7\cdot 53 + 3\cdot 89)\cdot 4657n</mrow>
+                <mrow>\amp = 2^2\cdot 3\cdot 11\cdot 29\cdot 4657n,</mrow>
+            </md>
+            and this equation will be satisfied if
+            <md>
+                <mrow>n = 3\cdot 11\cdot 29\cdot 4657\xi^2 = 4456749\xi^2,</mrow>
+            </md>
+            where <m>\xi</m> is any integer.
+        </p>
+
+        <p>
+            Thus the first 8 equations <xref ref="cattle-problem-eq-alpha" text="custom"><m>(\alpha)</m></xref>,
+            <xref ref="cattle-problem-eq-beta" text="custom"><m>(\beta)</m></xref>,&#x2026;<xref ref="cattle-problem-eq-eta" text="custom"><m>(\eta)</m></xref>,
+            <xref ref="cattle-problem-eq-theta" text="custom"><m>(\theta)</m></xref> are satisfied by the following values:
+            <md>
+                <mrow>\begin{array}{l@{\;}l}
+                    W = 2\cdot 3^2\cdot 7\cdot 11\cdot 29\cdot 53\cdot 4657^2\cdot \xi^2 \amp = 46200808287018\cdot \xi^2\\
+                    X = 2\cdot 3^3\cdot 11\cdot 29\cdot 89\cdot 4657^2\cdot \xi^2 \amp = 33249638308986\cdot \xi^2\\
+                    Y = 3^5\cdot 11^2\cdot 29\cdot 4657^2\cdot \xi^2 \amp = 18492776362863\cdot \xi^2\\
+                    Z = 2^2\cdot 3\cdot 5\cdot 11\cdot 29\cdot 79\cdot 4657^2\cdot \xi^2 \amp = 32793026546940\cdot \xi^2\\
+                    w = 2^3\cdot 3^2\cdot 5\cdot 7\cdot 11\cdot 23\cdot 29\cdot 373\cdot 4657\cdot \xi^2 \amp = 32116937723640\cdot \xi^2\\
+                    x = 2\cdot 3^3\cdot 11\cdot 17\cdot 29\cdot 15991\cdot 4657\cdot \xi^2 \amp = 21807969217254\cdot \xi^2\\
+                    y = 3^3\cdot 11\cdot 13\cdot 29\cdot 46489\cdot 4657\cdot \xi^2 \amp = 24241207098537\cdot \xi^2\\
+                    z = 2^2\cdot 3^2\cdot 5\cdot 7\cdot 11^2\cdot 29\cdot 761\cdot 4657\cdot \xi^2 \amp = 15669127269180\cdot \xi^2
+                \end{array}</mrow>
+            </md>
+        </p>
+
+        <p>
+            It remains to determine <m>\xi</m> so that equation <xref ref="cattle-problem-eq-iota" text="custom"><m>(\iota)</m></xref> may be satisfied, i.e. so that
+            <md>
+                <mrow>Y + Z = \frac{q(q + 1)}{2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Substituting the ascertained values of <m>Y</m>, <m>Z</m>, we have
+            <md>
+                <mrow>\frac{q(q + 1)}{2} \amp = 51285802909803\cdot \xi^2</mrow>
+                <mrow>\amp = 3\cdot 7\cdot 11\cdot 29\cdot 353\cdot 4657^2\cdot \xi^2.</mrow>
+            </md>
+        </p>
+
+        <!-- page 325 (PDF 517) -->
+        <p>
+            Multiply by 8, and put
+            <md>
+                <mrow>2q + 1 = t, \qquad 2\cdot 4657\cdot \xi = u,</mrow>
+            </md>
+            and we have the <q>Pellian</q> equation
+            <md>
+                <mrow>t^2 - 1 \amp = 2\cdot 3\cdot 7\cdot 11\cdot 29\cdot 353\cdot u^2,</mrow>
+                <intertext>that is,</intertext>
+                <mrow>t^2 - 4729494u^2 \amp = 1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Of the solutions of this equation the smallest has to be chosen for which <m>u</m> is divisible by <m>2\cdot 4657</m>.
+        </p>
+
+        <p>
+            When this is done,
+            <md>
+                <mrow>\xi = \frac{u}{2\cdot 4657} \text{ and is a whole number;}</mrow>
+            </md>
+            whence, by substitution of the value of <m>\xi</m> so found in the last system of equations,
+            we should arrive at the solution of the complete problem.
+        </p>
+
+        <p>
+            It would require too much space to enter on the solution of the <q>Pellian</q> equation
+            <md>
+                <mrow>t^2 - 4729494u^2 = 1,</mrow>
+            </md>
+            and the curious reader is referred to Amthor's paper itself.
+            Suffice it to say that he develops <m>\sqrt{4729494}</m> in the form of a continued fraction
+            as far as the period which occurs after 91 convergents, and, after an arduous piece of work,
+            arrives at the conclusion that
+            <md>
+                <mrow>W = 1598\,\digitframe{206541},</mrow>
+            </md>
+            where <m>\digitframe{206541}</m> represents the fact that there are 206541 more digits to follow,
+            and that, with the same notation,
+            <md>
+                <mrow>\text{the whole number of cattle} = 7766\,\digitframe{206541}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            One may well be excused for doubting whether Archimedes solved the complete problem,
+            having regard to the enormous
+            <!-- page 326 (PDF 518) -->
+            size of the numbers and the great difficulties inherent in the work.
+            By way of giving an idea of the space which would be required for merely writing down the results when obtained,
+            Amthor remarks that the large seven-figured logarithmic tables contain on one page 50 lines with 50 figures or so in each,
+            say altogether 2500 figures; therefore <em>one</em> of the eight unknown quantities would, when found,
+            occupy <m>82\tfrac{1}{2}</m> such pages, and to write down all the eight numbers would require a volume of 660 pages!]
+        </p>
+        <!-- The printer's imprint at the foot of p. 326 (PDF 518) is the book's colophon and is not transcribed. -->
+    </section>
 </chapter>
