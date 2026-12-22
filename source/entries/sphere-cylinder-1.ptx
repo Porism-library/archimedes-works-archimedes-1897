@@ -1,7 +1,2542 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: ON THE SPHERE AND CYLINDER. / BOOK I. (followed by a short rule) -->
 <chapter xml:id="sphere-cylinder-1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On the sphere and cylinder, Book I</title>
+
+    <!-- page 1 (PDF 193) -->
+    <!-- Original: the prefatory letter, unheaded; "ARCHIMEDES" in small capitals.  The quotation opened here closes at the end of the Assumptions (page 4, PDF 196). -->
+        <p xml:id="sphere-cylinder-1-preface">
+            <lq/>Archimedes to Dositheus greeting.
+        </p>
+
+        <p>
+            On a former occasion I sent you the investigations which I had up to that time completed, including the proofs, showing that any segment bounded by a straight line and a section of a right-angled cone [a parabola] is four-thirds of the triangle which has the same base with the segment and equal height. Since then certain theorems not hitherto demonstrated (<foreign xml:lang="grc">ἀνελέγκτων</foreign>) have occurred to me, and I have worked out the proofs of them. They are these: first, that the surface of any sphere is four times its greatest circle (<foreign xml:lang="grc">τοῦ μεγίστου κύκλου</foreign>); next, that the surface of any segment of a sphere is equal to a circle whose radius (<foreign xml:lang="grc">ἡ ἐκ τοῦ κέντρου</foreign>) is equal to the straight line drawn from the vertex (<foreign xml:lang="grc">κορυφή</foreign>) of the segment to the circumference of the circle which is the base of the segment; and, further, that any cylinder having its base equal to the greatest circle of those in the sphere, and height equal to the diameter of the sphere, is itself [<em>i.e.</em> in content] half as large again as the sphere, and its surface also [including its bases] is half as large again as the surface of the sphere. Now these properties were all along naturally inherent in the figures referred to (<foreign xml:lang="grc">αὐτῇ τῇ φύσει προυπῆρχεν περὶ τὰ εἰρημένα σχήματα</foreign>), but remained unknown to those who were before my time engaged in the study of geometry. Having, however, now discovered that the properties are true of these figures, I cannot feel any hesitation
+            <!-- page 2 (PDF 194) -->
+            in setting them side by side both with my former investigations and with those of the theorems of Eudoxus on solids which are held to be most irrefragably established, namely, that any pyramid is one third part of the prism which has the same base with the pyramid and equal height, and that any cone is one third part of the cylinder which has the same base with the cone and equal height. For, though these properties also were naturally inherent in the figures all along, yet they were in fact unknown to all the many able geometers who lived before Eudoxus, and had not been observed by any one. Now, however, it will be open to those who possess the requisite ability to examine these discoveries of mine. They ought to have been published while Conon was still alive, for I should conceive that he would best have been able to grasp them and to pronounce upon them the appropriate verdict; but, as I judge it well to communicate them to those who are conversant with mathematics, I send them to you with the proofs written out, which it will be open to mathematicians to examine. Farewell.
+        </p>
+
+        <p>
+            I first set out the axioms<!-- Original: footnote * --><fn>Though the word used is <foreign xml:lang="grc">ἀξιώματα</foreign>, the <q>axioms</q> are more of the nature of definitions; and in fact Eutocius in his notes speaks of them as such (<foreign xml:lang="grc">ὅροι</foreign>).</fn> and the assumptions which I have used for the proofs of my propositions.
+        </p>
+
+    <!-- Original: DEFINITIONS. (small capitals, on a line of its own, inside the quotation of the letter) -->
+    <paragraphs xml:id="sphere-cylinder-1-definitions">
+        <title>Definitions</title>
+        <p>
+            <ol marker="1.">
+                <li xml:id="sphere-cylinder-1-def-1">
+                    There are in a plane certain terminated bent lines (<foreign xml:lang="grc">καμπύλαι γραμμαὶ πεπερασμέναι</foreign>)<!-- Original: footnote † --><fn>Under the term <em>bent line</em> Archimedes includes not only curved lines of continuous curvature, but lines made up of any number of lines which may be either straight or curved.</fn>, which either lie wholly on the same side of the straight lines joining their extremities, or have no part of them on the other side.
+                </li>
+                <!-- The terms defined are printed in a heavy (bold) type: concave in the same direction, solid sector, solid rhombus. -->
+                <li xml:id="sphere-cylinder-1-def-2">
+                    I apply the term <term>concave in the same direction</term> to a line such that, if any two points on it are taken, either all the straight lines connecting the points fall on the same side of the line, or some fall on one and the same side while others fall on the line itself, but none on the other side.
+                </li>
+                <!-- page 3 (PDF 195) -->
+                <li xml:id="sphere-cylinder-1-def-3">
+                    Similarly also there are certain terminated surfaces, not themselves being in a plane but having their extremities in a plane, and such that they will either be wholly on the same side of the plane containing their extremities, or have no part of them on the other side.
+                </li>
+                <li xml:id="sphere-cylinder-1-def-4">
+                    I apply the term <term>concave in the same direction</term> to surfaces such that, if any two points on them are taken, the straight lines connecting the points either all fall on the same side of the surface, or some fall on one and the same side of it while some fall upon it, but none on the other side.
+                </li>
+                <li xml:id="sphere-cylinder-1-def-5">
+                    I use the term <term>solid sector</term>, when a cone cuts a sphere, and has its apex at the centre of the sphere, to denote the figure comprehended by the surface of the cone and the surface of the sphere included within the cone.
+                </li>
+                <li xml:id="sphere-cylinder-1-def-6">
+                    I apply the term <term>solid rhombus</term>, when two cones with the same base have their apices on opposite sides of the plane of the base in such a position that their axes lie in a straight line, to denote the solid figure made up of both the cones.
+                </li>
+            </ol>
+        </p>
+    </paragraphs>
+
+    <!-- Original: ASSUMPTIONS. (small capitals, on a line of its own); only Assumption 1 is printed in italics -->
+    <paragraphs xml:id="sphere-cylinder-1-assumptions">
+        <title>Assumptions</title>
+        <p>
+            <ol marker="1.">
+                <li xml:id="sphere-cylinder-1-assumption-1">
+                    <em>Of all lines which have the same extremities the straight line is the least</em><!-- Original: footnote * --><fn>This well-known Archimedean assumption is scarcely, as it stands, a <em>definition</em> of a straight line, though Proclus says [p. 110 ed. Friedlein] <q>Archimedes defined (<foreign xml:lang="grc">ὡρίσατο</foreign>) the straight line as the least of those [lines] which have the same extremities. For because, as Euclid's definition says, <foreign xml:lang="grc">ἐξ ἴσου κεῖται τοῖς ἐφ' ἑαυτῆς σημείοις</foreign>, it is in consequence the least of those which have the same extremities.</q> Proclus had just before [p. 109] explained Euclid's definition, which, as will be seen, is different from the ordinary version given in our text-books; a straight line is not <q>that which lies evenly between its extreme points,</q> but <q>that which <foreign xml:lang="grc">ἐξ ἴσου τοῖς ἐφ' ἑαυτῆς σημείοις κεῖται</foreign>.</q> The words of Proclus are, <q>He [Euclid] shows by means of this that the straight line alone [of all lines] occupies a distance (<foreign xml:lang="grc">κατέχειν διάστημα</foreign>) equal to that between the points on it. For, as far as one of its points is removed from another, so great is the length (<foreign xml:lang="grc">μέγεθος</foreign>) of the straight line of which the points are the extremities; and this is the meaning of <foreign xml:lang="grc">τὸ ἐξ ἴσου κεῖσθαι τοῖς ἐφ' ἑαυτῆς σημείοις</foreign>. But, if you take two points on a circumference or any other line, the distance cut off between them along the line is greater than the interval separating them; and this is the case with every line except the straight line.</q> It appears then from this that Euclid's definition should be understood in a sense very like that of <!-- the footnote continues at the foot of page 4 (PDF 196) -->Archimedes' assumption, and we might perhaps translate as follows, <q>A straight line is that which extends equally (<foreign xml:lang="grc">ἐξ ἴσου κεῖται</foreign>) with the points on it,</q> or, to follow Proclus' interpretation more closely, <q>A straight line is that which represents equal extension with [the distances separating] the points on it.</q></fn>.
+                </li>
+                <!-- page 4 (PDF 196) -->
+                <li xml:id="sphere-cylinder-1-assumption-2">
+                    Of other lines in a plane and having the same extremities, [any two] such are unequal whenever both are concave in the same direction and one of them is either wholly included between the other and the straight line which has the same extremities with it, or is partly included by, and is partly common with, the other; and that [line] which is included is the lesser [of the two].
+                </li>
+                <li xml:id="sphere-cylinder-1-assumption-3">
+                    Similarly, of surfaces which have the same extremities, if those extremities are in a plane, the plane is the least [in area].
+                </li>
+                <li xml:id="sphere-cylinder-1-assumption-4">
+                    Of other surfaces with the same extremities, the extremities being in a plane, [any two] such are unequal whenever both are concave in the same direction and one surface is either wholly included between the other and the plane which has the same extremities with it, or is partly included by, and partly common with, the other; and that [surface] which is included is the lesser [of the two in area].
+                </li>
+                <li xml:id="sphere-cylinder-1-assumption-5">
+                    Further, of unequal lines, unequal surfaces, and unequal solids, the greater exceeds the less by such a magnitude as, when added to itself, can be made to exceed any assigned magnitude among those which are comparable with [it and with] one another<!-- Original: footnote * --><fn>With regard to this assumption compare the Introduction, <xref ref="ch3-section-quadrature-cubature" text="custom">chapter III. § 2</xref><!-- "III." printed in small capitals -->.</fn>.
+                </li>
+            </ol>
+        </p>
+        <p>
+            These things being premised, <em>if a polygon be inscribed in a circle, it is plain that the perimeter of the inscribed polygon is less than the circumference of the circle</em>; for each of the sides of the polygon is less than that part of the circumference of the circle which is cut off by it.<rq/>
+        </p>
+    </paragraphs>
+
+    <!-- page 5 (PDF 197) -->
+    <!-- Original: Proposition 1. -->
+    <proposition xml:id="sphere-cylinder-1-prop-1">
+        <statement>
+            <p>
+                If a polygon be circumscribed about a circle, the perimeter of the circumscribed polygon is greater than the perimeter of the circle.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered figure, page 5 (PDF 197), beside the proof of Prop. 1 -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-1">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-1" width="38%">
+            <description>
+                <p>A circle with a circumscribed polygon of five sides. Two adjacent sides meet at the vertex <m>A</m> at the top and touch the circle at <m>P</m>, on the left, and <m>Q</m>, on the right.</p>
+            </description>
+        </image>
+    </figure>
+
     <p>
-        Not yet transcribed (printed pages 1-55).
+        Let any two adjacent sides, meeting in <m>A</m>, touch the circle at <m>P</m>, <m>Q</m> respectively.
+    </p>
+    <p>
+        Then [<xref ref="sphere-cylinder-1-assumption-2" text="custom"><em>Assumptions</em>, 2</xref>]
+        <md>
+            <mrow>PA + AQ \gt (\text{arc } PQ).</mrow>
+        </md>
+        A similar inequality holds for each angle of the polygon; and, by addition, the required result follows.
+    </p>
+
+    <!-- Original: Proposition 2. -->
+    <proposition xml:id="sphere-cylinder-1-prop-2">
+        <statement>
+            <p>
+                Given two unequal magnitudes, it is possible to find two unequal straight lines such that the greater straight line has to the less a ratio less than the greater magnitude has to the less.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>AB</m>, <m>D</m> represent the two unequal magnitudes, <m>AB</m> being the greater.
+    </p>
+    <p>
+        Suppose <m>BC</m> measured along <m>BA</m> equal to <m>D</m>, and let <m>GH</m> be any straight line.
+    </p>
+
+    <!-- Original: unnumbered figure, page 5 (PDF 197), beside the proof of Prop. 2 -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-2">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-2" width="24%">
+            <description>
+                <p>Three parallel vertical straight lines. On the left, <m>GH</m> produced upward to <m>E</m>, with <m>H</m> marked between <m>E</m> and <m>G</m>. In the middle, <m>AF</m>, with <m>C</m> and <m>B</m> marked on it, from top to bottom <m>A</m>, <m>C</m>, <m>B</m>, <m>F</m>. On the right, a shorter line <m>D</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then, if <m>CA</m> be added to itself a sufficient number of times, the sum will exceed <m>D</m>. Let <m>AF</m> be this sum, and take <m>E</m> on <m>GH</m> produced such that <m>GH</m> is the same multiple of <m>HE</m> that <m>AF</m> is of <m>AC</m>.
+    </p>
+    <p>
+        Thus
+        <md>
+            <mrow>EH : HG = AC : AF.</mrow>
+        </md>
+        But, since <m>AF \gt D</m> (or <m>CB</m>),
+        <md>
+            <mrow>AC : AF \lt AC : CB.</mrow>
+        </md>
+        Therefore, <em>componendo</em>,
+        <md>
+            <mrow>EG : GH \lt AB : D.</mrow>
+        </md>
+        Hence <m>EG</m>, <m>GH</m> are two lines satisfying the given condition.
+    </p>
+
+    <!-- page 6 (PDF 198) -->
+    <!-- Original: Proposition 3. -->
+    <proposition xml:id="sphere-cylinder-1-prop-3">
+        <statement>
+            <p>
+                Given two unequal magnitudes and a circle, it is possible to inscribe a polygon in the circle and to describe another about it so that the side of the circumscribed polygon may have to the side of the inscribed polygon a ratio less than that of the greater magnitude to the less.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>A</m>, <m>B</m> represent the given magnitudes, <m>A</m> being the greater.
+    </p>
+    <p>
+        Find [<xref ref="sphere-cylinder-1-prop-2" text="custom">Prop. 2</xref>] two straight lines <m>F</m>, <m>KL</m>, of which <m>F</m> is the greater, such that
+        <!-- Original: (1), after a dotted leader -->
+        <md xml:id="sphere-cylinder-1-p3-eq-1">
+            F : KL \lt A : B \tag{1}
+        </md>
+    </p>
+
+    <!-- Original: unnumbered figure, page 6 (PDF 198); three drawings side by side -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-3">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-3" width="92%">
+            <description>
+                <p>Three drawings side by side. On the left, a circle with centre <m>O</m> and two diameters at right angles, <m>CE</m> horizontal and <m>DG</m> vertical. From <m>O</m> the lines <m>ON</m>, to <m>N</m> on the circle above and left of <m>D</m>, and <m>OP</m>, to <m>P</m> on the circle between <m>N</m> and <m>C</m>, are drawn; the chord <m>NC</m> meets <m>OP</m> at <m>H</m>. The tangent at <m>P</m> meets <m>OC</m> produced at <m>S</m> and <m>ON</m> produced at <m>T</m>. In the middle, three parallel vertical lines <m>A</m>, <m>F</m>, <m>B</m>, decreasing in length. On the right, a right-angled triangle <m>KLM</m> with the right angle at <m>L</m>, <m>LK</m> vertical and <m>LM</m> horizontal.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Draw <m>LM</m> perpendicular to <m>LK</m> and of such length that <m>KM = F</m>.
+    </p>
+    <p>
+        In the given circle let <m>CE</m>, <m>DG</m> be two diameters at right angles. Then, bisecting the angle <m>DOC</m>, bisecting the half again, and so on, we shall arrive ultimately at an angle (as <m>NOC</m>) less than twice the angle <m>LKM</m>.
+    </p>
+    <p>
+        Join <m>NC</m>, which (by the construction) will be the side of a regular polygon inscribed in the circle. Let <m>OP</m> be the radius of the circle bisecting the angle <m>NOC</m> (and therefore bisecting <m>NC</m> at right angles, in <m>H</m>, say), and let the tangent at <m>P</m> meet <m>OC</m>, <m>ON</m> produced in <m>S</m>, <m>T</m> respectively.
+    </p>
+    <p>
+        Now, since
+        <md>
+            <mrow>\angle CON \amp \lt 2 \angle LKM,</mrow>
+            <mrow>\angle HOC \amp \lt \angle LKM,</mrow>
+        </md>
+        <!-- page 7 (PDF 199) -->
+        and the angles at <m>H</m>, <m>L</m> are right;
+        therefore
+        <md>
+            <mrow>MK : LK \amp \gt OC : OH</mrow>
+            <mrow>\amp \gt OP : OH.</mrow>
+        </md>
+        Hence
+        <md>
+            <mrow>ST : CN \amp \lt MK : LK</mrow>
+            <mrow>\amp \lt F : LK;</mrow>
+        </md>
+        therefore, <em>a fortiori</em>, by <xref ref="sphere-cylinder-1-p3-eq-1" text="custom">(1)</xref>,
+        <md>
+            <mrow>ST : CN \lt A : B.</mrow>
+        </md>
+        Thus two polygons are found satisfying the given condition.
+    </p>
+
+    <!-- Original: Proposition 4. -->
+    <proposition xml:id="sphere-cylinder-1-prop-4">
+        <statement>
+            <p>
+                Again, given two unequal magnitudes and a sector, it is possible to describe a polygon about the sector and to inscribe another in it so that the side of the circumscribed polygon may have to the side of the inscribed polygon a ratio less than the greater magnitude has to the less.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        [The <q>inscribed polygon</q> found in this proposition is one which has for two sides the two radii bounding the sector, while the remaining sides (the number of which is, by construction, some power of 2) subtend equal parts of the arc of the sector; the <q>circumscribed polygon</q> is formed by the tangents parallel to the sides of the inscribed polygon and by the two bounding radii produced.]
+    </p>
+
+    <!-- Original: unnumbered figure, page 7 (PDF 199); three drawings side by side -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-4">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-4" width="86%">
+            <description>
+                <p>Three drawings side by side. On the left, a circle with centre <m>O</m> and horizontal diameter <m>CE</m> (<m>C</m> on the left, near <m>S</m>), and the diameter <m>DG</m> drawn obliquely, <m>D</m> above right and <m>G</m> below left, so that <m>COD</m> is the sector. From <m>O</m> lines run to <m>N</m> and <m>P</m> on the arc between <m>C</m> and <m>D</m>; the chord <m>NC</m> meets <m>OP</m> at <m>H</m>; the tangent at <m>P</m> meets <m>OC</m> produced at <m>S</m> and <m>ON</m> produced at <m>T</m>. In the middle, three parallel vertical lines <m>A</m>, <m>F</m>, <m>B</m>. On the right, a right-angled triangle <m>KLM</m> with the right angle at <m>L</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In this case we make the same construction as in the last proposition except that we bisect the angle <m>COD</m> of the sector, instead of the right angle between two diameters, then bisect the half again, and so on. The proof is exactly similar to the preceding one.
+    </p>
+
+    <!-- page 8 (PDF 200) -->
+    <!-- Original: Proposition 5. -->
+    <proposition xml:id="sphere-cylinder-1-prop-5">
+        <statement>
+            <p>
+                Given a circle and two unequal magnitudes, to describe a polygon about the circle and inscribe another in it, so that the circumscribed polygon may have to the inscribed a ratio less than the greater magnitude has to the less.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>A</m> be the given circle and <m>B</m>, <m>C</m> the given magnitudes, <m>B</m> being the greater.
+    </p>
+
+    <!-- Original: unnumbered figure, page 8 (PDF 200) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-5">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-5" width="60%">
+            <description>
+                <p>A circle labelled <m>A</m>; to its right two parallel vertical lines <m>B</m> and <m>C</m>, <m>B</m> the longer. Below the circle three horizontal lines <m>D</m>, <m>E</m>, <m>F</m>, one above another, <m>D</m> the longest, <m>E</m> the shortest.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Take two unequal straight lines <m>D</m>, <m>E</m>, of which <m>D</m> is the greater, such that <m>D : E \lt B : C</m> [<xref ref="sphere-cylinder-1-prop-2" text="custom">Prop. 2</xref>], and let <m>F</m> be a mean proportional between <m>D</m>, <m>E</m>, so that <m>D</m> is also greater than <m>F</m>.
+    </p>
+    <p>
+        Describe (in the manner of <xref ref="sphere-cylinder-1-prop-3" text="custom">Prop. 3</xref>) one polygon about the circle, and inscribe another in it, so that the side of the former has to the side of the latter a ratio less than the ratio <m>D : F</m>.
+    </p>
+    <p>
+        Thus the duplicate ratio of the side of the former polygon to the side of the latter is less than the ratio <m>D^2 : F^2</m>.
+    </p>
+    <p>
+        But the said duplicate ratio of the sides is equal to the ratio of the areas of the polygons, since they are similar;
+    </p>
+    <p>
+        therefore the area of the circumscribed polygon has to the area of the inscribed polygon a ratio less than the ratio <m>D^2 : F^2</m>, or <m>D : E</m>, and <em>a fortiori</em> less than the ratio <m>B : C</m>.
+    </p>
+
+    <!-- page 9 (PDF 201) -->
+    <!-- Original: Proposition 6.  The whole text of the three paragraphs is a quotation; the enunciations are in italics and the words joining them in roman.  Inside the statement, which PreTeXt sets in italics, the roman words are marked em so that they come out upright as printed. -->
+    <proposition xml:id="sphere-cylinder-1-prop-6">
+        <statement>
+            <p>
+                <lq/><em>Similarly we can show that,</em> given two unequal magnitudes and a sector, it is possible to circumscribe a polygon about the sector and inscribe in it another similar one so that the circumscribed may have to the inscribed a ratio less than the greater magnitude has to the less.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        And it is likewise clear that, <em>if a circle or a sector, as well as a certain area, be given, it is possible, by inscribing regular polygons in the circle or sector, and by continually inscribing such in the remaining segments, to leave segments of the circle or sector which are [together] less than the given area</em>. For this is proved in the <pubtitle>Elements</pubtitle> [Eucl. XII. 2].<!-- "XII." printed in small capitals -->
+    </p>
+    <p>
+        But it is yet to be proved that, <em>given a circle or sector and an area, it is possible to describe a polygon about the circle or sector, such that the area remaining between the circumference and the circumscribed figure is less than the given area</em>.<rq/>
+    </p>
+
+    <!-- Original: unnumbered figure, page 9 (PDF 201) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-6">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-6" width="58%">
+            <description>
+                <p>On the left, a circle labelled <m>A</m> with a regular pentagon inscribed in it and another regular pentagon circumscribed about it. On the right, a square labelled <m>B</m>, the given area.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The proof for the circle (which, as Archimedes says, can be equally applied to a sector) is as follows.
+    </p>
+    <p>
+        Let <m>A</m> be the given circle and <m>B</m> the given area.
+    </p>
+    <p>
+        Now, there being two unequal magnitudes <m>A + B</m> and <m>A</m>, let a polygon (<m>C</m>) be circumscribed about the circle and a polygon (<m>I</m>) inscribed in it [as in <xref ref="sphere-cylinder-1-prop-5" text="custom">Prop. 5</xref>], so that
+        <!-- Original: (1), after a dotted leader -->
+        <md xml:id="sphere-cylinder-1-p6-eq-1">
+            C : I \lt A + B : A \tag{1}
+        </md>
+    </p>
+    <p>
+        The circumscribed polygon (<m>C</m>) shall be that required.
+    </p>
+    <!-- page 10 (PDF 202) -->
+    <p>
+        For the circle (<m>A</m>) is greater than the inscribed polygon (<m>I</m>).
+    </p>
+    <p>
+        Therefore, from <xref ref="sphere-cylinder-1-p6-eq-1" text="custom">(1)</xref>, <em>a fortiori</em>,
+        <md>
+            <mrow>C : A \lt A + B : A,</mrow>
+            <intertext>whence</intertext>
+            <mrow>C \lt A + B,</mrow>
+            <intertext>or</intertext>
+            <mrow>C - A \lt B.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 7. -->
+    <proposition xml:id="sphere-cylinder-1-prop-7">
+        <statement>
+            <!-- "i.e." is printed in roman inside the italic enunciation (here and in later enunciations); marked em so that it comes out upright. -->
+            <p>
+                If in an isosceles cone [<em>i.e.</em> a right circular cone] a pyramid be inscribed having an equilateral base, the surface of the pyramid excluding the base is equal to a triangle having its base equal to the perimeter of the base of the pyramid and its height equal to the perpendicular drawn from the apex on one side of the base.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Since the sides of the base of the pyramid are equal, it follows that the perpendiculars from the apex to all the sides of the base are equal; and the proof of the proposition is obvious.
+    </p>
+
+    <!-- Original: Proposition 8. -->
+    <proposition xml:id="sphere-cylinder-1-prop-8">
+        <statement>
+            <p>
+                If a pyramid be circumscribed about an isosceles cone, the surface of the pyramid excluding its base is equal to a triangle having its base equal to the perimeter of the base of the pyramid and its height equal to the side [<em>i.e.</em> a generator] of the cone.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        The base of the pyramid is a polygon circumscribed about the circular base of the cone, and the line joining the apex of the cone or pyramid to the point of contact of any side of the polygon is perpendicular to that side. Also all these perpendiculars, being generators of the cone, are equal; whence the proposition follows immediately.
+    </p>
+
+    <!-- page 11 (PDF 203) -->
+    <!-- Original: Proposition 9. -->
+    <proposition xml:id="sphere-cylinder-1-prop-9">
+        <statement>
+            <p>
+                If in the circular base of an isosceles cone a chord be placed, and from its extremities straight lines be drawn to the apex of the cone, the triangle so formed will be less than the portion of the surface of the cone intercepted between the lines drawn to the apex.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>ABC</m> be the circular base of the cone, and <m>O</m> its apex.
+    </p>
+    <p>
+        Draw a chord <m>AB</m> in the circle, and join <m>OA</m>, <m>OB</m>. Bisect the arc <m>ACB</m> in <m>C</m>, and join <m>AC</m>, <m>BC</m>, <m>OC</m>.
+    </p>
+    <p>
+        Then
+        <md>
+            <mrow>\triangle OAC + \triangle OBC \gt \triangle OAB.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: unnumbered figure, page 11 (PDF 203) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-9">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-7" width="68%">
+            <description>
+                <p>On the left, a circle with the chord <m>AB</m> drawn horizontally; the apex <m>O</m> stands above the circle, as if the cone were laid back in the plane of the drawing, and is joined to <m>A</m>, <m>B</m>, to the middle point <m>C</m> of the arc <m>ACB</m> above the chord, and to <m>E</m>, <m>F</m>, the middle points of the arcs <m>AC</m>, <m>CB</m>. The chords <m>AC</m>, <m>CB</m> are drawn, and the points <m>G</m>, <m>H</m>, <m>K</m>, <m>L</m> mark the middle points of the arcs <m>AE</m>, <m>EC</m>, <m>CF</m>, <m>FB</m>. On the right, a rectangle labelled <m>D</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let the excess of the sum of the first two triangles over the third be equal to the area <m>D</m>.
+    </p>
+    <p>
+        Then <m>D</m> is either less than the sum of the segments <m>AEC</m>, <m>CFB</m>, or not less.
+    </p>
+    <p>
+        I. Let <m>D</m> be not less than the sum of the segments referred to.
+    </p>
+    <p>
+        We have now two surfaces
+    </p>
+    <p>
+        (1) that consisting of the portion <m>OAEC</m> of the surface of the cone together with the segment <m>AEC</m>, and
+    </p>
+    <p>
+        (2) the triangle <m>OAC</m>;
+    </p>
+    <p>
+        and, since the two surfaces have the same extremities (the perimeter of the triangle <m>OAC</m>), the former surface is greater than the latter, which is <em>included</em> by it [<xref ref="sphere-cylinder-1-assumption-3" text="custom"><em>Assumptions</em>, 3</xref> or <xref ref="sphere-cylinder-1-assumption-4" text="custom">4</xref>].
+    </p>
+    <!-- page 12 (PDF 204) -->
+    <p>
+        Hence
+        <md>
+            <mrow>(\text{surface } OAEC) + (\text{segment } AEC) \gt \triangle OAC.</mrow>
+        </md>
+        Similarly
+        <md>
+            <mrow>(\text{surface } OCFB) + (\text{segment } CFB) \gt \triangle OBC.</mrow>
+        </md>
+    </p>
+    <p>
+        Therefore, since <m>D</m> is not less than the sum of the segments, we have, by addition,
+        <md>
+            <mrow>(\text{surface } OAECFB) + D \amp \gt \triangle OAC + \triangle OBC</mrow>
+            <mrow>\amp \gt \triangle OAB + D, \text{ by hypothesis.}</mrow>
+        </md>
+    </p>
+    <p>
+        Taking away the common part <m>D</m>, we have the required result.
+    </p>
+    <p>
+        II. Let <m>D</m> be less than the sum of the segments <m>AEC</m>, <m>CFB</m>.
+    </p>
+    <p>
+        If now we bisect the arcs <m>AC</m>, <m>CB</m>, then bisect the halves, and so on, we shall ultimately leave segments which are together less than <m>D</m>. [<xref ref="sphere-cylinder-1-prop-6" text="custom">Prop. 6</xref>]
+    </p>
+    <p>
+        Let <m>AGE</m>, <m>EHC</m>, <m>CKF</m>, <m>FLB</m> be those segments, and join <m>OE</m>, <m>OF</m>.
+    </p>
+    <p>
+        Then, as before,
+        <md>
+            <mrow>(\text{surface } OAGE) + (\text{segment } AGE) \gt \triangle OAE</mrow>
+            <intertext>and</intertext>
+            <mrow>(\text{surface } OEHC) + (\text{segment } EHC) \gt \triangle OEC.</mrow>
+        </md>
+        Therefore
+        <md>
+            <!-- "OAGHC": so printed (for OAGEHC). -->
+            <mrow>(\text{surface } OAGHC) + (\text{segments } AGE,\ EHC) \amp</mrow>
+            <mrow>\amp \gt \triangle OAE + \triangle OEC</mrow>
+            <mrow>\amp \gt \triangle OAC, \textit{ a fortiori.}</mrow>
+        </md>
+    </p>
+    <p>
+        Similarly for the part of the surface of the cone bounded by <m>OC</m>, <m>OB</m> and the arc <m>CFB</m>.
+    </p>
+    <p>
+        Hence, by addition,
+        <md>
+            <mrow>(\text{surface } OAGEHCKFLB) + (\text{segments } AGE,\ EHC,\ CKF,\ FLB) \amp</mrow>
+            <mrow>\amp \gt \triangle OAC + \triangle OBC</mrow>
+            <mrow>\amp \gt \triangle OAB + D, \text{ by hypothesis.}</mrow>
+        </md>
+    </p>
+    <p>
+        But the sum of the segments is less than <m>D</m>, and the required result follows.
+    </p>
+
+    <!-- page 13 (PDF 205) -->
+    <!-- Original: Proposition 10. -->
+    <proposition xml:id="sphere-cylinder-1-prop-10">
+        <statement>
+            <p>
+                If in the plane of the circular base of an isosceles cone two tangents be drawn to the circle meeting in a point, and the points of contact and the point of concourse of the tangents be respectively joined to the apex of the cone, the sum of the two triangles formed by the joining lines and the two tangents are together greater than the included portion of the surface of the cone.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>ABC</m> be the circular base of the cone, <m>O</m> its apex, <m>AD</m>, <m>BD</m> the two tangents to the circle meeting in <m>D</m>. Join <m>OA</m>, <m>OB</m>, <m>OD</m>.
+    </p>
+    <p>
+        Let <m>ECF</m> be drawn touching the circle at <m>C</m>, the middle point of the arc <m>ACB</m>, and therefore parallel to <m>AB</m>. Join <m>OE</m>, <m>OF</m>.
+    </p>
+    <p>
+        Then
+        <md>
+            <mrow>ED + DF \gt EF,</mrow>
+        </md>
+        and, adding <m>AE + FB</m> to each side,
+        <md>
+            <mrow>AD + DB \gt AE + EF + FB.</mrow>
+        </md>
+    </p>
+    <p>
+        Now <m>OA</m>, <m>OC</m>, <m>OB</m>, being generators of the cone, are equal, and they are respectively perpendicular to the tangents at <m>A</m>, <m>C</m>, <m>B</m>.
+    </p>
+
+    <!-- Original: unnumbered figure, page 13 (PDF 205) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-10">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-8" width="60%">
+            <description>
+                <p>On the left, a circle with the chord <m>AB</m>, and the tangents at <m>A</m> and <m>B</m> meeting above it at <m>D</m>. The tangent <m>ECF</m> touches the circle at <m>C</m>, the middle point of the arc <m>ACB</m>, and meets <m>AD</m> at <m>E</m> and <m>BD</m> at <m>F</m>. Further tangents along the arc form the polygon <m>APQRSB</m>, with <m>P</m> and <m>Q</m> between <m>A</m> and <m>C</m>, <m>R</m> and <m>S</m> between <m>C</m> and <m>B</m>; <m>H</m> and <m>K</m> mark the arc near <m>E</m> and <m>F</m>. The apex <m>O</m>, drawn inside the circle below the chord, is joined to <m>A</m>, <m>B</m>, <m>D</m>, <m>E</m>, <m>F</m> and the other points. On the right, a tall rectangle labelled <m>G</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page 14 (PDF 206) -->
+    <p>
+        It follows that
+        <md>
+            <mrow>\triangle OAD + \triangle ODB \gt \triangle OAE + \triangle OEF + \triangle OFB.</mrow>
+        </md>
+    </p>
+    <p>
+        Let the area <m>G</m> be equal to the excess of the first sum over the second.
+    </p>
+    <p>
+        <m>G</m> is then either less, or not less, than the sum of the spaces <m>EAHC</m>, <m>FCKB</m> remaining between the circle and the tangents, which sum we will call <m>L</m>.
+    </p>
+    <p>
+        I. Let <m>G</m> be not less than <m>L</m>.
+    </p>
+    <p>
+        We have now two surfaces
+    </p>
+    <p>
+        (1) that of the pyramid with apex <m>O</m> and base <m>AEFB</m>, excluding the face <m>OAB</m>,
+    </p>
+    <p>
+        (2) that consisting of the part <m>OACB</m> of the surface of the cone together with the segment <m>ACB</m>.
+    </p>
+    <p>
+        These two surfaces have the same extremities, viz. the perimeter of the triangle <m>OAB</m>, and, since the former <em>includes</em> the latter, the former is the greater [<xref ref="sphere-cylinder-1-assumption-4" text="custom"><em>Assumptions</em>, 4</xref>].
+    </p>
+    <p>
+        That is, the surface of the pyramid exclusive of the face <m>OAB</m> is greater than the sum of the surface <m>OACB</m> and the segment <m>ACB</m>.
+    </p>
+    <p>
+        Taking away the segment from each sum, we have
+        <md>
+            <mrow>\triangle OAE + \triangle OEF + \triangle OFB + L \gt \text{the surface } OAHCKB.</mrow>
+        </md>
+    </p>
+    <p>
+        And <m>G</m> is not less than <m>L</m>.
+    </p>
+    <p>
+        It follows that
+        <md>
+            <mrow>\triangle OAE + \triangle OEF + \triangle OFB + G,</mrow>
+        </md>
+        which is by hypothesis equal to <m>\triangle OAD + \triangle ODB</m>, is greater than the same surface.
+    </p>
+    <p>
+        II. Let <m>G</m> be less than <m>L</m>.
+    </p>
+    <p>
+        If we bisect the arcs <m>AC</m>, <m>CB</m> and draw tangents at their middle points, then bisect the halves and draw tangents, and so on, we shall lastly arrive at a polygon such that the sum of the parts remaining between the sides of the polygon and the circumference of the segment is less than <m>G</m>.
+    </p>
+    <!-- page 15 (PDF 207) -->
+    <p>
+        Let the remainders be those between the segment and the polygon <m>APQRSB</m>, and let their sum be <m>M</m>. Join <m>OP</m>, <m>OQ</m>, etc.
+    </p>
+    <p>
+        Then, as before,
+        <md>
+            <mrow>\triangle OAE + \triangle OEF + \triangle OFB \gt \triangle OAP + \triangle OPQ + \dots + \triangle OSB.</mrow>
+        </md>
+    </p>
+    <p>
+        Also, as before,
+        <md>
+            <mrow>(\text{surface of pyramid } OAPQRSB \text{ excluding the face } OAB) \amp</mrow>
+            <mrow>\amp \gt \text{the part } OACB \text{ of the surface of the}</mrow>
+            <mrow>\amp \phantom{{}\gt{}} \text{cone together with the segment } ACB.</mrow>
+        </md>
+    </p>
+    <p>
+        Taking away the segment from each sum,
+        <md>
+            <mrow>\triangle OAP + \triangle OPQ + \dots + M \gt \text{the part } OACB \text{ of the}</mrow>
+            <mrow>\text{surface of the cone.}</mrow>
+        </md>
+    </p>
+    <p>
+        Hence, <em>a fortiori</em>,
+        <md>
+            <mrow>\triangle OAE + \triangle OEF + \triangle OFB + G,</mrow>
+        </md>
+        which is by hypothesis equal to
+        <md>
+            <mrow>\triangle OAD + \triangle ODB,</mrow>
+        </md>
+        is greater than the part <m>OACB</m> of the surface of the cone.
+    </p>
+
+    <!-- Original: Proposition 11. -->
+    <proposition xml:id="sphere-cylinder-1-prop-11">
+        <statement>
+            <p>
+                If a plane parallel to the axis of a right cylinder cut the cylinder, the part of the surface of the cylinder cut off by the plane is greater than the area of the parallelogram in which the plane cuts it.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: Proposition 12. -->
+    <proposition xml:id="sphere-cylinder-1-prop-12">
+        <statement>
+            <p>
+                If at the extremities of two generators of any right cylinder tangents be drawn to the circular bases in the planes of those bases respectively, and if the pairs of tangents meet, the parallelograms formed by each generator and the two corresponding tangents respectively are together greater than the included portion of the surface of the cylinder between the two generators.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        [The proofs of these two propositions follow exactly the methods of <xref ref="sphere-cylinder-1-prop-9" text="custom">Props. 9</xref>, <xref ref="sphere-cylinder-1-prop-10" text="custom">10</xref> respectively, and it is therefore unnecessary to reproduce them.]
+    </p>
+
+    <!-- page 16 (PDF 208) -->
+    <!-- Original: two quoted paragraphs, unheaded, the statements in italics -->
+    <p xml:id="sphere-cylinder-1-after-prop-12">
+        <lq/>From the properties thus proved it is clear (1) that, <em>if a pyramid be inscribed in an isosceles cone, the surface of the pyramid excluding the base is less than the surface of the cone</em> [<em>excluding the base</em>], and (2) that, <em>if a pyramid be circumscribed about an isosceles cone, the surface of the pyramid excluding the base is greater than the surface of the cone excluding the base</em>.
+    </p>
+    <p>
+        <lq/>It is also clear from what has been proved both (1) that, <em>if a prism be inscribed in a right cylinder, the surface of the prism made up of its parallelograms</em> [i.e. <em>excluding its bases</em>] <em>is less than the surface of the cylinder excluding its bases</em>, and (2) that, <em>if a prism be circumscribed about a right cylinder, the surface of the prism made up of its parallelograms is greater than the surface of the cylinder excluding its bases</em>.<rq/>
+    </p>
+
+    <!-- Original: Proposition 13. -->
+    <proposition xml:id="sphere-cylinder-1-prop-13">
+        <statement>
+            <p>
+                The surface of any right cylinder excluding the bases is equal to a circle whose radius is a mean proportional between the side [<em>i.e.</em> a generator] of the cylinder and the diameter of its base.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the base of the cylinder be the circle <m>A</m>, and make <m>CD</m> equal to the diameter of this circle, and <m>EF</m> equal to the height of the cylinder.
+    </p>
+
+    <!-- Original: unnumbered figure, page 16 (PDF 208) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-13">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-9" width="70%">
+            <description>
+                <p>Above, on the left, the short vertical line <m>CD</m> with its middle point <m>M</m>; from <m>D</m> the horizontal line <m>DK</m>, and <m>MK</m> joined. On the right, a horizontal line <m>NEF</m> and the rectangle on <m>EF</m> with the perpendicular <m>FL</m> at <m>F</m>; <m>NL</m> is joined, crossing the rectangle. Below, a large circle <m>B</m>, a short vertical line <m>H</m>, and a small circle <m>A</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page 17 (PDF 209) -->
+    <p>
+        Let <m>H</m> be a mean proportional between <m>CD</m>, <m>EF</m>, and <m>B</m> a circle with radius equal to <m>H</m>.
+    </p>
+    <p>
+        Then the circle <m>B</m> shall be equal to the surface of the cylinder (excluding the bases), which we will call <m>S</m>.
+    </p>
+    <p>
+        For, if not, <m>B</m> must be either greater or less than <m>S</m>.
+    </p>
+    <p>
+        I. Suppose <m>B \lt S</m>.
+    </p>
+    <p>
+        Then it is possible to circumscribe a regular polygon about <m>B</m>, and to inscribe another in it, such that the ratio of the former to the latter is less than the ratio <m>S : B</m>.
+    </p>
+    <p>
+        Suppose this done, and circumscribe about <m>A</m> a polygon similar to that described about <m>B</m>; then erect on the polygon about <m>A</m> a prism of the same height as the cylinder. The prism will therefore be circumscribed to the cylinder.
+    </p>
+    <p>
+        Let <m>KD</m>, perpendicular to <m>CD</m>, and <m>FL</m>, perpendicular to <m>EF</m>, be each equal to the perimeter of the polygon about <m>A</m>. Bisect <m>CD</m> in <m>M</m>, and join <m>MK</m>.
+    </p>
+    <p>
+        Then
+        <md>
+            <mrow>\triangle KDM = \text{the polygon about } A.</mrow>
+        </md>
+        Also
+        <md>
+            <mrow>\unicode{x25B1}\, EL = \text{surface of prism (excluding bases).}</mrow>
+        </md>
+        Produce <m>FE</m> to <m>N</m> so that <m>FE = EN</m>, and join <m>NL</m>.
+    </p>
+    <p>
+        Now the polygons about <m>A</m>, <m>B</m>, being similar, are in the duplicate ratio of the radii of <m>A</m>, <m>B</m>.
+    </p>
+    <p>
+        Thus
+        <md>
+            <mrow>\triangle KDM : (\text{polygon about } B) \amp = MD^2 : H^2</mrow>
+            <mrow>\amp = MD^2 : CD \cdot EF</mrow>
+            <mrow>\amp = MD : NF</mrow>
+            <mrow>\amp = \triangle KDM : \triangle LFN</mrow>
+            <mrow>\amp \phantom{{}={}} \qquad (\text{since } DK = FL).</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>(\text{polygon about } B) \amp = \triangle LFN</mrow>
+            <mrow>\amp = \unicode{x25B1}\, EL</mrow>
+            <mrow>\amp = (\text{surface of prism about } A),</mrow>
+            <mrow>\amp \phantom{{}={}} \qquad \text{from above.}</mrow>
+        </md>
+        But
+        <md>
+            <mrow>(\text{polygon about } B) : (\text{polygon in } B) \lt S : B.</mrow>
+        </md>
+    </p>
+    <!-- page 18 (PDF 210) -->
+    <p>
+        Therefore
+        <md>
+            <mrow>(\text{surface of prism about } A) : (\text{polygon in } B) \lt S : B,</mrow>
+        </md>
+        and, alternately,
+        <md>
+            <mrow>(\text{surface of prism about } A) : S \lt (\text{polygon in } B) : B;</mrow>
+        </md>
+        which is impossible, since the surface of the prism is greater than <m>S</m>, while the polygon inscribed in <m>B</m> is less than <m>B</m>.
+    </p>
+    <p>
+        Therefore
+        <md>
+            <mrow>B \not\lt S.</mrow>
+        </md>
+    </p>
+    <p>
+        II. Suppose <m>B \gt S</m>.
+    </p>
+    <p>
+        Let a regular polygon be circumscribed about <m>B</m> and another inscribed in it so that
+        <md>
+            <mrow>(\text{polygon about } B) : (\text{polygon in } B) \lt B : S.</mrow>
+        </md>
+    </p>
+    <p>
+        Inscribe in <m>A</m> a polygon similar to that inscribed in <m>B</m>, and erect a prism on the polygon inscribed in <m>A</m> of the same height as the cylinder.
+    </p>
+    <p>
+        Again, let <m>DK</m>, <m>FL</m>, drawn as before, be each equal to the perimeter of the polygon inscribed in <m>A</m>.
+    </p>
+    <p>
+        Then, in this case,
+        <md>
+            <mrow>\triangle KDM \gt (\text{polygon inscribed in } A)</mrow>
+        </md>
+        (since the perpendicular from the centre on a side of the polygon is less than the radius of <m>A</m>).
+    </p>
+    <p>
+        Also <m>\triangle LFN = \unicode{x25B1}\, EL = \text{surface of prism (excluding bases)}</m>.
+    </p>
+    <p>
+        Now
+        <md>
+            <mrow>(\text{polygon in } A) : (\text{polygon in } B) \amp = MD^2 : H^2,</mrow>
+            <mrow>\amp = \triangle KDM : \triangle LFN, \text{ as before.}</mrow>
+        </md>
+        And
+        <md>
+            <mrow>\triangle KDM \gt (\text{polygon in } A).</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>\triangle LFN, \text{ or } (\text{surface of prism}) \gt (\text{polygon in } B).</mrow>
+        </md>
+        But this is impossible, because
+        <md>
+            <mrow>(\text{polygon about } B) : (\text{polygon in } B) \amp \lt B : S,</mrow>
+            <mrow>\amp \lt (\text{polygon about } B) : S, \textit{ a fortiori},</mrow>
+            <intertext>so that</intertext>
+            <mrow>(\text{polygon in } B) \amp \gt S,</mrow>
+            <mrow>\amp \gt (\text{surface of prism}), \textit{ a fortiori}.</mrow>
+        </md>
+    </p>
+    <p>
+        Hence <m>B</m> is neither greater nor less than <m>S</m>, and therefore
+        <md>
+            <mrow>B = S.</mrow>
+        </md>
+    </p>
+
+    <!-- page 19 (PDF 211) -->
+    <!-- Original: Proposition 14. -->
+    <proposition xml:id="sphere-cylinder-1-prop-14">
+        <statement>
+            <p>
+                The surface of any isosceles cone excluding the base is equal to a circle whose radius is a mean proportional between the side of the cone [a generator] and the radius of the circle which is the base of the cone.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the circle <m>A</m> be the base of the cone; draw <m>C</m> equal to the radius of the circle, and <m>D</m> equal to the side of the cone, and let <m>E</m> be a mean proportional between <m>C</m>, <m>D</m>.
+    </p>
+
+    <!-- Original: unnumbered figure, page 19 (PDF 211) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-14">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-10" width="58%">
+            <description>
+                <p>A small circle <m>A</m> above three parallel vertical lines <m>C</m>, <m>E</m>, <m>D</m>, increasing in length from left to right; on the right, a larger circle <m>B</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Draw a circle <m>B</m> with radius equal to <m>E</m>.
+    </p>
+    <p>
+        Then shall <m>B</m> be equal to the surface of the cone (excluding the base), which we will call <m>S</m>.
+    </p>
+    <p>
+        If not, <m>B</m> must be either greater or less than <m>S</m>.
+    </p>
+    <p>
+        I. Suppose <m>B \lt S</m>.
+    </p>
+    <p>
+        Let a regular polygon be described about <m>B</m> and a similar one inscribed in it such that the former has to the latter a ratio less than the ratio <m>S : B</m>.
+    </p>
+    <p>
+        Describe about <m>A</m> another similar polygon, and on it set up a pyramid with apex the same as that of the cone.
+    </p>
+    <p>
+        Then
+        <md>
+            <mrow>\amp (\text{polygon about } A) : (\text{polygon about } B)</mrow>
+            <mrow>\amp = C^2 : E^2</mrow>
+            <mrow>\amp = C : D</mrow>
+            <mrow>\amp = (\text{polygon about } A) : (\text{surface of pyramid excluding base}).</mrow>
+        </md>
+    </p>
+    <!-- page 20 (PDF 212) -->
+    <p>
+        Therefore
+        <md>
+            <mrow>(\text{surface of pyramid}) = (\text{polygon about } B).</mrow>
+        </md>
+        Now
+        <md>
+            <mrow>(\text{polygon about } B) : (\text{polygon in } B) \lt S : B.</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>(\text{surface of pyramid}) : (\text{polygon in } B) \lt S : B,</mrow>
+        </md>
+        which is impossible, (because the surface of the pyramid is greater than <m>S</m>, while the polygon in <m>B</m> is less than <m>B</m>).
+    </p>
+    <p>
+        Hence
+        <md>
+            <mrow>B \not\lt S.</mrow>
+        </md>
+    </p>
+    <p>
+        II. Suppose <m>B \gt S</m>.
+    </p>
+    <p>
+        Take regular polygons circumscribed and inscribed to <m>B</m> such that the ratio of the former to the latter is less than the ratio <m>B : S</m>.
+    </p>
+    <p>
+        Inscribe in <m>A</m> a similar polygon to that inscribed in <m>B</m>, and erect a pyramid on the polygon inscribed in <m>A</m> with apex the same as that of the cone.
+    </p>
+    <p>
+        In this case
+        <md>
+            <mrow>(\text{polygon in } A) : (\text{polygon in } B) \amp = C^2 : E^2</mrow>
+            <mrow>\amp = C : D</mrow>
+            <mrow>\gt (\text{polygon in } A) : (\text{surface of pyramid excluding base}).\amp</mrow>
+        </md>
+    </p>
+    <p>
+        This is clear because the ratio of <m>C</m> to <m>D</m> is greater than the ratio of the perpendicular from the centre of <m>A</m> on a side of the polygon to the perpendicular from the apex of the cone on the same side<!-- Original: footnote * --><fn>This is of course the geometrical equivalent of saying that, if <m>\alpha</m>, <m>\beta</m> be two angles each less than a right angle, and <m>\alpha \gt \beta</m>, then <m>\sin\alpha \gt \sin\beta</m>.</fn>.
+    </p>
+    <p>
+        Therefore
+        <md>
+            <mrow>(\text{surface of pyramid}) \gt (\text{polygon in } B).</mrow>
+        </md>
+        But
+        <md>
+            <mrow>(\text{polygon about } B) : (\text{polygon in } B) \lt B : S.</mrow>
+        </md>
+        Therefore, <em>a fortiori</em>,
+        <md>
+            <mrow>(\text{polygon about } B) : (\text{surface of pyramid}) \lt B : S;</mrow>
+        </md>
+        which is impossible.
+    </p>
+    <p>
+        Since therefore <m>B</m> is neither greater nor less than <m>S</m>,
+        <md>
+            <mrow>B = S.</mrow>
+        </md>
+    </p>
+
+    <!-- page 21 (PDF 213) -->
+    <!-- Original: Proposition 15. -->
+    <proposition xml:id="sphere-cylinder-1-prop-15">
+        <statement>
+            <p>
+                The surface of any isosceles cone has the same ratio to its base as the side of the cone has to the radius of the base.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        By <xref ref="sphere-cylinder-1-prop-14" text="custom">Prop. 14</xref>, the surface of the cone is equal to a circle whose radius is a mean proportional between the side of the cone and the radius of the base.
+    </p>
+    <p>
+        Hence, since circles are to one another as the squares of their radii, the proposition follows.
+    </p>
+
+    <!-- Original: Proposition 16. -->
+    <proposition xml:id="sphere-cylinder-1-prop-16">
+        <statement>
+            <p>
+                If an isosceles cone be cut by a plane parallel to the base, the portion of the surface of the cone between the parallel planes is equal to a circle whose radius is a mean proportional between (1) the portion of the side of the cone intercepted by the parallel planes and (2) the line which is equal to the sum of the radii of the circles in the parallel planes.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>OAB</m> be a triangle through the axis of a cone, <m>DE</m> its intersection with the plane cutting off the frustum, and <m>OFC</m> the axis of the cone.
+    </p>
+
+    <!-- Original: unnumbered figure, page 21 (PDF 213), beside the text -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-16">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-11" width="32%">
+            <description>
+                <p>An isosceles triangle <m>OAB</m> with apex <m>O</m> at the top and base <m>AB</m>; the axis <m>OFC</m> drops from <m>O</m> to the middle point <m>C</m> of <m>AB</m>, and the line <m>DE</m>, parallel to <m>AB</m>, cuts <m>OA</m> at <m>D</m>, the axis at <m>F</m>, and <m>OB</m> at <m>E</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then the surface of the cone <m>OAB</m> is equal to a circle whose radius is equal to <m>\sqrt{OA \cdot AC}</m>. [<xref ref="sphere-cylinder-1-prop-14" text="custom">Prop. 14.</xref>]
+    </p>
+    <p>
+        Similarly the surface of the cone <m>ODE</m> is equal to a circle whose radius is equal to <m>\sqrt{OD \cdot DF}</m>.
+    </p>
+    <p>
+        And the surface of the frustum is equal to the difference between the two circles.
+    </p>
+    <p>
+        Now
+        <md>
+            <mrow>OA \cdot AC - OD \cdot DF = DA \cdot AC + OD \cdot AC - OD \cdot DF.</mrow>
+        </md>
+        But
+        <md>
+            <mrow>OD \cdot AC = OA \cdot DF,</mrow>
+            <intertext>since</intertext>
+            <mrow>OA : AC = OD : DF.</mrow>
+        </md>
+    </p>
+    <!-- page 22 (PDF 214) -->
+    <p>
+        Hence
+        <md>
+            <mrow>OA \cdot AC - OD \cdot DF \amp = DA \cdot AC + DA \cdot DF</mrow>
+            <mrow>\amp = DA \cdot (AC + DF).</mrow>
+        </md>
+    </p>
+    <p>
+        And, since circles are to one another as the squares of their radii, it follows that the difference between the circles whose radii are <m>\sqrt{OA \cdot AC}</m>, <m>\sqrt{OD \cdot DF}</m> respectively is equal to a circle whose radius is <m>\sqrt{DA \cdot (AC + DF)}</m>.
+    </p>
+    <p>
+        Therefore the surface of the frustum is equal to this circle.
+    </p>
+
+    <!-- Original: Lemmas. (bold heading); the five lemmas are a numbered list in italics inside one quotation -->
+    <paragraphs xml:id="sphere-cylinder-1-lemmas">
+        <title>Lemmas</title>
+        <p>
+            <ol marker="1.">
+                <li xml:id="sphere-cylinder-1-lemma-1">
+                    <lq/><em>Cones having equal height have the same ratio as their bases; and those having equal bases have the same ratio as their heights</em><!-- Original: footnote * --><fn>Euclid XII. 11. <q>Cones and cylinders of equal height are to one another as their bases.</q> Euclid XII. 14. <q>Cones and cylinders on equal bases are to one another as their heights.</q><!-- Two paragraphs in the original, one for each citation; book numbers in small capitals. --></fn>.
+                </li>
+                <li xml:id="sphere-cylinder-1-lemma-2">
+                    <em>If a cylinder be cut by a plane parallel to the base, then, as the cylinder is to the cylinder, so is the axis to the axis</em><!-- Original: footnote † --><fn>Euclid XII. 13. <q>If a cylinder be cut by a plane parallel to the opposite planes [the bases], then, as the cylinder is to the cylinder, so will the axis be to the axis.</q></fn>.
+                </li>
+                <li xml:id="sphere-cylinder-1-lemma-3">
+                    <em>The cones which have the same bases as the cylinders [and equal height] are in the same ratio as the cylinders.</em>
+                </li>
+                <li xml:id="sphere-cylinder-1-lemma-4">
+                    <em>Also the bases of equal cones are reciprocally proportional to their heights; and those cones whose bases are reciprocally proportional to their heights are equal</em><!-- Original: footnote ‡ --><fn>Euclid XII. 15. <q>The bases of equal cones and cylinders are reciprocally proportional to their heights; and those cones and cylinders whose bases are reciprocally proportional to their heights are equal.</q></fn>.
+                </li>
+                <li xml:id="sphere-cylinder-1-lemma-5">
+                    <em>Also the cones, the diameters of whose bases have the same ratio as their axes, are to one another in the triplicate ratio of the diameters of the bases</em><!-- Original: footnote § --><fn>Euclid XII. 12. <q>Similar cones and cylinders are to one another in the triplicate ratio of the diameters of their bases.</q></fn>.
+                </li>
+            </ol>
+        </p>
+        <p>
+            And all these propositions have been proved by earlier geometers.<rq/>
+        </p>
+    </paragraphs>
+
+    <!-- page 23 (PDF 215) -->
+    <!-- Original: Proposition 17. -->
+    <proposition xml:id="sphere-cylinder-1-prop-17">
+        <statement>
+            <p>
+                If there be two isosceles cones, and the surface of one cone be equal to the base of the other, while the perpendicular from the centre of the base [of the first cone] on the side of that cone is equal to the height [of the second], the cones will be equal.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>OAB</m>, <m>DEF</m> be triangles through the axes of two cones respectively, <m>C</m>, <m>G</m> the centres of the respective bases, <m>GH</m> the
+    </p>
+
+    <!-- Original: unnumbered figure, page 23 (PDF 215), in the middle of the sentence -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-17">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-12" width="59%">
+            <description>
+                <p>Two isosceles triangles, each lying on its side with its base vertical. On the left, <m>OAB</m>, with base <m>AB</m> on the left, apex <m>O</m> on the right, and the axis <m>CO</m> from the middle point <m>C</m> of <m>AB</m>. On the right, <m>DEF</m>, with base <m>EF</m> on the left, apex <m>D</m> on the right, the axis <m>GD</m> from the middle point <m>G</m> of <m>EF</m>, and the perpendicular <m>GH</m> from <m>G</m> on <m>FD</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        perpendicular from <m>G</m> on <m>FD</m>; and suppose that the base of the cone <m>OAB</m> is equal to the surface of the cone <m>DEF</m>, and that <m>OC = GH</m>.
+    </p>
+    <p>
+        Then, since the base of <m>OAB</m> is equal to the surface of <m>DEF</m>,
+        <md>
+            <mrow>(\text{base of cone } OAB) : (\text{base of cone } DEF) \amp</mrow>
+            <mrow>\amp = (\text{surface of } DEF) : (\text{base of } DEF)</mrow>
+            <mrow>\amp = DF : FG</mrow>
+            <mrow>\amp = DG : GH, \text{ by similar triangles,}</mrow>
+            <mrow>\amp = DG : OC.</mrow>
+        </md>
+        [<xref ref="sphere-cylinder-1-prop-15" text="custom">Prop. 15</xref>]<!-- The reference is printed at the right of the line "= DF : FG". -->
+    </p>
+    <p>
+        Therefore the bases of the cones are reciprocally proportional to their heights; whence the cones are equal. [<xref ref="sphere-cylinder-1-lemma-4" text="custom"><em>Lemma</em> 4.</xref>]
+    </p>
+
+    <!-- page 24 (PDF 216) -->
+    <!-- Original: Proposition 18. -->
+    <proposition xml:id="sphere-cylinder-1-prop-18">
+        <statement>
+            <p>
+                Any solid rhombus consisting of isosceles cones is equal to the cone which has its base equal to the surface of one of the cones composing the rhombus and its height equal to the perpendicular drawn from the apex of the second cone to one side of the first cone.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the rhombus be <m>OABD</m> consisting of two cones with apices <m>O</m>, <m>D</m> and with a common base (the circle about <m>AB</m> as diameter).
+    </p>
+
+    <!-- Original: unnumbered figure, page 24 (PDF 216) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-18">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-13" width="95%">
+            <description>
+                <p>Three drawings. On the left, the rhombus <m>OADB</m> in section: the vertical common base <m>AB</m> with centre <m>C</m>, the apex <m>O</m> far to the left and the apex <m>D</m> a short distance to the right, the axis <m>OCD</m>, and the perpendicular <m>DE</m> from <m>D</m> on <m>OB</m> produced. Upper right, an isosceles triangle <m>FHK</m> with apex <m>F</m> at the top, base <m>HK</m>, and height <m>FG</m>. Lower right, an isosceles triangle <m>LMN</m> lying on its side, with vertical base <m>MN</m>, apex <m>L</m> on the right, and the axis <m>PL</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let <m>FHK</m> be another cone with base equal to the surface of the cone <m>OAB</m> and height <m>FG</m> equal to <m>DE</m>, the perpendicular from <m>D</m> on <m>OB</m>.
+    </p>
+    <p>
+        Then shall the cone <m>FHK</m> be equal to the rhombus.
+    </p>
+    <p>
+        Construct a third cone <m>LMN</m> with base (the circle about <m>MN</m>) equal to the base of <m>OAB</m> and height <m>LP</m> equal to <m>OD</m>.
+    </p>
+    <p>
+        Then, since
+        <md>
+            <mrow>LP = OD,</mrow>
+            <mrow>LP : CD = OD : CD.</mrow>
+        </md>
+        But [<xref ref="sphere-cylinder-1-lemma-1" text="custom"><em>Lemma</em> 1</xref>]
+        <md>
+            <mrow>OD : CD \amp = (\text{rhombus } OADB) : (\text{cone } DAB),</mrow>
+            <intertext>and</intertext>
+            <mrow>LP : CD \amp = (\text{cone } LMN) : (\text{cone } DAB).</mrow>
+        </md>
+        It follows that
+        <!-- Original: (1), after a dotted leader -->
+        <md xml:id="sphere-cylinder-1-p18-eq-1">
+            (\text{rhombus } OADB) = (\text{cone } LMN) \tag{1}
+        </md>
+    </p>
+    <!-- page 25 (PDF 217) -->
+    <p>
+        Again, since <m>AB = MN</m>, and
+        <md>
+            <mrow>(\text{surface of } OAB) = (\text{base of } FHK),</mrow>
+        </md>
+        <md>
+            <mrow>(\text{base of } FHK) : (\text{base of } LMN) \amp</mrow>
+            <mrow>\amp = (\text{surface of } OAB) : (\text{base of } OAB)</mrow>
+            <mrow>\amp = OB : BC</mrow>
+            <mrow>\amp = OD : DE, \text{ by similar triangles,}</mrow>
+            <mrow>\amp = LP : FG, \text{ by hypothesis.}</mrow>
+        </md>
+        [<xref ref="sphere-cylinder-1-prop-15" text="custom">Prop. 15</xref>]<!-- The reference is printed at the right of the line "= OB : BC". -->
+    </p>
+    <p>
+        Thus, in the cones <m>FHK</m>, <m>LMN</m>, the bases are reciprocally proportional to the heights.
+    </p>
+    <p>
+        Therefore the cones <m>FHK</m>, <m>LMN</m> are equal,
+    </p>
+    <p>
+        and hence, by <xref ref="sphere-cylinder-1-p18-eq-1" text="custom">(1)</xref>, the cone <m>FHK</m> is equal to the given solid rhombus.
+    </p>
+
+    <!-- Original: Proposition 19. -->
+    <proposition xml:id="sphere-cylinder-1-prop-19">
+        <statement>
+            <p>
+                If an isosceles cone be cut by a plane parallel to the base, and on the resulting circular section a cone be described having as its apex the centre of the base [of the first cone], and if the rhombus so formed be taken away from the whole cone, the part remaining will be equal to the cone with base equal to the surface of the portion of the first cone between the parallel planes and with height equal to the perpendicular drawn from the centre of the base of the first cone on one side of that cone.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the cone <m>OAB</m> be cut by a plane parallel to the base in the circle on <m>DE</m> as diameter. Let <m>C</m> be the centre of the base of the cone, and with <m>C</m> as apex and the circle about <m>DE</m> as base describe a cone, making with the cone <m>ODE</m> the rhombus <m>ODCE</m>.
+    </p>
+    <p>
+        Take a cone <m>FGH</m> with base equal to the surface of the frustum <m>DABE</m> and height equal to the perpendicular (<m>CK</m>) from <m>C</m> on <m>AO</m>.
+    </p>
+    <p>
+        Then shall the cone <m>FGH</m> be equal to the difference between the cone <m>OAB</m> and the rhombus <m>ODCE</m>.
+    </p>
+    <p>
+        Take (1) a cone <m>LMN</m> with base equal to the surface of the cone <m>OAB</m>, and height equal to <m>CK</m>,
+    </p>
+
+    <!-- page 26 (PDF 218) -->
+    <p>
+        (2) a cone <m>PQR</m> with base equal to the surface of the cone <m>ODE</m> and height equal to <m>CK</m>.
+    </p>
+
+    <!-- Original: unnumbered figure, page 26 (PDF 218) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-19">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-14" width="86%">
+            <description>
+                <p>Upper left, an isosceles triangle <m>OAB</m> with apex <m>O</m>, base <m>AB</m> and its middle point <m>C</m>, the axis <m>OC</m>, and the line <m>DE</m> parallel to <m>AB</m>; <m>CD</m>, <m>CE</m> are joined, forming with <m>ODE</m> the rhombus <m>ODCE</m>, and <m>CK</m> is the perpendicular from <m>C</m> on <m>AO</m>. Upper right, an isosceles triangle <m>FGH</m> with apex <m>F</m> and its height drawn. Below, a wide isosceles triangle <m>LMN</m> with apex <m>L</m>, and a smaller one <m>PQR</m> with apex <m>P</m>, each with its height drawn.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Now, since the surface of the cone <m>OAB</m> is equal to the surface of the cone <m>ODE</m> together with that of the frustum <m>DABE</m>, we have, by the construction,
+        <md>
+            <mrow>(\text{base of } LMN) = (\text{base of } FGH) + (\text{base of } PQR)</mrow>
+        </md>
+        and, since the heights of the three cones are equal,
+        <md>
+            <mrow>(\text{cone } LMN) = (\text{cone } FGH) + (\text{cone } PQR).</mrow>
+        </md>
+    </p>
+    <p>
+        But the cone <m>LMN</m> is equal to the cone <m>OAB</m> [<xref ref="sphere-cylinder-1-prop-17" text="custom">Prop. 17</xref>], and the cone <m>PQR</m> is equal to the rhombus <m>ODCE</m> [<xref ref="sphere-cylinder-1-prop-18" text="custom">Prop. 18</xref>].
+    </p>
+    <p>
+        Therefore <m>(\text{cone } OAB) = (\text{cone } FGH) + (\text{rhombus } ODCE)</m>, and the proposition is proved.
+    </p>
+
+    <!-- Original: Proposition 20. -->
+    <proposition xml:id="sphere-cylinder-1-prop-20">
+        <statement>
+            <p>
+                If one of the two isosceles cones forming a rhombus be cut by a plane parallel to the base and on the resulting circular section a cone be described having the same apex as the second cone, and if the resulting rhombus be taken from the whole rhombus, the remainder will be equal to the cone with base equal to the surface of the portion of the cone between the parallel planes and with height equal to the perpendicular drawn from the apex of the second<!-- Original: footnote * --><fn>There is a slight error in Heiberg's translation <q><foreign xml:lang="la">prioris coni</foreign></q> and in the corresponding note, p. 93. The perpendicular is not drawn from the apex of the cone which is cut by the plane but from the apex of the other.</fn> cone to the side of the first cone.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- page 27 (PDF 219) -->
+    <p>
+        Let the rhombus be <m>OACB</m>, and let the cone <m>OAB</m> be cut by a plane parallel to its base in the circle about <m>DE</m> as diameter. With this circle as base and <m>C</m> as apex describe a cone, which therefore with <m>ODE</m> forms the rhombus <m>ODCE</m>.
+    </p>
+
+    <!-- Original: unnumbered figure, page 27 (PDF 219) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-20">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-15" width="100%">
+            <description>
+                <p>On the left, the rhombus <m>OACB</m> in section: apex <m>O</m> above, apex <m>C</m> below, the common base <m>AB</m> horizontal, and the axis <m>OC</m>; the line <m>DE</m>, parallel to <m>AB</m>, cuts <m>OA</m>, <m>OB</m>, and <m>CD</m>, <m>CE</m> are joined; <m>CK</m> is the perpendicular from <m>C</m> on <m>OA</m> produced. To the right, three isosceles triangles, each with its height drawn: <m>FGH</m> with apex <m>F</m>, <m>LMN</m> with apex <m>L</m>, and <m>PQR</m> with apex <m>P</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Take a cone <m>FGH</m> with base equal to the surface of the frustum <m>DABE</m> and height equal to the perpendicular (<m>CK</m>) from <m>C</m> on <m>OA</m>.
+    </p>
+    <p>
+        The cone <m>FGH</m> shall be equal to the difference between the rhombi <m>OACB</m>, <m>ODCE</m>.
+    </p>
+    <p>
+        For take (1) a cone <m>LMN</m> with base equal to the surface of <m>OAB</m> and height equal to <m>CK</m>,
+    </p>
+    <p>
+        (2) a cone <m>PQR</m>, with base equal to the surface of <m>ODE</m>, and height equal to <m>CK</m>.
+    </p>
+    <p>
+        Then, since the surface of <m>OAB</m> is equal to the surface of <m>ODE</m> together with that of the frustum <m>DABE</m>, we have, by construction,
+        <md>
+            <mrow>(\text{base of } LMN) = (\text{base of } PQR) + (\text{base of } FGH),</mrow>
+        </md>
+        and the three cones are of equal height;
+        therefore
+        <md>
+            <mrow>(\text{cone } LMN) = (\text{cone } PQR) + (\text{cone } FGH).</mrow>
+        </md>
+    </p>
+    <p>
+        But the cone <m>LMN</m> is equal to the rhombus <m>OACB</m>, and the cone <m>PQR</m> is equal to the rhombus <m>ODCE</m> [<xref ref="sphere-cylinder-1-prop-18" text="custom">Prop. 18</xref>].
+    </p>
+    <p>
+        Hence the cone <m>FGH</m> is equal to the difference between the two rhombi <m>OACB</m>, <m>ODCE</m>.
+    </p>
+
+    <!-- page 28 (PDF 220) -->
+    <!-- Original: Proposition 21. -->
+    <proposition xml:id="sphere-cylinder-1-prop-21">
+        <statement>
+            <p>
+                A regular polygon of an even number of sides being inscribed in a circle, as <m>ABC\dots A'\dots C'B'A</m>, so that <m>AA'</m> is a diameter, if two angular points next but one to each other, as <m>B</m>, <m>B'</m>, be joined, and the other lines parallel to <m>BB'</m> and joining pairs of angular points be drawn, as <m>CC'</m>, <m>DD'\dots</m>, then
+                <md>
+                    <mrow>(BB' + CC' + \dots) : AA' = A'B : BA.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>BB'</m>, <m>CC'</m>, <m>DD'</m>,<m>\dots</m> meet <m>AA'</m> in <m>F</m>, <m>G</m>, <m>H</m>,<m>\dots</m>; and let <m>CB'</m>, <m>DC'</m>,<m>\dots</m> be joined meeting <m>AA'</m> in <m>K</m>, <m>L</m>,<m>\dots</m> respectively.
+    </p>
+
+    <!-- Original: unnumbered figure, page 28 (PDF 220) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-21">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-16" width="62%">
+            <description>
+                <p>A circle with a regular polygon inscribed, the horizontal diameter <m>AA'</m> joining two opposite angular points. Above the diameter the angular points <m>B</m>, <m>C</m>, <m>D</m>, <m>E</m> from left to right, below it <m>B'</m>, <m>C'</m>, <m>D'</m>, <m>E'</m>. The vertical chords <m>BB'</m>, <m>CC'</m>, <m>DD'</m>, <m>\dots</m>, <m>EE'</m> cross <m>AA'</m> at <m>F</m>, <m>G</m>, <m>H</m>, <m>\dots</m>, <m>I</m>, and the slanting chords <m>CB'</m>, <m>DC'</m>, <m>\dots</m> cross it at <m>K</m>, <m>L</m>, <m>\dots</m>, <m>N</m>. The chord <m>BA'</m> is also drawn.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then clearly <m>CB'</m>, <m>DC'</m>,<m>\dots</m> are parallel to one another and to <m>AB</m>.
+    </p>
+    <p>
+        Hence, by similar triangles,
+        <md>
+            <mrow>BF : FA \amp = B'F : FK</mrow>
+            <mrow>\amp = CG : GK</mrow>
+            <mrow>\amp = C'G : GL</mrow>
+            <mrow>\amp \phantom{=} \cdots\cdots\cdots\cdots</mrow>
+            <mrow>\amp = E'I : IA';</mrow>
+        </md>
+        <!-- page 29 (PDF 221) -->
+        and, summing the antecedents and consequents respectively, we have
+        <md>
+            <mrow>(BB' + CC' + \dots) : AA' \amp = BF : FA</mrow>
+            <mrow>\amp = A'B : BA.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 22. -->
+    <proposition xml:id="sphere-cylinder-1-prop-22">
+        <statement>
+            <p>
+                If a polygon be inscribed in a segment of a circle <m>LAL'</m> so that all its sides excluding the base are equal and their number even, as <m>LK\dots A\dots K'L'</m>, <m>A</m> being the middle point of the segment, and if the lines <m>BB'</m>, <m>CC'</m>,<m>\dots</m> parallel to the base <m>LL'</m> and joining pairs of angular points be drawn, then
+                <md>
+                    <mrow>(BB' + CC' + \dots + LM) : AM = A'B : BA,</mrow>
+                </md>
+                where <m>M</m> is the middle point of <m>LL'</m> and <m>AA'</m> is the diameter through <m>M</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered figure, page 29 (PDF 221) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-22">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-17" width="60%">
+            <description>
+                <p>A circle with the horizontal diameter <m>AA'</m> and the vertical chord <m>LL'</m> crossing it at <m>M</m>, near <m>A'</m>. The polygon inscribed in the segment <m>LAL'</m> has the angular points <m>B</m>, <m>C</m>, <m>D</m>, <m>K</m>, <m>L</m> above the diameter and <m>B'</m>, <m>C'</m>, <m>D'</m>, <m>K'</m>, <m>L'</m> below it. The vertical chords <m>BB'</m>, <m>CC'</m>, <m>DD'</m>, <m>KK'</m> cross <m>AM</m> at <m>F</m>, <m>G</m>, <m>\dots</m>, <m>H</m>, and the slanting chords <m>CB'</m>, <m>DC'</m>, <m>\dots</m>, <m>LK'</m> cross it at <m>P</m>, <m>Q</m>, <m>\dots</m>, <m>R</m>. The chord <m>BA'</m> is also drawn.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Joining <m>CB'</m>, <m>DC'</m>,<m>\dots LK'</m>, as in the last proposition, and supposing that they meet <m>AM</m> in <m>P</m>, <m>Q</m>,<m>\dots R</m>, while <m>BB'</m>, <m>CC'</m>,<m>\dots</m>, <m>KK'</m> meet <m>AM</m> in <m>F</m>, <m>G</m>,<m>\dots</m> <m>H</m>, we have, by similar triangles,
+        <md>
+            <mrow>BF : FA \amp = B'F : FP</mrow>
+            <mrow>\amp = CG : PG</mrow>
+            <mrow>\amp = C'G : GQ</mrow>
+            <mrow>\amp \phantom{=} \cdots\cdots\cdots\cdots</mrow>
+            <mrow>\amp = LM : RM;</mrow>
+        </md>
+        <!-- page 30 (PDF 222) -->
+        and, summing the antecedents and consequents, we obtain
+        <md>
+            <mrow>(BB' + CC' + \dots + LM) : AM \amp = BF : FA</mrow>
+            <mrow>\amp = A'B : BA.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 23.  The heading is followed by roman text (the construction); the result is stated in italics only at the end ("Hence the surface of the sphere is greater ..."). The first paragraph stands as the statement, which PreTeXt sets in italics. -->
+    <proposition xml:id="sphere-cylinder-1-prop-23">
+        <statement>
+            <p>
+                Take a great circle <m>ABC\dots</m> of a sphere, and inscribe in it a regular polygon whose sides are a multiple of four in number. Let <m>AA'</m>, <m>MM'</m> be diameters at right angles and joining opposite angular points of the polygon.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered figure, page 30 (PDF 222) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-23">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-18" width="61%">
+            <description>
+                <p>A great circle with an inscribed regular polygon of twelve sides. The horizontal diameter <m>AA'</m> and the vertical diameter <m>MM'</m> join opposite angular points. The other angular points are <m>B</m>, <m>C</m>, <m>N</m>, <m>Y</m> above <m>AA'</m> and <m>B'</m>, <m>C'</m>, <m>N'</m>, <m>Y'</m> below it, and the vertical chords <m>BB'</m>, <m>CC'</m>, <m>NN'</m>, <m>YY'</m> are drawn.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then, if the polygon and great circle revolve together about the diameter <m>AA'</m>, the angular points of the polygon, except <m>A</m>, <m>A'</m>, will describe circles on the surface of the sphere at right angles to the diameter <m>AA'</m>. Also the sides of the polygon will describe portions of conical surfaces, e.g. <m>BC</m> will describe a surface forming part of a cone whose base is a circle about <m>CC'</m> as diameter and whose apex is the point in which <m>CB</m>, <m>C'B'</m> produced meet each other and the diameter <m>AA'</m>.
+    </p>
+    <p>
+        Comparing the hemisphere <m>MAM'</m> and that half of the figure described by the revolution of the polygon which is included in the hemisphere, we see that the surface of the hemisphere and the surface of the inscribed figure have the same boundaries in one plane (viz. the circle on <m>MM'</m> as
+        <!-- page 31 (PDF 223) -->
+        diameter), the former surface entirely includes the latter, and they are both concave in the same direction.
+    </p>
+    <p>
+        Therefore [<xref ref="sphere-cylinder-1-assumption-4" text="custom"><em>Assumptions</em>, 4</xref>] the surface of the hemisphere is greater than that of the inscribed figure; and the same is true of the other halves of the figures.
+    </p>
+    <p>
+        Hence <em>the surface of the sphere is greater than the surface described by the revolution of the polygon inscribed in the great circle about the diameter of the great circle</em>.
+    </p>
+
+    <!-- Original: Proposition 24. -->
+    <proposition xml:id="sphere-cylinder-1-prop-24">
+        <statement>
+            <p>
+                If a regular polygon <m>AB\dots A'\dots B'A</m>, the number of whose sides is a multiple of four, be inscribed in a great circle of a sphere, and if <m>BB'</m> subtending two sides be joined, and all the other lines parallel to <m>BB'</m> and joining pairs of angular points be drawn, then the surface of the figure inscribed in the sphere by the revolution of the polygon about the diameter <m>AA'</m> is equal to a circle the square of whose radius is equal to the rectangle
+                <md>
+                    <mrow>BA\, (BB' + CC' + \dots).</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        The surface of the figure is made up of the surfaces of parts of different cones.
+    </p>
+
+    <!-- Original: unnumbered figure, page 31 (PDF 223) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-24">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-19" width="60%">
+            <description>
+                <p>The same construction as for Proposition 23: a great circle with an inscribed regular polygon of twelve sides, the perpendicular diameters <m>AA'</m> (horizontal) and <m>MM'</m> (vertical), the angular points <m>B</m>, <m>C</m>, <m>N</m>, <m>Y</m> above <m>AA'</m> and <m>B'</m>, <m>C'</m>, <m>N'</m>, <m>Y'</m> below it, and the vertical chords <m>BB'</m>, <m>CC'</m>, <m>NN'</m>, <m>YY'</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Now the surface of the cone <m>ABB'</m> is equal to a circle whose radius is <m>\sqrt{BA \cdot \tfrac{1}{2} BB'}</m>. [<xref ref="sphere-cylinder-1-prop-14" text="custom">Prop. 14</xref>]
+    </p>
+    <!-- page 32 (PDF 224) -->
+    <p>
+        The surface of the frustum <m>BB'C'C</m> is equal to a circle of radius <m>\sqrt{BC \cdot \tfrac{1}{2}(BB' + CC')}</m>, [<xref ref="sphere-cylinder-1-prop-16" text="custom">Prop. 16</xref>] and so on.
+    </p>
+    <p>
+        It follows, since <m>BA = BC = \dots</m>, that the whole surface is equal to a circle whose radius is equal to
+        <md>
+            <mrow>\sqrt{BA\, (BB' + CC' + \dots + MM' + \dots + YY')}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 25. -->
+    <proposition xml:id="sphere-cylinder-1-prop-25">
+        <statement>
+            <p>
+                The surface of the figure inscribed in a sphere as in the last propositions, consisting of portions of conical surfaces, is less than four times the greatest circle in the sphere.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>AB\dots A'\dots B'A</m> be a regular polygon inscribed in a great circle, the number of its sides being a multiple of four.
+    </p>
+
+    <!-- Original: unnumbered figure, page 32 (PDF 224) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-25">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-20" width="60%">
+            <description>
+                <p>The figure of Proposition 24 again (the great circle, the polygon of twelve sides, the diameters <m>AA'</m> and <m>MM'</m>, and the chords <m>BB'</m>, <m>CC'</m>, <m>NN'</m>, <m>YY'</m>), with the chord <m>BA'</m> added.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        As before, let <m>BB'</m> be drawn subtending two sides, and <m>CC'</m>,<m>\dots YY'</m> parallel to <m>BB'</m>.
+    </p>
+    <p>
+        Let <m>R</m> be a circle such that the square of its radius is equal to
+        <md>
+            <mrow>AB\, (BB' + CC' + \dots + YY'),</mrow>
+        </md>
+        so that the surface of the figure inscribed in the sphere is equal to <m>R</m>. [<xref ref="sphere-cylinder-1-prop-24" text="custom">Prop. 24</xref>]
+    </p>
+    <!-- page 33 (PDF 225) -->
+    <p>
+        Now
+        <md>
+            <mrow>(BB' + CC' + \dots + YY') : AA' = A'B : AB,</mrow>
+        </md>
+        [<xref ref="sphere-cylinder-1-prop-21" text="custom">Prop. 21</xref>]<!-- The reference is printed at the right of the display. -->
+        whence
+        <md>
+            <mrow>AB\, (BB' + CC' + \dots + YY') = AA' \cdot A'B.</mrow>
+        </md>
+        Hence
+        <md>
+            <mrow>(\text{radius of } R)^2 \amp = AA' \cdot A'B</mrow>
+            <mrow>\amp \lt AA'^2.</mrow>
+        </md>
+    </p>
+    <p>
+        Therefore the surface of the inscribed figure, or the circle <m>R</m>, is less than four times the circle <m>AMA'M'</m>.
+    </p>
+
+    <!-- Original: Proposition 26. -->
+    <proposition xml:id="sphere-cylinder-1-prop-26">
+        <statement>
+            <p>
+                The figure inscribed as above in a sphere is equal [in volume] to a cone whose base is a circle equal to the surface of the figure inscribed in the sphere and whose height is equal to the perpendicular drawn from the centre of the sphere to one side of the polygon.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Suppose, as before, that <m>AB\dots A'\dots B'A</m> is the regular polygon inscribed in a great circle, and let <m>BB'</m>, <m>CC'</m>, <m>\dots</m> be joined.
+    </p>
+
+    <!-- Original: unnumbered figure, page 33 (PDF 225) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-26">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-21" width="73%">
+            <description>
+                <p>The great circle with centre <m>O</m> and the inscribed polygon of twelve sides, the diameters <m>AA'</m> and <m>MM'</m>, and the chords <m>BB'</m>, <m>CC'</m>, <m>NN'</m>, <m>YY'</m>. The centre <m>O</m> is joined to every angular point. Outside the circle on the left, the point <m>T</m> on <m>A'A</m> produced, with dotted lines from <m>T</m> to <m>B</m> and <m>B'</m> (<m>CB</m>, <m>C'B'</m> produced to meet in <m>T</m>).</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        With apex <m>O</m> construct cones whose bases are the circles on <m>BB'</m>, <m>CC'</m>, <m>\dots</m> as diameters in planes perpendicular to <m>AA'</m>.
+    </p>
+
+    <!-- page 34 (PDF 226) -->
+    <p>
+        Then <m>OBAB'</m> is a solid rhombus, and its volume is equal to a cone whose base is equal to the surface of the cone <m>ABB'</m> and whose height is equal to the perpendicular from <m>O</m> on <m>AB</m> [<xref ref="sphere-cylinder-1-prop-18" text="custom">Prop. 18</xref>]. Let the length of the perpendicular be <m>p</m>.
+    </p>
+    <p>
+        Again, if <m>CB</m>, <m>C'B'</m> produced meet in <m>T</m>, the portion of the solid figure which is described by the revolution of the triangle <m>BOC</m> about <m>AA'</m> is equal to the difference between the rhombi <m>OCTC'</m> and <m>OBTB'</m>, i.e. to a cone whose base is equal to the surface of the frustum <m>BB'C'C</m> and whose height is <m>p</m> [<xref ref="sphere-cylinder-1-prop-20" text="custom">Prop. 20</xref>].
+    </p>
+    <p>
+        Proceeding in this manner, and adding, we prove that, since cones of equal height are to one another as their bases, the volume of the solid of revolution is equal to a cone with height <m>p</m> and base equal to the sum of the surfaces of the cone <m>BAB'</m>, the frustum <m>BB'C'C</m>, etc., i.e. a cone with height <m>p</m> and base equal to the surface of the solid.
+    </p>
+
+    <!-- Original: Proposition 27. -->
+    <proposition xml:id="sphere-cylinder-1-prop-27">
+        <statement>
+            <p>
+                The figure inscribed in the sphere as before is less than four times the cone whose base is equal to a great circle of the sphere and whose height is equal to the radius of the sphere.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        By <xref ref="sphere-cylinder-1-prop-26" text="custom">Prop. 26</xref> the volume of the solid figure is equal to a cone whose base is equal to the surface of the solid and whose height is <m>p</m>, the perpendicular from <m>O</m> on any side of the polygon. Let <m>R</m> be such a cone.
+    </p>
+    <p>
+        Take also a cone <m>S</m> with base equal to the great circle, and height equal to the radius, of the sphere.
+    </p>
+    <p>
+        Now, since the surface of the inscribed solid is less than four times the great circle [<xref ref="sphere-cylinder-1-prop-25" text="custom">Prop. 25</xref>], the base of the cone <m>R</m> is less than four times the base of the cone <m>S</m>.
+    </p>
+    <p>
+        Also the height (<m>p</m>) of <m>R</m> is less than the height of <m>S</m>.
+    </p>
+    <p>
+        Therefore the volume of <m>R</m> is less than four times that of <m>S</m>; and the proposition is proved.
+    </p>
+
+    <!-- page 35 (PDF 227) -->
+    <!-- Original: Proposition 28.  As in Prop. 23, there is no enunciation in italics: the heading is followed by roman text (the construction), and the results are printed in italics within the text ("The circumscribed figure will thus be greater than the sphere itself"; "the surface of the figure circumscribed ... is greater than that of the sphere itself").  The first paragraph stands as the statement. -->
+    <proposition xml:id="sphere-cylinder-1-prop-28">
+        <statement>
+            <p>
+                Let a regular polygon, whose sides are a multiple of four in number, be circumscribed about a great circle of a given sphere, as <m>AB\dots A'\dots B'A</m>; and about the polygon describe another circle, which will therefore have the same centre as the great circle of the sphere. Let <m>AA'</m> bisect the polygon and cut the sphere in <m>a</m>, <m>a'</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered figure, page 35 (PDF 227) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-28">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-22" width="62%">
+            <description>
+                <p>Two concentric circles with centre <m>O</m>: the inner one is the great circle <m>ama'm'</m> of the sphere, the outer one passes through the angular points of a regular polygon circumscribed about the inner circle. The horizontal line <m>AA'</m> through <m>O</m> meets the inner circle at <m>a</m>, <m>a'</m> and the outer at the angular points <m>A</m>, <m>A'</m>; the vertical line <m>MM'</m> through <m>O</m> meets the inner circle at <m>m</m>, <m>m'</m>. The side <m>BM</m> touches the inner circle at <m>K</m>, and <m>B'M'</m> touches it at <m>K'</m>; the vertical line <m>KK'</m> is drawn.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        If the great circle and the circumscribed polygon revolve together about <m>AA'</m>, the great circle will describe the surface of a sphere, the angular points of the polygon except <m>A</m>, <m>A'</m> will move round the surface of a larger sphere, the points of contact of the sides of the polygon with the great circle of the inner sphere will describe circles on that sphere in planes perpendicular to <m>AA'</m>, and the sides of the polygon themselves will describe portions of conical surfaces. <em>The circumscribed figure will thus be greater than the sphere itself.</em>
+    </p>
+    <p>
+        Let any side, as <m>BM</m>, touch the inner circle in <m>K</m>, and let <m>K'</m> be the point of contact of the circle with <m>B'M'</m>.
+    </p>
+    <p>
+        Then the circle described by the revolution of <m>KK'</m> about <m>AA'</m> is the boundary in one plane of two surfaces
+    </p>
+    <p>
+        (1) the surface formed by the revolution of the circular segment <m>KaK'</m>, and
+    </p>
+
+    <!-- page 36 (PDF 228) -->
+    <p>
+        (2) the surface formed by the revolution of the part <m>KB\dots A\dots B'K'</m> of the polygon.
+    </p>
+    <p>
+        Now the second surface entirely includes the first, and they are both concave in the same direction;
+    </p>
+    <p>
+        therefore [<xref ref="sphere-cylinder-1-assumption-4" text="custom"><em>Assumptions</em>, 4</xref>] the second surface is greater than the first.
+    </p>
+    <p>
+        The same is true of the portion of the surface on the opposite side of the circle on <m>KK'</m> as diameter.
+    </p>
+    <p>
+        Hence, adding, we see that <em>the surface of the figure circumscribed to the given sphere is greater than that of the sphere itself</em>.
+    </p>
+
+    <!-- Original: Proposition 29. -->
+    <proposition xml:id="sphere-cylinder-1-prop-29">
+        <statement>
+            <p>
+                In a figure circumscribed to a sphere in the manner shown in the previous proposition the surface is equal to a circle the square on whose radius is equal to <m>AB\, (BB' + CC' + \dots)</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For the figure circumscribed to the sphere is inscribed in a larger sphere, and the proof of <xref ref="sphere-cylinder-1-prop-24" text="custom">Prop. 24</xref> applies.
+    </p>
+
+    <!-- Original: Proposition 30. -->
+    <proposition xml:id="sphere-cylinder-1-prop-30">
+        <statement>
+            <p>
+                The surface of a figure circumscribed as before about a sphere is greater than four times the great circle of the sphere.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered figure, page 36 (PDF 228) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-30">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-23" width="61%">
+            <description>
+                <p>Two nearly equal concentric circles with centre <m>O</m>: the inner great circle <m>ama'm'</m> and the outer circle through the angular points of the circumscribed polygon, of which <m>A</m>, <m>B</m>, <m>C</m>, <m>M</m>, <m>A'</m>, <m>B'</m>, <m>C'</m>, <m>M'</m> are labelled. The horizontal line <m>AA'</m> passes through <m>a</m>, <m>O</m>, <m>a'</m>, the vertical line <m>MM'</m> through <m>m</m>, <m>O</m>, <m>m'</m>. The chord <m>BA'</m> is drawn, and <m>OP</m> is joined to the point <m>P</m> where <m>AB</m> touches the inner circle.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page 37 (PDF 229) -->
+    <p>
+        Let <m>AB\dots A'\dots B'A</m> be the regular polygon of <m>4n</m> sides which by its revolution about <m>AA'</m> describes the figure circumscribing the sphere of which <m>ama'm'</m> is a great circle. Suppose <m>aa'</m>, <m>AA'</m> to be in one straight line.
+    </p>
+    <p>
+        Let <m>R</m> be a circle equal to the surface of the circumscribed solid.
+    </p>
+    <p>
+        Now
+        <md>
+            <mrow>(BB' + CC' + \dots) : AA' = A'B : BA,</mrow>
+        </md>
+        [as in <xref ref="sphere-cylinder-1-prop-21" text="custom">Prop. 21</xref>]<!-- The reference is printed at the right of the display. -->
+        so that
+        <md>
+            <mrow>AB\, (BB' + CC' + \dots) = AA' \cdot A'B.</mrow>
+        </md>
+        Hence
+        <md>
+            <mrow>(\text{radius of } R) \amp = \sqrt{AA' \cdot A'B}</mrow>
+            <mrow>\amp \gt A'B.</mrow>
+        </md>
+        [<xref ref="sphere-cylinder-1-prop-29" text="custom">Prop. 29</xref>]<!-- The reference is printed at the right of the first line of the display. -->
+    </p>
+    <p>
+        But <m>A'B = 2OP</m>, where <m>P</m> is the point in which <m>AB</m> touches the circle <m>ama'm'</m>.
+    </p>
+    <p>
+        Therefore
+        <md>
+            <mrow>(\text{radius of } R) \gt (\text{diameter of circle } ama'm');</mrow>
+        </md>
+        whence <m>R</m>, and therefore the surface of the circumscribed solid, is greater than four times the great circle of the given sphere.
+    </p>
+
+    <!-- Original: Proposition 31. -->
+    <proposition xml:id="sphere-cylinder-1-prop-31">
+        <statement>
+            <p>
+                The solid of revolution circumscribed as before about a sphere is equal to a cone whose base is equal to the surface of the solid and whose height is equal to the radius of the sphere.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        The solid is, as before, a solid inscribed in a larger sphere; and, since the perpendicular on any side of the revolving polygon is equal to the radius of the inner sphere, the proposition is identical with <xref ref="sphere-cylinder-1-prop-26" text="custom">Prop. 26</xref>.
+    </p>
+
+    <!-- Original: Cor. (small capitals, run in) -->
+    <corollary xml:id="sphere-cylinder-1-prop-31-cor">
+        <statement>
+            <p>
+                The solid circumscribed about the smaller sphere is greater than four times the cone whose base is a great circle of the sphere and whose height is equal to the radius of the sphere.
+            </p>
+        </statement>
+    </corollary>
+
+    <p>
+        For, since the surface of the solid is greater than four times the great circle of the inner sphere [<xref ref="sphere-cylinder-1-prop-30" text="custom">Prop. 30</xref>], the cone whose base is equal to the surface of the solid and whose height is the radius of the sphere is greater than four times the cone of the same height which has the great circle for base. [<xref ref="sphere-cylinder-1-lemma-1" text="custom"><em>Lemma</em> 1.</xref>]
+    </p>
+    <p>
+        Hence, by the proposition, the volume of the solid is greater than four times the latter cone.
+    </p>
+
+    <!-- page 38 (PDF 230) -->
+    <!-- Original: Proposition 32. -->
+    <proposition xml:id="sphere-cylinder-1-prop-32">
+        <statement>
+            <p>
+                If a regular polygon with <m>4n</m> sides be inscribed in a great circle of a sphere, as <m>ab\dots a'\dots b'a</m>, and a similar polygon <m>AB\dots A'\dots B'A</m> be described about the great circle, and if the polygons revolve with the great circle about the diameters <m>aa'</m>, <m>AA'</m> respectively, so that they describe the surfaces of solid figures inscribed in and circumscribed to the sphere respectively, then
+            </p>
+            <p>
+                (1) the surfaces of the circumscribed and inscribed figures are to one another in the duplicate ratio of their sides, and
+            </p>
+            <p>
+                (2) the figures themselves [<em>i.e.</em> their volumes] are in the triplicate ratio of their sides.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        (1) Let <m>AA'</m>, <m>aa'</m> be in the same straight line, and let <m>MmOm'M'</m> be a diameter at right angles to them.
+    </p>
+
+    <!-- Original: unnumbered figure, page 38 (PDF 230) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-32">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-24" width="61%">
+            <description>
+                <p>Two concentric circles with centre <m>O</m>, the horizontal diameter <m>AA'</m> (through <m>a</m> and <m>a'</m> on the inner circle) and the vertical diameter <m>MmOm'M'</m>. A regular polygon <m>ab\dots a'\dots b'a</m> is inscribed in the inner circle and a similar polygon <m>AB\dots A'\dots B'A</m> is circumscribed about it; the chords <m>BB'</m> and <m>bb'</m> are drawn vertically.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Join <m>BB'</m>, <m>CC'</m>, <m>\dots</m> and <m>bb'</m>, <m>cc'</m>, <m>\dots</m> which will all be parallel to one another and <m>MM'</m>.
+    </p>
+    <p>
+        Suppose <m>R</m>, <m>S</m> to be circles such that
+        <md>
+            <mrow>R \amp = (\text{surface of circumscribed solid}),</mrow>
+            <mrow>S \amp = (\text{surface of inscribed solid}).</mrow>
+        </md>
+    </p>
+    <!-- page 39 (PDF 231) -->
+    <p>
+        Then
+        <md>
+            <mrow>(\text{radius of } R)^2 \amp = AB\, (BB' + CC' + \dots)</mrow>
+            <mrow>(\text{radius of } S)^2 \amp = ab\, (bb' + cc' + \dots).</mrow>
+        </md>
+        [<xref ref="sphere-cylinder-1-prop-29" text="custom">Prop. 29</xref>], [<xref ref="sphere-cylinder-1-prop-24" text="custom">Prop. 24</xref>]<!-- The two references are printed at the right of the first and the second line of the display respectively. -->
+    </p>
+    <p>
+        And, since the polygons are similar, the rectangles in these two equations are similar, and are therefore in the ratio of
+        <md>
+            <mrow>AB^2 : ab^2.</mrow>
+        </md>
+        Hence
+        <md>
+            <mrow>(\text{surface of circumscribed solid}) : (\text{surface of inscribed solid})</mrow>
+            <mrow>= AB^2 : ab^2.</mrow>
+        </md>
+    </p>
+    <p>
+        (2) Take a cone <m>V</m> whose base is the circle <m>R</m> and whose height is equal to <m>Oa</m>, and a cone <m>W</m> whose base is the circle <m>S</m> and whose height is equal to the perpendicular from <m>O</m> on <m>ab</m>, which we will call <m>p</m>.
+    </p>
+    <p>
+        Then <m>V</m>, <m>W</m> are respectively equal to the volumes of the circumscribed and inscribed figures. [<xref ref="sphere-cylinder-1-prop-31" text="custom">Props. 31</xref>, <xref ref="sphere-cylinder-1-prop-26" text="custom">26</xref>]
+    </p>
+    <p>
+        Now, since the polygons are similar,
+        <md>
+            <mrow>AB : ab \amp = Oa : p</mrow>
+            <mrow>\amp = (\text{height of cone } V) : (\text{height of cone } W);</mrow>
+        </md>
+        and, as shown above, the bases of the cones (the circles <m>R</m>, <m>S</m>) are in the ratio of <m>AB^2</m> to <m>ab^2</m>.
+    </p>
+    <p>
+        Therefore
+        <md>
+            <mrow>V : W = AB^3 : ab^3.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 33. -->
+    <proposition xml:id="sphere-cylinder-1-prop-33">
+        <statement>
+            <p>
+                The surface of any sphere is equal to four times the greatest circle in it.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>C</m> be a circle equal to four times the great circle.
+    </p>
+    <p>
+        Then, if <m>C</m> is not equal to the surface of the sphere, it must either be less or greater.
+    </p>
+    <p>
+        I. Suppose <m>C</m> less than the surface of the sphere.
+    </p>
+    <p>
+        It is then possible to find two lines <m>\beta</m>, <m>\gamma</m>, of which <m>\beta</m> is the greater, such that
+        <md>
+            <mrow>\beta : \gamma \lt (\text{surface of sphere}) : C.</mrow>
+        </md>
+        [<xref ref="sphere-cylinder-1-prop-2" text="custom">Prop. 2</xref>]<!-- The reference is printed at the right of the display. -->
+        Take such lines, and let <m>\delta</m> be a mean proportional between them.
+    </p>
+    <!-- page 40 (PDF 232) -->
+    <p>
+        Suppose similar regular polygons with <m>4n</m> sides circumscribed about and inscribed in a great circle such that the ratio of their sides is less than the ratio <m>\beta : \delta</m>. [<xref ref="sphere-cylinder-1-prop-3" text="custom">Prop. 3</xref>]
+    </p>
+
+    <!-- Original: unnumbered figure, page 40 (PDF 232) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-33">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-25" width="79%">
+            <description>
+                <p>On the left, a great circle with centre <m>O</m>, the horizontal diameter <m>AA'</m> (through <m>a</m>, <m>a'</m> on the circle) and the vertical diameter through <m>M</m>, <m>m</m>, <m>m'</m>, <m>M'</m>, with a regular polygon <m>ab\dots</m> inscribed in the circle and a similar polygon <m>AB\dots</m> circumscribed about it (the points <m>B</m>, <m>b</m>, <m>B'</m> are labelled). On the right, three parallel vertical lines <m>\beta</m>, <m>\delta</m>, <m>\gamma</m>, decreasing in length from left to right.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let the polygons with the circle revolve together about a diameter common to all, describing solids of revolution as before.
+    </p>
+    <p>
+        Then
+        <md>
+            <mrow>\amp (\text{surface of outer solid}) : (\text{surface of inner solid})</mrow>
+            <mrow>\amp \qquad = (\text{side of outer})^2 : (\text{side of inner})^2</mrow>
+            <mrow>\amp \qquad \lt \beta^2 : \delta^2, \text{ or } \beta : \gamma</mrow>
+            <mrow>\amp \qquad \lt (\text{surface of sphere}) : C, \textit{ a fortiori}.</mrow>
+        </md>
+        [<xref ref="sphere-cylinder-1-prop-32" text="custom">Prop. 32</xref>]<!-- The reference is printed at the right of the second line of the display. -->
+    </p>
+    <p>
+        But this is impossible, since the surface of the circumscribed solid is greater than that of the sphere [<xref ref="sphere-cylinder-1-prop-28" text="custom">Prop. 28</xref>], while the surface of the inscribed solid is less than <m>C</m> [<xref ref="sphere-cylinder-1-prop-25" text="custom">Prop. 25</xref>].
+    </p>
+    <p>
+        Therefore <m>C</m> is not less than the surface of the sphere.
+    </p>
+    <p>
+        II. Suppose <m>C</m> greater than the surface of the sphere.
+    </p>
+    <p>
+        Take lines <m>\beta</m>, <m>\gamma</m>, of which <m>\beta</m> is the greater, such that
+        <md>
+            <mrow>\beta : \gamma \lt C : (\text{surface of sphere}).</mrow>
+        </md>
+    </p>
+    <p>
+        Circumscribe and inscribe to the great circle similar regular polygons, as before, such that their sides are in a ratio less than that of <m>\beta</m> to <m>\delta</m>, and suppose solids of revolution generated in the usual manner.
+    </p>
+    <!-- page 41 (PDF 233) -->
+    <p>
+        Then, in this case,
+        <md>
+            <mrow>(\text{surface of circumscribed solid}) : (\text{surface of inscribed solid}) \amp</mrow>
+            <mrow>\amp \lt C : (\text{surface of sphere}).</mrow>
+        </md>
+    </p>
+    <p>
+        But this is impossible, because the surface of the circumscribed solid is greater than <m>C</m> [<xref ref="sphere-cylinder-1-prop-30" text="custom">Prop. 30</xref>], while the surface of the inscribed solid is less than that of the sphere [<xref ref="sphere-cylinder-1-prop-23" text="custom">Prop. 23</xref>].
+    </p>
+    <p>
+        Thus <m>C</m> is not greater than the surface of the sphere.
+    </p>
+    <p>
+        Therefore, since it is neither greater nor less, <m>C</m> is equal to the surface of the sphere.
+    </p>
+
+    <!-- Original: Proposition 34. -->
+    <proposition xml:id="sphere-cylinder-1-prop-34">
+        <statement>
+            <p>
+                Any sphere is equal to four times the cone which has its base equal to the greatest circle in the sphere and its height equal to the radius of the sphere.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the sphere be that of which <m>ama'm'</m> is a great circle.
+    </p>
+    <p>
+        If now the sphere is not equal to four times the cone described, it is either greater or less.
+    </p>
+    <p>
+        I. If possible, let the sphere be greater than four times the cone.
+    </p>
+    <p>
+        Suppose <m>V</m> to be a cone whose base is equal to four times the great circle and whose height is equal to the radius of the sphere.
+    </p>
+    <p>
+        Then, by hypothesis, the sphere is greater than <m>V</m>; and two lines <m>\beta</m>, <m>\gamma</m> can be found (of which <m>\beta</m> is the greater) such that
+        <md>
+            <mrow>\beta : \gamma \lt (\text{volume of sphere}) : V.</mrow>
+        </md>
+    </p>
+    <p>
+        Between <m>\beta</m> and <m>\gamma</m> place two arithmetic means <m>\delta</m>, <m>\epsilon</m>.
+    </p>
+    <p>
+        As before, let similar regular polygons with sides <m>4n</m> in number be circumscribed about and inscribed in the great circle, such that their sides are in a ratio less than <m>\beta : \delta</m>.
+    </p>
+    <p>
+        Imagine the diameter <m>aa'</m> of the circle to be in the same straight line with a diameter of both polygons, and imagine the latter to revolve with the circle about <m>aa'</m>, describing the
+        <!-- page 42 (PDF 234) -->
+        surfaces of two solids of revolution. The volumes of these solids are therefore in the triplicate ratio of their sides. [<xref ref="sphere-cylinder-1-prop-32" text="custom">Prop. 32</xref>]
+    </p>
+    <p>
+        Thus
+        <md>
+            <mrow>\amp (\text{vol. of outer solid}) : (\text{vol. of inscribed solid})</mrow>
+            <mrow>\amp \qquad \lt \beta^3 : \delta^3, \text{ by hypothesis,}</mrow>
+            <mrow>\amp \qquad \lt \beta : \gamma, \textit{ a fortiori } (\text{since } \beta : \gamma \gt \beta^3 : \delta^3),</mrow>
+            <mrow>\amp \qquad \lt (\text{volume of sphere}) : V, \textit{ a fortiori}.</mrow>
+        </md>
+        <!-- Original: footnote *, its mark printed in the display after "(since β : γ > β³ : δ³)"; PreTeXt allows no footnote in a display, so it hangs here.  The footnote's own working is printed as aligned display lines; a footnote holds no display, so each line is set inline, one sentence after another. --><fn xml:id="sphere-cylinder-1-fn-eutocius">That <m>\beta : \gamma \gt \beta^3 : \delta^3</m> is assumed by Archimedes. Eutocius proves the property in his commentary as follows. Take <m>x</m> such that <m>\beta : \delta = \delta : x</m>. Thus <m>\beta - \delta : \beta = \delta - x : \delta</m> and, since <m>\beta \gt \delta</m>, <m>\beta - \delta \gt \delta - x</m>. But, by hypothesis, <m>\beta - \delta = \delta - \epsilon</m>. Therefore <m>\delta - \epsilon \gt \delta - x</m>, or <m>x \gt \epsilon</m>. Again, suppose <m>\delta : x = x : y</m>, and, as before, we have <m>\delta - x \gt x - y</m>, so that, <em>a fortiori</em>, <m>\delta - \epsilon \gt x - y</m>. Therefore <m>\epsilon - \gamma \gt x - y</m>; and, since <m>x \gt \epsilon</m>, <m>y \gt \gamma</m>. Now, by hypothesis, <m>\beta</m>, <m>\delta</m>, <m>x</m>, <m>y</m> are in continued proportion; therefore <m>\beta^3 : \delta^3 = \beta : y \lt \beta : \gamma</m>.<!-- The last relation is printed on two lines: "β³ : δ³ = β : y / < β : γ." --></fn>
+    </p>
+    <p>
+        But this is impossible, since the volume of the circumscribed
+    </p>
+
+    <!-- Original: unnumbered figure, page 42 (PDF 234), in the middle of the sentence -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-34">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-26" width="80%">
+            <description>
+                <p>On the left, the great circle <m>ama'm'</m> with centre <m>O</m>, the horizontal diameter <m>AA'</m> through <m>a</m>, <m>a'</m> and the vertical diameter <m>MM'</m> through <m>m</m>, <m>m'</m>, with a regular polygon inscribed in the circle (the angular point <m>b</m> labelled) and a similar polygon circumscribed about it (the angular point <m>B</m> labelled). On the right, four parallel vertical lines <m>\beta</m>, <m>\delta</m>, <m>\epsilon</m>, <m>\gamma</m>, decreasing in length from left to right.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page 43 (PDF 235) -->
+    <p>
+        solid is greater than that of the sphere [<xref ref="sphere-cylinder-1-prop-28" text="custom">Prop. 28</xref>], while the volume of the inscribed solid is less than <m>V</m> [<xref ref="sphere-cylinder-1-prop-27" text="custom">Prop. 27</xref>].
+    </p>
+    <p>
+        Hence the sphere is not greater than <m>V</m>, or four times the cone described in the enunciation.
+    </p>
+    <p>
+        II. If possible, let the sphere be less than <m>V</m>.
+    </p>
+    <p>
+        In this case we take <m>\beta</m>, <m>\gamma</m> (<m>\beta</m> being the greater) such that
+        <md>
+            <mrow>\beta : \gamma \lt V : (\text{volume of sphere}).</mrow>
+        </md>
+    </p>
+    <p>
+        The rest of the construction and proof proceeding as before, we have finally
+        <md>
+            <mrow>(\text{volume of outer solid}) : (\text{volume of inscribed solid}) \amp</mrow>
+            <mrow>\amp \lt V : (\text{volume of sphere}).</mrow>
+        </md>
+    </p>
+    <p>
+        But this is impossible, because the volume of the outer solid is greater than <m>V</m> [<xref ref="sphere-cylinder-1-prop-31-cor" text="custom">Prop. 31, Cor.</xref>], and the volume of the inscribed solid is less than the volume of the sphere.
+    </p>
+    <p>
+        Hence the sphere is not less than <m>V</m>.
+    </p>
+    <p>
+        Since then the sphere is neither less nor greater than <m>V</m>, it is equal to <m>V</m>, or to four times the cone described in the enunciation.
+    </p>
+
+    <!-- Original: Cor. (small capitals, run in); the opening words are roman and the result italic.  Inside the statement, which PreTeXt sets in italics, the roman words are marked em so that they come out upright as printed. -->
+    <corollary xml:id="sphere-cylinder-1-prop-34-cor">
+        <statement>
+            <p>
+                <em>From what has been proved it follows that</em> every cylinder whose base is the greatest circle in a sphere and whose height is equal to the diameter of the sphere is <m>\tfrac{3}{2}</m> of the sphere, and its surface together with its bases is <m>\tfrac{3}{2}</m> of the surface of the sphere.
+            </p>
+        </statement>
+    </corollary>
+
+    <p>
+        For the cylinder is three times the cone with the same base and height [Eucl. XII. 10], i.e. six times the cone with the same base and with height equal to the radius of the sphere.
+    </p>
+    <p>
+        But the sphere is four times the latter cone [<xref ref="sphere-cylinder-1-prop-34" text="custom">Prop. 34</xref>]. Therefore the cylinder is <m>\tfrac{3}{2}</m> of the sphere.
+    </p>
+    <p>
+        Again, the surface of a cylinder (excluding the bases) is equal to a circle whose radius is a mean proportional between the height of the cylinder and the diameter of its base [<xref ref="sphere-cylinder-1-prop-13" text="custom">Prop. 13</xref>].
+    </p>
+    <!-- page 44 (PDF 236) -->
+    <p>
+        In this case the height is equal to the diameter of the base and therefore the circle is that whose radius is the diameter of the sphere, or a circle equal to four times the great circle of the sphere.
+    </p>
+    <p>
+        Therefore the surface of the cylinder with the bases is equal to six times the great circle.
+    </p>
+    <p>
+        And the surface of the sphere is four times the great circle [<xref ref="sphere-cylinder-1-prop-33" text="custom">Prop. 33</xref>]; whence
+        <md>
+            <mrow>(\text{surface of cylinder with bases}) = \tfrac{3}{2} \cdot (\text{surface of sphere}).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 35. -->
+    <proposition xml:id="sphere-cylinder-1-prop-35">
+        <statement>
+            <p>
+                If in a segment of a circle <m>LAL'</m> (where <m>A</m> is the middle point of the arc) a polygon <m>LK\dots A\dots K'L'</m> be inscribed of which <m>LL'</m> is one side, while the other sides are <m>2n</m> in number and all equal, and if the polygon revolve with the segment about the diameter <m>AM</m>, generating a solid figure inscribed in a segment of a sphere, then the surface of the inscribed solid is equal to a circle the square on whose radius is equal to the rectangle
+                <md>
+                    <mrow>AB \left(BB' + CC' + \dots + KK' + \frac{LL'}{2}\right).</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered figure, page 44 (PDF 236) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-35">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-27" width="58%">
+            <description>
+                <p>A circle with the vertical diameter <m>AA'</m>, <m>A</m> at the top. The horizontal chord <m>LL'</m> near the bottom meets <m>AA'</m> at <m>M</m>. The polygon <m>LK\dots A\dots K'L'</m> is inscribed in the segment <m>LAL'</m>, with angular points <m>B</m>, <m>K</m>, <m>L</m> on the left and <m>B'</m>, <m>K'</m>, <m>L'</m> on the right, and the horizontal chords <m>BB'</m>, <m>KK'</m>, <m>LL'</m> are drawn.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The surface of the inscribed figure is made up of portions of surfaces of cones.
+    </p>
+    <!-- page 45 (PDF 237) -->
+    <p>
+        If we take these successively, the surface of the cone <m>BAB'</m> is equal to a circle whose radius is
+        <md>
+            <mrow>\sqrt{AB \cdot \tfrac{1}{2} BB'}.</mrow>
+        </md>
+        [<xref ref="sphere-cylinder-1-prop-14" text="custom">Prop. 14</xref>]<!-- The reference is printed at the right of the display. -->
+    </p>
+    <p>
+        The surface of the frustum of a cone <m>BCC'B'</m> is equal to a circle whose radius is
+        <md>
+            <mrow>\sqrt{AB \cdot \frac{BB' + CC'}{2}};</mrow>
+        </md>
+        [<xref ref="sphere-cylinder-1-prop-16" text="custom">Prop. 16</xref>]<!-- The reference is printed at the right of the display. -->
+        and so on.
+    </p>
+    <p>
+        Proceeding in this way and adding, we find, since circles are to one another as the squares of their radii, that the surface of the inscribed figure is equal to a circle whose radius is
+        <md>
+            <mrow>\sqrt{AB \left(BB' + CC' + \dots + KK' + \frac{LL'}{2}\right)}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 36. -->
+    <proposition xml:id="sphere-cylinder-1-prop-36">
+        <statement>
+            <p>
+                The surface of the figure inscribed as before in the segment of a sphere is less than that of the segment of the sphere.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        This is clear, because the circular base of the segment is a common boundary of each of two surfaces, of which one, the segment, includes the other, the solid, while both are concave in the same direction [<xref ref="sphere-cylinder-1-assumption-4" text="custom"><em>Assumptions</em>, 4</xref>].
+    </p>
+
+    <!-- Original: Proposition 37. -->
+    <proposition xml:id="sphere-cylinder-1-prop-37">
+        <statement>
+            <p>
+                The surface of the solid figure inscribed in the segment of the sphere by the revolution of <m>LK\dots A\dots K'L'</m> about <m>AM</m> is less than a circle with radius equal to <m>AL</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the diameter <m>AM</m> meet the circle of which <m>LAL'</m> is a segment again in <m>A'</m>. Join <m>A'B</m>.
+    </p>
+    <p>
+        As in <xref ref="sphere-cylinder-1-prop-35" text="custom">Prop. 35</xref>, the surface of the inscribed solid is equal to a circle the square on whose radius is
+        <md>
+            <mrow>AB\, (BB' + CC' + \dots + KK' + LM).</mrow>
+        </md>
+    </p>
+    <!-- page 46 (PDF 238) -->
+    <p>
+        But this rectangle
+        <md>
+            <mrow>\amp = A'B \cdot AM</mrow>
+            <mrow>\amp \lt A'A \cdot AM</mrow>
+            <mrow>\amp \lt AL^2.</mrow>
+        </md>
+        [<xref ref="sphere-cylinder-1-prop-22" text="custom">Prop. 22</xref>]<!-- The reference is printed at the right of the first line of the display. -->
+    </p>
+
+    <!-- Original: unnumbered figure, page 46 (PDF 238) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-37">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-28" width="60%">
+            <description>
+                <p>A circle with the vertical diameter <m>AA'</m>, <m>A</m> at the top. The horizontal chord <m>LL'</m> meets <m>AA'</m> at <m>M</m>. The polygon inscribed in the segment <m>LAL'</m> has angular points <m>B</m>, <m>C</m>, <m>K</m>, <m>L</m> on the left and <m>B'</m>, <m>C'</m>, <m>K'</m>, <m>L'</m> on the right, joined by the horizontal chords <m>BB'</m>, <m>CC'</m>, <m>KK'</m>, <m>LL'</m>. The lines <m>A'B</m> and <m>AL</m> are drawn, crossing each other.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Hence the surface of the inscribed solid is less than the circle whose radius is <m>AL</m>.
+    </p>
+
+    <!-- Original: Proposition 38. -->
+    <proposition xml:id="sphere-cylinder-1-prop-38">
+        <statement>
+            <p>
+                The solid figure described as before in a segment of a sphere less than a hemisphere, together with the cone whose base is the base of the segment and whose apex is the centre of the sphere, is equal to a cone whose base is equal to the surface of the inscribed solid and whose height is equal to the perpendicular from the centre of the sphere on any side of the polygon.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>O</m> be the centre of the sphere, and <m>p</m> the length of the perpendicular from <m>O</m> on <m>AB</m>.
+    </p>
+    <p>
+        Suppose cones described with <m>O</m> as apex, and with the circles on <m>BB'</m>, <m>CC'</m>, <m>\dots</m> as diameters as bases.
+    </p>
+    <p>
+        Then the rhombus <m>OBAB'</m> is equal to a cone whose base is equal to the surface of the cone <m>BAB'</m>, and whose height is <m>p</m>. [<xref ref="sphere-cylinder-1-prop-18" text="custom">Prop. 18</xref>]
+    </p>
+    <p>
+        Again, if <m>CB</m>, <m>C'B'</m> meet in <m>T</m>, the solid described by the triangle <m>BOC</m> as the polygon revolves about <m>AO</m> is the difference
+        <!-- page 47 (PDF 239) -->
+        between the rhombi <m>OCTC'</m> and <m>OBTB'</m>, and is therefore equal to a cone whose base is equal to the surface of the frustum <m>BCC'B'</m> and whose height is <m>p</m>. [<xref ref="sphere-cylinder-1-prop-20" text="custom">Prop. 20</xref>]
+    </p>
+    <p>
+        Similarly for the part of the solid described by the triangle <m>COD</m> as the polygon revolves; and so on.
+    </p>
+
+    <!-- Original: unnumbered figure, page 47 (PDF 239) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-38">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-29" width="74%">
+            <description>
+                <p>A segment of a circle less than a semicircle, standing on the horizontal chord <m>LL'</m>, with <m>A</m> the middle point of its arc and the centre <m>O</m> just below the chord. The inscribed polygon has angular points <m>B</m>, <m>C</m>, <m>K</m>, <m>L</m> on the left and <m>B'</m>, <m>C'</m>, <m>K'</m>, <m>L'</m> on the right, with the horizontal chords <m>BB'</m>, <m>CC'</m>, <m>KK'</m>, <m>LL'</m>. The vertical line <m>AO</m> is drawn, and <m>O</m> is joined to the angular points. Above <m>A</m>, dotted lines continue <m>CB</m> and <m>C'B'</m> to meet at <m>T</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Hence, by addition, the solid figure inscribed in the segment together with the cone <m>OLL'</m> is equal to a cone whose base is the surface of the inscribed solid and whose height is <m>p</m>.
+    </p>
+
+    <!-- Original: Cor. (small capitals, run in) -->
+    <corollary xml:id="sphere-cylinder-1-prop-38-cor">
+        <statement>
+            <p>
+                The cone whose base is a circle with radius equal to <m>AL</m> and whose height is equal to the radius of the sphere is greater than the sum of the inscribed solid and the cone <m>OLL'</m>.
+            </p>
+        </statement>
+    </corollary>
+
+    <p>
+        For, by the proposition, the inscribed solid together with the cone <m>OLL'</m> is equal to a cone with base equal to the surface of the solid and with height <m>p</m>.
+    </p>
+    <p>
+        This latter cone is less than a cone with height equal to <m>OA</m> and with base equal to the circle whose radius is <m>AL</m>, because the height <m>p</m> is less than <m>OA</m>, while the surface of the solid is less than a circle with radius <m>AL</m>. [<xref ref="sphere-cylinder-1-prop-37" text="custom">Prop. 37</xref>]
+    </p>
+
+    <!-- Original: Proposition 39.  As in Props. 23 and 28, there is no enunciation in italics: the heading is followed by roman text (the construction), and the result is printed in italics further on ("The surface of the solid figure so circumscribed about the sector ..."). The first paragraph stands as the statement. -->
+    <proposition xml:id="sphere-cylinder-1-prop-39">
+        <statement>
+            <p>
+                Let <m>lal'</m> be a segment of a great circle of a sphere, being less than a semicircle. Let <m>O</m> be the centre of the sphere, and join <m>Ol</m>, <m>Ol'</m>. Suppose a polygon circumscribed about the sector <m>Olal'</m> such that its sides, excluding the two radii, are <m>2n</m> in number
+                <!-- page 48 (PDF 240) -->
+                and all equal, as <m>LK</m>, <m>\dots BA</m>, <m>AB'</m>, <m>\dots K'L'</m>; and let <m>OA</m> be that radius of the great circle which bisects the segment <m>lal'</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        The circle circumscribing the polygon will then have the same centre <m>O</m> as the given great circle.
+    </p>
+    <p>
+        Now suppose the polygon and the two circles to revolve together about <m>OA</m>. The two circles will describe spheres, the
+    </p>
+
+    <!-- Original: unnumbered figure, page 48 (PDF 240), in the middle of the sentence -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-39">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-30" width="66%">
+            <description>
+                <p>Two concentric arcs with centre <m>O</m> below: the inner segment <m>lal'</m> of the great circle and the outer circle through the angular points <m>L</m>, <m>B</m>, <m>A</m>, <m>B'</m>, <m>L'</m> of the circumscribed polygon. The vertical radius <m>OA</m> passes through <m>a</m>, <m>M</m> and <m>m</m>; the chords <m>LL'</m> and <m>ll'</m> cross it at <m>M</m> and <m>m</m>, and <m>Ol</m>, <m>Ol'</m> are drawn. The tangents <m>lT</m>, <m>l'T'</m> to the inner arc at <m>l</m>, <m>l'</m> meet the sides of the polygon at <m>T</m>, <m>T'</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        angular points except <m>A</m> will describe circles on the outer sphere, with diameters <m>BB'</m> etc., the points of contact of the sides with the inner segment will describe circles on the inner sphere, the sides themselves will describe the surfaces of cones or frusta of cones, and the whole figure circumscribed to the segment of the inner sphere by the revolution of the equal sides of the polygon will have for its base the circle on <m>LL'</m> as diameter.
+    </p>
+    <p>
+        <em>The surface of the solid figure so circumscribed about the sector of the sphere [excluding its base] will be greater than that of the segment of the sphere whose base is the circle on <m>ll'</m> as diameter.</em>
+    </p>
+    <p>
+        For draw the tangents <m>lT</m>, <m>l'T'</m> to the inner segment at <m>l</m>, <m>l'</m>. These with the sides of the polygon will describe by their revolution a solid whose surface is greater than that of the segment [<xref ref="sphere-cylinder-1-assumption-4" text="custom"><em>Assumptions</em>, 4</xref>].
+    </p>
+    <p>
+        But the surface described by the revolution of <m>lT</m> is less than that described by the revolution of <m>LT</m>, since the angle <m>TlL</m> is a right angle, and therefore <m>LT \gt lT</m>.
+    </p>
+    <p>
+        Hence, <em>a fortiori</em>, the surface described by <m>LK\dots A\dots K'L'</m> is greater than that of the segment.
+    </p>
+
+    <!-- page 49 (PDF 241) -->
+    <!-- Original: Cor. (small capitals, run in) -->
+    <corollary xml:id="sphere-cylinder-1-prop-39-cor">
+        <statement>
+            <p>
+                The surface of the figure so described about the sector of the sphere is equal to a circle the square on whose radius is equal to the rectangle
+                <md>
+                    <mrow>AB\, (BB' + CC' + \dots + KK' + \tfrac{1}{2} LL').</mrow>
+                </md>
+            </p>
+        </statement>
+    </corollary>
+
+    <p>
+        For the circumscribed figure is inscribed in the outer sphere, and the proof of <xref ref="sphere-cylinder-1-prop-35" text="custom">Prop. 35</xref> therefore applies.
+    </p>
+
+    <!-- Original: Proposition 40. -->
+    <proposition xml:id="sphere-cylinder-1-prop-40">
+        <statement>
+            <p>
+                The surface of the figure circumscribed to the sector as before is greater than a circle whose radius is equal to <m>al</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the diameter <m>AaO</m> meet the great circle and the circle circumscribing the revolving polygon again in <m>a'</m>, <m>A'</m>. Join <m>A'B</m>, and let <m>ON</m> be drawn to <m>N</m>, the point of contact of <m>AB</m> with the inner circle.
+    </p>
+
+    <!-- Original: unnumbered figure, page 49 (PDF 241) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-40">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-31" width="67%">
+            <description>
+                <p>Two concentric circles with centre <m>O</m>: the inner great circle and the outer circle circumscribing the revolving polygon. The vertical diameter runs from <m>A</m> and <m>a</m> at the top through <m>M</m>, <m>m</m>, <m>O</m> to <m>a'</m> and <m>A'</m> at the bottom. The chords <m>LL'</m> and <m>ll'</m> are nearly horizontal just above <m>O</m>, and <m>Ol</m>, <m>Ol'</m> are drawn. The side <m>AB</m> touches the inner circle at <m>N</m>, and <m>ON</m> is drawn; <m>A'B</m> is joined, and lines run from <m>A</m> to <m>L'</m> and from <m>a</m> to <m>l'</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Now, by <xref ref="sphere-cylinder-1-prop-39-cor" text="custom">Prop. 39, Cor.</xref>, the surface of the solid figure circumscribed to the sector <m>OlAl'</m> is equal to a circle the square on whose radius is equal to the rectangle
+        <md>
+            <mrow>AB \left(BB' + CC' + \dots + KK' + \frac{LL'}{2}\right).</mrow>
+        </md>
+    </p>
+    <p>
+        But this rectangle is equal to <m>A'B \cdot AM</m> [as in <xref ref="sphere-cylinder-1-prop-22" text="custom">Prop. 22</xref>].
+    </p>
+
+    <!-- page 50 (PDF 242) -->
+    <p>
+        Next, since <m>AL'</m>, <m>al'</m> are parallel, the triangles <m>AML'</m>, <m>aml'</m> are similar. And <m>AL' \gt al'</m>; therefore <m>AM \gt am</m>.
+    </p>
+    <p>
+        Also
+        <md>
+            <mrow>A'B = 2ON = aa'.</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>A'B \cdot AM \amp \gt am \cdot aa'</mrow>
+            <mrow>\amp \gt al'^2.</mrow>
+        </md>
+    </p>
+    <p>
+        Hence the surface of the solid figure circumscribed to the sector is greater than a circle whose radius is equal to <m>al'</m>, or <m>al</m>.
+    </p>
+
+    <!-- Original: Cor. 1. (small capitals, run in) -->
+    <corollary xml:id="sphere-cylinder-1-prop-40-cor-1">
+        <title>1</title>
+        <statement>
+            <p>
+                The volume of the figure circumscribed about the sector together with the cone whose apex is <m>O</m> and base the circle on <m>LL'</m> as diameter, is equal to the volume of a cone whose base is equal to the surface of the circumscribed figure and whose height is <m>ON</m>.
+            </p>
+        </statement>
+    </corollary>
+
+    <p>
+        For the figure is inscribed in the outer sphere which has the same centre as the inner. Hence the proof of <xref ref="sphere-cylinder-1-prop-38" text="custom">Prop. 38</xref> applies.
+    </p>
+
+    <!-- Original: Cor. 2. (small capitals, run in) -->
+    <corollary xml:id="sphere-cylinder-1-prop-40-cor-2">
+        <title>2</title>
+        <statement>
+            <p>
+                The volume of the circumscribed figure with the cone <m>OLL'</m> is greater than the cone whose base is a circle with radius equal to <m>al</m> and whose height is equal to the radius (<m>Oa</m>) of the inner sphere.
+            </p>
+        </statement>
+    </corollary>
+
+    <p>
+        For the volume of the figure with the cone <m>OLL'</m> is equal to a cone whose base is equal to the surface of the figure and whose height is equal to <m>ON</m>.
+    </p>
+    <p>
+        And the surface of the figure is greater than a circle with radius equal to <m>al</m> [<xref ref="sphere-cylinder-1-prop-40" text="custom">Prop. 40</xref>], while the heights <m>Oa</m>, <m>ON</m> are equal.
+    </p>
+
+    <!-- Original: Proposition 41.  As in Props. 23, 28 and 39, there is no enunciation in italics: the heading is followed by roman text (the construction), and the results are printed in italics after "Then (1)".  The construction stands as the statement. -->
+    <proposition xml:id="sphere-cylinder-1-prop-41">
+        <statement>
+            <p>
+                Let <m>lal'</m> be a segment of a great circle of a sphere which is less than a semicircle.
+            </p>
+            <p>
+                Suppose a polygon inscribed in the sector <m>Olal'</m> such that the sides <m>lk</m>, <m>\dots ba</m>, <m>ab'</m>, <m>\dots k'l'</m> are <m>2n</m> in number and all equal. Let a similar polygon be circumscribed about the sector so that its sides are parallel to those of the first polygon; and draw the circle circumscribing the outer polygon.
+            </p>
+            <p>
+                Now let the polygons and circles revolve together about <m>OaA</m>, the radius bisecting the segment <m>lal'</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- page 51 (PDF 243) -->
+    <p>
+        Then (1) <em>the surfaces of the outer and inner solids of revolution so described are in the ratio of <m>AB^2</m> to <m>ab^2</m>, and</em> (2) <em>their volumes together with the corresponding cones with the same base and with apex <m>O</m> in each case are as <m>AB^3</m> to <m>ab^3</m>.</em>
+    </p>
+
+    <!-- Original: unnumbered figure, page 51 (PDF 243) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-41">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-32" width="71%">
+            <description>
+                <p>A segment of a circle on the chord <m>LL'</m>, with the centre <m>O</m> below the chord and the radius <m>OaA</m> vertical, crossing <m>LL'</m> at <m>M</m> and <m>ll'</m> at <m>m</m>. Inside, the inner segment <m>lal'</m> with its inscribed polygon (angular points <m>b</m>, <m>b'</m> labelled) and the similar circumscribed polygon with angular points <m>L</m>, <m>B</m>, <m>A</m>, <m>B'</m>, <m>L'</m>. The line <m>OnN</m> is drawn from <m>O</m> perpendicular to <m>ab</m> and <m>AB</m>, meeting them at <m>n</m> and <m>N</m>. <m>Ol</m>, <m>Ol'</m> are joined.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        (1) For the surfaces are equal to circles the squares on whose radii are equal respectively to
+        <md>
+            <mrow>\amp AB \left(BB' + CC' + \dots + KK' + \frac{LL'}{2}\right),</mrow>
+        </md>
+        [<xref ref="sphere-cylinder-1-prop-39-cor" text="custom">Prop. 39, Cor.</xref>]
+        and
+        <md>
+            <mrow>ab \left(bb' + cc' + \dots + kk' + \frac{ll'}{2}\right).</mrow>
+        </md>
+        [<xref ref="sphere-cylinder-1-prop-35" text="custom">Prop. 35</xref>]<!-- Each reference is printed at the right, the first on a line of its own below the first display, the second on the line of the second. -->
+    </p>
+    <p>
+        But these rectangles are in the ratio of <m>AB^2</m> to <m>ab^2</m>. Therefore so are the surfaces.
+    </p>
+    <p>
+        (2) Let <m>OnN</m> be drawn perpendicular to <m>ab</m> and <m>AB</m>; and suppose the circles which are equal to the surfaces of the outer and inner solids of revolution to be denoted by <m>S</m>, <m>s</m> respectively.
+    </p>
+    <p>
+        Now the volume of the circumscribed solid together with the cone <m>OLL'</m> is equal to a cone whose base is <m>S</m> and whose height is <m>ON</m> [<xref ref="sphere-cylinder-1-prop-40-cor-1" text="custom">Prop. 40, Cor. 1</xref>].
+    </p>
+    <p>
+        And the volume of the inscribed figure with the cone <m>Oll'</m> is equal to a cone with base <m>s</m> and height <m>On</m> [<xref ref="sphere-cylinder-1-prop-38" text="custom">Prop. 38</xref>].
+    </p>
+    <p>
+        But
+        <md>
+            <mrow>S : s \amp = AB^2 : ab^2,</mrow>
+            <intertext>and</intertext>
+            <mrow>ON : On \amp = AB : ab.</mrow>
+        </md>
+        Therefore the volume of the circumscribed solid together with the cone <m>OLL'</m> is to the volume of the inscribed solid together with the cone <m>Oll'</m> as <m>AB^3</m> is to <m>ab^3</m> [<xref ref="sphere-cylinder-1-lemma-5" text="custom"><em>Lemma</em> 5</xref>].
+    </p>
+
+    <!-- page 52 (PDF 244) -->
+    <!-- Original: Proposition 42. -->
+    <proposition xml:id="sphere-cylinder-1-prop-42">
+        <statement>
+            <p>
+                If <m>lal'</m> be a segment of a sphere less than a hemisphere and <m>Oa</m> the radius perpendicular to the base of the segment, the surface of the segment is equal to a circle whose radius is equal to <m>al</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>R</m> be a circle whose radius is equal to <m>al</m>. Then the surface of the segment, which we will call <m>S</m>, must, if it be not equal to <m>R</m>, be either greater or less than <m>R</m>.
+    </p>
+
+    <!-- Original: unnumbered figure, page 52 (PDF 244) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-42">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-33" width="71%">
+            <description>
+                <p>A segment <m>lal'</m> of a great circle on the chord <m>ll'</m>, with the centre <m>O</m> below and the radius <m>OaA</m> vertical. A polygon with angular points <m>l</m>, <m>k</m>, <m>b</m>, <m>a</m>, <m>b'</m>, <m>k'</m>, <m>l'</m> is inscribed in the segment, and a similar polygon with angular points <m>L</m>, <m>K</m>, <m>B</m>, <m>A</m>, <m>B'</m>, <m>K'</m>, <m>L'</m> is circumscribed about it. <m>Ol</m>, <m>Ol'</m> are joined, and the line <m>Al'</m> is drawn.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        I. Suppose, if possible, <m>S \gt R</m>.
+    </p>
+    <p>
+        Let <m>lal'</m> be a segment of a great circle which is less than a semicircle. Join <m>Ol</m>, <m>Ol'</m>, and let similar polygons with <m>2n</m> equal sides be circumscribed and inscribed to the sector, as in the previous propositions, but such that
+        <md>
+            <mrow>(\text{circumscribed polygon}) : (\text{inscribed polygon}) \lt S : R.</mrow>
+        </md>
+        [<xref ref="sphere-cylinder-1-prop-6" text="custom">Prop. 6</xref>]<!-- The reference is printed at the right, on a line of its own below the display. -->
+        Let the polygons now revolve with the segment about <m>OaA</m>, generating solids of revolution circumscribed and inscribed to the segment of the sphere.
+    </p>
+    <p>
+        Then
+        <md>
+            <mrow>\amp (\text{surface of outer solid}) : (\text{surface of inner solid})</mrow>
+            <mrow>\amp = AB^2 : ab^2</mrow>
+            <mrow>\amp = (\text{circumscribed polygon}) : (\text{inscribed polygon})</mrow>
+            <mrow>\amp \lt S : R, \text{ by hypothesis.}</mrow>
+        </md>
+        [<xref ref="sphere-cylinder-1-prop-41" text="custom">Prop. 41</xref>]<!-- The reference is printed at the right of the line "= AB² : ab²". -->
+        But the surface of the outer solid is greater than <m>S</m> [<xref ref="sphere-cylinder-1-prop-39" text="custom">Prop. 39</xref>].
+    </p>
+
+    <!-- page 53 (PDF 245) -->
+    <p>
+        Therefore the surface of the inner solid is greater than <m>R</m>; which is impossible, by <xref ref="sphere-cylinder-1-prop-37" text="custom">Prop. 37</xref>.
+    </p>
+    <p>
+        II. Suppose, if possible, <m>S \lt R</m>.
+    </p>
+    <p>
+        In this case we circumscribe and inscribe polygons such that their ratio is less than <m>R : S</m>; and we arrive at the result that
+        <md>
+            <mrow>(\text{surface of outer solid}) : (\text{surface of inner solid}) \amp</mrow>
+            <mrow>\amp \lt R : S.</mrow>
+        </md>
+        But the surface of the outer solid is greater than <m>R</m> [<xref ref="sphere-cylinder-1-prop-40" text="custom">Prop. 40</xref>]. Therefore the surface of the inner solid is greater than <m>S</m>: which is impossible [<xref ref="sphere-cylinder-1-prop-36" text="custom">Prop. 36</xref>].
+    </p>
+    <p>
+        Hence, since <m>S</m> is neither greater nor less than <m>R</m>,
+        <md>
+            <mrow>S = R.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 43. -->
+    <proposition xml:id="sphere-cylinder-1-prop-43">
+        <statement>
+            <p>
+                Even if the segment of the sphere is greater than a hemisphere, its surface is still equal to a circle whose radius is equal to <m>al</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered figure, page 53 (PDF 245), beside the text -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-43">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-34" width="35%">
+            <description>
+                <p>A great circle with the vertical diameter <m>aa'</m>, <m>a'</m> at the top and <m>a</m> at the bottom, and the horizontal chord <m>ll'</m> near the top, perpendicular to <m>aa'</m>. The lines <m>la'</m> and <m>la</m> are drawn.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        For let <m>lal'a'</m> be a great circle of the sphere, <m>aa'</m> being the diameter perpendicular to <m>ll'</m>; and let <m>la'l'</m> be a segment less than a semicircle.
+    </p>
+    <p>
+        Then, by <xref ref="sphere-cylinder-1-prop-42" text="custom">Prop. 42</xref>, the surface of the segment <m>la'l'</m> of the sphere is equal to a circle with radius equal to <m>a'l</m>.
+    </p>
+    <p>
+        Also the surface of the whole sphere is equal to a circle with radius equal to <m>aa'</m> [<xref ref="sphere-cylinder-1-prop-33" text="custom">Prop. 33</xref>].
+    </p>
+    <p>
+        But <m>aa'^2 - a'l^2 = al^2</m>, and circles are to one another as the squares on their radii.
+    </p>
+    <p>
+        Therefore the surface of the segment <m>lal'</m>, being the difference between the surfaces of the sphere and of <m>la'l'</m>, is equal to a circle with radius equal to <m>al</m>.
+    </p>
+
+    <!-- page 54 (PDF 246) -->
+    <!-- Original: Proposition 44. -->
+    <proposition xml:id="sphere-cylinder-1-prop-44">
+        <statement>
+            <p>
+                The volume of any sector of a sphere is equal to a cone whose base is equal to the surface of the segment of the sphere included in the sector, and whose height is equal to the radius of the sphere.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>R</m> be a cone whose base is equal to the surface of the segment <m>lal'</m> of a sphere and whose height is equal to the radius of the sphere; and let <m>S</m> be the volume of the sector <m>Olal'</m>.
+    </p>
+
+    <!-- Original: unnumbered figure, page 54 (PDF 246) -->
+    <figure xml:id="sphere-cylinder-1-figure-prop-44">
+        <caption/>
+        <image source="sphere-cylinder-1-figure-35" width="67%">
+            <description>
+                <p>Above, the sector <m>Olal'</m> with centre <m>O</m> below and the radius <m>OaA</m> vertical; a polygon with angular points <m>l</m>, <m>b</m>, <m>a</m>, <m>b'</m>, <m>l'</m> is inscribed in the segment and a similar polygon with angular points <m>L</m>, <m>B</m>, <m>A</m>, <m>B'</m>, <m>L'</m> is circumscribed about it; <m>Ol</m>, <m>Ol'</m> are joined. Below, four horizontal lines <m>\beta</m>, <m>\delta</m>, <m>\epsilon</m>, <m>\gamma</m>, one above another, decreasing in length.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then, if <m>S</m> is not equal to <m>R</m>, it must be either greater or less.
+    </p>
+    <p>
+        I. Suppose, if possible, that <m>S \gt R</m>.
+    </p>
+    <p>
+        Find two straight lines <m>\beta</m>, <m>\gamma</m>, of which <m>\beta</m> is the greater, such that
+        <md>
+            <mrow>\beta : \gamma \lt S : R;</mrow>
+        </md>
+        and let <m>\delta</m>, <m>\epsilon</m> be two arithmetic means between <m>\beta</m>, <m>\gamma</m>.
+    </p>
+    <p>
+        Let <m>lal'</m> be a segment of a great circle of the sphere. Join <m>Ol</m>, <m>Ol'</m>, and let similar polygons with <m>2n</m> equal sides be circumscribed and inscribed to the sector of the circle as before, but such that their sides are in a ratio less than <m>\beta : \delta</m>. [<xref ref="sphere-cylinder-1-prop-4" text="custom">Prop. 4</xref>].
+    </p>
+    <!-- page 55 (PDF 247) -->
+    <p>
+        Then let the two polygons revolve with the segment about <m>OaA</m>, generating two solids of revolution.
+    </p>
+    <p>
+        Denoting the volumes of these solids by <m>V</m>, <m>v</m> respectively, we have
+        <md>
+            <mrow>(V + \text{cone } OLL') : (v + \text{cone } Oll') \amp = AB^3 : ab^3</mrow>
+            <mrow>\amp \lt \beta^3 : \delta^3</mrow>
+            <mrow>\amp \lt \beta : \gamma, \textit{ a fortiori},</mrow>
+            <mrow>\amp \lt S : R, \text{ by hypothesis.}</mrow>
+        </md>
+        <!-- Original: footnote *, its mark printed in the display after "a fortiori"; PreTeXt allows no footnote in a display, so it hangs here. --><fn>Cf. <xref ref="sphere-cylinder-1-fn-eutocius" text="custom">note on Prop. 34, p. 42</xref>.<!-- The page prints "p. 42.." with a second, stray point. --></fn>
+        [<xref ref="sphere-cylinder-1-prop-41" text="custom">Prop. 41</xref>]<!-- The reference is printed at the right of the first line of the display. -->
+    </p>
+    <p>
+        Now
+        <md>
+            <mrow>(V + \text{cone } OLL') \gt S.</mrow>
+        </md>
+        Therefore also
+        <md>
+            <mrow>(v + \text{cone } Oll') \gt R.</mrow>
+        </md>
+        But this is impossible, by <xref ref="sphere-cylinder-1-prop-38-cor" text="custom">Prop. 38, Cor.</xref> combined with <xref ref="sphere-cylinder-1-prop-42" text="custom">Props. 42</xref>, <xref ref="sphere-cylinder-1-prop-43" text="custom">43</xref>.
+    </p>
+    <p>
+        Hence
+        <md>
+            <mrow>S \not\gt R.</mrow>
+        </md>
+    </p>
+    <p>
+        II. Suppose, if possible, that <m>S \lt R</m>.
+    </p>
+    <p>
+        In this case we take <m>\beta</m>, <m>\gamma</m> such that
+        <md>
+            <mrow>\beta : \gamma \lt R : S,</mrow>
+        </md>
+        and the rest of the construction proceeds as before.
+    </p>
+    <p>
+        We thus obtain the relation
+        <md>
+            <mrow>(V + \text{cone } OLL') : (v + \text{cone } Oll') \lt R : S.</mrow>
+        </md>
+        Now
+        <md>
+            <mrow>(v + \text{cone } Oll') \lt S.</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>(V + \text{cone } OLL') \lt R;</mrow>
+        </md>
+        which is impossible, by <xref ref="sphere-cylinder-1-prop-40-cor-2" text="custom">Prop. 40, Cor. 2</xref> combined with <xref ref="sphere-cylinder-1-prop-42" text="custom">Props. 42</xref>, <xref ref="sphere-cylinder-1-prop-43" text="custom">43</xref>.
+    </p>
+    <p>
+        Since then <m>S</m> is neither greater nor less than <m>R</m>,
+        <md>
+            <mrow>S = R.</mrow>
+        </md>
     </p>
 </chapter>
