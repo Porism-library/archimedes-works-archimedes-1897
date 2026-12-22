@@ -1,7 +1,1106 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: QUADRATURE OF THE PARABOLA. -->
 <chapter xml:id="quadrature-parabola" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 233 (PDF 425) -->
     <title>Quadrature of the parabola</title>
+
     <p>
-        Not yet transcribed (printed pages 233-252).
+        <lq/>Archimedes to Dositheus greeting.
+    </p>
+    <p>
+        <lq/>When I heard that Conon, who was my friend in his lifetime, was dead, but that you were acquainted with Conon and withal versed in geometry, while I grieved for the loss not only of a friend but of an admirable mathematician, I set myself the task of communicating to you, as I had intended to send to Conon, a certain geometrical theorem which had not been investigated before but has now been investigated by me, and which I first discovered by means of mechanics and then exhibited by means of geometry. Now some of the earlier geometers tried to prove it possible to find a rectilineal area equal to a given circle and a given segment of a circle; and after that they endeavoured to square the area bounded by the section of the whole cone<!-- Original: footnote * --><fn>There appears to be some corruption here: the expression in the text is <foreign xml:lang="grc">τᾶς ὅλου τοῦ κώνου τομᾶς</foreign>, and it is not easy to give a natural and intelligible meaning to it. The section of <sq>the whole cone</sq> might perhaps mean a section cutting right through it, i.e. an ellipse, and the <sq>straight line</sq> might be an axis or a diameter. But Heiberg objects to the suggestion to read <foreign xml:lang="grc">τᾶς ὀξυγωνίου κώνου τομᾶς</foreign>, in view of the addition of <foreign xml:lang="grc">καὶ εὐθείας</foreign>, on the ground that the former expression always signifies the whole of an ellipse, never a segment of it (<pubtitle>Quaestiones Archimedeae</pubtitle>, p. 149).</fn> and a straight line, assuming lemmas not easily conceded, so that it was recognised by most people that the problem was not solved. But I am not aware that any one of my predecessors has attempted to square the segment bounded by a straight line and a section of a right-angled cone [a parabola], of which problem I have now discovered the solution. For it is here shown that every segment bounded by a straight line and a section of a right-angled cone [a parabola] is four-thirds of the triangle which has the same base and equal height with the segment, and for the demonstration
+        <!-- page 234 (PDF 426) -->
+        of this property the following lemma is assumed: that the excess by which the greater of (two) unequal areas exceeds the less can, by being added to itself, be made to exceed any given finite area. The earlier geometers have also used this lemma; for it is by the use of this same lemma that they have shown that circles are to one another in the duplicate ratio of their diameters, and that spheres are to one another in the triplicate ratio of their diameters, and further that every pyramid is one third part of the prism which has the same base with the pyramid and equal height; also, that every cone is one third part of the cylinder having the same base as the cone and equal height they proved by assuming a certain lemma similar to that aforesaid. And, in the result, each of the aforesaid theorems has been accepted<!-- Original: footnote * --><fn>The Greek of this passage is: <foreign xml:lang="grc">συμβαίνει δὲ τῶν προειρημένων θεωρημάτων ἕκαστον μηδὲν ἧσσον τῶν ἄνευ τούτου τοῦ λήμματος ἀποδεδειγμένων πεπιστευκέναι</foreign>. Here it would seem that <foreign xml:lang="grc">πεπιστευκέναι</foreign> must be wrong and that the passive should have been used.</fn> no less than those proved without the lemma. As therefore my work now published has satisfied the same test as the propositions referred to, I have written out the proof and send it to you, first as investigated by means of mechanics, and afterwards too as demonstrated by geometry. Prefixed are, also, the elementary propositions in conics which are of service in the proof (<foreign xml:lang="grc">στοιχεῖα κωνικὰ χρεῖαν ἔχοντα ἐς τὰν ἀπόδειξιν</foreign>). Farewell.<rq/>
+    </p>
+
+    <!-- Original: Proposition 1. -->
+    <proposition xml:id="quadrature-parabola-prop-1">
+        <statement>
+            <p>
+                If from a point on a parabola a straight line be drawn which is either itself the axis or parallel to the axis, as <m>PV</m>, and if <m>QQ'</m> be a chord parallel to the tangent to the parabola at <m>P</m> and meeting <m>PV</m> in <m>V</m>, then
+                <md>
+                    <mrow>QV = VQ'.</mrow>
+                </md>
+            </p>
+            <p>
+                Conversely, if <m>QV = VQ'</m>, the chord <m>QQ'</m> will be parallel to the tangent at <m>P</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered figure, page 234 (PDF 426), beside the enunciation of Prop. 1 -->
+    <figure xml:id="quadrature-parabola-figure-prop-1">
+        <caption/>
+        <image source="quadrature-parabola-figure-1" width="30%">
+            <description>
+                <p>
+                    An arc of a parabola through Q, P and Q', with the tangent at P. A straight line from P to V, parallel to the axis, meets at V the chord QQ', which is drawn parallel to the tangent at P.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page 235 (PDF 427) -->
+    <!-- Original: Proposition 2. -->
+    <proposition xml:id="quadrature-parabola-prop-2">
+        <statement>
+            <p>
+                If in a parabola <m>QQ'</m> be a chord parallel to the tangent at <m>P</m>, and if a straight line be drawn through <m>P</m> which is either itself the axis or parallel to the axis, and which meets <m>QQ'</m> in <m>V</m> and the tangent at <m>Q</m> to the parabola in <m>T</m>, then
+                <md>
+                    <mrow>PV = PT.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered figure, page 235 (PDF 427) -->
+    <figure xml:id="quadrature-parabola-figure-prop-2">
+        <caption/>
+        <image source="quadrature-parabola-figure-2" width="30%">
+            <description>
+                <p>
+                    A parabola through Q, P and Q'. The chord QQ' meets at V the line TPV drawn through P parallel to the axis, and the tangent at Q, produced beyond Q, meets that line at T, so that P lies midway between T and V.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Proposition 3. -->
+    <proposition xml:id="quadrature-parabola-prop-3">
+        <statement>
+            <p>
+                If from a point on a parabola a straight line be drawn which is either itself the axis or parallel to the axis, as <m>PV</m>, and if from two other points <m>Q</m>, <m>Q'</m> on the parabola straight lines be drawn parallel to the tangent at <m>P</m> and meeting <m>PV</m> in <m>V</m>, <m>V'</m> respectively, then
+                <md>
+                    <mrow>PV : PV' = QV^2 : Q'V'^2.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        <em><lq/>And these propositions are proved in the elements of conics.</em><!-- Original: footnote * --><fn>i.e. in the treatises on conics by Euclid and Aristaeus.</fn><rq/>
+    </p>
+
+    <!-- Original: Proposition 4. -->
+    <proposition xml:id="quadrature-parabola-prop-4">
+        <statement>
+            <p>
+                If <m>Qq</m> be the base of any segment of a parabola, and <m>P</m> the vertex of the segment, and if the diameter through any other point <m>R</m> meet <m>Qq</m> in <m>O</m> and <m>QP</m> (produced if necessary) in <m>F</m>, then
+                <md>
+                    <mrow>QV : VO = OF : FR.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Draw the ordinate <m>RW</m> to <m>PV</m>, meeting <m>QP</m> in <m>K</m>.
+    </p>
+    <!-- page 236 (PDF 428) -->
+    <p>
+        Then
+        <md>
+            <mrow>PV : PW = QV^2 : RW^2;</mrow>
+        </md>
+        whence, by parallels,
+        <md>
+            <mrow>PQ : PK = PQ^2 : PF^2.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: unnumbered figure of two drawings side by side, page 236 (PDF 428) -->
+    <figure xml:id="quadrature-parabola-figure-prop-4">
+        <caption/>
+        <sidebyside widths="35% 27%" valign="bottom">
+            <image source="quadrature-parabola-figure-3">
+                <description>
+                    <p>
+                        The first case: a parabola through Q, P and q, with the chord Qq and the diameter PV meeting it at V. The ordinate RW is drawn from the point R, which lies on the arc below P; QP is produced beyond P to F, on the diameter through R, which meets Qq at O; K is where WR meets QP. A dotted line runs from Q parallel to the diameters.
+                    </p>
+                </description>
+            </image>
+            <image source="quadrature-parabola-figure-4">
+                <description>
+                    <p>
+                        The second case: the same construction with R on the arc between P and Q. The diameter through R meets QP at F and Qq at O; the ordinate RW meets QP at K, and PW meets Qq at V. A dotted line runs from Q parallel to the diameters.
+                    </p>
+                </description>
+            </image>
+        </sidebyside>
+    </figure>
+
+    <p>
+        In other words, <m>PQ</m>, <m>PF</m>, <m>PK</m> are in continued proportion; therefore
+        <md>
+            <mrow>PQ : PF \amp = PF : PK</mrow>
+            <mrow>\amp = PQ \pm PF : PF \pm PK</mrow>
+            <mrow>\amp = QF : KF.</mrow>
+        </md>
+        Hence, by parallels,
+        <md>
+            <mrow>QV : VO = OF : FR.</mrow>
+        </md>
+    </p>
+    <p>
+        [It is easily seen that this equation is equivalent to a change of axes of coordinates from the tangent and diameter to new axes consisting of the chord <m>Qq</m> (as axis of <m>x</m>, say) and the diameter through <m>Q</m> (as axis of <m>y</m>).
+    </p>
+    <p>
+        For, if <m>QV = a</m>, <m>PV = \dfrac{a^2}{p}</m>, where <m>p</m> is the parameter of the ordinates to <m>PV</m>.
+    </p>
+    <p>
+        Thus, if <m>QO = x</m>, and <m>RO = y</m>, the above result gives
+        <md>
+            <mrow>\frac{a}{x - a} = \frac{OF}{OF - y},</mrow>
+        </md>
+        whence
+        <md>
+            <mrow>\frac{a}{2a - x} = \frac{OF}{y} = \frac{x \,.\, \dfrac{a}{p}}{y},</mrow>
+        </md>
+        or
+        <md>
+            <mrow>py = x\,(2a - x).]</mrow>
+        </md>
+    </p>
+
+    <!-- page 237 (PDF 429) -->
+    <!-- Original: Proposition 5. -->
+    <proposition xml:id="quadrature-parabola-prop-5">
+        <statement>
+            <p>
+                If <m>Qq</m> be the base of any segment of a parabola, <m>P</m> the vertex of the segment, and <m>PV</m> its diameter, and if the diameter of the parabola through any other point <m>R</m> meet <m>Qq</m> in <m>O</m> and the tangent at <m>Q</m> in <m>E</m>, then
+                <md>
+                    <mrow>QO : Oq = ER : RO.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the diameter through <m>R</m> meet <m>QP</m> in <m>F</m>.
+    </p>
+
+    <!-- Original: unnumbered figure, page 237 (PDF 429) -->
+    <figure xml:id="quadrature-parabola-figure-prop-5">
+        <caption/>
+        <image source="quadrature-parabola-figure-5" width="45%">
+            <description>
+                <p>
+                    A parabola through Q, P, R and q, with the chord Qq and the tangent at Q, which runs down to the left through T to E. The diameter TPV through the vertex P meets Qq at V; the diameter EFRO through R meets the tangent at E, the line QP produced at F, the curve at R and the chord Qq at O.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then, by <xref ref="quadrature-parabola-prop-4" text="custom">Prop. 4</xref>,
+        <md>
+            <mrow>QV : VO = OF : FR.</mrow>
+        </md>
+        Since <m>QV = Vq</m>, it follows that
+        <!-- Original: (1) -->
+        <md>
+            <mrow xml:id="quadrature-parabola-p5-eq-1">QV : qO = OF : OR \tag{1}.</mrow>
+        </md>
+        Also, if <m>VP</m> meet the tangent in <m>T</m>,
+        <md>
+            <mrow>PT = PV, \text{ and therefore } EF = OF.</mrow>
+        </md>
+    </p>
+    <p>
+        Accordingly, doubling the antecedents in <xref ref="quadrature-parabola-p5-eq-1" text="custom">(1)</xref>, we have
+        <md>
+            <mrow>Qq : qO = OE : OR,</mrow>
+        </md>
+        whence
+        <md>
+            <mrow>QO : Oq = ER : RO.</mrow>
+        </md>
+    </p>
+
+    <!-- page 238 (PDF 430) -->
+    <!-- Original: Propositions 6, 7*. (the footnote mark is on the heading; PreTeXt allows no footnote in a title, so the note hangs on the first words of the enunciation) -->
+    <proposition xml:id="quadrature-parabola-prop-6-7">
+        <statement>
+            <p>
+                Suppose a lever<!-- Original: footnote * (on the heading "Propositions 6, 7") --><fn>In <xref ref="quadrature-parabola-prop-6-7" text="custom">Prop. 6</xref> Archimedes takes the separate case in which the angle <m>BCD</m> of the triangle is a right angle so that <m>C</m> coincides with <m>O</m> in the figure and <m>F</m> with <m>E</m>. He then proves, in <xref ref="quadrature-parabola-prop-6-7" text="custom">Prop. 7</xref>, the same property for the triangle in which <m>BCD</m> is an obtuse angle, by treating the triangle as the difference between two right-angled triangles <m>BOD</m>, <m>BOC</m> and using the result of <xref ref="quadrature-parabola-prop-6-7" text="custom">Prop. 6</xref>. I have combined the two propositions in one proof, for the sake of brevity. The same remark applies to the propositions following <xref ref="quadrature-parabola-prop-6-7" text="custom">Props. 6, 7</xref>.</fn> <m>AOB</m> placed horizontally and supported at its middle point <m>O</m>. Let a triangle <m>BCD</m> in which the angle <m>C</m> is right or obtuse be suspended from <m>B</m> and <m>O</m>, so that <m>C</m> is attached to <m>O</m> and <m>CD</m> is in the same vertical line with <m>O</m>. Then, if <m>P</m> be such an area as, when suspended from <m>A</m>, will keep the system in equilibrium,
+                <md>
+                    <mrow>P = \tfrac{1}{3} \triangle BCD.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Take a point <m>E</m> on <m>OB</m> such that <m>BE = 2OE</m>, and draw <m>EFH</m> parallel to <m>OCD</m> meeting <m>BC</m>, <m>BD</m> in <m>F</m>, <m>H</m> respectively. Let <m>G</m> be the middle point of <m>FH</m>.
+    </p>
+
+    <!-- Original: unnumbered figure, page 238 (PDF 430) -->
+    <figure xml:id="quadrature-parabola-figure-prop-6-7">
+        <caption/>
+        <image source="quadrature-parabola-figure-6" width="50%">
+            <description>
+                <p>
+                    A horizontal lever AOB. From A hangs a square marked P. The triangle BCD hangs below the lever with C on the vertical line OD below O and its vertex B at the end of the lever; a vertical line from E on OB cuts BC at F and BD at H, with G marked midway between F and H.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then <m>G</m> is the centre of gravity of the triangle <m>BCD</m>.
+    </p>
+    <p>
+        Hence, if the angular points <m>B</m>, <m>C</m> be set free and the triangle be suspended by attaching <m>F</m> to <m>E</m>, the triangle will hang in the same position as before, because <m>EFG</m> is a vertical straight line. <lq/>For this is proved<!-- Original: footnote † --><fn>Doubtless in the lost book <foreign xml:lang="grc">περὶ ζυγῶν</foreign>. Cf. the Introduction, <xref ref="ch2" text="custom">Chapter II.</xref>, <em>ad fin.</em></fn>.<rq/>
+    </p>
+    <p>
+        Therefore, as before, there will be equilibrium.
+    </p>
+    <p>
+        Thus
+        <md>
+            <mrow>P : \triangle BCD \amp = OE : AO</mrow>
+            <mrow>\amp = 1 : 3,</mrow>
+        </md>
+        or
+        <md>
+            <mrow>P = \tfrac{1}{3} \triangle BCD.</mrow>
+        </md>
+    </p>
+
+    <!-- page 239 (PDF 431) -->
+    <!-- Original: Propositions 8, 9. -->
+    <proposition xml:id="quadrature-parabola-prop-8-9">
+        <statement>
+            <p>
+                Suppose a lever <m>AOB</m> placed horizontally and supported at its middle point <m>O</m>. Let a triangle <m>BCD</m>, right-angled or obtuse-angled at <m>C</m>, be suspended from the points <m>B</m>, <m>E</m> on <m>OB</m>, the angular point <m>C</m> being so attached to <m>E</m> that the side <m>CD</m> is in the same vertical line with <m>E</m>. Let <m>Q</m> be an area such that
+                <md>
+                    <mrow>AO : OE = \triangle BCD : Q.</mrow>
+                </md>
+                Then, if an area <m>P</m> suspended from <m>A</m> keep the system in equilibrium,
+                <md>
+                    <mrow>P \lt \triangle BCD \text{ \textit{but} } \gt Q.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Take <m>G</m> the centre of gravity of the triangle <m>BCD</m>, and draw <m>GH</m> parallel to <m>DC</m>, i.e. vertically, meeting <m>BO</m> in <m>H</m>.
+    </p>
+
+    <!-- Original: unnumbered figure, page 239 (PDF 431) -->
+    <figure xml:id="quadrature-parabola-figure-prop-8-9">
+        <caption/>
+        <image source="quadrature-parabola-figure-7" width="57%">
+            <description>
+                <p>
+                    A horizontal lever AOB with the points O, E, H, B marked along it. From A hangs a square P. The triangle BCD hangs below the lever with C and D on the vertical line through E; the vertical line from H passes through G, the centre of gravity of the triangle. A smaller square Q is drawn apart at the lower right.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        We may now suppose the triangle <m>BCD</m> suspended from <m>H</m>, and, since there is equilibrium,
+        <!-- Original: (1) -->
+        <md>
+            <mrow xml:id="quadrature-parabola-p8-eq-1">\triangle BCD : P = AO : OH \tag{1},</mrow>
+        </md>
+        whence
+        <md>
+            <mrow>P \lt \triangle BCD.</mrow>
+        </md>
+        Also
+        <md>
+            <mrow>\triangle BCD : Q = AO : OE.</mrow>
+        </md>
+        Therefore, by <xref ref="quadrature-parabola-p8-eq-1" text="custom">(1)</xref>,
+        <md>
+            <mrow>\triangle BCD : Q \gt \triangle BCD : P,</mrow>
+        </md>
+        and
+        <md>
+            <mrow>P \gt Q.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Propositions 10, 11. -->
+    <proposition xml:id="quadrature-parabola-prop-10-11">
+        <statement>
+            <p>
+                Suppose a lever <m>AOB</m> placed horizontally and supported at <m>O</m>, its middle point. Let <m>CDEF</m> be a trapezium which can be so placed that its parallel sides <m>CD</m>, <m>FE</m> are vertical, while <m>C</m> is vertically below <m>O</m>, and the other sides <m>CF</m>, <m>DE</m> meet in <m>B</m>. Let <m>EF</m> meet <m>BO</m> in <m>H</m>, and let the trapezium be suspended by attaching <m>F</m> to <m>H</m> and <m>C</m> to <m>O</m>. Further, suppose <m>Q</m> to be an area such that
+                <md>
+                    <mrow>AO : OH = (\text{\textit{trapezium} } CDEF) : Q.</mrow>
+                </md>
+                <!-- page 240 (PDF 432) -->
+                Then, if <m>P</m> be the area which, when suspended from <m>A</m>, keeps the system in equilibrium,
+                <md>
+                    <mrow>P \lt Q.</mrow>
+                </md>
+            </p>
+            <p>
+                The same is true in the particular case where the angles at <m>C</m>, <m>F</m> are right, and consequently <m>C</m>, <m>F</m> coincide with <m>O</m>, <m>H</m> respectively.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Divide <m>OH</m> in <m>K</m> so that
+        <md>
+            <mrow>(2CD + FE) : (2FE + CD) = HK : KO.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: unnumbered figure, page 240 (PDF 432) -->
+    <figure xml:id="quadrature-parabola-figure-prop-10-11">
+        <caption/>
+        <image source="quadrature-parabola-figure-8" width="60%">
+            <description>
+                <p>
+                    A horizontal lever AOB with the points O, K, H, B marked along it. From A hangs a small square P. The trapezium CDEF hangs below the lever, its side CD on the vertical line through O and its side FE on the vertical line through H, with CF and DE produced meeting at B; the vertical line from K crosses the trapezium, with G marked on it. A square Q is drawn apart at the lower right.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Draw <m>KG</m> parallel to <m>OD</m>, and let <m>G</m> be the middle point of the portion of <m>KG</m> intercepted within the trapezium. Then <m>G</m> is the centre of gravity of the trapezium [<xref ref="equilibrium-planes-1" text="custom"><pubtitle>On the equilibrium of planes</pubtitle>, I. 15</xref>]<!-- XREF: On the equilibrium of planes I, Prop. 15 (entry equilibrium-planes-1) -->.
+    </p>
+    <p>
+        Thus we may suppose the trapezium suspended from <m>K</m>, and the equilibrium will remain undisturbed.
+    </p>
+    <p>
+        Therefore
+        <md>
+            <mrow>AO : OK = (\text{trapezium } CDEF) : P,</mrow>
+        </md>
+        and, by hypothesis,
+        <md>
+            <mrow>AO : OH = (\text{trapezium } CDEF) : Q.</mrow>
+        </md>
+        Since <m>OK \lt OH</m>, it follows that
+        <md>
+            <mrow>P \lt Q.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Propositions 12, 13. -->
+    <proposition xml:id="quadrature-parabola-prop-12-13">
+        <statement>
+            <p>
+                If the trapezium <m>CDEF</m> be placed as in the last propositions, except that <m>CD</m> is vertically below a point <m>L</m> on <m>OB</m> instead of being below <m>O</m>, and the trapezium is suspended from <m>L</m>, <m>H</m>, suppose that <m>Q</m>, <m>R</m> are areas such that
+                <md>
+                    <mrow>AO : OH \amp = (\text{\textit{trapezium} } CDEF) : Q,</mrow>
+                    <mrow>\text{\textit{and}} \qquad AO : OL \amp = (\text{\textit{trapezium} } CDEF) : R.</mrow>
+                </md>
+                <!-- page 241 (PDF 433) -->
+                If then an area <m>P</m> suspended from <m>A</m> keep the system in equilibrium,
+                <md>
+                    <mrow>P \gt R \text{ \textit{but} } \lt Q.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Take the centre of gravity <m>G</m> of the trapezium, as in the last propositions, and let the line through <m>G</m> parallel to <m>DC</m> meet <m>OB</m> in <m>K</m>.
+    </p>
+
+    <!-- Original: unnumbered figure, page 241 (PDF 433) -->
+    <figure xml:id="quadrature-parabola-figure-prop-12-13">
+        <caption/>
+        <image source="quadrature-parabola-figure-9" width="58%">
+            <description>
+                <p>
+                    A horizontal lever AOB with the points O, L, K, H, B marked along it. From A hangs a square P. The trapezium CDEF hangs below the lever, its side CD on the vertical line through L and its side FE on the vertical line through H, with CF and DE produced meeting at B; the vertical line from K passes through G. Squares Q and R, Q the larger, are drawn apart below.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then we may suppose the trapezium suspended from <m>K</m>, and there will still be equilibrium.
+    </p>
+    <p>
+        Therefore
+        <md>
+            <mrow>(\text{trapezium } CDEF) : P = AO : OK.</mrow>
+        </md>
+        Hence
+        <md>
+            <mrow>(\text{trapezium } CDEF) : P \amp \gt (\text{trapezium } CDEF) : Q,</mrow>
+            <mrow>\text{but} \qquad \amp \lt (\text{trapezium } CDEF) : R.</mrow>
+        </md>
+        It follows that
+        <md>
+            <mrow>P \lt Q \text{ but } \gt R.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Propositions 14, 15. (the enunciation is set in roman, with only "It is required to prove that" and the two results in italics) -->
+    <proposition xml:id="quadrature-parabola-prop-14-15">
+        <statement>
+            <p>
+                Let <m>Qq</m> be the base of any segment of a parabola. Then, if two lines be drawn from <m>Q</m>, <m>q</m>, each parallel to the axis of the parabola and on the same side of <m>Qq</m> as the segment is, either (1) the angles so formed at <m>Q</m>, <m>q</m> are both right angles, or (2) one is acute and the other obtuse. In the latter case let the angle at <m>q</m> be the obtuse angle.
+            </p>
+            <p>
+                Divide <m>Qq</m> into any number of equal parts at the points <m>O_1, O_2, \dots O_n</m>. Draw through <m>q, O_1, O_2, \dots O_n</m> diameters of the parabola meeting the tangent at <m>Q</m> in <m>E, E_1, E_2, \dots E_n</m> and the parabola itself in <m>q, R_1, R_2, \dots R_n</m>. Join <m>QR_1, QR_2, \dots QR_n</m> meeting <m>qE, O_1E_1, O_2E_2, \dots O_{n-1}E_{n-1}</m> in <m>F, F_1, F_2, \dots F_{n-1}</m>.
+            </p>
+            <!-- page 242 (PDF 434) -->
+            <p>
+                Let the diameters <m>Eq, E_1O_1, \dots E_nO_n</m> meet a straight line <m>QOA</m> drawn through <m>Q</m> perpendicular to the diameters in the points <m>O, H_1, H_2, \dots H_n</m> respectively. (In the particular case where <m>Qq</m> is itself perpendicular to the diameters <m>q</m> will coincide with <m>O</m>, <m>O_1</m> with <m>H_1</m>, and so on.)
+            </p>
+            <p>
+                It is required to prove that
+                <md>
+                    <mrow>\text{(1)}\ \triangle EqQ \lt 3\,(\text{\textit{sum of trapezia} } FO_1, F_1O_2, \dots F_{n-1}O_n \text{ \textit{and} } \triangle E_nO_nQ),</mrow>
+                    <mrow>\text{(2)}\ \triangle EqQ \gt 3\,(\text{\textit{sum of trapezia} } R_1O_2, R_2O_3, \dots R_{n-1}O_n \text{ \textit{and} } \triangle R_nO_nQ).</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered figure, page 242 (PDF 434) -->
+    <figure xml:id="quadrature-parabola-figure-prop-14-15">
+        <caption/>
+        <image source="quadrature-parabola-figure-10" width="80%">
+            <description>
+                <p>
+                    A horizontal lever from A to Q, supported at O, with the points <m>H_1</m>, <m>H_2</m>, <m>H_{n-1}</m>, <m>H_n</m> marked between O and Q. From A hangs a column of areas <m>P_1</m>, <m>P_2</m>, ..., <m>P_{n+1}</m>, one below another. Vertical lines (diameters) drop from O, <m>H_1</m>, <m>H_2</m>, <m>H_{n-1}</m>, <m>H_n</m>; the one from O passes through q and F and ends at E. The tangent at Q runs down to the left to E, crossing the diameters at <m>E_n</m>, <m>E_{n-1}</m>, <m>E_2</m>, <m>E_1</m>. The chord Qq passes through <m>O_n</m>, <m>O_2</m>, <m>O_1</m>; the arc of the parabola from q to Q passes through <m>R_1</m>, <m>R_2</m>, <m>R_{n-1}</m>, <m>R_n</m>; and lines from Q through these points meet the diameters at F, <m>F_1</m>, <m>F_2</m>, <m>F_{n-1}</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Suppose <m>AO</m> made equal to <m>OQ</m>, and conceive <m>QOA</m> as a lever placed horizontally and supported at <m>O</m>. Suppose the triangle <m>EqQ</m> suspended from <m>OQ</m> in the position drawn, and suppose that the trapezium <m>EO_1</m> in the position drawn is balanced by an area <m>P_1</m> suspended from <m>A</m>, the trapezium <m>E_1O_2</m> in the position drawn is balanced by the area <m>P_2</m> suspended
+        <!-- page 243 (PDF 435) -->
+        from <m>A</m>, and so on, the triangle <m>E_nO_nQ</m> being in like manner balanced by <m>P_{n+1}</m>.
+    </p>
+    <p>
+        Then <m>P_1 + P_2 + \dots + P_{n+1}</m> will balance the whole triangle <m>EqQ</m> as drawn, and therefore
+        <md>
+            <mrow>P_1 + P_2 + \dots + P_{n+1} = \tfrac{1}{3} \triangle EqQ.</mrow>
+        </md>
+        [<xref ref="quadrature-parabola-prop-6-7" text="custom">Props. 6, 7</xref>]<!-- The reference is printed at the right of the display. -->
+    </p>
+    <p>
+        Again
+        <md>
+            <mrow>AO : OH_1 \amp = QO : OH_1</mrow>
+            <mrow>\amp = Qq : qO_1</mrow>
+            <!-- The reference "[by means of Prop. 5]" is printed inside the display, where an xref cannot go. -->
+            <mrow>\amp = E_1O_1 : O_1R_1 \ \text{[by means of Prop. 5]}</mrow>
+            <mrow>\amp = (\text{trapezium } EO_1) : (\text{trapezium } FO_1);</mrow>
+        </md>
+        whence [<xref ref="quadrature-parabola-prop-10-11" text="custom">Props. 10, 11</xref>]
+        <md>
+            <mrow>(FO_1) \gt P_1.</mrow>
+        </md>
+    </p>
+    <p>
+        Next
+        <md>
+            <mrow>AO : OH_1 \amp = E_1O_1 : O_1R_1</mrow>
+            <!-- Original: (α) -->
+            <mrow xml:id="quadrature-parabola-p14-eq-alpha">\amp = (E_1O_2) : (R_1O_2) \tag{\alpha},</mrow>
+        </md>
+        while
+        <md>
+            <mrow>AO : OH_2 \amp = E_2O_2 : O_2R_2</mrow>
+            <!-- Original: (β) -->
+            <mrow xml:id="quadrature-parabola-p14-eq-beta">\amp = (E_1O_2) : (F_1O_2) \tag{\beta};</mrow>
+        </md>
+        and, since <xref ref="quadrature-parabola-p14-eq-alpha" text="custom">(<m>\alpha</m>)</xref> and <xref ref="quadrature-parabola-p14-eq-beta" text="custom">(<m>\beta</m>)</xref> are simultaneously true, we have, by <xref ref="quadrature-parabola-prop-12-13" text="custom">Props. 12, 13</xref>,
+        <md>
+            <mrow>(F_1O_2) \gt P_2 \gt (R_1O_2).</mrow>
+        </md>
+        Similarly it may be proved that
+        <md>
+            <mrow>(F_2O_3) \gt P_3 \gt (R_2O_3),</mrow>
+        </md>
+        and so on.
+    </p>
+    <p>
+        Lastly [<xref ref="quadrature-parabola-prop-8-9" text="custom">Props. 8, 9</xref>]
+        <md>
+            <mrow>\triangle E_nO_nQ \gt P_{n+1} \gt \triangle R_nO_nQ.</mrow>
+        </md>
+    </p>
+    <p>
+        By addition, we obtain
+        <md>
+            <mrow>\text{(1)}\ (FO_1) + (F_1O_2) + \dots + (F_{n-1}O_n) + \triangle E_nO_nQ \amp \gt P_1 + P_2 + \dots + P_{n+1}</mrow>
+            <mrow>\amp \gt \tfrac{1}{3} \triangle EqQ,</mrow>
+        </md>
+        or
+        <md>
+            <mrow>\triangle EqQ \lt 3\,(FO_1 + F_1O_2 + \dots + F_{n-1}O_n + \triangle E_nO_nQ).</mrow>
+        </md>
+        <md>
+            <mrow>\text{(2)}\ (R_1O_2) + (R_2O_3) + \dots + (R_{n-1}O_n) + \triangle R_nO_nQ \amp \lt P_2 + P_3 + \dots + P_{n+1}</mrow>
+            <mrow>\amp \lt P_1 + P_2 + \dots + P_{n+1}, \textit{ a fortiori},</mrow>
+            <mrow>\amp \lt \tfrac{1}{3} \triangle EqQ,</mrow>
+        </md>
+        or
+        <md>
+            <mrow>\triangle EqQ \gt 3\,(R_1O_2 + R_2O_3 + \dots + R_{n-1}O_n + \triangle R_nO_nQ).</mrow>
+        </md>
+    </p>
+
+    <!-- page 244 (PDF 436) -->
+    <!-- Original: Proposition 16. -->
+    <proposition xml:id="quadrature-parabola-prop-16">
+        <statement>
+            <p>
+                Suppose <m>Qq</m> to be the base of a parabolic segment, <m>q</m> being not more distant than <m>Q</m> from the vertex of the parabola. Draw through <m>q</m> the straight line <m>qE</m> parallel to the axis of the parabola to meet the tangent at <m>Q</m> in <m>E</m>. It is required to prove that
+                <md>
+                    <mrow>(\text{\textit{area of segment}}) = \tfrac{1}{3} \triangle EqQ.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For, if not, the area of the segment must be either greater or less than <m>\tfrac{1}{3} \triangle EqQ</m>.
+    </p>
+    <p>
+        I. Suppose the area of the segment greater than <m>\tfrac{1}{3} \triangle EqQ</m>. Then the excess can, if continually added to itself, be made to exceed <m>\triangle EqQ</m>. And it is possible to find a submultiple of the triangle <m>EqQ</m> less than the said excess of the segment over <m>\tfrac{1}{3} \triangle EqQ</m>.
+    </p>
+
+    <!-- Original: unnumbered figure, page 244 (PDF 436), beside the text -->
+    <figure xml:id="quadrature-parabola-figure-prop-16">
+        <caption/>
+        <image source="quadrature-parabola-figure-11" width="40%">
+            <description>
+                <p>
+                    The segment of a parabola on the chord Qq, with the tangent at Q running down to the left to E, and the diameter qFE through q. The chord Qq passes through <m>O_1</m>, <m>O_2</m>, <m>O_n</m>; diameters drop from these points through <m>D_1</m>, <m>R_1</m>, <m>F_1</m>, <m>R_2</m>, <m>F_2</m>, <m>R_n</m>, <m>E_n</m> to the tangent; lines from Q to the points of division of Eq, among them F, cut the parabola at <m>R_1</m>, <m>R_2</m>, ..., <m>R_n</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let the triangle <m>FqQ</m> be such a submultiple of the triangle <m>EqQ</m>. Divide <m>Eq</m> into equal parts each equal to <m>qF</m>, and let all the points of division including <m>F</m> be joined to <m>Q</m> meeting the parabola in <m>R_1, R_2, \dots R_n</m> respectively. Through <m>R_1, R_2, \dots R_n</m> draw diameters of the parabola meeting <m>qQ</m> in <m>O_1, O_2, \dots O_n</m> respectively.
+    </p>
+    <p>
+        Let <m>O_1R_1</m> meet <m>QR_2</m> in <m>F_1</m>.
+    </p>
+    <p>
+        Let <m>O_2R_2</m> meet <m>QR_1</m> in <m>D_1</m> and <m>QR_3</m> in <m>F_2</m>.
+    </p>
+    <p>
+        Let <m>O_3R_3</m> meet <m>QR_2</m> in <m>D_2</m> and <m>QR_4</m> in <m>F_3</m>, and so on.
+    </p>
+    <p>
+        We have, by hypothesis,
+        <md>
+            <mrow>\triangle FqQ \lt (\text{area of segment}) - \tfrac{1}{3} \triangle EqQ,</mrow>
+        </md>
+        or
+        <!-- Original: (α) -->
+        <md>
+            <mrow xml:id="quadrature-parabola-p16-eq-alpha">(\text{area of segment}) - \triangle FqQ \gt \tfrac{1}{3} \triangle EqQ \tag{\alpha}.</mrow>
+        </md>
+    </p>
+    <!-- page 245 (PDF 437) -->
+    <p>
+        Now, since all the parts of <m>qE</m>, as <m>qF</m> and the rest, are equal, <m>O_1R_1 = R_1F_1</m>, <m>O_2D_1 = D_1R_2 = R_2F_2</m>, and so on; therefore
+        <md>
+            <mrow>\triangle FqQ \amp = (FO_1 + R_1O_2 + D_1O_3 + \dots)</mrow>
+            <!-- Original: (β) -->
+            <mrow xml:id="quadrature-parabola-p16-eq-beta">\amp = (FO_1 + F_1D_1 + F_2D_2 + \dots + F_{n-1}D_{n-1} + \triangle E_nR_nQ) \tag{\beta}.</mrow>
+        </md>
+        But
+        <md>
+            <mrow>(\text{area of segment}) \lt (FO_1 + F_1O_2 + \dots + F_{n-1}O_n + \triangle E_nO_nQ).</mrow>
+        </md>
+        Subtracting, we have
+        <md>
+            <mrow>(\text{area of segment}) - \triangle FqQ \lt (R_1O_2 + R_2O_3 + \dots</mrow>
+            <mrow>\qquad + R_{n-1}O_n + \triangle R_nO_nQ),</mrow>
+        </md>
+        whence, <em>a fortiori</em>, by <xref ref="quadrature-parabola-p16-eq-alpha" text="custom">(<m>\alpha</m>)</xref>,
+        <md>
+            <mrow>\tfrac{1}{3} \triangle EqQ \lt (R_1O_2 + R_2O_3 + \dots + R_{n-1}O_n + \triangle R_nO_nQ).</mrow>
+        </md>
+        But this is impossible, since [<xref ref="quadrature-parabola-prop-14-15" text="custom">Props. 14, 15</xref>]
+        <md>
+            <mrow>\tfrac{1}{3} \triangle EqQ \gt (R_1O_2 + R_2O_3 + \dots + R_{n-1}O_n + \triangle R_nO_nQ).</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>(\text{area of segment}) \not\gt \tfrac{1}{3} \triangle EqQ.</mrow>
+        </md>
+    </p>
+    <p>
+        II. If possible, suppose the area of the segment less than <m>\tfrac{1}{3} \triangle EqQ</m>.
+    </p>
+    <p>
+        Take a submultiple of the triangle <m>EqQ</m>, as the triangle <m>FqQ</m>, less than the excess of <m>\tfrac{1}{3} \triangle EqQ</m> over the area of the segment, and make the same construction as before.
+    </p>
+    <p>
+        Since
+        <md>
+            <mrow>\triangle FqQ \lt \tfrac{1}{3} \triangle EqQ - (\text{area of segment}),</mrow>
+        </md>
+        it follows that
+        <md>
+            <mrow>\triangle FqQ + (\text{area of segment}) \amp \lt \tfrac{1}{3} \triangle EqQ</mrow>
+            <mrow>\amp \lt (FO_1 + F_1O_2 + \dots + F_{n-1}O_n + \triangle E_nO_nQ).</mrow>
+        </md>
+        [<xref ref="quadrature-parabola-prop-14-15" text="custom">Props. 14, 15</xref>]<!-- The reference is printed at the right, on a line of its own below the display. -->
+    </p>
+    <p>
+        Subtracting from each side the area of the segment, we have
+        <md>
+            <mrow>\triangle FqQ \amp \lt (\text{sum of spaces } qFR_1, R_1F_1R_2, \dots E_nR_nQ)</mrow>
+            <mrow>\amp \lt (FO_1 + F_1D_1 + \dots + F_{n-1}D_{n-1} + \triangle E_nR_nQ), \textit{ a fortiori};</mrow>
+        </md>
+        which is impossible, because, by <xref ref="quadrature-parabola-p16-eq-beta" text="custom">(<m>\beta</m>)</xref> above,
+        <md>
+            <mrow>\triangle FqQ = FO_1 + F_1D_1 + \dots + F_{n-1}D_{n-1} + \triangle E_nR_nQ.</mrow>
+        </md>
+        Hence
+        <md>
+            <mrow>(\text{area of segment}) \not\lt \tfrac{1}{3} \triangle EqQ.</mrow>
+        </md>
+    </p>
+    <p>
+        Since then the area of the segment is neither less nor greater than <m>\tfrac{1}{3} \triangle EqQ</m>, it is equal to it.
+    </p>
+
+    <!-- page 246 (PDF 438) -->
+    <!-- Original: Proposition 17. (only the words after "It is now manifest that" are italic on the page) -->
+    <proposition xml:id="quadrature-parabola-prop-17">
+        <statement>
+            <p>
+                It is now manifest that the area of any segment of a parabola is four-thirds of the triangle which has the same base as the segment and equal height.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>Qq</m> be the base of the segment, <m>P</m> its vertex. Then <m>PQq</m> is the inscribed triangle with the same base as the segment and equal height.
+    </p>
+
+    <!-- Original: unnumbered figure, page 246 (PDF 438), beside the text -->
+    <figure xml:id="quadrature-parabola-figure-prop-17">
+        <caption/>
+        <image source="quadrature-parabola-figure-12" width="35%">
+            <description>
+                <p>
+                    The segment of a parabola on the chord Qq, with vertex P and the inscribed triangle PQq. The diameter through P meets Qq at V and the tangent at Q at T; the diameter through q meets the same tangent, produced, at E, far below.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Since <m>P</m> is the vertex<!-- Original: footnote * --><fn>It is curious that Archimedes uses the terms <em>base</em> and <em>vertex</em> of a segment here, but gives the definition of them later (at the end of the proposition).<!-- The mark after the parenthesis sits low, below the line, as if a comma or a dropped period; read as a period, since "Moreover" follows with a capital. --> Moreover he assumes the converse of the property proved in <xref ref="quadrature-parabola-prop-18" text="custom">Prop. 18</xref>.</fn> of the segment, the diameter through <m>P</m> bisects <m>Qq</m>. Let <m>V</m> be the point of bisection.
+    </p>
+    <p>
+        Let <m>VP</m>, and <m>qE</m> drawn parallel to it, meet the tangent at <m>Q</m> in <m>T</m>, <m>E</m> respectively.
+    </p>
+    <p>
+        Then, by parallels,
+        <md>
+            <mrow>qE \amp = 2VT,</mrow>
+            <mrow>\text{and} \qquad PV \amp = PT,</mrow>
+            <mrow>\text{so that} \qquad VT \amp = 2PV.</mrow>
+        </md>
+        [<xref ref="quadrature-parabola-prop-2" text="custom">Prop. 2</xref>]<!-- The reference is printed at the right of the second line of the display, PV = PT. -->
+    </p>
+    <p>
+        Hence
+        <md>
+            <mrow>\triangle EqQ = 4 \triangle PQq.</mrow>
+        </md>
+    </p>
+    <p>
+        But, by <xref ref="quadrature-parabola-prop-16" text="custom">Prop. 16</xref>, the area of the segment is equal to <m>\tfrac{1}{3} \triangle EqQ</m>.
+    </p>
+    <p>
+        Therefore
+        <md>
+            <mrow>(\text{area of segment}) = \tfrac{4}{3} \triangle PQq.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Def. (in small capitals, after a short rule) -->
+    <definition xml:id="quadrature-parabola-definition">
+        <statement>
+            <p>
+                <lq/>In segments bounded by a straight line and any curve I call the straight line the <term>base</term>, and the <term>height</term> the greatest perpendicular drawn from the curve to the base of the segment, and the <term>vertex</term> the point from which the greatest perpendicular is drawn.<rq/>
+            </p>
+        </statement>
+    </definition>
+
+    <!-- page 247 (PDF 439) -->
+    <!-- Original: Proposition 18. -->
+    <proposition xml:id="quadrature-parabola-prop-18">
+        <statement>
+            <p>
+                If <m>Qq</m> be the base of a segment of a parabola, and <m>V</m> the middle point of <m>Qq</m>, and if the diameter through <m>V</m> meet the curve in <m>P</m>, then <m>P</m> is the vertex of the segment.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered figure, page 247 (PDF 439) -->
+    <figure xml:id="quadrature-parabola-figure-prop-18">
+        <caption/>
+        <image source="quadrature-parabola-figure-13" width="28%">
+            <description>
+                <p>
+                    A parabola through Q, P and q, with the tangent at P, the chord Qq, and the diameter PV meeting Qq at its middle point V.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        For <m>Qq</m> is parallel to the tangent at <m>P</m> [<xref ref="quadrature-parabola-prop-1" text="custom">Prop. 1</xref>]. Therefore, of all the perpendiculars which can be drawn from points on the segment to the base <m>Qq</m>, that from <m>P</m> is the greatest. Hence, by the <xref ref="quadrature-parabola-definition" text="custom">definition</xref>, <m>P</m> is the vertex of the segment.
+    </p>
+
+    <!-- Original: Proposition 19. -->
+    <proposition xml:id="quadrature-parabola-prop-19">
+        <statement>
+            <p>
+                If <m>Qq</m> be a chord of a parabola bisected in <m>V</m> by the diameter <m>PV</m>, and if <m>RM</m> be a diameter bisecting <m>QV</m> in <m>M</m>, and <m>RW</m> be the ordinate from <m>R</m> to <m>PV</m>, then
+                <md>
+                    <mrow>PV = \tfrac{4}{3} RM.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- Original: unnumbered figure, page 247 (PDF 439) -->
+    <figure xml:id="quadrature-parabola-figure-prop-19">
+        <caption/>
+        <image source="quadrature-parabola-figure-14" width="28%">
+            <description>
+                <p>
+                    A parabola through Q, R, P and q, with the chord Qq and the diameter PV meeting it at V. The diameter RM meets QV at its middle point M, and the ordinate RW is drawn from R to PV, parallel to Qq.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        For, by the property of the parabola,
+        <md>
+            <mrow>PV : PW \amp = QV^2 : RW^2</mrow>
+            <mrow>\amp = 4RW^2 : RW^2,</mrow>
+        </md>
+        so that
+        <md>
+            <mrow>PV = 4PW,</mrow>
+        </md>
+        whence
+        <md>
+            <mrow>PV = \tfrac{4}{3} RM.</mrow>
+        </md>
+    </p>
+
+    <!-- page 248 (PDF 440) -->
+    <!-- Original: Proposition 20. -->
+    <proposition xml:id="quadrature-parabola-prop-20">
+        <statement>
+            <p>
+                If <m>Qq</m> be the base, and <m>P</m> the vertex, of a parabolic segment, then the triangle <m>PQq</m> is greater than half the segment <m>PQq</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For the chord <m>Qq</m> is parallel to the tangent at <m>P</m>, and the triangle <m>PQq</m> is half the parallelogram formed by <m>Qq</m>, the tangent at <m>P</m>, and the diameters through <m>Q</m>, <m>q</m>.
+    </p>
+
+    <!-- Original: unnumbered figure, page 248 (PDF 440), beside the text -->
+    <figure xml:id="quadrature-parabola-figure-prop-20">
+        <caption/>
+        <image source="quadrature-parabola-figure-15" width="25%">
+            <description>
+                <p>
+                    The segment of a parabola on the chord Qq with vertex P, the triangle PQq inscribed in it, and the parallelogram formed by Qq, the tangent at P and the diameters through Q and q. The diameter PV meets Qq at V.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Therefore the triangle <m>PQq</m> is greater than half the segment.
+    </p>
+
+    <!-- Original: Cor. (the words "It follows that" are roman on the page, the rest italic) -->
+    <corollary xml:id="quadrature-parabola-prop-20-cor">
+        <statement>
+            <p>
+                It follows that it is possible to inscribe in the segment a polygon such that the segments left over are together less than any assigned area.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition 21. -->
+    <proposition xml:id="quadrature-parabola-prop-21">
+        <statement>
+            <p>
+                If <m>Qq</m> be the base, and <m>P</m> the vertex, of any parabolic segment, and if <m>R</m> be the vertex of the segment cut off by <m>PQ</m>, then
+                <md>
+                    <mrow>\triangle PQq = 8 \triangle PRQ.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        The diameter through <m>R</m> will bisect the chord <m>PQ</m>, and therefore also <m>QV</m>, where <m>PV</m> is the diameter bisecting <m>Qq</m>. Let the diameter through <m>R</m> bisect <m>PQ</m> in <m>Y</m> and <m>QV</m> in <m>M</m>. Join <m>PM</m>.
+    </p>
+
+    <!-- Original: unnumbered figure, page 248 (PDF 440), beside the text -->
+    <figure xml:id="quadrature-parabola-figure-prop-21">
+        <caption/>
+        <image source="quadrature-parabola-figure-16" width="28%">
+            <description>
+                <p>
+                    The segment of a parabola on the chord Qq with vertex P and the diameter PV. The diameter through R meets PQ at Y and QV at M; the ordinate RW meets PV at W and is produced to meet the curve again at r, and the line through r parallel to Qq meets Qq at m. The triangles PQq, PRQ and Prq and the line PM are drawn.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        By <xref ref="quadrature-parabola-prop-19" text="custom">Prop. 19</xref>,
+        <md>
+            <mrow>PV = \tfrac{4}{3} RM.</mrow>
+        </md>
+        Also
+        <md>
+            <mrow>PV = 2YM.</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>YM = 2RY,</mrow>
+        </md>
+        and
+        <md>
+            <mrow>\triangle PQM = 2 \triangle PRQ.</mrow>
+        </md>
+        Hence
+        <md>
+            <mrow>\triangle PQV = 4 \triangle PRQ,</mrow>
+        </md>
+        and
+        <md>
+            <mrow>\triangle PQq = 8 \triangle PRQ.</mrow>
+        </md>
+    </p>
+    <!-- page 249 (PDF 441) -->
+    <p>
+        Also, if <m>RW</m>, the ordinate from <m>R</m> to <m>PV</m>, be produced to meet the curve again in <m>r</m>,
+        <md>
+            <mrow>RW = rW,</mrow>
+        </md>
+        and the same proof shows that
+        <md>
+            <mrow>\triangle PQq = 8 \triangle Prq.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 22. -->
+    <proposition xml:id="quadrature-parabola-prop-22">
+        <statement>
+            <p>
+                If there be a series of areas <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, <m>\dots</m> each of which is four times the next in order, and if the largest, <m>A</m>, be equal to the triangle <m>PQq</m> inscribed in a parabolic segment <m>PQq</m> and having the same base with it and equal height, then
+                <md>
+                    <mrow>(A + B + C + D + \dots) \lt (\text{\textit{area of segment} } PQq).</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For, since <m>\triangle PQq = 8 \triangle PRQ = 8 \triangle Pqr</m>, where <m>R</m>, <m>r</m> are the vertices of the segments cut off by <m>PQ</m>, <m>Pq</m>, as in the <xref ref="quadrature-parabola-prop-21" text="custom">last proposition</xref>,
+        <md>
+            <mrow>\triangle PQq = 4\,(\triangle PQR + \triangle Pqr).</mrow>
+        </md>
+        Therefore, since <m>\triangle PQq = A</m>,
+        <md>
+            <mrow>\triangle PQR + \triangle Pqr = B.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: unnumbered figure, page 249 (PDF 441), beside the text -->
+    <figure xml:id="quadrature-parabola-figure-prop-22">
+        <caption/>
+        <image source="quadrature-parabola-figure-17" width="28%">
+            <description>
+                <p>
+                    The segment of a parabola on the chord Qq with vertex P and the diameter PV, with the inscribed triangle PQq and the triangles PRQ and Prq inscribed in the two segments cut off by PQ and Pq.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In like manner we prove that the triangles similarly inscribed in the remaining segments are together equal to the area <m>C</m>, and so on.
+    </p>
+    <p>
+        Therefore <m>A + B + C + D + \dots</m> is equal to the area of a certain inscribed polygon, and is therefore less than the area of the segment.
+    </p>
+
+    <!-- Original: Proposition 23. -->
+    <proposition xml:id="quadrature-parabola-prop-23">
+        <statement>
+            <p>
+                Given a series of areas <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, <m>\dots</m> <m>Z</m>, of which <m>A</m> is the greatest, and each is equal to four times the next in order, then
+                <md>
+                    <mrow>A + B + C + \dots + Z + \tfrac{1}{3} Z = \tfrac{4}{3} A.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- page 250 (PDF 442) -->
+    <p>
+        Take areas <m>b</m>, <m>c</m>, <m>d</m>, <m>\dots</m> such that
+        <md>
+            <mrow>b \amp = \tfrac{1}{3} B,</mrow>
+            <mrow>c \amp = \tfrac{1}{3} C,</mrow>
+            <mrow>d \amp = \tfrac{1}{3} D, \text{ and so on.}</mrow>
+        </md>
+        Then, since
+        <md>
+            <mrow>b \amp = \tfrac{1}{3} B,</mrow>
+            <mrow>\text{and} \qquad B \amp = \tfrac{1}{4} A,</mrow>
+            <mrow>B + b \amp = \tfrac{1}{3} A.</mrow>
+        </md>
+        Similarly
+        <md>
+            <mrow>C + c \amp = \tfrac{1}{3} B.</mrow>
+            <!-- A row of dots, printed centred below the line. -->
+            <mrow>\amp \ldots\ldots\ldots\ldots</mrow>
+        </md>
+    </p>
+    <p>
+        Therefore
+        <md>
+            <mrow>B + C + D + \dots + Z + b + c + d + \dots + z = \tfrac{1}{3}\,(A + B + C + \dots + Y).</mrow>
+        </md>
+        But
+        <md>
+            <mrow>b + c + d + \dots + y = \tfrac{1}{3}\,(B + C + D + \dots + Y).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: unnumbered figure, page 250 (PDF 442) -->
+    <figure xml:id="quadrature-parabola-figure-prop-23">
+        <caption/>
+        <image source="quadrature-parabola-figure-18" width="45%">
+            <description>
+                <p>
+                    Above, a large square A with, nested in its lower right corner, a square B of half its side, in B's corner a square C, and in C's corner a square D, each square a quarter of the one before. Below, apart, three rectangles b, c and d, each smaller than the one before.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Therefore, by subtraction,
+        <md>
+            <mrow>B + C + D + \dots + Z + z = \tfrac{1}{3} A</mrow>
+        </md>
+        or
+        <md>
+            <mrow>A + B + C + \dots + Z + \tfrac{1}{3} Z = \tfrac{4}{3} A.</mrow>
+        </md>
+    </p>
+    <!-- page 251 (PDF 443) -->
+    <p>
+        [The algebraical equivalent of this result is of course
+        <md>
+            <mrow>1 + \tfrac{1}{4} + \left(\tfrac{1}{4}\right)^2 + \dots + \left(\tfrac{1}{4}\right)^{n-1} \amp = \tfrac{4}{3} - \tfrac{1}{3}\left(\tfrac{1}{4}\right)^{n-1}</mrow>
+            <mrow>\amp = \frac{1 - \left(\tfrac{1}{4}\right)^n}{1 - \tfrac{1}{4}}.]</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 24. -->
+    <proposition xml:id="quadrature-parabola-prop-24">
+        <statement>
+            <p>
+                Every segment bounded by a parabola and a chord <m>Qq</m> is equal to four-thirds of the triangle which has the same base as the segment and equal height.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Suppose
+        <md>
+            <mrow>K = \tfrac{4}{3} \triangle PQq,</mrow>
+        </md>
+        where <m>P</m> is the vertex of the segment; and we have then to prove that the area of the segment is equal to <m>K</m>.
+    </p>
+
+    <!-- Original: unnumbered figure, page 251 (PDF 443), beside the text -->
+    <figure xml:id="quadrature-parabola-figure-prop-24">
+        <caption/>
+        <image source="quadrature-parabola-figure-19" width="28%">
+            <description>
+                <p>
+                    The segment of a parabola on the chord Qq with vertex P and the diameter PV, with the inscribed triangle PQq and the triangles PRQ and Prq inscribed in the segments cut off by PQ and Pq.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        For, if the segment be not equal to <m>K</m>, it must either be greater or less.
+    </p>
+    <p>
+        I. Suppose the area of the segment greater than <m>K</m>.
+    </p>
+    <p>
+        If then we inscribe in the segments cut off by <m>PQ</m>, <m>Pq</m> triangles which have the same base and equal height, i.e. triangles with the same vertices <m>R</m>, <m>r</m> as those of the segments, and if in the remaining segments we inscribe triangles in the same manner, and so on, we shall finally have segments remaining whose sum is less than the area by which the segment <m>PQq</m> exceeds <m>K</m>.
+    </p>
+    <p>
+        Therefore the polygon so formed must be greater than the area <m>K</m>; which is impossible, since [<xref ref="quadrature-parabola-prop-23" text="custom">Prop. 23</xref>]
+        <md>
+            <mrow>A + B + C + \dots + Z \lt \tfrac{4}{3} A,</mrow>
+        </md>
+        where
+        <md>
+            <mrow>A = \triangle PQq.</mrow>
+        </md>
+    </p>
+    <p>
+        Thus the area of the segment cannot be greater than <m>K</m>.
+    </p>
+    <p>
+        II. Suppose, if possible, that the area of the segment is less than <m>K</m>.
+    </p>
+    <!-- page 252 (PDF 444) -->
+    <p>
+        If then <m>\triangle PQq = A</m>, <m>B = \tfrac{1}{4} A</m>, <m>C = \tfrac{1}{4} B</m>, and so on, until we arrive at an area <m>X</m> such that <m>X</m> is less than the difference between <m>K</m> and the segment, we have
+        <md>
+            <mrow>A + B + C + \dots + X + \tfrac{1}{3} X \amp = \tfrac{4}{3} A</mrow>
+            <mrow>\amp = K.</mrow>
+        </md>
+        [<xref ref="quadrature-parabola-prop-23" text="custom">Prop. 23</xref>]<!-- The reference is printed at the right of the first line of the display. -->
+    </p>
+    <p>
+        Now, since <m>K</m> exceeds <m>A + B + C + \dots + X</m> by an area less than <m>X</m>, and the area of the segment by an area greater than <m>X</m>, it follows that
+        <md>
+            <mrow>A + B + C + \dots + X \gt (\text{the segment});</mrow>
+        </md>
+        which is impossible, by <xref ref="quadrature-parabola-prop-22" text="custom">Prop. 22</xref> above.
+    </p>
+    <p>
+        Hence the segment is not less than <m>K</m>.
+    </p>
+    <p>
+        Thus, since the segment is neither greater nor less than <m>K</m>,
+        <md>
+            <mrow>(\text{area of segment } PQq) = K = \tfrac{4}{3} \triangle PQq.</mrow>
+        </md>
     </p>
 </chapter>
