@@ -60,11 +60,11 @@
         Then, since in equal cylinders the heights and bases are reciprocally proportional,
         <md>
             <mrow>AB^2 : EF^2 \amp = CG : OD</mrow>
-            <mrow xml:id="sphere-cylinder-2-p1-eq-1">\amp = EF : OD \tag{1}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p1-eq-1">\amp = EF : OD. \tag{1}</mrow>
         </md>
         Suppose <m>MN</m> to be such a line that
         <md>
-            <mrow xml:id="sphere-cylinder-2-p1-eq-2">EF^2 = AB \cdot MN \tag{2}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p1-eq-2">EF^2 = AB \cdot MN. \tag{2}</mrow>
         </md>
         Hence
         <md>
@@ -131,7 +131,7 @@
         </md>
     </p>
     <p>
-        Suppose the three cones constructed which have <m>O</m>, <m>H</m>, <m>H'</m> for their apices and the base (<m>BB'</m>) of the segment for their common base. Join <m>AB</m>, <m>A'B</m>.
+        Suppose the three cones constructed which have <m>O</m>, <m>H</m> <m>H'</m><!-- No comma is printed after "H" at the line end. --> for their apices and the base (<m>BB'</m>) of the segment for their common base. Join <m>AB</m>, <m>A'B</m>.
     </p>
 
     <!-- Original: unnumbered figure, page 59 (PDF 251) -->
@@ -220,11 +220,11 @@
             </md>
             <em>Componendo</em>,
             <md>
-                <mrow xml:id="sphere-cylinder-2-p2-eq-1">H'O : OA = OH : HA \tag{1}</mrow>
+                <mrow xml:id="sphere-cylinder-2-p2-eq-1">H'O : OA = OH : HA. \tag{1}</mrow>
             </md>
             Alternately,
             <md>
-                <mrow xml:id="sphere-cylinder-2-p2-eq-2">H'O : OH = OA : AH \tag{2}</mrow>
+                <mrow xml:id="sphere-cylinder-2-p2-eq-2">H'O : OH = OA : AH, \tag{2}</mrow>
             </md>
             and, <em>componendo</em>,
             <md>
@@ -233,7 +233,7 @@
             </md>
             whence
             <md>
-                <mrow xml:id="sphere-cylinder-2-p2-eq-3">HH' \cdot OA = H'O \cdot OH \tag{3}</mrow>
+                <mrow xml:id="sphere-cylinder-2-p2-eq-3">HH' \cdot OA = H'O \cdot OH. \tag{3}</mrow>
             </md>
             Next, since
             <md>
@@ -369,7 +369,7 @@
         </md>
         and
         <md>
-            <mrow xml:id="sphere-cylinder-2-p4-eq-2">OA + AM : AM = H'M : MA' \tag{2}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-2">OA + AM : AM = H'M : MA'. \tag{2}</mrow>
         </md>
     </p>
     <p>
@@ -383,7 +383,7 @@
     <p>
         Hence the ratio of the cones, and therefore of their altitudes, is given, i.e.
         <md>
-            <mrow xml:id="sphere-cylinder-2-p4-eq-3">HM : H'M = \text{the given ratio} \tag{3}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-3">HM : H'M = \text{the given ratio}. \tag{3}</mrow>
         </md>
     </p>
     <p>
@@ -398,7 +398,7 @@
     <p>
         It is at once clear from equation <xref ref="sphere-cylinder-2-p4-eq-2" text="custom">(2)</xref> above that
         <md>
-            <mrow xml:id="sphere-cylinder-2-p4-eq-4">A'H' : H'M = OA : OA + AM \tag{4}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-4">A'H' : H'M = OA : OA + AM. \tag{4}</mrow>
         </md>
     </p>
     <p xml:id="sphere-cylinder-2-p4-step-b">
@@ -408,12 +408,12 @@
         From <xref ref="sphere-cylinder-2-p4-eq-1" text="custom">(1)</xref> we derive
         <md>
             <mrow>A'M : MA \amp = OA' + A'M : HM</mrow>
-            <mrow xml:id="sphere-cylinder-2-p4-eq-5">\amp = OA' : AH \tag{5}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-5">\amp = OA' : AH; \tag{5}</mrow>
         </md>
         and, from <xref ref="sphere-cylinder-2-p4-eq-2" text="custom">(2)</xref>,
         <md>
             <mrow>A'M : MA \amp = H'M : OA + AM</mrow>
-            <mrow xml:id="sphere-cylinder-2-p4-eq-6">\amp = A'H' : OA \tag{6}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-6">\amp = A'H' : OA. \tag{6}</mrow>
         </md>
         Thus
         <md>
@@ -453,13 +453,13 @@
         Then
         <md>
             <mrow>A'H' : H'M \amp = OA : OA + AM</mrow>
-            <mrow xml:id="sphere-cylinder-2-p4-eq-7">\amp = AD : DM \tag{7}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-7">\amp = AD : DM. \tag{7}</mrow>
         </md>
     </p>
     <p>
         Now divide <m>AD</m> at <m>E</m> so that
         <md>
-            <mrow xml:id="sphere-cylinder-2-p4-eq-8">HH' : H'M = AD : DE \tag{8}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-8">HH' : H'M = AD : DE. \tag{8}</mrow>
         </md>
         Thus, using equations <xref ref="sphere-cylinder-2-p4-eq-8" text="custom">(8)</xref>, <xref ref="sphere-cylinder-2-p4-eq-7" text="custom">(7)</xref> and the value of <m>HH' : H'A'</m> above found, we have
         <md>
@@ -473,7 +473,7 @@
         </md>
         Therefore
         <md>
-            <mrow xml:id="sphere-cylinder-2-p4-eq-9">MD : DE = AA'^2 : A'M^2 \tag{9}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-9">MD : DE = AA'^2 : A'M^2. \tag{9}</mrow>
         </md>
         And <m>D</m> is given, since <m>AD = OA</m>. Also <m>AD : DE</m> (being equal to <m>HH' : H'M</m>) is a given ratio. Therefore <m>DE</m> is given.
     </p>
@@ -519,7 +519,7 @@
         Take <m>H</m> on <m>A'A</m> produced, and <m>H'</m> on <m>AA'</m> produced, so that
         <md>
             <mrow xml:id="sphere-cylinder-2-p4-syn-eq-1">OA' + A'M : A'M \amp = HM : MA, \tag{1}</mrow>
-            <mrow xml:id="sphere-cylinder-2-p4-syn-eq-2">OA + AM : AM \amp = H'M : MA' \tag{2}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p4-syn-eq-2">OA + AM : AM \amp = H'M : MA'. \tag{2}</mrow>
         </md>
         We have then to show that
         <md>
@@ -759,7 +759,7 @@
         <p>
             Thus
             <md>
-                <mrow xml:id="sphere-cylinder-2-eutocius-eq-1">AB \cdot BE = PG \cdot PH = AM \cdot EN \tag{1}</mrow>
+                <mrow xml:id="sphere-cylinder-2-eutocius-eq-1">AB \cdot BE = PG \cdot PH = AM \cdot EN. \tag{1}</mrow>
             </md>
             Again, by the property of the parabola,
             <md>
@@ -767,7 +767,7 @@
             </md>
             or
             <md>
-                <mrow xml:id="sphere-cylinder-2-eutocius-eq-2">MB^2 = EL \cdot EN \tag{2}</mrow>
+                <mrow xml:id="sphere-cylinder-2-eutocius-eq-2">MB^2 = EL \cdot EN. \tag{2}</mrow>
             </md>
         </p>
         <p>
@@ -795,7 +795,7 @@
         <title>Proof of <foreign xml:lang="grc">διορισμός</foreign></title>
         <p>
             It remains to be proved that, <em>if <m>AB</m> be divided at <m>O</m> so that <m>BO = 2AO</m>, then <m>AO \cdot OB^2</m> is the maximum value of <m>AM \cdot MB^2</m></em>,
-            or
+            <em>or</em>
             <md>
                 <mrow>AO \cdot OB^2 \gt AM \cdot MB^2,</mrow>
             </md>
@@ -962,7 +962,7 @@
             <!-- page 73 (PDF 265) -->
             and produce <m>AH</m> to <m>K</m> so that
             <md>
-                <mrow xml:id="sphere-cylinder-2-dion-eq-alpha">AK^2 = FA \cdot AH \tag{\alpha}</mrow>
+                <mrow xml:id="sphere-cylinder-2-dion-eq-alpha">AK^2 = FA \cdot AH. \tag{\alpha}</mrow>
             </md>
         </p>
         <p>
@@ -1025,7 +1025,7 @@
         <p>
             Therefore
             <md>
-                <mrow xml:id="sphere-cylinder-2-dion-eq-beta">c\,(AA'), FA : c\,(A'M), FM = CE : ED \tag{\beta}</mrow>
+                <mrow xml:id="sphere-cylinder-2-dion-eq-beta">c\,(AA'), FA : c\,(A'M), FM = CE : ED. \tag{\beta}</mrow>
             </md>
         </p>
         <p>
@@ -1112,9 +1112,9 @@
             <em>Given a straight line <m>AA'</m>, its extremities <m>A</m>, <m>A'</m>, a ratio <m>C : D</m>, and another straight line as <m>AK</m>, to divide <m>AA'</m> at <m>M</m> and to find two points <m>H</m>, <m>H'</m> on <m>A'A</m> and <m>AA'</m> produced respectively so that the following relations may hold simultaneously,</em>
             <!-- The three lines are joined by a brace at the right, before the dotted leaders and the labels. -->
             <md>
-                <mrow xml:id="sphere-cylinder-2-diocles-eq-alpha">C : D \amp = HM : MH' \tag{\alpha}</mrow>
-                <mrow xml:id="sphere-cylinder-2-diocles-eq-beta">HA : AM \amp = AK : A'M \tag{\beta}</mrow>
-                <mrow xml:id="sphere-cylinder-2-diocles-eq-gamma">H'A' : A'M \amp = AK : AM \tag{\gamma}</mrow>
+                <mrow xml:id="sphere-cylinder-2-diocles-eq-alpha">C : D \amp = HM : MH', \tag{\alpha}</mrow>
+                <mrow xml:id="sphere-cylinder-2-diocles-eq-beta">HA : AM \amp = AK : A'M, \tag{\beta}</mrow>
+                <mrow xml:id="sphere-cylinder-2-diocles-eq-gamma">H'A' : A'M \amp = AK : AM. \tag{\gamma}</mrow>
             </md>
         </p>
     </paragraphs>
@@ -1162,7 +1162,7 @@
         <p>
             Then, since <m>FA + AM = HM</m>, <m>EA' + A'M = MH'</m>, we have
             <md>
-                <mrow xml:id="sphere-cylinder-2-diocles-eq-delta">HM \cdot MH' = RM \cdot MR' \tag{\delta}</mrow>
+                <mrow xml:id="sphere-cylinder-2-diocles-eq-delta">HM \cdot MH' = RM \cdot MR'. \tag{\delta}</mrow>
             </md>
             (Thus, if <m>R</m> falls between <m>A</m> and <m>H</m>, <m>R'</m> falls on the side of <m>H'</m> remote from <m>A'</m>, and <em>vice versa</em>.)
         </p>
@@ -1345,17 +1345,17 @@
             </md>
             or
             <md>
-                <mrow>HM : MH' = C : D \tag{\alpha}</mrow>
+                <mrow>HM : MH' = C : D. \tag{\alpha}</mrow>
             </md>
             Also
             <md>
                 <mrow>HA : AM \amp = FA : AM,</mrow>
-                <mrow>\amp = A'K' : A'M, \text{ by similar triangles} \tag{\beta}</mrow>
+                <mrow>\amp = A'K' : A'M, \text{ by similar triangles}, \tag{\beta}</mrow>
             </md>
             and
             <md>
                 <mrow>H'A' : A'M \amp = EA' : A'M</mrow>
-                <mrow>\amp = AK : AM \tag{\gamma}</mrow>
+                <mrow>\amp = AK : AM. \tag{\gamma}</mrow>
             </md>
         </p>
         <p>
@@ -1421,7 +1421,7 @@
             </md>
             so that
             <md>
-                <mrow xml:id="sphere-cylinder-2-p5-eq-1">BB'^2 : ef^2 = kg : HM \tag{1}</mrow>
+                <mrow xml:id="sphere-cylinder-2-p5-eq-1">BB'^2 : ef^2 = kg : HM. \tag{1}</mrow>
             </md>
         </p>
         <p>
@@ -1439,7 +1439,7 @@
         <p>
             Suppose a length <m>R</m> taken such that
             <md>
-                <mrow xml:id="sphere-cylinder-2-p5-eq-2">kg : ef = HM : R \tag{2}</mrow>
+                <mrow xml:id="sphere-cylinder-2-p5-eq-2">kg : ef = HM : R. \tag{2}</mrow>
             </md>
             Thus <m>R</m> is given.
         </p>
@@ -1585,7 +1585,7 @@
     <p>
         Take <m>d'd</m> such that
         <md>
-            <mrow xml:id="sphere-cylinder-2-p6-eq-1">d'd : AB = D'D : DF \tag{1}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p6-eq-1">d'd : AB = D'D : DF. \tag{1}</mrow>
         </md>
         Describe a circle on <m>d'd</m> as diameter, and conceive a sphere constructed of which this circle is a great circle.
     </p>
@@ -1650,7 +1650,7 @@
         <p>
             Produce <m>OA</m> to <m>H</m> so that
             <md>
-                <mrow xml:id="sphere-cylinder-2-p7-eq-1">OA' + A'M : A'M = HM : MA \tag{1}</mrow>
+                <mrow xml:id="sphere-cylinder-2-p7-eq-1">OA' + A'M : A'M = HM : MA. \tag{1}</mrow>
             </md>
         </p>
         <!-- page 85 (PDF 277) -->
@@ -1705,7 +1705,7 @@
         <p>
             Hence a point <m>M</m> can be found on <m>AA'</m> such that
             <md>
-                <mrow xml:id="sphere-cylinder-2-p7-eq-2">DF : FE = OA' : A'M \tag{2}</mrow>
+                <mrow xml:id="sphere-cylinder-2-p7-eq-2">DF : FE = OA' : A'M. \tag{2}</mrow>
             </md>
         </p>
         <p>
@@ -1764,8 +1764,8 @@
     <p>
         As usual, take <m>H</m> on <m>OA</m> produced, and <m>H'</m> on <m>OA'</m> produced, so that
         <md>
-            <mrow xml:id="sphere-cylinder-2-p8-eq-1">OA' + A'M : A'M \amp = HM : MA \tag{1}</mrow>
-            <mrow xml:id="sphere-cylinder-2-p8-eq-2">OA + AM : AM \amp = H'M : MA' \tag{2}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p8-eq-1">OA' + A'M : A'M \amp = HM : MA, \tag{1}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p8-eq-2">OA + AM : AM \amp = H'M : MA', \tag{2}</mrow>
         </md>
         and conceive cones drawn each with the same base as the two segments and with apices <m>H</m>, <m>H'</m> respectively. The cones are then respectively equal to the segments [<xref ref="sphere-cylinder-2-prop-2" text="custom">Prop. 2</xref>], and they are in the ratio of their heights <m>HM</m>, <m>H'M</m>.
     </p>
@@ -1852,7 +1852,7 @@
         </md>
         Thus
         <md>
-            <mrow xml:id="sphere-cylinder-2-p8-eq-3">H'A' : A'K = A'N^2 : A'K^2 \tag{3}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p8-eq-3">H'A' : A'K = A'N^2 : A'K^2. \tag{3}</mrow>
         </md>
         Also
         <md>
@@ -1960,7 +1960,7 @@
         </md>
         or, <em>componendo</em>,
         <md>
-            <mrow xml:id="sphere-cylinder-2-p9-eq-1">A'K + A'M : A'M = HM : MA \tag{1}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p9-eq-1">A'K + A'M : A'M = HM : MA. \tag{1}</mrow>
         </md>
     </p>
     <p>
