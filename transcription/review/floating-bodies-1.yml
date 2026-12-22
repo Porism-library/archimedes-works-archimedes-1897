@@ -1,0 +1,10 @@
+entry: floating-bodies-1
+decisions:
+  - pdf_page: 454
+    where: "Prop. 9, last words of the entry (\"... perpendicular to the surface of the fluid\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page ends the entry with a full stop after \"fluid\" (clear at 300 dpi); the OCR comma and the false 'as printed' comment were replaced by the full stop."
+summary: "One finding, confirmed on the scan: the entry's last mark is a full stop, not a comma; corrected and the wrong comment removed."
