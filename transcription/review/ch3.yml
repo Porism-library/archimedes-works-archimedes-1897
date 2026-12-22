@@ -1,0 +1,10 @@
+entry: ch3
+decisions:
+  - pdf_page: 48
+    where: "§ 1, example 3, after the display ending '= 4ab^2.' (\"A, A' are the points of contact ...\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "The line 'A, A′ are the points of contact ...' is set flush left after the display, as 'The proposition is merely ...' is on the same page, so it continues the paragraph of '3. Yet another instance ...'. The two paragraphs have been joined."
+summary: "There was one finding, a paragraph break on PDF 48 after a display. The scan shows the text continuing flush left, so the break was removed. No other changes were made."
