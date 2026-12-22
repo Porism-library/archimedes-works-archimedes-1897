@@ -1,0 +1,10 @@
+entry: ch1
+decisions:
+  - pdf_page: 22
+    where: "paragraph 'Archimedes is said to have requested...', the word \"circumscribing\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed at 300 dpi: the page clearly prints 'circumscribing' with a c, not 'circumseribing'; the e-reading is OCR damage in the page text layer, and the transcription already matches the scan."
+summary: "The only finding (the worker's check on 'circumscribing', PDF 22) is rejected: the page prints 'circumscribing', as transcribed. The claude reviewer reported nothing; no changes to ch1.ptx or conventions.md."
