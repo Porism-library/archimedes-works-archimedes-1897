@@ -2,7 +2,359 @@
 <!-- Original: VI. Cubic equations -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Cubic equations</title>
+
+    <!-- page cxxiii (PDF 127) -->
     <p>
-        Not yet transcribed (printed pages cxxiii-cxli).
+        It has often been explained how the Greek geometers were able to solve geometrically all forms of the quadratic equation which give positive roots; while they could take no account of others because the conception of a negative quantity was unknown to them. The quadratic equation was regarded as a simple equation connecting areas, and its geometrical expression was facilitated by the methods which they possessed of transforming any rectilineal areas whatever into parallelograms, rectangles, and ultimately squares, of equal area; its solution then depended on the principle of <em>application of areas</em>, the discovery of which is attributed to the Pythagoreans. Thus any plane problem which could be reduced to the geometrical equivalent of a quadratic equation with a positive root was at once solved. A particular form of the equation was the <em>pure</em> quadratic, which meant for the Greeks the problem of finding a square equal to a given rectilineal area. This area could be transformed into a rectangle, and the general form of the equation thus became <m>x^2 = ab</m>, so that it was only necessary to find a mean proportional between <m>a</m> and <m>b</m>. In the particular case where the area was given as the sum of two or more squares, or as the difference of two squares, an alternative method depended on the Pythagorean theorem of Eucl. I. 47 (applied, if necessary, any number of times successively). The connexion between the two methods is seen by comparing Eucl. VI. 13, where the mean proportional between <m>a</m> and <m>b</m> is found, and Eucl. II. 14, where the same problem is solved without the use of proportions by means of I. 47, and where in fact the formula used is
+        <md>
+            <mrow>x^2 = ab = \left(\frac{a + b}{2}\right)^2 - \left(\frac{a - b}{2}\right)^2.</mrow>
+        </md>
+        <!-- page cxxiv (PDF 128) -->
+        The choice between the two methods was equally patent when the equation to be solved was <m>x^2 = pa^2</m>, where <m>p</m> is any integer; hence the <sq><em>multiplication</em></sq> of squares was seen to be dependent on the finding of a mean proportional. The equation <m>x^2 = 2a^2</m> was the simplest equation of the kind, and the discovery of a geometrical construction for the side of a square equal to twice a given square was specially important, as it was the beginning of the theory of incommensurables or <sq>irrationals</sq> (<foreign xml:lang="grc">ἀλόγων πραγματεία</foreign>) which was invented by Pythagoras. There is every reason to believe that this successful doubling of the square was what suggested the question whether a construction could not be found for the <em>doubling of the cube</em>, and the stories of the tomb erected by Minos for his son and of the oracle bidding the Delians to double a cubical altar were no doubt intended to invest the purely mathematical problem with an element of romance. It may then have been the connexion between the doubling of the square and the finding of one mean proportional which suggested the reduction of the doubling of the cube to the problem of finding <em>two mean proportionals</em> between two unequal straight lines. This reduction, attributed to Hippocrates of Chios, showed at the same time the possibility of <em>multiplying</em> the cube by any ratio. Thus, if <m>x</m>, <m>y</m> are two mean proportionals between <m>a</m>, <m>b</m>, we have
+        <md>
+            <mrow>a : x = x : y = y : b,</mrow>
+        </md>
+        and we derive at once
+        <md>
+            <mrow>a : b = a^3 : x^3,</mrow>
+        </md>
+        whence a cube (<m>x^3</m>) is obtained which bears to <m>a^3</m> the ratio <m>b : a</m>, while any fraction <m>\frac{p}{q}</m> can be transformed into a ratio between lines of which one (the consequent) is equal to the side <m>a</m> of the given cube. Thus the finding of two mean proportionals gives the solution of any pure cubic equation, or the equivalent of extracting the cube root, just as the single mean proportional is equivalent to extracting the square root. For suppose the given equation to be <m>x^3 = bcd</m>. We have then only to find a mean proportional <m>a</m> between <m>c</m> and <m>d</m>, and the equation becomes <m>x^3 = a^2 \,.\, b = a^3 \,.\, \frac{b}{a}</m> which is exactly the multiplication of a cube by a ratio between lines which the two mean proportionals enable us to effect.
+    </p>
+
+    <p>
+        As a matter of fact, we do not find that the great geometers were in the habit of reducing problems to the multiplication of the
+        <!-- page cxxv (PDF 129) -->
+        cube <foreign xml:lang="la"><em>eo nomine</em></foreign>, but to the equivalent problem of the two mean proportionals; and the cubic equation <m>x^3 = a^2 b</m> is not usually stated in that form but as a proportion. Thus in the two propositions <xref ref="sphere-cylinder-2" text="custom"><pubtitle>On the Sphere and Cylinder</pubtitle></xref> II. 1, 5<!-- XREF: On the sphere and cylinder II, Props. 1, 5 (entry sphere-cylinder-2) -->, where Archimedes uses the two mean proportionals, it is required to find <m>x</m> where
+        <md>
+            <mrow>a^2 : x^2 = x : b;</mrow>
+        </md>
+        he does not speak of finding the side of a cube equal to a certain parallelepiped, as the analogy of finding a square equal to a given rectangle might have suggested. So far therefore we do not find any evidence of a general system of adding and subtracting solids by transforming parallelepipeds into cubes and cubes into parallelepipeds which we should have expected to see in operation if the Greeks had systematically investigated the solution of the general form of the cubic equation by a method analogous to that of the <em>application of areas</em> employed in dealing with quadratic equations.
+    </p>
+
+    <p>
+        The question then arises, did the Greek geometers deal thus generally with the cubic equation
+        <md>
+            <mrow>x^3 \pm ax^2 \pm Bx \pm \Gamma = 0,</mrow>
+        </md>
+        which, on the supposition that it was regarded as an independent problem in solid geometry, would be for them a simple equation between solid figures, <m>x</m> and <m>a</m> both representing linear magnitudes, <m>B</m> an area (a rectangle), and <m>\Gamma</m> a volume (a parallelepiped)? And was the reduction of a problem of an order higher than that which could be solved by means of a quadratic equation to the solution of a cubic equation in the form shown above a regular and recognised method of dealing with such a problem? The only direct evidence pointing to such a supposition is found in Archimedes, who reduces the problem of dividing a sphere by a plane into two segments whose volumes are in a given ratio (<xref ref="sphere-cylinder-2" text="custom"><pubtitle>On the Sphere and Cylinder</pubtitle></xref> II. 4<!-- XREF: On the sphere and cylinder II, Prop. 4 (entry sphere-cylinder-2) -->) to the solution of a cubic equation which he states in a form equivalent to
+        <md>
+            <!-- Original: (1); a small speck before the fraction on the page -->
+            <mrow xml:id="ch6-eq-1">4a^2 : x^2 = (3a - x) : \frac{m}{m + n}\, a, \tag{1}</mrow>
+        </md>
+        where <m>a</m> is the radius of the sphere, <m>m : n</m> the given ratio (being a ratio between straight lines of which <m>m > n</m>), and <m>x</m> the height of the greater of the required segments. Archimedes explains that this is a particular case of a more general problem, to divide a straight line (<m>a</m>) into two parts (<m>x</m>, <m>a - x</m>) such that one part (<m>a - x</m>) is to another given straight line (<m>c</m>) as a given area (which for convenience'
+        <!-- page cxxvi (PDF 130) -->
+        sake we suppose transformed into a square, <m>b^2</m>) is to the square on the other part (<m>x^2</m>), i.e. so that
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch6-eq-2">(a - x) : c = b^2 : x^2. \tag{2}</mrow>
+        </md>
+        He further explains that the equation <xref ref="ch6-eq-2" text="custom">(2)</xref> stated thus generally requires a <foreign xml:lang="grc">διορισμός</foreign>, i.e. that the limits for the possibility of a real solution, etc., require to be investigated, but that the particular case (with the conditions obtaining in the particular proposition) requires no <foreign xml:lang="grc">διορισμός</foreign>, i.e. the equation <xref ref="ch6-eq-1" text="custom">(1)</xref> will always give a real solution. He adds that <q>the analysis and synthesis of both these problems will be given at the end.</q> That is, he promises to give separately a complete investigation of the equation <xref ref="ch6-eq-2" text="custom">(2)</xref>, which is equivalent to the cubic equation
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="ch6-eq-3">x^2 (a - x) = b^2 c \tag{3}</mrow>
+        </md>
+        and to apply it to the particular case <xref ref="ch6-eq-1" text="custom">(1)</xref>.
+    </p>
+
+    <p>
+        Wherever the solution was given, it was temporarily lost, having apparently disappeared even before the time of Dionysodorus and Diocles (the latter of whom lived, according to Cantor, not later than about 100 B.C.); but Eutocius describes how he found an old fragment which appeared to contain the original solution of Archimedes, and gives it in full. It will be seen on reference to Eutocius' note (which I have reproduced immediately after the proposition to which it relates, <xref ref="sphere-cylinder-2" text="custom"><pubtitle>On the Sphere and Cylinder</pubtitle></xref> II. 4<!-- XREF: On the sphere and cylinder II, Prop. 4 and Eutocius' note on it (entry sphere-cylinder-2) -->) that the solution (the genuineness of which there seems to be no reason to doubt) was effected by means of the intersection of a parabola and a rectangular hyperbola whose equations may respectively be written thus,
+        <md>
+            <mrow>x^2 = \frac{b^2}{a}\, y,</mrow>
+            <mrow>(a - x)\, y = ac.</mrow>
+        </md>
+    </p>
+
+    <p>
+        The <foreign xml:lang="grc">διορισμός</foreign> takes the form of investigating the <em>maximum</em> possible value of <m>x^2 (a - x)</m>, and it is proved that this maximum value for a real solution is that corresponding to the value <m>x = \frac{2}{3}\, a</m>. This is established by showing that, if <m>b^2 c = \frac{4}{27}\, a^2</m><!-- As printed: exponent 2 on a (zoomed); a^3 is meant -->, the curves touch at the point for which <m>x = \frac{2}{3}\, a</m>. If on the other hand <m>b^2 c \lt \frac{4}{27}\, a^2</m><!-- As printed: exponent 2 on a (zoomed); a^3 is meant -->, it is proved that there are two real solutions. In the particular case <xref ref="ch6-eq-1" text="custom">(1)</xref> it is clear that the condition for a real solution is satisfied, for
+        <!-- page cxxvii (PDF 131) -->
+        the expression in <xref ref="ch6-eq-1" text="custom">(1)</xref> corresponding to <m>b^2 c</m> in <xref ref="ch6-eq-2" text="custom">(2)</xref> is <m>\frac{m}{m + n}\, 4a^3</m>, and it is only necessary that
+        <md>
+            <mrow>\frac{m}{m + n}\, 4a^3 \not> \frac{4}{27}\, (3a)^3, \text{ or } 4a^3,</mrow>
+        </md>
+        which is obviously true.
+    </p>
+
+    <p>
+        Hence it is clear that not only did Archimedes solve the cubic equation <xref ref="ch6-eq-3" text="custom">(3)</xref> by means of the intersections of two conics, but he also discussed completely the conditions under which there are 0, 1 or 2 roots lying between 0 and <m>a</m>. It is to be noted further that the <foreign xml:lang="grc">διορισμός</foreign> is similar in character to that by which Apollonius investigates the number of possible normals that can be drawn to a conic from a given point<!-- Original: footnote * --><fn>Cf. <pubtitle>Apollonius of Perga</pubtitle>, p. 168 sqq.</fn>. Lastly, Archimedes' method is seen to be an extension of that used by Menaechmus for the solution of the pure cubic equation. This can be put in the form
+        <md>
+            <mrow>a^3 : x^3 = a : b,</mrow>
+        </md>
+        which can again be put in Archimedes' form thus,
+        <md>
+            <mrow>a^2 : x^2 = x : b,</mrow>
+        </md>
+        and the conics used by Menaechmus are respectively
+        <md>
+            <mrow>x^2 = ay, \quad xy = ab,</mrow>
+        </md>
+        which were of course suggested by the two mean proportionals satisfying the equations
+        <md>
+            <mrow>a : x = x : y = y : b.</mrow>
+        </md>
+    </p>
+
+    <p>
+        The case above described is not the only one where we may assume Archimedes to have solved a problem by first reducing it to a cubic equation and then solving that. At the end of the preface to the book <xref ref="conoids-spheroids" text="custom"><pubtitle>On Conoids and Spheroids</pubtitle></xref> he says that the results therein obtained may be used for discovering many theorems and problems, and, as instances of the latter, he mentions the following, <q>from a given spheroidal figure or conoid to cut off, by a plane drawn parallel to a given plane, a segment which shall be equal to a given cone or cylinder, or to a given sphere.</q> Though Archimedes does not give the solutions, the following considerations may satisfy us as to his method.
+    </p>
+
+    <p>
+        (1) The case of the <sq>right-angled conoid</sq> (the paraboloid of revolution) is a <sq>plane</sq> problem and therefore does not concern us here.
+    </p>
+
+    <!-- page cxxviii (PDF 132) -->
+    <p>
+        (2) In the case of the spheroid, the volume of the whole spheroid could be easily ascertained, and, by means of that, the ratio between the required segment and the remaining segment; after which the problem could be solved in exactly the same way as the similar one in the case of the sphere above described, since the results in <xref ref="conoids-spheroids" text="custom"><pubtitle>On Conoids and Spheroids</pubtitle></xref>, Props. 29<mdash/>32<!-- XREF: On conoids and spheroids, Props. 29-32 (entry conoids-spheroids) -->, correspond to those of <xref ref="sphere-cylinder-2" text="custom"><pubtitle>On the Sphere and Cylinder</pubtitle></xref> II. 2<!-- XREF: On the sphere and cylinder II, Prop. 2 (entry sphere-cylinder-2) -->. Or Archimedes may have proceeded in this case by a more direct method, which we may represent thus. Let a plane be drawn through the axis of the spheroid perpendicular to the given plane (and therefore to the base of the required segment). This plane will cut the elliptical base of the segment in one of its axes, which we will call <m>2y</m>. Let <m>x</m> be the length of the axis of the segment (or the length intercepted within the segment of the diameter of the spheroid passing through the centre of the base of the segment). Then the area of the base of the segment will vary as <m>y^2</m> (since all sections of the spheroid parallel to the given plane must be similar), and therefore the volume of the <em>cone</em> which has the same vertex and base as the required segment will vary as <m>y^2 x</m>. And the ratio of the volume of the segment to that of the cone is (<xref ref="conoids-spheroids" text="custom"><pubtitle>On Conoids and Spheroids</pubtitle></xref>, Props. 29<mdash/>32<!-- XREF: On conoids and spheroids, Props. 29-32 (entry conoids-spheroids) -->) the ratio <m>(3a - x) : (2a - x)</m>, where <m>2a</m> is the length of the diameter of the spheroid which passes through the vertex of the segment. Therefore
+        <md>
+            <mrow>y^2 x \,.\, \frac{3a - x}{2a - x} = C,</mrow>
+        </md>
+        where <m>C</m> is a known volume. Further, since <m>x</m>, <m>y</m> are the coordinates of a point on the elliptical section of the spheroid made by the plane through the axis perpendicular to the cutting plane, referred to a diameter of that ellipse and the tangent at the extremity of the diameter, the ratio <m>y^2 : x (2a - x)</m> is given. Hence the equation can be put in the form
+        <md>
+            <mrow>x^2 (3a - x) = b^2 c,</mrow>
+        </md>
+        and this again is the same equation as that solved in the fragment given by Eutocius. A <foreign xml:lang="grc">διορισμός</foreign> is formally necessary in this case, though it only requires the constants to be such that the volume to which the segment is to be equal must be less than that of the whole spheroid.
+    </p>
+
+    <p>
+        (3) For the <sq>obtuse-angled conoid</sq> (hyperboloid of revolution) it would be necessary to use the direct method just described for
+        <!-- page cxxix (PDF 133) -->
+        the spheroid, and, if the notation be the same, the corresponding equations will be found, with the help of <xref ref="conoids-spheroids" text="custom"><pubtitle>On Conoids and Spheroids</pubtitle></xref>, Props. 25, 26<!-- XREF: On conoids and spheroids, Props. 25, 26 (entry conoids-spheroids) -->, to be
+        <md>
+            <mrow>y^2 x \,.\, \frac{3a + x}{2a + x} = C,</mrow>
+        </md>
+        and, since the ratio <m>y^2 : x (2a + x)</m> is constant,
+        <md>
+            <mrow>x^2 (3a + x) = b^2 c.</mrow>
+        </md>
+        If this equation is written in the form of a proportion like the similar one above, it becomes
+        <md>
+            <mrow>b^2 : x^2 = (3a + x) : c.</mrow>
+        </md>
+    </p>
+
+    <p>
+        There can be no doubt that Archimedes solved this equation as well as the similar one with a negative sign, i.e. he solved the two equations
+        <md>
+            <mrow>x^3 \pm ax^2 \mp b^2 c = 0,</mrow>
+        </md>
+        obtaining all their positive real roots. In other words, he solved completely, so far as the real roots are concerned, a cubic equation in which the term in <m>x</m> is absent, although the determination of the positive and negative roots of one and the same equation meant for him two separate problems. And it is clear that all cubic equations can be easily reduced to the type which Archimedes solved.
+    </p>
+
+    <p>
+        We possess one other solution of the cubic equation to which the division of a sphere into segments bearing a given ratio to one another is reduced by Archimedes. This solution is by Dionysodorus, and is given in the same note of Eutocius<!-- Original: footnote * --><fn><xref ref="sphere-cylinder-2" text="custom"><pubtitle>On the Sphere and Cylinder</pubtitle></xref> II. 4 (note at end).<!-- XREF: On the sphere and cylinder II, Prop. 4, Eutocius' note at its end (entry sphere-cylinder-2) --></fn>. Dionysodorus does not generalise the equation, however, as is done in the fragment quoted above; he merely addresses himself to the particular case,
+        <md>
+            <mrow>4a^2 : x^2 = (3a - x) : \frac{m}{m + n}\, a,</mrow>
+        </md>
+        thereby avoiding the necessity for a <foreign xml:lang="grc">διορισμός</foreign>. The curves which he uses are the parabola
+        <md>
+            <mrow>\frac{m}{m + n}\, a (3a - x) = y^2</mrow>
+        </md>
+        and the rectangular hyperbola
+        <md>
+            <mrow>\frac{m}{m + n}\, 2a^2 = xy.</mrow>
+        </md>
+    </p>
+
+    <p>
+        When we turn to Apollonius, we find him emphasising in his
+        <!-- page cxxx (PDF 134) -->
+        preface to Book IV. of the <pubtitle>Conics</pubtitle><!-- Original: footnote * --><fn><pubtitle>Apollonius of Perga</pubtitle>, p. lxxiii.</fn> the usefulness of investigations of the possible number of points in which conics may intersect one another or circles, because <q>they at all events afford a more ready means of observing some things, e.g. that several solutions are possible, or that they are so many in number, and again that no solution is possible</q>; and he shows his mastery of this method of investigation in Book V., where he determines the number of normals that can be drawn to a conic through any given point, the condition that two normals through it coincide, or (in other words) that the point lies on the evolute of the conic, and so on. For these purposes he uses the points of intersection of a certain rectangular hyperbola with the conic in question, and among the cases we find (V. 51, 58, 62) some which can be reduced to cubic equations, those namely in which the conic is a parabola and the axis of the parabola is parallel to one of the asymptotes of the hyperbola. Apollonius however does not bring in the cubic equation; he addresses himself to the direct geometrical solution of the problem in hand without reducing it to another. This is after all only natural, because the solution necessitated the drawing of the rectangular hyperbola in the actual figure containing the conic in question; thus, e.g. in the case of the problem leading to a cubic equation, Apollonius can, so to speak, compress two steps into one, and the introduction of the cubic as such would be mere surplusage. The case was different with Archimedes, when he had no conic in his original figure; and the fact that he set himself to solve a cubic somewhat more general than that actually involved in the problem made separate treatment with a number of new figures necessary. Moreover Apollonius was at the same time dealing, in other propositions, with cases which did not reduce to cubics, but would, if put in an algebraical form, lead to biquadratic equations, and these, expressed as such, would have had no meaning for the Greeks; there was therefore the less reason in the simpler case to introduce a subsidiary problem.
+    </p>
+
+    <p>
+        As already indicated, the cubic equation, as a subject of systematic and independent study, appears to have been lost sight of within a century or so after the death of Archimedes. Thus Diocles, the discoverer of the cissoid, speaks of the problem of the division of the sphere into segments in a given ratio as having been reduced by Archimedes <q>to another problem, which he does not solve in his work on the sphere and cylinder</q>; and he then proceeds to
+        <!-- page cxxxi (PDF 135) -->
+        solve the original problem directly, without in any way bringing in the cubic. This circumstance does not argue any want of geometrical ability in Diocles; on the contrary, his solution of the original problem is a remarkable instance of dexterity in the use of conics for the solution of a somewhat complicated problem, and it proceeds on independent lines in that it depends on the intersection of an <em>ellipse</em> and a rectangular hyperbola, whereas the solutions of the cubic equation have accustomed us to the use of the <em>parabola</em> and the rectangular hyperbola. I have reproduced Diocles' solution in its proper place as part of the note of Eutocius on Archimedes' proposition; but it will, I think, be convenient to give here its equivalent in the ordinary notation of analytical geometry, in accordance with the plan of this chapter. Archimedes had proved [<xref ref="sphere-cylinder-2" text="custom"><pubtitle>On the Sphere and Cylinder</pubtitle></xref> II. 2<!-- XREF: On the sphere and cylinder II, Prop. 2 (entry sphere-cylinder-2) -->] that, if <m>k</m> be the height of a segment cut off by a plane from a sphere of radius <m>a</m>, and if <m>h</m> be the height of the cone standing on the same base as that of the segment and equal in volume to the segment, then
+        <md>
+            <mrow>(3a - k) : (2a - k) = h : k.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Also, if <m>h'</m> be the height of the cone similarly related to the remaining segment of the sphere,
+        <md>
+            <mrow>(a + k) : k = h' : (2a - k).</mrow>
+        </md>
+        From these equations we derive
+        <md>
+            <mrow>(h - k) : k = a : (2a - k),</mrow>
+            <intertext>and</intertext>
+            <mrow>(h' - 2a + k) : (2a - k) = a : k.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Slightly generalising these equations by substituting for <m>a</m> in the third term of each proportion another length <m>b</m>, and adding the condition that the segments (and therefore the cones) are to bear to each other the ratio <m>m : n</m>, Diocles sets himself to solve the three equations
+        <md>
+            <!-- Original: (A); the word "and" is printed in the left margin of the third line -->
+            <mrow xml:id="ch6-eq-A">\left.\begin{gathered} (h - k) : k = b : (2a - k) \\ (h' - 2a + k) : (2a - k) = b : k \\ \text{and}\qquad h : h' = m : n \end{gathered}\right\} \tag{A}</mrow>
+        </md>
+    </p>
+
+    <p>
+        Suppose <m>m > n</m>, so that <m>k > a</m>. The problem then is to divide a straight line of length <m>2a</m> into two parts <m>k</m> and <m>(2a - k)</m> of which <m>k</m> is the greater, and which are such that the three given equations are all simultaneously satisfied.
+    </p>
+
+    <p>
+        Imagine two coordinate axes such that the origin is the middle point of the given straight line, the axis of <m>y</m> is at right angles to it,
+        <!-- page cxxxii (PDF 136) -->
+        and <m>x</m> is positive when measured along that half of the given straight line which is to contain the required point of division. Then the conics drawn by Diocles are
+    </p>
+
+    <p>
+        (1) the ellipse represented by the equation
+        <md>
+            <!-- a speck below the minus sign before x^2 on the page -->
+            <mrow>(y + a - x)^2 = \frac{n}{m}\, \{(a + b)^2 - x^2\},</mrow>
+        </md>
+        and (2) the rectangular hyperbola
+        <md>
+            <mrow>(x + a)(y + b) = 2ab.</mrow>
+        </md>
+        One intersection between these conics gives a value of <m>x</m> between 0 and <m>a</m>, and leads to the solution required. Treating the equations algebraically, and eliminating <m>y</m> by means of the second equation which gives
+        <md>
+            <mrow>y = \frac{a - x}{a + x} \,.\, b,</mrow>
+        </md>
+        we obtain from the first equation
+        <md>
+            <mrow>(a - x)^2 \left(1 + \frac{b}{a + x}\right)^2 = \frac{n}{m}\, \{(a + b)^2 - x^2\},</mrow>
+            <intertext>that is,</intertext>
+            <!-- Original: (B) -->
+            <mrow xml:id="ch6-eq-B">(a + x)^2 (a + b - x) = \frac{m}{n}\, (a - x)^2 (a + b + x) \tag{B}</mrow>
+        </md>
+        In other words Diocles' method is the equivalent of solving a complete cubic equation containing all the three powers of <m>x</m> and a constant, though no mention is made of such an equation.
+    </p>
+
+    <p>
+        To verify the correctness of the result we have only to remember that, <m>x</m> being the distance of the point of division from the middle point of the given straight line,
+        <md>
+            <mrow>k = a + x, \quad 2a - k = a - x.</mrow>
+        </md>
+        Thus, from the first two of the given equations <xref ref="ch6-eq-A" text="custom">(A)</xref> we obtain respectively
+        <md>
+            <mrow>h = a + x + \frac{a + x}{a - x} \,.\, b,</mrow>
+            <mrow>h' = a - x + \frac{a - x}{a + x} \,.\, b,</mrow>
+        </md>
+        whence, by means of the third equation, we derive
+        <md>
+            <mrow>(a + x)^2 (a + b - x) = \frac{m}{n}\, (a - x)^2 (a + b + x),</mrow>
+        </md>
+        which is the same equation as that found by elimination above <xref ref="ch6-eq-B" text="custom">(B)</xref>.
+    </p>
+
+    <!-- Original: a short horizontal rule closes page cxxxii (PDF 136) -->
+    <!-- page cxxxiii (PDF 137) -->
+    <p>
+        I have purposely postponed, until the evidence respecting the Greek treatment of the cubic equation was complete, any allusion to an interesting hypothesis of Zeuthen's<!-- Original: footnote * --><fn><pubtitle>Die Lehre von den Kegelschnitten</pubtitle>, p. 226 sqq.</fn> which, if it could be accepted as proved, would explain some difficulties involved in Pappus' account of the orthodox classification of problems and loci. I have already quoted the passage in which Pappus distinguishes the problems which are <em>plane</em> (<foreign xml:lang="grc">ἐπίπεδα</foreign>), those which are <em>solid</em> (<foreign xml:lang="grc">στερεά</foreign>) and those which are <em>linear</em> (<foreign xml:lang="grc">γραμμικά</foreign>)<!-- Original: footnote † --><fn>p. ciii.<!-- XREF: page ciii (PDF 107), ch5, the paragraph quoting Pappus on plane, solid and linear problems (ch5-p-classes-of-problems) --></fn>. Parallel to this division of problems into three orders or classes is the distinction between three classes of <em>loci</em><!-- Original: footnote ‡ --><fn>Pappus VII. pp. 652, 662.</fn>. The first class consists of <em>plane loci</em> (<foreign xml:lang="grc">τόποι ἐπίπεδοι</foreign>) which are exclusively straight lines and circles, the second of <em>solid loci</em> (<foreign xml:lang="grc">τόποι στερεοί</foreign>) which are conic sections<!-- Original: footnote § --><fn>It is true that Proclus (p. 394, ed. Friedlein) gives a wider definition of <q>solid lines</q> as those which arise <q>from some section of a solid figure, as the cylindrical helix and the conic curves</q>; but the reference to the cylindrical helix would seem to be due to some confusion.</fn>, and the third of <em>linear loci</em> (<foreign xml:lang="grc">τόποι γραμμικοί</foreign>). It is at the same time clearly implied by Pappus that problems were originally called plane, solid or linear respectively for the specific reason that they required for their solution the geometrical loci which bore the corresponding names. But there are some logical defects in the classification both as regards the problems and the loci.
+    </p>
+
+    <p>
+        (1) Pappus speaks of its being a serious error on the part of geometers to solve a plane problem by means of conics (i.e. <sq>solid loci</sq>) or <sq>linear</sq> curves, and generally to solve a problem <q>by means of a foreign kind</q> (<foreign xml:lang="grc">ἐξ ἀνοικείου γένους</foreign>). If this principle were applied strictly, the objection would surely apply equally to the solution of a <sq>solid</sq> problem by means of a <sq>linear</sq> curve. Yet, though e.g. Pappus mentions the conchoid and the cissoid as being <sq>linear</sq> curves, he does not object to their employment in the solution of the problem of the two mean proportionals, which is a <sq>solid</sq> problem.
+    </p>
+
+    <p>
+        (2) The application of the term <sq>solid loci</sq> to the three conic sections must have reference simply to the <em>definition</em> of the curves as sections of a solid figure, viz. the cone, and it was no doubt in contrast to the <sq>solid locus</sq> that the <sq>plane locus</sq> was so called. This agrees with the statement of Pappus that <sq>plane</sq> problems may
+        <!-- page cxxxiv (PDF 138) -->
+        properly be so called because the lines by means of which they are solved <q>have their origin in a plane.</q> But, though this may be regarded as a satisfactory distinction when <sq>plane</sq> and <sq>solid</sq> loci are merely considered in relation to one another, it becomes at once logically defective when the third or <sq>linear</sq> class is also brought in. For, on the one hand, Pappus shows how the <sq>quadratrix</sq> (a <sq>linear</sq> curve) can be produced by a construction in three dimensions (<q>by means of surface-loci,</q> <foreign xml:lang="grc">διὰ τῶν πρὸς ἐπιφανείαις τόπων</foreign>); and, on the other hand, other <sq>linear</sq> loci, the conchoid and cissoid, have their origin in a plane. If then Pappus' account of the origin of the terms <sq>plane</sq> and <sq>solid</sq> as applied to problems and loci is literally correct, it would seem necessary to assume that the third name of <sq>linear</sq> problems and loci was not invented until a period when the terms <sq>plane</sq> and <sq>solid loci</sq> had been so long recognised and used that their origin was forgotten.
+    </p>
+
+    <p>
+        To get rid of these difficulties, Zeuthen suggests that the terms <sq>plane</sq> and <sq>solid</sq> were first applied to <em>problems</em>, and that they came <em>afterwards</em> to be applied to the geometrical loci which were used for the purpose of solving them. On this interpretation, when problems which could be solved by means of the straight line and circle were called <sq>plane,</sq> the term is supposed to have had reference, not to any particular property of the straight line or circle, but to the fact that the problems were such as depend on an equation of a degree not higher than the second. The solution of a quadratic equation took the geometrical form of application of areas, and the term <sq>plane</sq> became a natural one to apply to the class of problems so soon as the Greeks found themselves confronted with a new class of problems to which, in contrast, the term <sq>solid</sq> could be applied. This would happen when the operations by which problems were reduced to applications of areas were tried upon problems which depend on the solution of a <em>cubic</em> equation. Zeuthen, then, supposes that the Greeks sought to give this equation a similar shape to that which the reduced <sq>plane</sq> problem took, that is, to form a simple equation between <em>solids</em> corresponding to the cubic equation
+        <md>
+            <mrow>x^3 + ax^2 + Bx + \Gamma = 0;</mrow>
+        </md>
+        the term <sq>solid</sq> or <sq>plane</sq> being then applied according as it had been reduced, in the manner indicated, to the geometrical equivalent of a cubic or a quadratic equation.
+    </p>
+
+    <p>
+        Zeuthen further explains the term <sq>linear problem</sq> as having
+        <!-- page cxxxv (PDF 139) -->
+        been invented afterwards to describe the cases which, being equivalent to algebraical equations of an order higher than the third, would not admit of reduction to a simple relation between lengths, areas and volumes, and either could not be reduced to an equation at all or could only be represented as such by the use of compound ratios. The term <sq>linear</sq> may perhaps have been applied because, in such cases, recourse was had to new classes of curves, directly and without any intermediate step in the shape of an equation. Or, possibly, the term may not have been used at all until a time when the original source of the names <sq>plane</sq> and <sq>solid</sq> problems had been forgotten.
+    </p>
+
+    <p>
+        On these assumptions, it would still be necessary to explain how Pappus came to give a more extended meaning to the term <sq>solid problem,</sq> which according to him equally includes those problems which, though solved by the same method of conics as was used to solve the equivalent of cubics, do not reduce to cubic equations but to biquadratics. This is explained by the supposition that, the cubic equation having by the time of Apollonius been obscured from view owing to the attention given to the method of solution by means of conics and the discovery that the latter method was one admitting of wider application, the possibility of solution by means of conics came itself to be regarded as the criterion determining the class of problem, and the name <sq>solid problem</sq> came to be used in the sense given to it by Pappus through a natural misapprehension. A similar supposition would account, in Zeuthen's view, for a circumstance which would otherwise seem strange, viz. that Apollonius does not use the expression <sq>solid problem,</sq> though it might have been looked for in the preface to the fourth Book of the <pubtitle>Conics</pubtitle>. The term may have been avoided by Apollonius because it then had the more restricted meaning attributed to it by Zeuthen and therefore would not have been applicable to all the problems which Apollonius had in view.
+    </p>
+
+    <p>
+        It must be admitted that Zeuthen's hypothesis is in several respects attractive. I cannot however feel satisfied that the positive evidence in favour of it is sufficiently strong to outweigh the authority of Pappus where his statements tell the other way. To make the position clear, we have to remember that Menaechmus, the discoverer of the conic sections, was a pupil of Eudoxus who flourished about 365 B.C.; probably therefore we may place the discovery of conics at about 350 B.C. Now Aristaeus <sq>the elder</sq>
+        <!-- page cxxxvi (PDF 140) -->
+        wrote a book on <em>solid loci</em> (<foreign xml:lang="grc">στερεοὶ τόποι</foreign>) the date of which Cantor concludes to have been about 320 B.C. Thus, on Zeuthen's hypothesis, the <sq>solid problems</sq> the solution of which by means of conics caused the latter to be called <sq>solid loci</sq> must have been such as had been already investigated and recognised as solid problems before 320 B.C., while the definite appropriation, so to speak, of the newly discovered curves to the service of the class of problems must have come about in the short period between their discovery and the date of Aristaeus' work. It is therefore important to consider what particular problems leading to cubic equations appear to have been the subject of speculation before 320 B.C. We have certainly no ground for assuming that the cubic equation used by Archimedes (<xref ref="sphere-cylinder-2" text="custom"><pubtitle>On the Sphere and Cylinder</pubtitle></xref> II. 4<!-- XREF: On the sphere and cylinder II, Prop. 4 (entry sphere-cylinder-2) -->) was one of these problems; for the problem of cutting a sphere into segments bearing a given ratio to one another could not have been investigated by geometers who had not succeeded in finding the volume of a sphere and a segment of a sphere, and we know that Archimedes was the first to discover this. On the other hand there was the duplication of the cube, or the solution of a pure cubic equation, which was a problem dating from very early times. Also it is certain that the trisection of an angle had long exercised the minds of the Greek geometers. Pappus says that <q>the ancient geometers</q> considered this problem and first tried to solve it, though it was by nature a solid problem (<foreign xml:lang="grc">πρόβλημα τῇ φύσει στερεὸν ὑπάρχον</foreign>), by means of plane considerations (<foreign xml:lang="grc">διὰ τῶν ἐπιπέδων</foreign>) but failed; and we know that Hippias of Elis invented, about 420 B.C., a transcendental curve which was capable of being used for two purposes, the trisection of an angle, and the quadrature of a circle<!-- Original: footnote * --><fn>Proclus (ed. Friedlein), p. 272.</fn>. This curve came to be called the Quadratrix<!-- Original: footnote † --><fn>The character of the curve may be described as follows. Suppose there are two rectangular axes <m>Oy</m>, <m>Ox</m> and that a straight line <m>OP</m> of a certain length (<m>a</m>) revolves uniformly from a position along <m>Oy</m> to a position along <m>Ox</m>, while a straight line remaining always parallel to <m>Ox</m> and passing through <m>P</m> in its original position also moves uniformly and reaches <m>Ox</m> in the same time as the moving radius <m>OP</m>. The point of intersection of this line and <m>OP</m> describes the Quadratrix, which may therefore be represented by the equation<!-- Original: the equation is displayed on its own line; PreTeXt allows no display in a footnote --> <m>y/a = 2\theta/\pi</m>.</fn>, but, as Deinostratus, a brother of Menaechmus, was apparently the first to apply the curve to the quadrature of the circle<!-- Original: footnote ‡ --><fn>Pappus IV. pp. 250<mdash/>2.</fn>, we may no doubt conclude that it was originally intended for the purpose of trisecting
+        <!-- page cxxxvii (PDF 141) -->
+        an angle. Seeing therefore that the Greek geometers had used their best efforts to solve this problem before the invention of conics, it may easily be that they had succeeded in reducing it to the geometrical equivalent of a cubic equation. They would not have been unequal to effecting this reduction by means of the figure of the <foreign xml:lang="grc">νεῦσις</foreign> given above on p. cxii.<!-- XREF: page cxii (PDF 116), ch5, the figure of the rectangle ADBC and the line BEF used for trisecting an angle (ch5-figure-7) --> with a few lines added. The proof would of course be the equivalent of eliminating <m>x</m> between the two equations
+        <md>
+            <!-- Original: (α) -->
+            <mrow xml:id="ch6-eq-alpha">\left.\begin{gathered} xy = ab \\ (x - a)^2 + (y - b)^2 = 4 (a^2 + b^2) \end{gathered}\right\} \tag{\alpha}</mrow>
+        </md>
+        where <m>x = DF</m>, <m>y = FP = EC</m>, <m>a = DA</m>, <m>b = DB</m>.
+        The second equation gives
+        <md>
+            <mrow>(x + a)(x - 3a) = (y + b)(3b - y).</mrow>
+        </md>
+        From the first equation it is easily seen that
+        <md>
+            <mrow>(x + a) : (y + b) = a : y,</mrow>
+            <intertext>and that</intertext>
+            <mrow>(x - 3a)\, y = a (b - 3y);</mrow>
+            <intertext>we have therefore</intertext>
+            <!-- Original: (β) -->
+            <mrow xml:id="ch6-eq-beta">a^2 (b - 3y) = y^2 (3b - y) \tag{\beta}</mrow>
+            <intertext>[or</intertext>
+            <mrow>y^3 - 3by^2 - 3a^2 y + a^2 b = 0].</mrow>
+        </md>
+        If then the trisection of an angle had been reduced to the geometrical equivalent of this cubic equation, it would be natural for the Greeks to speak of it as a <em>solid problem</em>. In this respect it would be seen to be similar in character to the simpler problem of the duplication of the cube or the equivalent of a pure cubic equation; and it would be natural to see whether the transformation of volumes would enable the mixed cubic to be reduced to the form of the pure cubic, in the same way as the transformation of areas enabled the mixed quadratic to be reduced to the pure quadratic. The reduction to the pure cubic would soon be seen to be impossible, and the stereometric line of investigation would prove unfruitful and be abandoned accordingly.
+    </p>
+
+    <p>
+        The two problems of the duplication of the cube and the trisection of an angle, leading in one case to a pure cubic equation and in the other to a mixed cubic, are then the only problems leading to cubic equations which we can be certain that the Greeks had occupied themselves with up to the time of the discovery of the conic sections. Menaechmus, who discovered these, showed that they could be successfully used for finding the two mean proportionals and therefore for solving the pure cubic equation, and the
+        <!-- page cxxxviii (PDF 142) -->
+        next question is whether it had been proved before the date of Aristaeus' <pubtitle>Solid Loci</pubtitle> that the trisection of an angle could be effected by means of the same conics, either in the form of the <foreign xml:lang="grc">νεῦσις</foreign> above described directly and without the reduction to a cubic equation, or in the form of the subsidiary cubic <xref ref="ch6-eq-beta" text="custom">(<m>\beta</m>)</xref>. Now (1) the solution of the cubic would be somewhat difficult in the days when conics were still a new thing. The solution of the equation <xref ref="ch6-eq-beta" text="custom">(<m>\beta</m>)</xref> as such would involve the drawing of the conics which we should represent by the equations
+        <md>
+            <mrow>xy = a^2,</mrow>
+            <mrow>bx = 3a^2 + 3by - y^2,</mrow>
+        </md>
+        and the construction would be decidedly more difficult than that used by Archimedes in connexion with his cubic, which only requires the construction of the conics
+        <md>
+            <mrow>x^2 = \frac{b^2}{a}\, y,</mrow>
+            <mrow>(a - x)\, y = ac;</mrow>
+        </md>
+        hence we can hardly assume that the trisection of an angle in the form of the subsidiary <em>cubic equation</em> was solved by means of conics before 320 B.C. (2) The angle may have been trisected by means of conics in the sense that the <foreign xml:lang="grc">νεῦσις</foreign> referred to was effected by drawing the curves <xref ref="ch6-eq-alpha" text="custom">(<m>\alpha</m>)</xref>, i.e. a rectangular hyperbola and a circle. This could easily have been done before the date of Aristaeus; but if the assignment of the name <sq>solid loci</sq> to conics had in view their applicability to the direct solution of the problem in this manner without any reference to the cubic equation, or simply because the problem had been before proved to be <sq>solid</sq> by means of the reduction to that cubic, then there does not appear to be any reason why the Quadratrix, which had been used for the same purpose, should not <em>at the time</em> have been also regarded as a <sq>solid locus,</sq> in which case <em>Aristaeus</em> could hardly have appropriated the latter term, in his work, to conics alone. (3) The only remaining alternative consistent with Zeuthen's view of the origin of the name <sq>solid locus</sq> appears to be to suppose that conics were so called simply because they gave a means of solving <em>one</em> <sq>solid problem,</sq> viz. the doubling of the cube, and not a problem of the more general character corresponding to a mixed cubic equation, in which case the justification for the general name <sq>solid locus</sq> could only be admitted on the assumption that it was adopted at a time
+        <!-- page cxxxix (PDF 143) -->
+        when the Greeks were still hoping to be able to reduce the general cubic equation to the pure form. I think however that the traditional explanation of the term is more natural than this would be. Conics were the first curves of general interest for the description of which recourse to solid figures was necessary as distinct from the ordinary construction of plane figures in a plane<!-- Original: footnote * --><fn>It is true that Archytas' solution of the problem of the two mean proportionals used a curve of double curvature drawn on a cylinder; but this was not such a curve as was likely to be investigated for itself or even to be regarded as a <em>locus</em>, strictly speaking; hence the solid origin of this isolated curve would not be likely to suggest objections to the appropriation of the term <sq>solid locus</sq> to conics.</fn>; hence the use of the term <sq>solid locus</sq> for conics on the mere ground of their solid origin would be a natural way of describing the new class of curves in the first instance, and the term would be likely to remain in use, even when the solid origin was no longer thought of, just as the individual conics continued to be called <q>sections of a right-angled, obtuse-angled, and acute-angled</q> cone respectively.
+    </p>
+
+    <p>
+        While therefore, as I have said, the two problems mentioned <em>might</em> naturally have been called <sq>solid problems</sq> before the discovery of <sq>solid loci,</sq> I do not think there is sufficient evidence to show that <sq>solid problem</sq> was then or later a <em>technical term</em> for a problem capable of reduction to a cubic equation in the sense of implying that the geometrical equivalent of the general cubic equation was investigated for its own sake, independently of its applications, and that it ever occupied such a recognised position in Greek geometry that a problem would be considered solved so soon as it was reduced to a cubic equation. If this had been so, and if the technical term for such a cubic was <sq>solid problem,</sq> I find it hard to see how Archimedes could have failed to imply something of the kind when arriving at his cubic equation. Instead of this, his words rather suggest that he had attacked it as <foreign xml:lang="la"><em>res integra</em></foreign>. Again, if the general cubic had been regarded over any length of time as a problem of independent interest which was solved by means of the intersections of conics, the fact could hardly have been unknown to Nicoteles who is mentioned in the preface to Book IV. of the <pubtitle>Conics</pubtitle> of Apollonius as having had a controversy with Conon respecting the investigations in which the latter discussed the maximum number of points of intersection between two conics. Now Nicoteles is stated by Apollonius to have maintained that no use
+        <!-- page cxl (PDF 144) -->
+        could be made of the discoveries of Conon for <foreign xml:lang="grc">διορισμοί</foreign>; but it seems incredible that Nicoteles could have made such a statement, even for controversial purposes, if cubic equations then formed a recognised class of problems for the discussion of which the intersections of conics were necessarily all-important.
+    </p>
+
+    <p>
+        I think therefore that the positive evidence available will not justify us in accepting the conclusions of Zeuthen except to the following extent.
+    </p>
+
+    <p>
+        1. Pappus' explanation of the meaning of the term <sq>plane problem</sq> (<foreign xml:lang="grc">ἐπίπεδον πρόβλημα</foreign>) as used by the ancients can hardly be right. Pappus says, namely, that <q>problems which can be solved by means of the straight line and circle <em>may properly be called</em> plane (<foreign xml:lang="grc">λέγοιτ' ἂν εἰκότως ἐπίπεδα</foreign>); for the lines by means of which such problems are solved have their origin in a plane.</q> The words <q>may properly be called</q> suggest that, so far as plane problems were concerned, Pappus was not giving the ancient definition of them, but his own inference as to why they were called <sq>plane.</sq> The true significance of the term is no doubt, as Zeuthen says, not that straight lines and circles have their origin in a plane (which would be equally true of some other curves), but that the problems in question admitted of solution by the ordinary plane methods of transformation of areas, manipulation of simple equations between areas, and in particular the application of areas. In other words, plane problems were those which, if expressed algebraically, depend on equations of a degree not higher than the second.
+    </p>
+
+    <p>
+        2. When further problems were attacked which proved to be beyond the scope of the plane methods referred to, it would be found that some of such problems, in particular the duplication of the cube and the trisection of an angle, were reducible to simple equations between <em>volumes</em> instead of equations between areas; and it is quite possible that, following the analogy of the distinction existing in nature between plane figures and solid figures (an analogy which was also followed in the distinction between <em>numbers</em> as <sq>plane</sq> and <sq>solid</sq> expressly drawn by Euclid), the Greeks applied the term <sq>solid problem</sq> to such a problem as they could reduce to an equation between volumes, as distinct from a <sq>plane problem</sq> reducible to a simple equation between areas.
+    </p>
+
+    <p>
+        3. The first <sq>solid problem</sq> in this sense which they succeeded
+        <!-- page cxli (PDF 145) -->
+        in solving was the multiplication of the cube, corresponding to the solution of a pure cubic equation in algebra, and it was found that this could be effected by means of curves obtained by making plane sections of a solid figure, namely the cone. Thus curves having a solid origin were found to solve one particular solid problem, which could not but seem an appropriate result; and hence the conic, as being the simplest curve so connected with a solid problem, was considered to be properly termed a <sq>solid locus,</sq> whether because of its application or (more probably) because of its origin.
+    </p>
+
+    <p>
+        4. Further investigation showed that the general cubic equation could not be reduced, by means of stereometric methods, to the simpler form, the pure cubic; and it was found necessary to try the method of conics directly either (1) upon the derivative cubic equation or (2) upon the original problem which led to it. In practice, as e.g. in the case of the trisection of an angle, it was found that the cubic was often more difficult to solve in that manner than the original problem was. Hence the reduction of it to a cubic was dropped as an unnecessary complication, and the geometrical equivalent of a cubic equation stated as an independent problem never obtained a permanent footing as the <sq>solid problem</sq> <foreign xml:lang="fr"><em>par excellence</em></foreign>.
+    </p>
+
+    <p>
+        5. It followed that solution by conics came to be regarded as the criterion for distinguishing a certain class of problem, and, as conics had retained their old name of <sq>solid loci,</sq> the corresponding term <sq>solid problem</sq><!-- the d of "solid" is broken on the page --> came to be used in the wider sense in which Pappus interprets it, according to which it includes a problem depending on a biquadratic as well as a problem reducible to a cubic equation.
+    </p>
+
+    <p>
+        6. The terms <sq>linear problem</sq> and <sq>linear locus</sq> were then invented on the analogy of the other terms to describe respectively a problem which could not be solved by means of straight lines, circles, or conics, and a curve which could be used for solving such a problem, as explained by Pappus.
     </p>
 </chapter>
