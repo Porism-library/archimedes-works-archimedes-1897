@@ -364,7 +364,7 @@
     </figure>
 
     <p>
-        Draw <m>KG</m> parallel to <m>OD</m>, and let <m>G</m> be the middle point of the portion of <m>KG</m> intercepted within the trapezium. Then <m>G</m> is the centre of gravity of the trapezium [<xref ref="equilibrium-planes-1" text="custom"><pubtitle>On the equilibrium of planes</pubtitle>, I. 15</xref>]<!-- XREF: On the equilibrium of planes I, Prop. 15 (entry equilibrium-planes-1) -->.
+        Draw <m>KG</m> parallel to <m>OD</m>, and let <m>G</m> be the middle point of the portion of <m>KG</m> intercepted within the trapezium. Then <m>G</m> is the centre of gravity of the trapezium [<xref ref="equilibrium-planes-1-prop-15" text="custom"><pubtitle>On the equilibrium of planes</pubtitle>, I. 15</xref>].
     </p>
     <p>
         Thus we may suppose the trapezium suspended from <m>K</m>, and the equilibrium will remain undisturbed.
@@ -863,7 +863,7 @@
         <image source="quadrature-parabola-figure-16" width="28%">
             <description>
                 <p>
-                    The segment of a parabola on the chord Qq with vertex P and the diameter PV. The diameter through R meets PQ at Y and QV at M; the ordinate RW meets PV at W and is produced to meet the curve again at r, and the line through r parallel to Qq meets Qq at m. The triangles PQq, PRQ and Prq and the line PM are drawn.
+                    The segment of a parabola on the chord Qq with vertex P and the diameter PV. The diameter through R meets PQ at Y and QV at M; the ordinate RW meets PV at W and is produced to meet the curve again at r, and the diameter through r (parallel to PV) meets Qq at m. The triangles PQq, PRQ and Prq and the line PM are drawn.
                 </p>
             </description>
         </image>
