@@ -1,7 +1,1012 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: BOOK OF LEMMAS. -->
 <chapter xml:id="book-of-lemmas" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Book of lemmas</title>
+
+    <!-- page 301 (PDF 493) -->
+    <!-- Original: Proposition 1 -->
+    <proposition xml:id="book-of-lemmas-prop-1">
+        <statement>
+            <p>
+                If two circles touch at <m>A</m>, and if <m>BD</m>, <m>EF</m> be parallel diameters in them, <m>ADF</m> is a straight line.
+            </p>
+        </statement>
+    </proposition>
+
     <p>
-        Not yet transcribed (printed pages 301-318).
+        [The proof in the text only applies to the particular case where the diameters are perpendicular to the radius to the point of contact, but it is easily adapted to the more general case by one small change only.]
+    </p>
+
+    <p>
+        Let <m>O</m>, <m>C</m> be the centres of the circles, and let <m>OC</m> be joined and produced to <m>A</m>. Draw <m>DH</m> parallel to <m>AO</m> meeting <m>OF</m> in <m>H</m>.
+    </p>
+
+    <figure xml:id="book-of-lemmas-fig-1">
+        <caption/>
+        <image source="book-of-lemmas-figure-1" width="45%">
+            <description>
+                <p>Two circles touching internally at the point <m>A</m> at the top. The smaller circle has centre <m>C</m> and diameter <m>BD</m>; the larger has centre <m>O</m> below <m>C</m> on the line <m>AO</m>, and diameter <m>EF</m> parallel to <m>BD</m>. <m>A</m> is joined to <m>D</m> and on to <m>F</m> in one straight line; <m>DH</m> is drawn parallel to <m>AO</m> to meet <m>OF</m> in <m>H</m>. A dotted line joins <m>A</m> to <m>B</m> and <m>E</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then, since
+        <md>
+            <mrow>OH = CD = CA,</mrow>
+        </md>
+        and
+        <md>
+            <mrow>OF = OA,</mrow>
+        </md>
+        we have, by subtraction,
+        <md>
+            <mrow>HF = CO = DH.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>\angle HDF = \angle HFD.</mrow>
+        </md>
+    </p>
+
+    <!-- page 302 (PDF 494) -->
+    <p>
+        Thus both the triangles <m>CAD</m>, <m>HDF</m> are isosceles, and the third angles <m>ACD</m>, <m>DHF</m> in each are equal. Therefore the equal angles in each are equal to one another, and
+        <md>
+            <mrow>\angle ADC = \angle DFH.</mrow>
+        </md>
+        Add to each the angle <m>CDF</m>, and it follows that
+        <md>
+            <mrow>\angle ADC + \angle CDF \amp = \angle CDF + \angle DFH</mrow>
+            <mrow>\amp = (\text{two right angles}).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Hence <m>ADF</m> is a straight line.
+    </p>
+
+    <p>
+        The same proof applies if the circles touch externally<!-- Original: footnote * --><fn>Pappus assumes the result of this proposition in connexion with the <foreign xml:lang="grc">ἄρβηλος</foreign> (p. 214, ed. Hultsch), and he proves it for the case where the circles touch externally (p. 840).</fn>.
+    </p>
+
+    <!-- Original: Proposition 2 -->
+    <proposition xml:id="book-of-lemmas-prop-2">
+        <statement>
+            <p>
+                Let <m>AB</m> be the diameter of a semicircle, and let the tangents to it at <m>B</m> and at any other point <m>D</m> on it meet in <m>T</m>. If now <m>DE</m> be drawn perpendicular to <m>AB</m>, and if <m>AT</m>, <m>DE</m> meet in <m>F</m>,
+                <md>
+                    <mrow>DF = FE.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Produce <m>AD</m> to meet <m>BT</m> produced in <m>H</m>. Then the angle <m>ADB</m> in the semicircle is right; therefore the angle <m>BDH</m> is also right. And <m>TB</m>, <m>TD</m> are equal.
+    </p>
+
+    <figure xml:id="book-of-lemmas-fig-2">
+        <caption/>
+        <image source="book-of-lemmas-figure-2" width="46%">
+            <description>
+                <p>A semicircle on the diameter <m>AB</m>, with <m>D</m> a point on the arc. The tangent at <m>B</m> rises vertically through <m>T</m> to <m>H</m>, where <m>AD</m> produced meets it; <m>TD</m> is the tangent at <m>D</m>. <m>DE</m> is drawn perpendicular to <m>AB</m>, and <m>AT</m> crosses it at <m>F</m>. <m>D</m> is also joined to <m>B</m>, and an arc of the semicircle on <m>BH</m> passes through <m>D</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Therefore <m>T</m> is the centre of the semicircle on <m>BH</m> as diameter, which passes through <m>D</m>.
+    </p>
+
+    <p>
+        Hence
+        <md>
+            <mrow>HT = TB.</mrow>
+        </md>
+        And, since <m>DE</m>, <m>HB</m> are parallel, it follows that <m>DF = FE</m>.
+    </p>
+
+    <!-- page 303 (PDF 495) -->
+    <!-- Original: Proposition 3 -->
+    <proposition xml:id="book-of-lemmas-prop-3">
+        <statement>
+            <p>
+                Let <m>P</m> be any point on a segment of a circle whose base is <m>AB</m>, and let <m>PN</m> be perpendicular to <m>AB</m>. Take <m>D</m> on <m>AB</m> so that <m>AN = ND</m>. If now <m>PQ</m> be an arc equal to the arc <m>PA</m>, and <m>BQ</m> be joined,
+                <!-- The next words are set on a line of their own, centred. -->
+                <m>BQ</m>, <m>BD</m> shall be equal<!-- Original: footnote * --><fn>The segment in the figure of the MS. appears to have been a semicircle, though the proposition is equally true of any segment. But the case where the segment is a semicircle brings the proposition into close connexion with a proposition in Ptolemy's <pubtitle><foreign xml:lang="grc">μεγάλη σύνταξις</foreign></pubtitle>, I. 9 (p. 31, ed. Halma; cf. the reproduction in Cantor's <pubtitle>Gesch. d. Mathematik</pubtitle>, I. (1894), p. 389). Ptolemy's object is to connect by an equation the lengths of the chord of an arc and the chord of half the arc. Substantially his procedure is as follows. Suppose <m>AP</m>, <m>PQ</m> to be equal arcs, <m>AB</m> the diameter through <m>A</m>; and let <m>AP</m>, <m>PQ</m>, <m>AQ</m>, <m>PB</m>, <m>QB</m> be joined. Measure <m>BD</m> along <m>BA</m> equal to <m>BQ</m>. The perpendicular <m>PN</m> is now drawn, and it is proved that <m>PA = PD</m>, and <m>AN = ND</m>. Then <!-- displayed in the original --><m>AN = \frac{1}{2}(BA - BD) = \frac{1}{2}(BA - BQ) = \frac{1}{2}\left(BA - \sqrt{BA^2 - AQ^2}\right).</m> And, by similar triangles, <!-- displayed in the original --><m>AN : AP = AP : AB.</m> Therefore <!-- displayed in the original, two lines --><m>AP^2 = AB \cdot AN = \frac{1}{2}\left(AB - \sqrt{AB^2 - AQ^2}\right) \cdot AB.</m> <!-- new paragraph in the original -->This gives <m>AP</m> in terms of <m>AQ</m> and the known diameter <m>AB</m>. If we divide by <m>AB^2</m> throughout, it is seen at once that the proposition gives a geometrical proof of the formula <!-- displayed in the original --><m>\sin^2 \frac{\alpha}{2} = \frac{1}{2}(1 - \cos \alpha).</m> <!-- new paragraph in the original -->The case where the segment is a semicircle recalls also the method used by Archimedes at the beginning of the second part of Prop. 3 of the <xref ref="measurement-circle" text="custom">Measurement of a circle</xref><!-- XREF: Measurement of a circle, Prop. 3, second part (entry measurement-circle) -->. It is there proved that, in the figure above, <!-- displayed in the original --><m>AB + BQ : AQ = BP : PA,</m> or, if we divide the first two terms of the proposition by <m>AB</m>, <!-- displayed in the original --><m>(1 + \cos \alpha)/\sin \alpha = \cot \frac{\alpha}{2}.</m></fn>.
+            </p>
+        </statement>
+    </proposition>
+
+    <figure xml:id="book-of-lemmas-fig-3">
+        <caption/>
+        <image source="book-of-lemmas-figure-3" width="54%">
+            <description>
+                <p>A segment of a circle on the base <m>AB</m>, with points <m>P</m> and <m>Q</m> on its arc, <m>P</m> nearer to <m>A</m>. <m>PN</m> is perpendicular to <m>AB</m>, and <m>D</m> lies on <m>AB</m> beyond <m>N</m>. Solid lines join <m>PA</m>, <m>PQ</m>, <m>PD</m>, <m>DQ</m>, <m>QB</m>; dotted lines join <m>A</m> to <m>Q</m> and <m>P</m> to <m>B</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Join <m>PA</m>, <m>PQ</m>, <m>PD</m>, <m>DQ</m>.
+    </p>
+
+    <!-- page 304 (PDF 496) -->
+    <p>
+        Then, since the arcs <m>PA</m>, <m>PQ</m> are equal,
+        <md>
+            <mrow>PA = PQ.</mrow>
+        </md>
+    </p>
+
+    <p>
+        But, since <m>AN = ND</m>, and the angles at <m>N</m> are right,
+        <md>
+            <mrow>PA = PD.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>PQ = PD,</mrow>
+        </md>
+        and
+        <md>
+            <mrow>\angle PQD = \angle PDQ.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Now, since <m>A</m>, <m>P</m>, <m>Q</m>, <m>B</m> are concyclic,
+        <md>
+            <mrow>\angle PAD + \angle PQB = (\text{two right angles}),</mrow>
+        </md>
+        whence
+        <md>
+            <mrow>\angle PDA + \angle PQB \amp = (\text{two right angles})</mrow>
+            <mrow>\amp = \angle PDA + \angle PDB.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>\angle PQB = \angle PDB;</mrow>
+        </md>
+        and, since the parts, the angles <m>PQD</m>, <m>PDQ</m>, are equal,
+        <md>
+            <mrow>\angle BQD = \angle BDQ,</mrow>
+        </md>
+        and
+        <md>
+            <mrow>BQ = BD.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 4 -->
+    <proposition xml:id="book-of-lemmas-prop-4">
+        <statement>
+            <p>
+                If <m>AB</m> be the diameter of a semicircle and <m>N</m> any point on <m>AB</m>, and if semicircles be described within the first semicircle and having <m>AN</m>, <m>BN</m> as diameters respectively, the figure included between the circumferences of the three semicircles is <lq/>what Archimedes called an <foreign xml:lang="grc">ἄρβηλος</foreign><!-- Original: footnote * --><fn><foreign xml:lang="grc">ἄρβηλος</foreign> is literally <sq>a shoemaker's knife.</sq> Cf. note attached to the remarks on the <pubtitle>Liber Assumptorum</pubtitle> in the Introduction, <xref ref="ch2" text="custom">Chapter II</xref><!-- XREF: Introduction, Chapter II, the note attached to the remarks on the Liber Assumptorum (entry ch2) -->.</fn><rq/>; and its area is equal to the circle on <m>PN</m> as diameter, where <m>PN</m> is perpendicular to <m>AB</m> and meets the original semicircle in <m>P</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For
+        <md>
+            <mrow>AB^2 \amp = AN^2 + NB^2 + 2AN \cdot NB</mrow>
+            <mrow>\amp = AN^2 + NB^2 + 2PN^2.</mrow>
+        </md>
+        But circles (or semicircles) are to one another as the squares of their radii (or diameters).
+    </p>
+
+    <!-- page 305 (PDF 497) -->
+    <p>
+        Hence
+        <md>
+            <mrow>(\text{semicircle on } AB) \amp = (\text{sum of semicircles on } AN, NB)</mrow>
+            <mrow>\amp \quad + 2\,(\text{semicircle on } PN).</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="book-of-lemmas-fig-4">
+        <caption/>
+        <image source="book-of-lemmas-figure-4" width="71%">
+            <description>
+                <p>The arbelos: a semicircle on the diameter <m>AB</m>, with <m>N</m> a point on <m>AB</m> and two smaller semicircles on <m>AN</m> and <m>NB</m> drawn inside it. <m>NP</m> is perpendicular to <m>AB</m>, meeting the large semicircle at <m>P</m>, and the full circle on <m>PN</m> as diameter is drawn, crossing the two small semicircles.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        That is, the circle on <m>PN</m> as diameter is equal to the difference between the semicircle on <m>AB</m> and the sum of the semicircles on <m>AN</m>, <m>NB</m>, i.e. is equal to the area of the <foreign xml:lang="grc">ἄρβηλος</foreign>.
+    </p>
+
+    <!-- Original: Proposition 5 -->
+    <proposition xml:id="book-of-lemmas-prop-5">
+        <statement>
+            <p>
+                Let <m>AB</m> be the diameter of a semicircle, <m>C</m> any point on <m>AB</m>, and <m>CD</m> perpendicular to it, and let semicircles be described within the first semicircle and having <m>AC</m>, <m>CB</m> as diameters. Then, if two circles be drawn touching <m>CD</m> on different sides and each touching two of the semicircles, the circles so drawn will be equal.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let one of the circles touch <m>CD</m> at <m>E</m>, the semicircle on <m>AB</m> in <m>F</m>, and the semicircle on <m>AC</m> in <m>G</m>.
+    </p>
+
+    <p>
+        Draw the diameter <m>EH</m> of the circle, which will accordingly be perpendicular to <m>CD</m> and therefore parallel to <m>AB</m>.
+    </p>
+
+    <p>
+        Join <m>FH</m>, <m>HA</m>, and <m>FE</m>, <m>EB</m>. Then, by <xref ref="book-of-lemmas-prop-1" text="custom">Prop. 1</xref>, <m>FHA</m>, <m>FEB</m> are both straight lines, since <m>EH</m>, <m>AB</m> are parallel.
+    </p>
+
+    <p>
+        For the same reason <m>AGE</m>, <m>CGH</m> are straight lines.
+    </p>
+
+    <p>
+        Let <m>AF</m> produced meet <m>CD</m> in <m>D</m>, and let <m>AE</m> produced meet the outer semicircle in <m>I</m>. Join <m>BI</m>, <m>ID</m>.
+    </p>
+
+    <!-- page 306 (PDF 498) -->
+    <p>
+        Then, since the angles <m>AFB</m>, <m>ACD</m> are right, the straight lines <m>AD</m>, <m>AB</m> are such that the perpendiculars on each from the extremity of the other meet in the point <m>E</m>. Therefore, by the properties of triangles, <m>AE</m> is perpendicular to the line joining <m>B</m> to <m>D</m>.
+    </p>
+
+    <figure xml:id="book-of-lemmas-fig-5">
+        <caption/>
+        <image source="book-of-lemmas-figure-5" width="81%">
+            <description>
+                <p>A semicircle on <m>AB</m>, with <m>C</m> on <m>AB</m> and smaller semicircles on <m>AC</m> and <m>CB</m>. The perpendicular to <m>AB</m> at <m>C</m> rises to <m>D</m> above the large semicircle. On its left a circle touches it at <m>E</m>, touches the large semicircle at <m>F</m> and the semicircle on <m>AC</m> at <m>G</m>; its diameter <m>HE</m> is parallel to <m>AB</m>. On its right a second circle touches the perpendicular and the semicircles on <m>AB</m> and <m>CB</m>. Straight lines join <m>A</m> through <m>H</m> to <m>F</m> and on to <m>D</m>, <m>A</m> through <m>G</m> and <m>E</m> to <m>I</m> on the large semicircle, <m>D</m> through <m>I</m> to <m>B</m>, <m>F</m> through <m>E</m> to <m>B</m>, and <m>C</m> through <m>G</m> to <m>H</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        But <m>AE</m> is perpendicular to <m>BI</m>.
+    </p>
+
+    <p>
+        Therefore <m>BID</m> is a straight line.
+    </p>
+
+    <p>
+        Now, since the angles at <m>G</m>, <m>I</m> are right, <m>CH</m> is parallel to <m>BD</m>.
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>AB : BC \amp = AD : DH</mrow>
+            <mrow>\amp = AC : HE,</mrow>
+        </md>
+        so that
+        <md>
+            <mrow>AC \cdot CB = AB \cdot HE.</mrow>
+        </md>
+        In like manner, if <m>d</m> is the diameter of the other circle, we can prove that
+        <md>
+            <mrow>AC \cdot CB = AB \cdot d.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore <m>d = HE</m>, and the circles are equal<!-- Original: footnote * --><fn>The property upon which this result depends, viz. that <!-- displayed in the original --><m>AB : BC = AC : HE,</m> appears as an intermediate step in a proposition of Pappus (p. 230, ed. Hultsch) which proves that, in the figure above, <!-- displayed in the original --><m>AB : BC = CE^2 : HE^2.</m> <!-- new paragraph in the original -->The truth of the latter proposition is easily seen. For, since the angle <m>CEH</m> is a right angle, and <m>EG</m> is perpendicular to <m>CH</m>, <!-- displayed in the original, two lines --><m>CE^2 : EH^2 = CG : GH = AC : HE.</m></fn>.
+    </p>
+
+    <!-- page 307 (PDF 499) -->
+    <p>
+        [As pointed out by an Arabian Scholiast Alkauhi, this proposition may be stated more generally. If, instead of one point <m>C</m> on <m>AB</m>, we have two points <m>C</m>, <m>D</m>, and semicircles be described on <m>AC</m>, <m>BD</m> as diameters, and if, instead of the perpendicular to <m>AB</m> through <m>C</m>, we take the radical axis of the two semicircles, then the circles described on different sides of the radical axis and each touching it as well as two of the semicircles are equal. The proof is similar and presents no difficulty.]
+    </p>
+
+    <!-- Original: Proposition 6 -->
+    <proposition xml:id="book-of-lemmas-prop-6">
+        <statement>
+            <p>
+                Let <m>AB</m>, the diameter of a semicircle, be divided at <m>C</m> so that <m>AC = \frac{3}{2} CB</m> [or in any ratio]. Describe semicircles within the first semicircle and on <m>AC</m>, <m>CB</m> as diameters, and suppose a circle drawn touching all three semicircles. If <m>GH</m> be the diameter of this circle, to find the relation between <m>GH</m> and <m>AB</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>GH</m> be that diameter of the circle which is parallel to <m>AB</m>, and let the circle touch the semicircles on <m>AB</m>, <m>AC</m>, <m>CB</m> in <m>D</m>, <m>E</m>, <m>F</m> respectively.
+    </p>
+
+    <p>
+        Join <m>AG</m>, <m>GD</m> and <m>BH</m>, <m>HD</m>. Then, by <xref ref="book-of-lemmas-prop-1" text="custom">Prop. 1</xref>, <m>AGD</m>, <m>BHD</m> are straight lines.
+    </p>
+
+    <figure xml:id="book-of-lemmas-fig-6">
+        <caption/>
+        <image source="book-of-lemmas-figure-6" width="71%">
+            <description>
+                <p>A semicircle on <m>AB</m>, with <m>C</m> on <m>AB</m> and smaller semicircles on <m>AC</m> and <m>CB</m>. A circle touches the large semicircle at <m>D</m>, the semicircle on <m>AC</m> at <m>E</m> and that on <m>CB</m> at <m>F</m>; its diameter <m>GH</m> is parallel to <m>AB</m>. Lines are drawn from <m>A</m> through <m>G</m> to <m>D</m> (crossing the semicircle on <m>AC</m> at <m>I</m>), from <m>B</m> through <m>H</m> to <m>D</m> (crossing the semicircle on <m>CB</m> at <m>K</m>), and <m>AH</m>, <m>BG</m>, <m>CG</m>, <m>CH</m>, <m>CI</m>, <m>CK</m>. Perpendiculars from <m>G</m> and <m>H</m> meet <m>AB</m> at <m>N</m> and <m>P</m>, passing through <m>L</m> and <m>M</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        For a like reason <m>AEH</m>, <m>BFG</m> are straight lines, as also are <m>CEG</m>, <m>CFH</m>.
+    </p>
+
+    <p>
+        Let <m>AD</m> meet the semicircle on <m>AC</m> in <m>I</m>, and let <m>BD</m> meet the semicircle on <m>CB</m> in <m>K</m>. Join <m>CI</m>, <m>CK</m> meeting <m>AE</m>, <m>BF</m>
+        <!-- page 308 (PDF 500) -->
+        respectively in <m>L</m>, <m>M</m>, and let <m>GL</m>, <m>HM</m> produced meet <m>AB</m> in <m>N</m>, <m>P</m> respectively.
+    </p>
+
+    <p>
+        Now, in the triangle <m>AGC</m>, the perpendiculars from <m>A</m>, <m>C</m> on the opposite sides meet in <m>L</m>. Therefore, by the properties of triangles, <m>GLN</m> is perpendicular to <m>AC</m>.
+    </p>
+
+    <p>
+        Similarly <m>HMP</m> is perpendicular to <m>CB</m>.
+    </p>
+
+    <p>
+        Again, since the angles at <m>I</m>, <m>K</m>, <m>D</m> are right, <m>CK</m> is parallel to <m>AD</m>, and <m>CI</m> to <m>BD</m>.
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>AC : CB \amp = AL : LH</mrow>
+            <mrow>\amp = AN : NP,</mrow>
+        </md>
+        and
+        <md>
+            <mrow>BC : CA \amp = BM : MG</mrow>
+            <mrow>\amp = BP : PN.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Hence
+        <md>
+            <mrow>AN : NP = NP : PB,</mrow>
+        </md>
+        or <m>AN</m>, <m>NP</m>, <m>PB</m> are in continued proportion<!-- Original: footnote * --><fn>This same property appears incidentally in Pappus (p. 226) as an intermediate step in the proof of the <q>ancient proposition</q> alluded to below.</fn>.
+    </p>
+
+    <p>
+        Now, in the case where <m>AC = \frac{3}{2} CB</m>,
+        <md>
+            <mrow>AN = \frac{3}{2} NP = \frac{9}{4} PB,</mrow>
+        </md>
+        whence
+        <md>
+            <mrow>BP : PN : NA : AB = 4 : 6 : 9 : 19.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>GH = NP = \frac{6}{19} AB.</mrow>
+        </md>
+    </p>
+
+    <p>
+        And similarly <m>GH</m> can be found when <m>AC : CB</m> is equal to any other given ratio<!-- Original: footnote † --><fn>In general, if <m>AC : CB = \lambda : 1</m>, we have <!-- displayed in the original --><m>BP : PN : NA : AB = 1 : \lambda : \lambda^2 : (1 + \lambda + \lambda^2),</m> and <!-- displayed in the original --><m>GH : AB = \lambda : (1 + \lambda + \lambda^2).</m> <!-- new paragraph in the original -->It may be interesting to add the enunciation of the <q>ancient proposition</q> stated by Pappus (p. 208) and proved by him after several auxiliary lemmas. <!-- The footnote's figure is printed here; it is the figure that follows this paragraph (book-of-lemmas-fig-7). --><!-- footnote continues at the foot of page 309 (PDF 501) -->Let an <foreign xml:lang="grc">ἄρβηλος</foreign> be formed by three semicircles on <m>AB</m>, <m>AC</m>, <m>CB</m> as diameters, and let a series of circles be described, the first of which touches all three semicircles, while the second touches the first and two of the semicircles forming one end of the <foreign xml:lang="grc">ἄρβηλος</foreign>, the third touches the second and the same two semicircles, and so on. Let the diameters of the successive circles be <m>d_1, d_2, d_3, \ldots</m> their centres <m>O_1, O_2, O_3, \ldots</m> and <m>O_1N_1, O_2N_2, O_3N_3, \ldots</m> the perpendiculars from the centres on <m>AB</m>. Then it is to be proved that <!-- displayed in the original, one line each, with a row of dots before the last --><m>O_1N_1 = d_1,</m> <m>O_2N_2 = 2d_2,</m> <m>O_3N_3 = 3d_3,</m> <m>\ldots\ldots\ldots</m> <m>O_nN_n = nd_n.</m></fn>.
+    </p>
+
+    <!-- This figure belongs to footnote † of page 308 (PDF 500), after its words "after several auxiliary lemmas." -->
+    <figure xml:id="book-of-lemmas-fig-7">
+        <caption/>
+        <image source="book-of-lemmas-figure-7" width="66%">
+            <description>
+                <p>A chain of circles in the arbelos: the large semicircle on <m>AB</m> and smaller semicircles on <m>AC</m> and <m>CB</m>, with a sequence of circles, each touching the large semicircle and the semicircle on <m>AC</m>, the first touching also the semicircle on <m>CB</m> and each later one touching its predecessor. The circles shrink towards <m>A</m>. Their centres <m>O_1</m>, <m>O_2</m>, <m>O_3</m> are marked, with perpendiculars from them to <m>AB</m> meeting it at <m>N_1</m>, <m>N_2</m>, <m>N_3</m>; a fourth, unlabelled circle has its perpendicular too.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page 309 (PDF 501) -->
+    <!-- Original: Proposition 7 -->
+    <proposition xml:id="book-of-lemmas-prop-7">
+        <statement>
+            <p>
+                If circles be circumscribed about and inscribed in a square, the circumscribed circle is double of the inscribed circle.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For the ratio of the circumscribed to the inscribed circle is equal to that of the square on the diagonal to the square itself, i.e. to the ratio <m>2 : 1</m>.
+    </p>
+
+    <!-- Original: Proposition 8 -->
+    <proposition xml:id="book-of-lemmas-prop-8">
+        <statement>
+            <p>
+                If <m>AB</m> be any chord of a circle whose centre is <m>O</m>, and if <m>AB</m> be produced to <m>C</m> so that <m>BC</m> is equal to the radius; if further <m>CO</m> meet the circle in <m>D</m> and be produced to meet the circle a second time in <m>E</m>, the arc <m>AE</m> will be equal to three times the arc <m>BD</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <figure xml:id="book-of-lemmas-fig-8">
+        <caption/>
+        <image source="book-of-lemmas-figure-8" width="57%">
+            <description>
+                <p>A circle with centre <m>O</m>. The chord <m>AB</m> is produced beyond <m>B</m> to <m>C</m>, outside the circle. The line from <m>C</m> through <m>O</m> cuts the circle at <m>D</m> and again at <m>E</m>. The chord <m>EF</m> is drawn parallel to <m>AB</m>, and <m>O</m> is joined to <m>B</m> and to <m>F</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Draw the chord <m>EF</m> parallel to <m>AB</m>, and join <m>OB</m>, <m>OF</m>.
+    </p>
+
+    <!-- page 310 (PDF 502) -->
+    <p>
+        Then, since the angles <m>OEF</m>, <m>OFE</m> are equal,
+        <md>
+            <mrow>\angle COF \amp = 2\angle OEF</mrow>
+            <mrow>\amp = 2\angle BCO, \text{ by parallels,}</mrow>
+            <mrow>\amp = 2\angle BOD, \text{ since } BC = BO.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>\angle BOF = 3\angle BOD,</mrow>
+        </md>
+        so that the arc <m>BF</m> is equal to three times the arc <m>BD</m>.
+    </p>
+
+    <p>
+        Hence the arc <m>AE</m>, which is equal to the arc <m>BF</m>, is equal to three times the arc <m>BD</m><!-- Original: footnote * --><fn>This proposition gives a method of reducing the trisection of any angle, i.e. of any circular arc, to a problem of the kind known as <foreign xml:lang="grc">νεύσεις</foreign>. Suppose that <m>AE</m> is the arc to be trisected, and that <m>ED</m> is the diameter through <m>E</m> of the circle of which <m>AE</m> is an arc. In order then to find an arc equal to one-third of <m>AE</m>, we have only <em>to draw through <m>A</m> a line <m>ABC</m>, meeting the circle again in <m>B</m> and <m>ED</m> produced in <m>C</m>, such that <m>BC</m> is equal to the radius of the circle</em>. For a discussion of this and other <foreign xml:lang="grc">νεύσεις</foreign> see the Introduction, <xref ref="ch5" text="custom">Chapter V</xref>.</fn>.
+    </p>
+
+    <!-- Original: Proposition 9 -->
+    <proposition xml:id="book-of-lemmas-prop-9">
+        <statement>
+            <p>
+                If in a circle two chords <m>AB</m>, <m>CD</m> which do not pass through the centre intersect at right angles, then
+                <md>
+                    <mrow>(\text{arc } AD) + (\text{arc } CB) = (\text{arc } AC) + (\text{arc } DB).</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the chords intersect at <m>O</m>, and draw the diameter <m>EF</m> parallel to <m>AB</m> intersecting <m>CD</m> in <m>H</m>. <m>EF</m> will thus bisect <m>CD</m> at right angles in <m>H</m>, and
+        <md>
+            <mrow>(\text{arc } ED) = (\text{arc } EC).</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="book-of-lemmas-fig-9">
+        <caption/>
+        <image source="book-of-lemmas-figure-9" width="43%">
+            <description>
+                <p>A circle with two chords crossing at right angles at <m>O</m>: <m>AB</m>, roughly horizontal in the upper part of the circle, and <m>DC</m>, roughly vertical. The diameter <m>EF</m> is drawn parallel to <m>AB</m> and meets <m>DC</m> at <m>H</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Also <m>EDF</m>, <m>ECF</m> are semicircles, while
+        <md>
+            <mrow>(\text{arc } ED) = (\text{arc } EA) + (\text{arc } AD).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <!-- printed in two lines, beside the figure -->
+        <md>
+            <mrow>(\text{sum of arcs } CF, EA, AD) = (\text{arc of a semicircle}).</mrow>
+        </md>
+    </p>
+
+    <p>
+        And the arcs <m>AE</m>, <m>BF</m> are equal.
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>(\text{arc } CB) + (\text{arc } AD) = (\text{arc of a semicircle}).</mrow>
+        </md>
+    </p>
+
+    <!-- page 311 (PDF 503) -->
+    <p>
+        Hence the remainder of the circumference, the sum of the arcs <m>AC</m>, <m>DB</m>, is also equal to a semicircle; and the proposition is proved.
+    </p>
+
+    <!-- Original: Proposition 10 -->
+    <proposition xml:id="book-of-lemmas-prop-10">
+        <statement>
+            <p>
+                Suppose that <m>TA</m>, <m>TB</m> are two tangents to a circle, while <m>TC</m> cuts it. Let <m>BD</m> be the chord through <m>B</m> parallel to <m>TC</m>, and let <m>AD</m> meet <m>TC</m> in <m>E</m>. Then, if <m>EH</m> be drawn perpendicular to <m>BD</m>, it will bisect it in <m>H</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>AB</m> meet <m>TC</m> in <m>F</m>, and join <m>BE</m>.
+    </p>
+
+    <p>
+        Now the angle <m>TAB</m> is equal to the angle in the alternate segment, i.e.
+        <md>
+            <mrow>\angle TAB \amp = \angle ADB</mrow>
+            <mrow>\amp = \angle AET, \text{ by parallels.}</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="book-of-lemmas-fig-10">
+        <caption/>
+        <image source="book-of-lemmas-figure-10" width="57%">
+            <description>
+                <p>A circle with an external point <m>T</m> to its right, and the tangents <m>TA</m> (touching at the top) and <m>TB</m> (touching at the lower right). The line <m>TC</m> cuts the circle, crossing <m>AB</m> at <m>F</m> and <m>AD</m> at <m>E</m>. The chord <m>DB</m> is parallel to <m>TC</m>; <m>EH</m> is perpendicular to <m>DB</m>, meeting it at <m>H</m>, and <m>E</m> is joined to <m>B</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Hence the triangles <m>EAT</m>, <m>AFT</m> have one angle equal and another (at <m>T</m>) common. They are therefore similar, and
+        <md>
+            <mrow>FT : AT = AT : ET.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>ET \cdot TF \amp = TA^2</mrow>
+            <mrow>\amp = TB^2.</mrow>
+        </md>
+    </p>
+
+    <p>
+        It follows that the triangles <m>EBT</m>, <m>BFT</m> are similar.
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>\angle TEB \amp = \angle TBF</mrow>
+            <mrow>\amp = \angle TAB.</mrow>
+        </md>
+    </p>
+
+    <p>
+        But the angle <m>TEB</m> is equal to the angle <m>EBD</m>, and the angle <m>TAB</m> was proved equal to the angle <m>EDB</m>.
+    </p>
+
+    <!-- page 312 (PDF 504) -->
+    <p>
+        Therefore
+        <md>
+            <mrow>\angle EDB = \angle EBD.</mrow>
+        </md>
+    </p>
+
+    <p>
+        And the angles at <m>H</m> are right angles.
+    </p>
+
+    <p>
+        It follows that
+        <!-- The footnote mark * is printed after HD, before the period. -->
+        <md>
+            <mrow>BH = HD.</mrow>
+        </md>
+        <!-- Original: footnote * --><fn>The figure of this proposition curiously recalls the figure of a problem given by Pappus (pp. 836<ndash/>8) among his lemmas to the first Book of the treatise of Apollonius <pubtitle>On Contacts</pubtitle> (<foreign xml:lang="grc">περὶ ἐπαφῶν</foreign>). The problem is, <em>Given a circle and two points <m>E</m>, <m>F</m></em> (neither of which is necessarily, as in this case, the middle point of the chord of the circle drawn through <m>E</m>, <m>F</m>), <em>to draw through <m>E</m>, <m>F</m> respectively two chords <m>AD</m>, <m>AB</m> having a common extremity <m>A</m> and such that <m>DB</m> is parallel to <m>EF</m>.</em> The analysis is as follows. Suppose the problem solved, <m>BD</m> being parallel to <m>FE</m>. Let <m>BT</m>, the tangent at <m>B</m>, meet <m>EF</m> produced in <m>T</m>. (<m>T</m> is not in general the pole of <m>AB</m>, so that <m>TA</m> is not generally the tangent at <m>A</m>.) <!-- new paragraph in the original -->Then <!-- displayed in the original, two lines --><m>\angle TBF = \angle BDA</m>, in the alternate segment, <m>= \angle AET</m>, by parallels. Therefore <m>A</m>, <m>E</m>, <m>B</m>, <m>T</m> are concyclic, and <!-- displayed in the original --><m>EF \cdot FT = AF \cdot FB.</m> But, the circle <m>ADB</m> and the point <m>F</m> being given, the rectangle <m>AF \cdot FB</m> is given. Also <m>EF</m> is given. <!-- new paragraph in the original -->Hence <m>FT</m> is known. <!-- new paragraph in the original -->Thus, to make the construction, we have only to find the length of <m>FT</m> from the data, produce <m>EF</m> to <m>T</m> so that <m>FT</m> has the ascertained length, draw the tangent <m>TB</m>, and then draw <m>BD</m> parallel to <m>EF</m>. <m>DE</m>, <m>BF</m> will then meet in <m>A</m> on the circle and will be the chords required.</fn>
+    </p>
+
+    <!-- Original: Proposition 11 -->
+    <proposition xml:id="book-of-lemmas-prop-11">
+        <statement>
+            <p>
+                If two chords <m>AB</m>, <m>CD</m> in a circle intersect at right angles in a point <m>O</m>, not being the centre, then
+                <md>
+                    <mrow>AO^2 + BO^2 + CO^2 + DO^2 = (\text{diameter})^2.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Draw the diameter <m>CE</m>, and join <m>AC</m>, <m>CB</m>, <m>AD</m>, <m>BE</m>.
+    </p>
+
+    <figure xml:id="book-of-lemmas-fig-11">
+        <caption/>
+        <image source="book-of-lemmas-figure-11" width="39%">
+            <description>
+                <p>A circle in which the chords <m>AB</m> (horizontal, near the top) and <m>CD</m> (from <m>C</m> at the top down to <m>D</m> at the bottom) cross at right angles at <m>O</m>. The diameter <m>CE</m> runs from <m>C</m> to <m>E</m> at the bottom, beside <m>D</m>. <m>C</m> is joined to <m>A</m> and <m>B</m>, <m>A</m> to <m>D</m>, and <m>B</m> to <m>E</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then the angle <m>CAO</m> is equal to the angle <m>CEB</m> in the same segment, and the angles <m>AOC</m>, <m>EBC</m> are right; therefore the triangles <m>AOC</m>, <m>EBC</m> are similar, and
+        <md>
+            <mrow>\angle ACO = \angle ECB.</mrow>
+        </md>
+    </p>
+
+    <p>
+        It follows that the subtended arcs, and therefore the chords <m>AD</m>, <m>BE</m>, are equal.
+    </p>
+
+    <!-- page 313 (PDF 505) -->
+    <p>
+        Thus
+        <md>
+            <mrow>(AO^2 + DO^2) + (BO^2 + CO^2) \amp = AD^2 + BC^2</mrow>
+            <mrow>\amp = BE^2 + BC^2</mrow>
+            <mrow>\amp = CE^2.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 12 -->
+    <proposition xml:id="book-of-lemmas-prop-12">
+        <statement>
+            <p>
+                If <m>AB</m> be the diameter of a semicircle, and <m>TP</m>, <m>TQ</m> the tangents to it from any point <m>T</m>, and if <m>AQ</m>, <m>BP</m> be joined meeting in <m>R</m>, then <m>TR</m> is perpendicular to <m>AB</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>TR</m> produced meet <m>AB</m> in <m>M</m>, and join <m>PA</m>, <m>QB</m>.
+    </p>
+
+    <p>
+        Since the angle <m>APB</m> is right,
+        <md>
+            <mrow>\angle PAB + \angle PBA \amp = (\text{a right angle})</mrow>
+            <mrow>\amp = \angle AQB.</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="book-of-lemmas-fig-12">
+        <caption/>
+        <image source="book-of-lemmas-figure-12" width="57%">
+            <description>
+                <p>A semicircle on <m>AB</m> with the tangents <m>TP</m> and <m>TQ</m> from a point <m>T</m> above it. <m>AQ</m> and <m>BP</m> cross at <m>R</m>, and the line <m>TR</m> produced meets <m>AB</m> at right angles at <m>M</m>. <m>P</m> is joined to <m>A</m>. A dotted line continues <m>PT</m> beyond <m>T</m> to <m>O</m>, and another dotted line joins <m>O</m> to <m>Q</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Add to each side the angle <m>RBQ</m>, and
+        <md>
+            <mrow>\angle PAB + \angle QBA = (\text{exterior})\, \angle PRQ.</mrow>
+        </md>
+    </p>
+
+    <p>
+        But
+        <md>
+            <mrow>\angle TPR = \angle PAB, \text{ and } \angle TQR = \angle QBA,</mrow>
+        </md>
+        in the alternate segments; therefore
+        <md>
+            <mrow>\angle TPR + \angle TQR = \angle PRQ.</mrow>
+        </md>
+    </p>
+
+    <p>
+        It follows from this that <m>TP = TQ = TR</m>.
+    </p>
+
+    <p>
+        [For, if <m>PT</m> be produced to <m>O</m> so that <m>TO = TQ</m>, we have
+        <md>
+            <mrow>\angle TOQ = \angle TQO.</mrow>
+        </md>
+    </p>
+
+    <p>
+        And, by hypothesis,
+        <md>
+            <!-- As printed: no angle sign before TQR. -->
+            <mrow>\angle PRQ = \angle TPR + TQR.</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- As printed: no angle sign before OQR. -->
+        By addition, <m>\angle POQ + \angle PRQ = \angle TPR + OQR</m>.
+    </p>
+
+    <!-- page 314 (PDF 506) -->
+    <p>
+        It follows that, in the quadrilateral <m>OPRQ</m>, the opposite angles are together equal to two right angles. Therefore a circle will go round <m>OPQR</m>, and <m>T</m> is its centre, because <m>TP = TO = TQ</m>. Therefore <m>TR = TP</m>.]
+    </p>
+
+    <p>
+        Thus
+        <md>
+            <mrow>\angle TRP = \angle TPR = \angle PAM.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Adding to each the angle <m>PRM</m>,
+        <md>
+            <mrow>\angle PAM + \angle PRM \amp = \angle TRP + \angle PRM</mrow>
+            <mrow>\amp = (\text{two right angles}).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>\angle APR + \angle AMR = (\text{two right angles}),</mrow>
+        </md>
+        whence
+        <!-- The footnote mark * is printed after the closing parenthesis, before the period. -->
+        <md>
+            <mrow>\angle AMR = (\text{a right angle}).</mrow>
+        </md>
+        <!-- Original: footnote * --><fn><m>TM</m> is of course the polar of the intersection of <m>PQ</m>, <m>AB</m>, as it is the line joining the poles of <m>PQ</m>, <m>AB</m> respectively.</fn>
+    </p>
+
+    <!-- Original: Proposition 13 -->
+    <proposition xml:id="book-of-lemmas-prop-13">
+        <statement>
+            <p>
+                If a diameter <m>AB</m> of a circle meet any chord <m>CD</m>, not a diameter, in <m>E</m>, and if <m>AM</m>, <m>BN</m> be drawn perpendicular to <m>CD</m>, then
+                <!-- The footnote mark † is printed after DM, before the period. -->
+                <md>
+                    <mrow>CN = DM.</mrow>
+                </md>
+                <!-- Original: footnote † --><fn>This proposition is of course true whether <m>M</m>, <m>N</m> lie on <m>CD</m> or on <m>CD</m> produced each way. Pappus proves it for the latter case in his first lemma (p. 788) to the second Book of Apollonius' <pubtitle><foreign xml:lang="grc">νεύσεις</foreign></pubtitle>.</fn>
+            </p>
+        </statement>
+    </proposition>
+
+    <figure xml:id="book-of-lemmas-fig-13">
+        <caption/>
+        <image source="book-of-lemmas-figure-13" width="38%">
+            <description>
+                <p>A circle with centre <m>O</m> and the vertical diameter <m>AB</m>. The chord <m>CD</m> runs from lower left to upper right, crossing <m>AB</m> at <m>E</m>. <m>AM</m> and <m>BN</m> are perpendicular to <m>CD</m>, meeting it at <m>M</m> and <m>N</m>. <m>OH</m> is perpendicular to <m>CD</m> at <m>H</m>, and <m>HO</m> produced meets <m>BM</m> at <m>K</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let <m>O</m> be the centre of the circle, and <m>OH</m> perpendicular to <m>CD</m>. Join <m>BM</m>, and produce <m>HO</m> to meet <m>BM</m> in <m>K</m>.
+    </p>
+
+    <p>
+        Then
+        <md>
+            <mrow>CH = HD.</mrow>
+        </md>
+    </p>
+
+    <p>
+        And, by parallels, since
+        <md>
+            <mrow>BO = OA,</mrow>
+            <mrow>BK = KM.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>NH = HM.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Accordingly
+        <md>
+            <mrow>CN = DM.</mrow>
+        </md>
+    </p>
+
+    <!-- page 315 (PDF 507) -->
+    <!-- Original: Proposition 14 -->
+    <proposition xml:id="book-of-lemmas-prop-14">
+        <statement>
+            <p>
+                Let <m>ACB</m> be a semicircle on <m>AB</m> as diameter, and let <m>AD</m>, <m>BE</m> be equal lengths measured along <m>AB</m> from <m>A</m>, <m>B</m> respectively. On <m>AD</m>, <m>BE</m> as diameters describe semicircles on the side towards <m>C</m>, and on <m>DE</m> as diameter a semicircle on the opposite side. Let the perpendicular to <m>AB</m> through <m>O</m>, the centre of the first semicircle, meet the opposite semicircles in <m>C</m>, <m>F</m> respectively.
+            </p>
+            <p>
+                Then shall the area of the figure bounded by the circumferences of all the semicircles (<q>which Archimedes calls <sq>Salinon</sq></q><!-- Original: footnote * --><fn>For the explanation of this name see note attached to the remarks on the <pubtitle>Liber Assumptorum</pubtitle> in the Introduction, <xref ref="ch2" text="custom">Chapter II</xref><!-- XREF: Introduction, Chapter II, the note attached to the remarks on the Liber Assumptorum (entry ch2) -->. On the grounds there given at length I believe <foreign xml:lang="grc">σάλινον</foreign> to be simply a Graecised form of the Latin word <em>salinum</em>, <sq>salt-cellar.</sq></fn>) be equal to the area of the circle on <m>CF</m> as diameter<!-- Original: footnote † --><fn>Cantor (<pubtitle>Gesch. d. Mathematik</pubtitle>, I. p. 285) compares this proposition with Hippocrates' attempt to square the circle by means of lunes, but points out that the object of Archimedes may have been the converse of that of Hippocrates. For, whereas Hippocrates wished to find the area of a circle from that of other figures of the same sort, Archimedes' intention was possibly to equate the area of figures bounded by different curves to that of a circle regarded as already known.</fn>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        By Eucl. II. 10, since <m>ED</m> is bisected at <m>O</m> and produced to <m>A</m>,
+        <md>
+            <mrow>EA^2 + AD^2 = 2(EO^2 + OA^2),</mrow>
+        </md>
+        and
+        <md>
+            <mrow>CF = OA + OE = EA.</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="book-of-lemmas-fig-14">
+        <caption/>
+        <image source="book-of-lemmas-figure-14" width="61%">
+            <description>
+                <p>The salinon: a semicircle above the diameter <m>AB</m> with centre <m>O</m>; small semicircles above <m>AD</m> and <m>EB</m> at its two ends; and a semicircle below the line on <m>DE</m>. The vertical line through <m>O</m> meets the upper semicircle at <m>C</m> and the lower one at <m>F</m>, and the full circle on <m>CF</m> as diameter is drawn over the figure.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page 316 (PDF 508) -->
+    <p>
+        Therefore
+        <md>
+            <mrow>AB^2 + DE^2 = 4(EO^2 + OA^2) = 2(CF^2 + AD^2).</mrow>
+        </md>
+    </p>
+
+    <p>
+        But circles (and therefore semicircles) are to one another as the squares on their radii (or diameters).
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>\amp (\text{sum of semicircles on } AB, DE)</mrow>
+            <mrow>\amp \quad = (\text{circle on } CF) + (\text{sum of semicircles on } AD, BE).</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>(\text{area of ‘salinon’}) = (\text{area of circle on } CF \text{ as diam.}).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 15 -->
+    <proposition xml:id="book-of-lemmas-prop-15">
+        <statement>
+            <p>
+                Let <m>AB</m> be the diameter of a circle, <m>AC</m> a side of an inscribed regular pentagon, <m>D</m> the middle point of the arc <m>AC</m>. Join <m>CD</m> and produce it to meet <m>BA</m> produced in <m>E</m>; join <m>AC</m>, <m>DB</m> meeting in <m>F</m>, and draw <m>FM</m> perpendicular to <m>AB</m>. Then
+                <!-- The footnote mark * is printed after the closing parenthesis, before the period. -->
+                <md>
+                    <mrow>EM = (\text{radius of circle}).</mrow>
+                </md>
+                <!-- Original: footnote * --><fn>Pappus gives (p. 418) a proposition almost identical with this among the lemmas required for the comparison of the five regular polyhedra. His enunciation is substantially as follows. If <m>DH</m> be half the side of a pentagon inscribed in a circle, while <m>DH</m> is perpendicular to the radius <m>OHA</m>, and if <m>HM</m> be made equal to <m>AH</m>, then <m>OA</m> is divided at <m>M</m> in extreme and mean ratio, <m>OM</m> being the greater segment. <!-- new paragraph in the original -->In the course of the proof it is first shown that <m>AD</m>, <m>DM</m>, <m>MO</m> are all equal, as in the proposition above. <!-- new paragraph in the original -->Then, the triangles <m>ODA</m>, <m>DAM</m> being similar, <!-- displayed in the original --><m>OA : AD = AD : AM,</m> or (since <m>AD = OM</m>) <!-- displayed in the original --><m>OA : OM = OM : MA.</m></fn>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>O</m> be the centre of the circle, and join <m>DA</m>, <m>DM</m>, <m>DO</m>, <m>CB</m>.
+    </p>
+
+    <p>
+        Now
+        <md>
+            <mrow>\angle ABC = \frac{2}{5}(\text{right angle}),</mrow>
+        </md>
+        and
+        <md>
+            <mrow>\angle ABD = \angle DBC = \frac{1}{5}(\text{right angle}),</mrow>
+        </md>
+        whence
+        <md>
+            <mrow>\angle AOD = \frac{2}{5}(\text{right angle}).</mrow>
+        </md>
+    </p>
+
+    <!-- page 317 (PDF 509) -->
+    <p>
+        Further, the triangles <m>FCB</m>, <m>FMB</m> are equal in all respects.
+    </p>
+
+    <p>
+        Therefore, in the triangles <m>DCB</m>, <m>DMB</m>, the sides <m>CB</m>, <m>MB</m> being equal and <m>BD</m> common, while the angles <m>CBD</m>, <m>MBD</m> are equal,
+        <md>
+            <mrow>\angle BCD = \angle BMD = \frac{6}{5}(\text{right angle}).</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="book-of-lemmas-fig-15">
+        <caption/>
+        <image source="book-of-lemmas-figure-15" width="81%">
+            <description>
+                <p>A semicircle on the diameter <m>AB</m> with centre <m>O</m>, and <m>BA</m> produced to <m>E</m> on the left. <m>C</m> and <m>D</m> are on the arc near <m>A</m>, <m>D</m> between <m>A</m> and <m>C</m>; the line <m>CD</m> produced meets <m>BA</m> produced at <m>E</m>. <m>AC</m> and <m>DB</m> cross at <m>F</m>, and <m>FM</m> is perpendicular to <m>AB</m>. <m>D</m> is joined to <m>A</m>, <m>M</m> and <m>O</m>, and <m>C</m> to <m>B</m>; a dashed perpendicular <m>DH</m> falls from <m>D</m> to <m>AB</m> at <m>H</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        But
+        <md>
+            <mrow>\angle BCD + \angle BAD \amp = (\text{two right angles})</mrow>
+            <mrow>\amp = \angle BAD + \angle DAE</mrow>
+            <mrow>\amp = \angle BMD + \angle DMA,</mrow>
+        </md>
+        so that
+        <md>
+            <mrow>\angle DAE = \angle BCD,</mrow>
+        </md>
+        and
+        <md>
+            <mrow>\angle BAD = \angle AMD.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>AD = MD.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Now, in the triangle <m>DMO</m>,
+        <md>
+            <mrow>\angle MOD = \frac{2}{5}(\text{right angle}),</mrow>
+            <mrow>\angle DMO = \frac{6}{5}(\text{right angle}).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <!-- As printed: no angle sign before AOD. -->
+            <mrow>\angle ODM = \frac{2}{5}(\text{right angle}) = AOD;</mrow>
+        </md>
+        whence
+        <md>
+            <mrow>OM = MD.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Again
+        <md>
+            <mrow>\angle EDA \amp = (\text{supplement of } ADC)</mrow>
+            <mrow>\amp = \angle CBA</mrow>
+            <mrow>\amp = \frac{2}{5}(\text{right angle})</mrow>
+            <mrow>\amp = \angle ODM.</mrow>
+        </md>
+    </p>
+
+    <!-- page 318 (PDF 510) -->
+    <p>
+        Therefore, in the triangles <m>EDA</m>, <m>ODM</m>,
+        <md>
+            <mrow>\angle EDA = \angle ODM,</mrow>
+            <mrow>\angle EAD = \angle OMD,</mrow>
+        </md>
+        and the sides <m>AD</m>, <m>MD</m> are equal.
+    </p>
+
+    <p>
+        Hence the triangles are equal in all respects, and
+        <md>
+            <mrow>EA = MO.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>EM = AO.</mrow>
+        </md>
+    </p>
+
+    <!-- A short horizontal rule is printed here, across the middle of the text block. -->
+
+    <p>
+        Moreover <m>DE = DO</m>; and it follows that, since <m>DE</m> is equal to the side of an inscribed hexagon, and <m>DC</m> is the side of an inscribed decagon, <m>EC</m> is divided at <m>D</m> in extreme and mean ratio [i.e. <m>EC : ED = ED : DC</m>]; <q>and this is proved in the book of the Elements.</q> [Eucl. XIII. 9, <q>If the side of the hexagon and the side of the decagon inscribed in the same circle be put together, the whole straight line is divided in extreme and mean ratio, and the greater segment is the side of the hexagon.</q>]
     </p>
 </chapter>
