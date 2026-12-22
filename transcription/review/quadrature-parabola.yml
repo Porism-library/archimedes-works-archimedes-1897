@@ -1,0 +1,17 @@
+entry: quadrature-parabola
+decisions:
+  - pdf_page: 432
+    where: "Props. 10, 11, proof: \"[On the equilibrium of planes, I. 15]\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "The page cites Prop. 15 of Book I; the xref now points to equilibrium-planes-1-prop-15, which exists, instead of the whole chapter, and the stale XREF comment is removed."
+  - pdf_page: 440
+    where: "Prop. 21, figure description (quadrature-parabola-figure-prop-21)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "In the figure rm is horizontal, parallel to PV (a diameter), not parallel to Qq; the description now says 'the diameter through r (parallel to PV) meets Qq at m'."
+summary: "Both findings were confirmed and fixed: the Equilibrium I. 15 cross-reference now targets the proposition, and the Prop. 21 figure description gives the right direction for rm."
