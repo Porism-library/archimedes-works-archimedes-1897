@@ -1,0 +1,17 @@
+entry: works-consulted
+decisions:
+  - pdf_page: 15
+    where: "Cantor entry, \"Band I, zweite Auflage\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints \"Band I\" (German 'volume'), in a German title entry; not OCR damage for \"hand\"."
+  - pdf_page: 16
+    where: "Susemihl entry, \"Band I.\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints \"Band I.\" (German 'volume'); the transcription matches."
+summary: "Both findings (from the worker's automatic checks) flag the German word \"Band\" ('volume'), which the scan prints in the Cantor and Susemihl entries; both rejected. The reviewer found no errors, and the transcription is unchanged."

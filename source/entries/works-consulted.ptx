@@ -1,7 +1,142 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="works-consulted" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>List of the principal works consulted</title>
+
+    <!-- page xi (PDF 15) -->
+    <!-- Authors' names are printed in capitals and small capitals; transcribed in ordinary case. -->
     <p>
-        Not yet transcribed (printed pages xi-xii).
+        <ul marker="">
+            <li xml:id="works-consulted-torelli">
+                <p>
+                    Joseph Torelli, <pubtitle>Archimedis quae supersunt omnia cum Eutocii Ascalonitae commentariis</pubtitle>. (Oxford, 1792.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-nizze">
+                <p>
+                    Ernst Nizze, <pubtitle>Archimedes von Syrakus vorhandene Werke aus dem griechischen übersetzt und mit erläuternden und kritischen Anmerkungen begleitet</pubtitle>. (Stralsund, 1824.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-heiberg-archimedis">
+                <p>
+                    J. L. Heiberg, <pubtitle>Archimedis opera omnia cum commentariis Eutocii</pubtitle>. (Leipzig, 1880<ndash/>1.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-heiberg-quaestiones">
+                <p>
+                    J. L. Heiberg, <pubtitle>Quaestiones Archimedeae</pubtitle>. (Copenhagen, 1879.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-hultsch-archimedes">
+                <p>
+                    <!-- "II" is printed in small capitals. -->
+                    F. Hultsch, Article <em>Archimedes</em> in Pauly-Wissowa's <pubtitle>Real-Encyclopädie der classischen Altertumswissenschaften</pubtitle>. (Edition of 1895, II. 1, pp. 507<ndash/>539.)
+                </p>
+            </li>
+        </ul>
+    </p>
+
+    <!-- A short horizontal rule separates the two groups of works on the page. -->
+    <p>
+        <ul marker="">
+            <li xml:id="works-consulted-bretschneider">
+                <p>
+                    C. A. Bretschneider, <pubtitle>Die Geometrie und die Geometer vor Euklides</pubtitle>. (Leipzig, 1870.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-cantor">
+                <p>
+                    <!-- "I" is printed in small capitals. -->
+                    M. Cantor, <pubtitle>Vorlesungen über Geschichte der Mathematik</pubtitle>, Band I, zweite Auflage. (Leipzig, 1894.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-friedlein">
+                <p>
+                    G. Friedlein, <pubtitle>Procli Diadochi in primum Euclidis elementorum librum commentarii</pubtitle>. (Leipzig, 1873.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-gow">
+                <p>
+                    James Gow, <pubtitle>A short history of Greek Mathematics</pubtitle>. (Cambridge, 1884.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-gunther">
+                <p>
+                    Siegmund Günther, <pubtitle>Abriss der Geschichte der Mathematik und der Naturwissenschaften im Altertum</pubtitle> in Iwan von Müller's <pubtitle>Handbuch der klassischen Altertumswissenschaft</pubtitle>, v. 1.
+                </p>
+            </li>
+            <li xml:id="works-consulted-hankel">
+                <p>
+                    Hermann Hankel, <pubtitle>Zur Geschichte der Mathematik in Alterthum und Mittelalter</pubtitle>. (Leipzig, 1874.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-heiberg-studien">
+                <p>
+                    J. L. Heiberg, <pubtitle>Litterargeschichtliche Studien über Euklid</pubtitle>. (Leipzig, 1882.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-heiberg-euclidis">
+                <p>
+                    J. L. Heiberg, <pubtitle>Euclidis elementa</pubtitle>. (Leipzig, 1883<ndash/>8.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-hultsch-arithmetica">
+                <p>
+                    <!-- "II" is printed in small capitals. -->
+                    F. Hultsch, Article <em>Arithmetica</em> in Pauly-Wissowa's <pubtitle>Real-Encyclopädie</pubtitle>, II. 1, pp. 1066<ndash/>1116.
+                </p>
+            </li>
+            <!-- page xii (PDF 16) -->
+            <li xml:id="works-consulted-hultsch-heronis">
+                <p>
+                    F. Hultsch, <pubtitle>Heronis Alexandrini geometricorum et stereometricorum reliquiae</pubtitle>. (Berlin, 1864.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-hultsch-pappi">
+                <p>
+                    F. Hultsch, <pubtitle>Pappi Alexandrini collectionis quae supersunt</pubtitle>. (Berlin, 1876<ndash/>8.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-loria">
+                <p>
+                    Gino Loria, <pubtitle>Il periodo aureo della geometria greca</pubtitle>. (Modena, 1895.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-marie">
+                <p>
+                    Maximilien Marie, <pubtitle>Histoire des sciences mathématiques et physiques</pubtitle>, Tome I. (Paris, 1883.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-muller">
+                <p>
+                    J. H. T. Müller, <pubtitle>Beiträge zur Terminologie der griechischen Mathematiker</pubtitle>. (Leipzig, 1860.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-nesselmann">
+                <p>
+                    G. H. F. Nesselmann, <pubtitle>Die Algebra der Griechen</pubtitle>. (Berlin, 1842.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-susemihl">
+                <p>
+                    <!-- "I" is printed in small capitals. -->
+                    F. Susemihl, <pubtitle>Geschichte der griechischen Litteratur in der Alexandrinerzeit</pubtitle>, Band I. (Leipzig, 1891.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-tannery">
+                <p>
+                    P. Tannery, <pubtitle>La Géométrie grecque</pubtitle>, Première partie, <pubtitle>Histoire générale de la Géométrie élémentaire</pubtitle>. (Paris, 1887.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-zeuthen-kegelschnitten">
+                <p>
+                    H. G. Zeuthen, <pubtitle>Die Lehre von den Kegelschnitten im Altertum</pubtitle>. (Copenhagen, 1886.)
+                </p>
+            </li>
+            <li xml:id="works-consulted-zeuthen-geschichte">
+                <p>
+                    H. G. Zeuthen, <pubtitle>Geschichte der Mathematik im Altertum und Mittelalter</pubtitle>. (Copenhagen, 1896.)
+                </p>
+            </li>
+        </ul>
     </p>
 </preface>
