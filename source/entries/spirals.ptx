@@ -1,7 +1,1801 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: ON SPIRALS. -->
 <chapter xml:id="spirals" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On spirals</title>
-    <p>
-        Not yet transcribed (printed pages 151-188).
+
+    <!-- page 151 (PDF 343) -->
+    <!-- The letter to Dositheus has no heading; it is printed within quotation marks, opened here and closed at the end of the letter on p. 155. -->
+    <p xml:id="spirals-letter">
+        <lq/>Archimedes to Dositheus greeting.
     </p>
+
+    <p>
+        Of most of the theorems which I sent to Conon, and of which you ask me from time to time to send you the proofs, the demonstrations are already before you in the books brought to you by Heracleides; and some more are also contained in that which I now send you. Do not be surprised at my taking a considerable time before publishing these proofs. This has been owing to my desire to communicate them first to persons engaged in mathematical studies and anxious to investigate them. In fact, how many theorems in geometry which have seemed at first impracticable are in time successfully worked out! Now Conon died before he had sufficient time to investigate the theorems referred to; otherwise he would have discovered and made manifest all these things, and would have enriched geometry by many other discoveries besides. For I know well that it was no common ability that he brought to bear on mathematics, and that his industry was extraordinary. But, though many years have elapsed since Conon's death, I do not find that any one of the problems has been stirred by a single person. I wish now to put them in review one by one, particularly as it happens that there are two included among them which are impossible of realisation<!-- Original: footnote * --><fn>Heiberg reads <foreign xml:lang="grc">τέλος δὲ ποθεσόμενα</foreign>, but F has <foreign xml:lang="grc">τέλους</foreign>, so that the true reading is perhaps <foreign xml:lang="grc">τέλους δὲ ποτιδεόμενα</foreign>. The meaning appears to be simply <sq>wrong.</sq></fn> [and which may serve as a warning] how those who claim to discover everything but produce no proofs of the same may be confuted as having actually pretended to discover the impossible.
+    </p>
+
+    <!-- page 152 (PDF 344) -->
+    <p>
+        What are the problems I mean, and what are those of which you have already received the proofs, and those of which the proofs are contained in this book respectively, I think it proper to specify. The first of the problems was, Given a sphere, to find a plane area equal to the surface of the sphere; and this was first made manifest on the publication of the book concerning the sphere, for, when it is once proved that the surface of any sphere is four times the greatest circle in the sphere, it is clear that it is possible to find a plane area equal to the surface of the sphere. The second was, Given a cone or a cylinder, to find a sphere equal to the cone or cylinder; the third, To cut a given sphere by a plane so that the segments of it have to one another an assigned ratio; the fourth, To cut a given sphere by a plane so that the segments of the surface have to one another an assigned ratio; the fifth, To make a given segment of a sphere similar to a given segment of a sphere<!-- Original: footnote * --><fn><foreign xml:lang="grc">τὸ δοθὲν τμᾶμα σφαίρας τῷ δοθέντι τμάματι σφαίρας ὁμοιῶσαι</foreign>, i.e. to make a segment of a sphere similar to one given segment and equal in content to another given segment. [Cf. <pubtitle>On the Sphere and Cylinder</pubtitle>, II. 5.]<!-- XREF: sphere-cylinder-2, Prop. 5 --></fn>; the sixth, Given two segments of either the same or different spheres, to find a segment of a sphere which shall be similar to one of the segments and have its surface equal to the surface of the other segment. The seventh was, From a given sphere to cut off a segment by a plane so that the segment bears to the cone which has the same base as the segment and equal height an assigned ratio greater than that of three to two. Of all the propositions just enumerated Heracleides brought you the proofs. The proposition stated next after these was wrong, viz. that, if a sphere be cut by a plane into unequal parts, the greater segment will have to the less the duplicate ratio of that which the greater surface has to the less. That this is wrong is obvious by what I sent you before; for it included this proposition: If a sphere be cut into unequal parts by a plane at right angles to any diameter in the sphere, the greater segment of the surface will have to the less the same ratio as the greater segment of the diameter has to the less, while the greater segment of the sphere has to the less a ratio less than the duplicate ratio of that which the
+        <!-- page 153 (PDF 345) -->
+        greater surface has to the less, but greater than the sesquialterate<!-- Original: footnote * --><fn><foreign xml:lang="grc">(λόγον) μείζονα ἢ ἡμιόλιον τοῦ, ὃν ἔχει κ.τ.λ.</foreign>, i.e. a ratio greater than (the ratio of the surfaces)<m>^{\frac{3}{2}}</m>. See <pubtitle>On the Sphere and Cylinder</pubtitle>, II. 8.<!-- XREF: sphere-cylinder-2, Prop. 8 --></fn> of that ratio. The last of the problems was also wrong, viz. that, if the diameter of any sphere be cut so that the square on the greater segment is triple of the square on the lesser segment, and if through the point thus arrived at a plane be drawn at right angles to the diameter and cutting the sphere, the figure in such a form as is the greater segment of the sphere is the greatest of all the segments which have an equal surface. That this is wrong is also clear from the theorems which I before sent you. For it was there proved that the hemisphere is the greatest of all the segments of a sphere bounded by an equal surface.
+    </p>
+
+    <p>
+        After these theorems the following were propounded concerning the cone<!-- Original: footnote † --><fn>This should be presumably <sq>the <em>conoid</em>,</sq> not <sq>the cone.</sq></fn>. If a section of a right-angled cone [a parabola], in which the diameter [axis] remains fixed, be made to revolve so that the diameter [axis] is the axis [of revolution], let the figure described by the section of the right-angled cone be called a <em>conoid</em>. And if a plane touch the conoidal figure and another plane drawn parallel to the tangent plane cut off a segment of the conoid, let the <em>base</em> of the segment cut off be defined as the cutting plane, and the <em>vertex</em> as the point in which the other plane touches the conoid. Now, if the said figure be cut by a plane at right angles to the axis, it is clear that the section will be a circle; but it needs to be proved that the segment cut off will be half as large again as the cone which has the same base as the segment and equal height. And if two segments be cut off from the conoid by planes drawn in any manner, it is clear that the sections will be sections of acute-angled cones [ellipses] if the cutting planes be not at right angles to the axis; but it needs to be proved that the segments will bear to one another the ratio of the squares on the lines drawn from their vertices parallel to the axis to meet the cutting planes. The proofs of these propositions are not yet sent to you.
+    </p>
+
+    <p>
+        After these came the following propositions about the <em>spiral</em>,
+        <!-- page 154 (PDF 346) -->
+        which are as it were another sort of problem having nothing in common with the foregoing; and I have written out the proofs of them for you in this book. They are as follows. If a straight line of which one extremity remains fixed be made to revolve at a uniform rate in a plane until it returns to the position from which it started, and if, at the same time as the straight line revolves, a point move at a uniform rate along the straight line, starting from the fixed extremity, the point will describe a spiral in the plane. I say then that the area bounded by the spiral and the straight line which has returned to the position from which it started is a third part of the circle described with the fixed point as centre and with radius the length traversed by the point along the straight line during the one revolution. And, if a straight line touch the spiral at the extreme end of the spiral, and another straight line be drawn at right angles to the line which has revolved and resumed its position from the fixed extremity of it, so as to meet the tangent, I say that the straight line so drawn to meet it is equal to the circumference of the circle. Again, if the revolving line and the point moving along it make several revolutions and return to the position from which the straight line started, I say that the area added by the spiral in the third revolution will be double of that added in the second, that in the fourth three times, that in the fifth four times, and generally the areas added in the later revolutions will be multiples of that added in the second revolution according to the successive numbers, while the area bounded by the spiral in the first revolution is a sixth part of that added in the second revolution. Also, if on the spiral described in one revolution two points be taken and straight lines be drawn joining them to the fixed extremity of the revolving line, and if two circles be drawn with the fixed point as centre and radii the lines drawn to the fixed extremity of the straight line, and the shorter of the two lines be produced, I say that (1) the area bounded by the circumference of the greater circle in the direction of (the part of) the spiral included between the straight lines, the spiral (itself) and the produced straight line will bear to (2) the area bounded by the circumference of the lesser circle, the same (part of the) spiral and the
+        <!-- page 155 (PDF 347) -->
+        straight line joining their extremities the ratio which (3) the radius of the lesser circle together with two thirds of the excess of the radius of the greater circle over the radius of the lesser bears to (4) the radius of the lesser circle together with one third of the said excess.
+    </p>
+
+    <p>
+        The proofs then of these theorems and others relating to the spiral are given in the present book. Prefixed to them, after the manner usual in other geometrical works, are the propositions necessary to the proofs of them. And here too, as in the books previously published, I assume the following lemma, that, if there be (two) unequal lines or (two) unequal areas, the excess by which the greater exceeds the less can, by being [continually] added to itself, be made to exceed any given magnitude among those which are comparable with [it and with] one another.<rq/>
+    </p>
+
+    <!-- Original: Proposition 1. -->
+    <proposition xml:id="spirals-prop-1">
+        <statement>
+            <p>
+                If a point move at a uniform rate along any line, and two lengths be taken on it, they will be proportional to the times of describing them.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Two unequal lengths are taken on a straight line, and two lengths on another straight line representing the times; and they are proved to be proportional by taking equimultiples of each length and the corresponding time after the manner of Eucl. V. Def. 5.
+    </p>
+
+    <!-- Original: Proposition 2. -->
+    <proposition xml:id="spirals-prop-2">
+        <statement>
+            <p>
+                If each of two points on different lines respectively move along them each at a uniform rate, and if lengths be taken, one on each line, forming pairs, such that each pair are described in equal times, the lengths will be proportionals.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        This is proved at once by equating the ratio of the lengths taken on one line to that of the times of description, which must also be equal to the ratio of the lengths taken on the other line.
+    </p>
+
+    <!-- page 156 (PDF 348) -->
+    <!-- Original: Proposition 3. -->
+    <proposition xml:id="spirals-prop-3">
+        <statement>
+            <p>
+                Given any number of circles, it is possible to find a straight line greater than the sum of all their circumferences.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For we have only to describe polygons about each and then take a straight line equal to the sum of the perimeters of the polygons.
+    </p>
+
+    <!-- Original: Proposition 4. -->
+    <proposition xml:id="spirals-prop-4">
+        <statement>
+            <p>
+                Given two unequal lines, viz. a straight line and the circumference of a circle, it is possible to find a straight line less than the greater of the two lines and greater than the less.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For, by the Lemma, the excess can, by being added a sufficient number of times to itself, be made to exceed the lesser line.
+    </p>
+
+    <p>
+        Thus e.g., if <m>c > l</m> (where <m>c</m> is the circumference of the circle and <m>l</m> the length of the straight line), we can find a number <m>n</m> such that
+        <md>
+            <mrow>n\,(c - l) > l.</mrow>
+            <intertext>Therefore</intertext>
+            <mrow>c - l > \frac{l}{n},</mrow>
+            <intertext>and</intertext>
+            <mrow>c > l + \frac{l}{n} > l.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Hence we have only to divide <m>l</m> into <m>n</m> equal parts and add one of them to <m>l</m>. The resulting line will satisfy the condition.
+    </p>
+
+    <!-- Original: Proposition 5. -->
+    <proposition xml:id="spirals-prop-5">
+        <statement>
+            <p>
+                Given a circle with centre <m>O</m>, and the tangent to it at a point <m>A</m>, it is possible to draw from <m>O</m> a straight line <m>OPF</m>, meeting the circle in <m>P</m> and the tangent in <m>F</m>, such that, if <m>c</m> be the circumference of any given circle whatever,
+                <md>
+                    <mrow>FP : OP \lt (\text{arc } AP) : c.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Take a straight line, as <m>D</m>, greater than the circumference <m>c</m>. [<xref ref="spirals-prop-3" text="custom">Prop. 3</xref>]
+    </p>
+
+    <!-- page 157 (PDF 349) -->
+    <p>
+        Through <m>O</m> draw <m>OH</m> parallel to the given tangent, and draw through <m>A</m> a line <m>APH</m>, meeting the circle in <m>P</m> and <m>OH</m> in <m>H</m>, such that the portion <m>PH</m> intercepted between the circle and the line <m>OH</m> may be equal to <m>D</m><!-- Original: footnote * --><fn>This construction, which is assumed without any explanation as to how it is to be effected, is described in the original Greek thus: <q>let <m>PH</m> be placed (<foreign xml:lang="grc">κείσθω</foreign>) equal to <m>D</m>, verging (<foreign xml:lang="grc">νεύουσα</foreign>) towards <m>A</m>.</q> This is the usual phraseology used in the type of problem known by the name of <foreign xml:lang="grc">νεῦσις</foreign>.</fn>. Join <m>OP</m> and produce it to meet the tangent in <m>F</m>.
+    </p>
+
+    <!-- The figure is printed within the sentence above, after "meeting the circle in P and OH". -->
+    <figure xml:id="spirals-fig-1">
+        <caption/>
+        <image source="spirals-figure-1" width="40%">
+            <description>
+                <p>A circle with centre <m>O</m>. A horizontal tangent touches the circle at <m>A</m>, at the top, and runs to the right to <m>F</m>. From <m>O</m> a horizontal line runs to the right, beyond the circle, to <m>H</m>. A straight line from <m>A</m> crosses the circle at <m>P</m> and goes on down to <m>H</m>. The line from <m>O</m> through <m>P</m> is produced to meet the tangent at <m>F</m>. Below the circle, a separate horizontal line labelled <m>D</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then
+        <md>
+            <mrow>FP : OP \amp = AP : PH, \text{ by parallels,}</mrow>
+            <mrow>\amp = AP : D</mrow>
+            <mrow>\amp \lt (\text{arc } AP) : c.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 6. -->
+    <proposition xml:id="spirals-prop-6">
+        <statement>
+            <p>
+                Given a circle with centre <m>O</m>, a chord <m>AB</m> less than the diameter, and <m>OM</m> the perpendicular on <m>AB</m> from <m>O</m>, it is possible to draw a straight line <m>OFP</m>, meeting the chord <m>AB</m> in <m>F</m> and the circle in <m>P</m>, such that
+                <md>
+                    <mrow>FP : PB = D : E,</mrow>
+                </md>
+                where <m>D : E</m> is any given ratio less than <m>BM : MO</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Draw <m>OH</m> parallel to <m>AB</m>, and <m>BT</m> perpendicular to <m>BO</m> meeting <m>OH</m> in <m>T</m>.
+    </p>
+
+    <p>
+        Then the triangles <m>BMO</m>, <m>OBT</m> are similar, and therefore
+        <md>
+            <mrow>BM : MO = OB : BT,</mrow>
+            <intertext>whence</intertext>
+            <mrow>D : E \lt OB : BT.</mrow>
+        </md>
+    </p>
+
+    <!-- page 158 (PDF 350) -->
+    <p>
+        Suppose that a line <m>PH</m> (greater than <m>BT</m>) is taken such that
+        <md>
+            <mrow>D : E = OB : PH,</mrow>
+        </md>
+        and let <m>PH</m> be so placed that it passes through <m>B</m> and <m>P</m> lies on the circumference of the circle, while <m>H</m> is on the line <m>OH</m><!-- Original: footnote * --><fn>The Greek phrase is <q>let <m>PH</m> be placed between the circumference and the straight line (<m>OH</m>) through <m>B</m>.</q> The construction is assumed, like the similar one in the last proposition.</fn>. (<m>PH</m> will fall outside <m>BT</m>, because <m>PH > BT</m>.) Join <m>OP</m> meeting <m>AB</m> in <m>F</m>.
+    </p>
+
+    <!-- The figure is printed after the first display of the paragraph above. -->
+    <figure xml:id="spirals-fig-2">
+        <caption/>
+        <image source="spirals-figure-2" width="50%">
+            <description>
+                <p>A circle with centre <m>O</m>. A chord <m>AB</m> near the top, with <m>M</m> the foot of the perpendicular <m>OM</m> on it and <m>F</m> a point on it between <m>A</m> and <m>M</m>. A horizontal line from <m>O</m> runs through <m>T</m> to <m>H</m>, far outside the circle. <m>OB</m> is joined, and <m>BT</m> is drawn. A straight line from <m>P</m>, on the arc above <m>AB</m>, passes through <m>B</m> to <m>H</m>; <m>OP</m> is joined, crossing <m>AB</m> at <m>F</m>. A line from <m>P</m> to <m>B</m> runs above the chord. Below, two separate horizontal lines: a shorter one labelled <m>D</m> and a longer one labelled <m>E</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        We now have
+        <md>
+            <mrow>FP : PB \amp = OP : PH</mrow>
+            <mrow>\amp = OB : PH</mrow>
+            <mrow>\amp = D : E.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 7. -->
+    <proposition xml:id="spirals-prop-7">
+        <statement>
+            <p>
+                Given a circle with centre <m>O</m>, a chord <m>AB</m> less than the diameter, and <m>OM</m> the perpendicular on it from <m>O</m>, it is possible to draw from <m>O</m> a straight line <m>OPF</m>, meeting the circle in <m>P</m> and <m>AB</m> produced in <m>F</m>, such that
+                <md>
+                    <mrow>FP : PB = D : E,</mrow>
+                </md>
+                where <m>D : E</m> is any given ratio greater than <m>BM : MO</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Draw <m>OT</m> parallel to <m>AB</m>, and <m>BT</m> perpendicular to <m>BO</m> meeting <m>OT</m> in <m>T</m>.
+    </p>
+
+    <!-- page 159 (PDF 351) -->
+    <p>
+        In this case,
+        <md>
+            <mrow>D : E \amp > BM : MO</mrow>
+            <mrow>\amp > OB : BT, \text{ by similar triangles.}</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="spirals-fig-3">
+        <caption/>
+        <image source="spirals-figure-3" width="40%">
+            <description>
+                <p>A circle with centre <m>O</m>. A chord <m>AB</m> near the top, with <m>M</m> the foot of the perpendicular from <m>O</m>, is produced to the right to <m>F</m>. A horizontal line from <m>O</m> runs through <m>H</m>, on the circle, to <m>T</m>, outside it; <m>BT</m> is joined. <m>OB</m> is joined. The line <m>OF</m> crosses the circle at <m>P</m>; a line from <m>B</m> through <m>P</m> meets <m>OT</m> at <m>H</m>. Below, two separate horizontal lines: a longer one labelled <m>D</m> and a shorter one labelled <m>E</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Take a line <m>PH</m> (less than <m>BT</m>) such that
+        <md>
+            <mrow>D : E = OB : PH,</mrow>
+        </md>
+        and place <m>PH</m> so that <m>P</m>, <m>H</m> are on the circle and on <m>OT</m> respectively, while <m>HP</m> produced passes through <m>B</m><!-- Original: footnote * --><fn><m>PH</m> is described in the Greek as <foreign xml:lang="grc">νεύουσαν ἐπὶ</foreign> (<em>verging to</em>) the point <m>B</m>. As before the construction is assumed.</fn>.
+    </p>
+
+    <p>
+        Then
+        <md>
+            <mrow>FP : PB \amp = OP : PH</mrow>
+            <mrow>\amp = D : E.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 8. -->
+    <proposition xml:id="spirals-prop-8">
+        <statement>
+            <p>
+                Given a circle with centre <m>O</m>, a chord <m>AB</m> less than the diameter, the tangent at <m>B</m>, and the perpendicular <m>OM</m> from <m>O</m> on <m>AB</m>, it is possible to draw from <m>O</m> a straight line <m>OFP</m>, meeting the chord <m>AB</m> in <m>F</m>, the circle in <m>P</m> and the tangent in <m>G</m>, such that
+                <md>
+                    <mrow>FP : BG = D : E,</mrow>
+                </md>
+                where <m>D : E</m> is any given ratio less than <m>BM : MO</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        If <m>OT</m> be drawn parallel to <m>AB</m> meeting the tangent at <m>B</m> in <m>T</m>,
+        <md>
+            <mrow>BM : MO = OB : BT,</mrow>
+            <intertext>so that</intertext>
+            <mrow>D : E \lt OB : BT.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Take a point <m>C</m> on <m>TB</m> produced such that
+        <md>
+            <mrow>D : E = OB : BC,</mrow>
+            <intertext>whence</intertext>
+            <mrow>BC > BT.</mrow>
+        </md>
+    </p>
+
+    <!-- page 160 (PDF 352) -->
+    <p>
+        Through the points <m>O</m>, <m>T</m>, <m>C</m> describe a circle, and let <m>OB</m> be produced to meet this circle in <m>K</m>.
+    </p>
+
+    <figure xml:id="spirals-fig-4">
+        <caption/>
+        <image source="spirals-figure-4" width="50%">
+            <description>
+                <p>Two intersecting circles. The smaller, lower circle has centre <m>O</m> and chord <m>AB</m>, with <m>M</m> the foot of the perpendicular from <m>O</m> and <m>F</m> a point on <m>AB</m>. The larger, upper circle passes through <m>O</m>, <m>T</m> and <m>C</m>; <m>CT</m> is a straight line touching the smaller circle at <m>B</m>, with <m>C</m> at the upper left and <m>T</m> at the lower right, and <m>OT</m> is drawn. <m>OB</m> is produced to meet the larger circle at <m>K</m>. A line from <m>O</m> passes through <m>F</m>, <m>P</m> (on the smaller circle) and <m>G</m> (on <m>CT</m>) to <m>Q</m> on the larger circle. To the right, two separate horizontal lines: a shorter one labelled <m>D</m> above a longer one labelled <m>E</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then, since <m>BC > BT</m>, and <m>OB</m> is perpendicular to <m>CT</m>, it is possible to draw from <m>O</m> a straight line <m>OGQ</m>, meeting <m>CT</m> in <m>G</m> and the circle about <m>OTC</m> in <m>Q</m>, such that <m>GQ = BK</m><!-- Original: footnote * --><fn>The Greek words used are: <q>it is possible to place another [straight line] <m>GQ</m> equal to <m>KB</m> verging (<foreign xml:lang="grc">νεύουσαν</foreign>) towards <m>O</m>.</q> This particular <foreign xml:lang="grc">νεῦσις</foreign> is discussed by Pappus (p. 298, ed. Hultsch). See the Introduction, <xref ref="ch5" text="custom">chapter v</xref>.</fn>.
+    </p>
+
+    <p>
+        Let <m>OGQ</m> meet <m>AB</m> in <m>F</m> and the original circle in <m>P</m>.
+    </p>
+
+    <p>
+        Now
+        <md>
+            <mrow>CG \,.\, GT = OG \,.\, GQ;</mrow>
+            <intertext>and</intertext>
+            <mrow>OF : OG = BT : GT,</mrow>
+            <intertext>so that</intertext>
+            <mrow>OF \,.\, GT = OG \,.\, BT.</mrow>
+        </md>
+    </p>
+
+    <p>
+        It follows that
+        <md>
+            <mrow>CG \,.\, GT : OF \,.\, GT = OG \,.\, GQ : OG \,.\, BT,</mrow>
+        </md>
+        or
+        <md>
+            <mrow>CG : OF \amp = GQ : BT</mrow>
+            <mrow>\amp = BK : BT, \text{ by construction,}</mrow>
+            <mrow>\amp = BC : OB</mrow>
+            <mrow>\amp = BC : OP.</mrow>
+            <intertext>Hence</intertext>
+            <mrow>OP : OF \amp = BC : CG,</mrow>
+            <intertext>and therefore</intertext>
+            <mrow>PF : OP \amp = BG : BC,</mrow>
+            <intertext>or</intertext>
+            <mrow>PF : BG \amp = OP : BC</mrow>
+            <mrow>\amp = OB : BC</mrow>
+            <mrow>\amp = D : E.</mrow>
+        </md>
+    </p>
+
+    <!-- page 161 (PDF 353) -->
+    <!-- Original: Proposition 9. -->
+    <proposition xml:id="spirals-prop-9">
+        <statement>
+            <p>
+                Given a circle with centre <m>O</m>, a chord <m>AB</m> less than the diameter, the tangent at <m>B</m>, and the perpendicular <m>OM</m> from <m>O</m> on <m>AB</m>, it is possible to draw from <m>O</m> a straight line <m>OPGF</m>, meeting the circle in <m>P</m>, the tangent in <m>G</m>, and <m>AB</m> produced in <m>F</m>, such that
+                <md>
+                    <mrow>FP : BG = D : E,</mrow>
+                </md>
+                where <m>D : E</m> is any given ratio greater than <m>BM : MO</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>OT</m> be drawn parallel to <m>AB</m> meeting the tangent at <m>B</m> in <m>T</m>.
+    </p>
+
+    <p>
+        Then
+        <md>
+            <mrow>D : E \amp > BM : MO</mrow>
+            <mrow>\amp > OB : BT, \text{ by similar triangles.}</mrow>
+        </md>
+    </p>
+
+    <p>
+        Produce <m>TB</m> to <m>C</m> so that
+        <md>
+            <mrow>D : E = OB : BC,</mrow>
+            <intertext>whence</intertext>
+            <mrow>BC \lt BT.</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="spirals-fig-5">
+        <caption/>
+        <image source="spirals-figure-5" width="50%">
+            <description>
+                <p>Two intersecting circles. The smaller, lower-left circle has centre <m>O</m> and chord <m>AB</m>, with <m>M</m> the foot of the perpendicular from <m>O</m>; <m>AB</m> is produced to the right to <m>F</m>. The larger circle passes through <m>O</m>, <m>T</m> and <m>C</m>; <m>OT</m> is horizontal, parallel to <m>AB</m>, and the line <m>CT</m> runs from <m>C</m> at the upper left through <m>B</m> and <m>G</m> down to <m>T</m>, touching the smaller circle at <m>B</m>. <m>OB</m> is produced to meet the larger circle at <m>K</m>. A line from <m>O</m> passes through <m>P</m> (on the smaller circle), <m>G</m> (on <m>CT</m>) and <m>F</m> (on <m>AB</m> produced) to <m>Q</m> on the larger circle. To the lower right, two separate horizontal lines: a longer one labelled <m>D</m> above a shorter one labelled <m>E</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Describe a circle through the points <m>O</m>, <m>T</m>, <m>C</m>, and produce <m>OB</m> to meet this circle in <m>K</m>.
+    </p>
+
+    <p>
+        Then, since <m>TB > BC</m>, and <m>OB</m> is perpendicular to <m>CT</m>, it is possible to draw from <m>O</m> a line <m>OGQ</m>, meeting <m>CT</m> in <m>G</m>, and the
+        <!-- page 162 (PDF 354) -->
+        circle about <m>OTC</m> in <m>Q</m>, such that <m>GQ = BK</m><!-- Original: footnote * --><fn>See the note on the last proposition.</fn>. Let <m>OQ</m> meet the original circle in <m>P</m> and <m>AB</m> produced in <m>F</m>.
+    </p>
+
+    <p>
+        We now prove, exactly as in the last proposition, that
+        <md>
+            <mrow>CG : OF \amp = BK : BT</mrow>
+            <mrow>\amp = BC : OP.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Thus, as before,
+        <md>
+            <mrow>OP : OF \amp = BC : CG,</mrow>
+            <intertext>and</intertext>
+            <mrow>OP : PF \amp = BC : BG,</mrow>
+            <intertext>whence</intertext>
+            <mrow>PF : BG \amp = OP : BC</mrow>
+            <mrow>\amp = OB : BC</mrow>
+            <mrow>\amp = D : E.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 10. -->
+    <proposition xml:id="spirals-prop-10">
+        <statement>
+            <p>
+                If <m>A_1, A_2, A_3, \dots A_n</m> be <m>n</m> lines forming an ascending arithmetical progression in which the common difference is equal to <m>A_1</m>, the least term, then
+                <md>
+                    <mrow>(n + 1)\, A_n^2 + A_1\,(A_1 + A_2 + \dots + A_n) = 3\,(A_1^2 + A_2^2 + \dots + A_n^2).</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        [Archimedes' proof of this proposition is given above, p. 107<ndash/>9<!-- XREF: page 107-109 (PDF 299-301), conoids-spheroids, Lemma to Proposition 2 (conoids-spheroids-lemma-2) -->, and it is there pointed out that the result is equivalent to
+        <md>
+            <mrow>1^2 + 2^2 + 3^2 + \dots + n^2 = \frac{n\,(n + 1)\,(2n + 1)}{6}.]</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Cor. 1. (small capitals, run in) -->
+    <corollary xml:id="spirals-prop-10-cor-1">
+        <title>1</title>
+        <statement>
+            <p>
+                It follows from this proposition that
+                <md>
+                    <mrow>n \,.\, A_n^2 \lt 3\,(A_1^2 + A_2^2 + \dots + A_n^2),</mrow>
+                </md>
+                and also that
+                <md>
+                    <mrow>n \,.\, A_n^2 > 3\,(A_1^2 + A_2^2 + \dots + A_{n-1}^2).</mrow>
+                </md>
+            </p>
+        </statement>
+    </corollary>
+
+    <p>
+        [For the proof of the latter inequality see p. 109<!-- XREF: page 109 (PDF 301), conoids-spheroids, Lemma to Prop. 2, Cor. 1, inequality (2) (conoids-spheroids-l2-cor-1) --> above.]
+    </p>
+
+    <!-- Original: Cor. 2. (small capitals, run in) -->
+    <corollary xml:id="spirals-prop-10-cor-2">
+        <title>2</title>
+        <statement>
+            <p>
+                All the results will equally hold if similar figures are substituted for squares.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- page 163 (PDF 355) -->
+    <!-- Original: Proposition 11. -->
+    <proposition xml:id="spirals-prop-11">
+        <statement>
+            <p>
+                If <m>A_1</m>, <m>A_2, \dots A_n</m> be <m>n</m> lines forming an ascending arithmetical progression [in which the common difference is equal to the least term <m>A_1</m>]<!-- Original: footnote * --><fn>The proposition is true even when the common difference is not equal to <m>A_1</m>, and is assumed in the more general form in <xref ref="spirals-prop-25-27" text="custom">Props. 25</xref> and <xref ref="spirals-prop-25-27" text="custom">26</xref>. But, as Archimedes' proof assumes the equality of <m>A_1</m> and the common difference, the words are here inserted to prevent misapprehension.</fn>, then
+                <md>
+                    <mrow>(n - 1)\, A_n^2 : (A_n^2 + A_{n-1}^2 + \dots + A_2^2) \amp</mrow>
+                    <mrow>\amp \lt A_n^2 : \{A_n \,.\, A_1 + \tfrac{1}{3}\,(A_n - A_1)^2\};</mrow>
+                </md>
+                but
+                <md>
+                    <mrow>(n - 1)\, A_n^2 : (A_{n-1}^2 + A_{n-2}^2 + \dots + A_1^2) \amp</mrow>
+                    <mrow>\amp > A_n^2 : \{A_n \,.\, A_1 + \tfrac{1}{3}\,(A_n - A_1)^2\}.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        [Archimedes sets out the terms side by side in the manner shown in the figure, where <m>BC = A_n</m>, <m>DE = A_{n-1}, \dots RS = A_1</m>, and produces <m>DE</m>, <m>FG, \dots RS</m> until they are respectively equal to <m>BC</m> or <m>A_n</m>, so that <m>EH</m>, <m>GI, \dots SU</m> in the figure are respectively equal to <m>A_1</m>, <m>A_2 \dots A_{n-1}</m>. He further measures lengths <m>BK</m>, <m>DL</m>, <m>FM, \dots PV</m> along <m>BC</m>, <m>DE</m>, <m>FG, \dots PQ</m> respectively each equal to <m>RS</m>.
+    </p>
+
+    <!-- The figure is printed at the right of the paragraphs above and below. -->
+    <figure xml:id="spirals-fig-6">
+        <caption/>
+        <image source="spirals-figure-6" width="30%">
+            <description>
+                <p>Vertical lines of equal length standing side by side, their feet labelled <m>B</m>, <m>D</m>, <m>F</m> at the left and <m>P</m>, <m>R</m> at the right, their tops <m>C</m>, <m>H</m>, <m>I</m> and <m>T</m>, <m>U</m>. Short cross-strokes mark <m>E</m> on <m>DH</m> and <m>G</m> on <m>FI</m>, high up, and <m>Q</m> on <m>PT</m> and <m>S</m> on <m>RU</m>, lower down. A further row of cross-strokes at a common height near the feet marks <m>K</m>, <m>L</m>, <m>M</m> on the first three lines and <m>V</m> on <m>PT</m>, at the level of <m>S</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The figure makes the relations between the terms easier to see with the eye, but the use of so large a number of letters makes the proof somewhat difficult to follow, and it may be more clearly represented as follows.]
+    </p>
+
+    <p>
+        It is evident that <m>(A_n - A_1) = A_{n-1}</m>.
+    </p>
+
+    <p>
+        The following proportion is therefore obviously true, viz.
+        <md>
+            <mrow>(n - 1)\, A_n^2 : (n - 1)\,(A_n \,.\, A_1 + \tfrac{1}{3}\, A_{n-1}^2) \amp</mrow>
+            <mrow>\amp = A_n^2 : \{A_n \,.\, A_1 + \tfrac{1}{3}\,(A_n - A_1)^2\}.</mrow>
+        </md>
+    </p>
+
+    <!-- page 164 (PDF 356) -->
+    <p>
+        In order therefore to prove the desired result, we have only to show that
+        <md>
+            <mrow>(n - 1)\, A_n \,.\, A_1 + \tfrac{1}{3}\,(n - 1)\, A_{n-1}^2 \amp \lt (A_n^2 + A_{n-1}^2 + \dots + A_2^2)</mrow>
+            <intertext>but</intertext>
+            <mrow>\amp > (A_{n-1}^2 + A_{n-2}^2 + \dots + A_1^2).</mrow>
+        </md>
+    </p>
+
+    <p>
+        I. To prove the first inequality, we have
+        <md>
+            <mrow>(n - 1)\, A_n \,.\, A_1 + \tfrac{1}{3}\,(n - 1)\, A_{n-1}^2 \amp</mrow>
+            <mrow xml:id="spirals-prop-11-eq-1">\amp = (n - 1)\, A_1^2 + (n - 1)\, A_1 \,.\, A_{n-1} + \tfrac{1}{3}\,(n - 1)\, A_{n-1}^2 \dots \tag{1}</mrow>
+        </md>
+    </p>
+
+    <p>
+        And
+        <md>
+            <mrow>A_n^2 + A_{n-1}^2 + \dots + A_2^2 \amp</mrow>
+            <mrow>\amp = (A_{n-1} + A_1)^2 + (A_{n-2} + A_1)^2 + \dots + (A_1 + A_1)^2</mrow>
+            <mrow>\amp = (A_{n-1}^2 + A_{n-2}^2 + \dots + A_1^2)</mrow>
+            <mrow>\amp \quad + (n - 1)\, A_1^2</mrow>
+            <mrow>\amp \quad + 2A_1\,(A_{n-1} + A_{n-2} + \dots + A_1)</mrow>
+            <mrow>\amp = (A_{n-1}^2 + A_{n-2}^2 + \dots + A_1^2)</mrow>
+            <mrow>\amp \quad + (n - 1)\, A_1^2</mrow>
+            <mrow>\amp \quad + A_1\, \{A_{n-1} + A_{n-2} + A_{n-3} + \dots + A_1</mrow>
+            <mrow>\amp \qquad\quad + A_1 + A_2 + \dots + A_{n-2} + A_{n-1}\}</mrow>
+            <mrow>\amp = (A_{n-1}^2 + A_{n-2}^2 + \dots + A_1^2)</mrow>
+            <mrow>\amp \quad + (n - 1)\, A_1^2</mrow>
+            <mrow xml:id="spirals-prop-11-eq-2">\amp \quad + nA_1 \,.\, A_{n-1} \dots\dots\dots\dots \tag{2}</mrow>
+        </md>
+    </p>
+
+    <p>
+        Comparing the right-hand sides of <xref ref="spirals-prop-11-eq-1" text="custom">(1)</xref> and <xref ref="spirals-prop-11-eq-2" text="custom">(2)</xref>, we see that <m>(n - 1)\, A_1^2</m> is common to both sides, and
+        <md>
+            <mrow>(n - 1)\, A_1 \,.\, A_{n-1} \lt n\, A_1 \,.\, A_{n-1},</mrow>
+        </md>
+        while, by <xref ref="spirals-prop-10-cor-1" text="custom">Prop. 10, Cor. 1</xref>,
+        <md>
+            <mrow>\tfrac{1}{3}\,(n - 1)\, A_{n-1}^2 \lt A_{n-1}^2 + A_{n-2}^2 + \dots + A_1^2.</mrow>
+        </md>
+        It follows therefore that
+        <md>
+            <mrow>(n - 1)\, A_n \,.\, A_1 + \tfrac{1}{3}\,(n - 1)\, A_{n-1}^2 \lt (A_n^2 + A_{n-1}^2 + \dots + A_2^2);</mrow>
+        </md>
+        and hence the first part of the proposition is proved.
+    </p>
+
+    <p>
+        II. We have now, in order to prove the second result, to show that
+        <md>
+            <mrow>(n - 1)\, A_n \,.\, A_1 + \tfrac{1}{3}\,(n - 1)\, A_{n-1}^2 > (A_{n-1}^2 + A_{n-2}^2 + \dots + A_1^2).</mrow>
+        </md>
+    </p>
+
+    <!-- page 165 (PDF 357) -->
+    <p>
+        The right-hand side is equal to
+        <md>
+            <mrow>(A_{n-2} + A_1)^2 + (A_{n-3} + A_1)^2 + \dots + (A_1 + A_1)^2 + A_1^2 \amp</mrow>
+            <mrow>\amp = A_{n-2}^2 + A_{n-3}^2 + \dots + A_1^2</mrow>
+            <mrow>\amp \quad + (n - 1)\, A_1^2</mrow>
+            <mrow>\amp \quad + 2A_1\,(A_{n-2} + A_{n-3} + \dots + A_1)</mrow>
+            <mrow>\amp = (A_{n-2}^2 + A_{n-3}^2 + \dots + A_1^2)</mrow>
+            <mrow>\amp \quad + (n - 1)\, A_1^2</mrow>
+            <mrow>\amp \quad + A_1 \left\{\begin{array}{l} \phantom{+}\, A_{n-2} + A_{n-3} + \dots + A_1 \\ + A_1 + A_2 + \dots + A_{n-2} \end{array}\right\}</mrow>
+            <mrow>\amp = (A_{n-2}^2 + A_{n-3}^2 + \dots + A_1^2)</mrow>
+            <mrow>\amp \quad + (n - 1)\, A_1^2</mrow>
+            <mrow xml:id="spirals-prop-11-eq-3">\amp \quad + (n - 2)\, A_1 \,.\, A_{n-1} \dots\dots\dots\dots \tag{3}</mrow>
+        </md>
+    </p>
+
+    <p>
+        Comparing this expression with the right-hand side of <xref ref="spirals-prop-11-eq-1" text="custom">(1)</xref> above, we see that <m>(n - 1)\, A_1^2</m> is common to both sides, and
+        <md>
+            <mrow>(n - 1)\, A_1 \,.\, A_{n-1} > (n - 2)\, A_1 \,.\, A_{n-1},</mrow>
+        </md>
+        while, by <xref ref="spirals-prop-10-cor-1" text="custom">Prop. 10, Cor. 1</xref>,
+        <md>
+            <mrow>\tfrac{1}{3}\,(n - 1)\, A_{n-1}^2 > (A_{n-2}^2 + A_{n-3}^2 + \dots + A_1^2).</mrow>
+        </md>
+        Hence
+        <md>
+            <mrow>(n - 1)\, A_n \,.\, A_1 + \tfrac{1}{3}\,(n - 1)\, A_{n-1}^2 > (A_{n-1}^2 + A_{n-2}^2 + \dots + A_1^2);</mrow>
+        </md>
+        and the second required result follows.
+    </p>
+
+    <!-- Original: Cor. (small capitals, run in) -->
+    <corollary xml:id="spirals-prop-11-cor">
+        <statement>
+            <p>
+                The results in the above proposition are equally true if similar figures be substituted for squares on the several lines.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: DEFINITIONS. (small capitals, run in at the paragraph indent) -->
+    <paragraphs xml:id="spirals-definitions">
+        <title>Definitions</title>
+        <p>
+            <ol marker="1.">
+                <li xml:id="spirals-def-1">
+                    If a straight line drawn in a plane revolve at a uniform rate about one extremity which remains fixed and return to the position from which it started, and if, at the same time as the line revolves, a point move at a uniform rate along the straight line beginning from the extremity which remains fixed, the point will describe a <term>spiral</term> (<foreign xml:lang="grc">ἕλιξ</foreign>) in the plane.
+                </li>
+                <li xml:id="spirals-def-2">
+                    Let the extremity of the straight line which remains
+                    <!-- page 166 (PDF 358) -->
+                    fixed while the straight line revolves be called the <term>origin</term><!-- Original: footnote * --><fn>The literal translation would of course be the <q>beginning of the spiral</q> and <q>the beginning of the revolution</q> respectively. But the modern names will be more suitable for use later on, and are therefore employed here.</fn> (<foreign xml:lang="grc">ἀρχά</foreign>) of the spiral.
+                </li>
+                <li xml:id="spirals-def-3">
+                    And let the position of the line from which the straight line began to revolve be called the <term>initial line</term><!-- The footnote mark * is printed here too ("initial line*"); the one footnote, which speaks of both terms, is attached to the first mark, at "origin" in Definition 2. --> in the revolution (<foreign xml:lang="grc">ἀρχὰ τᾶς περιφορᾶς</foreign>).
+                </li>
+                <li xml:id="spirals-def-4">
+                    Let the length which the point that moves along the straight line describes in one revolution be called the <term>first distance</term>, that which the same point describes in the second revolution the <term>second distance</term>, and similarly let the distances described in further revolutions be called after the number of the particular revolution.
+                </li>
+                <li xml:id="spirals-def-5">
+                    Let the area bounded by the spiral described in the first revolution and the <em>first distance</em> be called the <term>first area</term>, that bounded by the spiral described in the second revolution and the <em>second distance</em> the <term>second area</term>, and similarly for the rest in order.
+                </li>
+                <li xml:id="spirals-def-6">
+                    If from the origin of the spiral any straight line be drawn, let that side of it which is in the same direction as that of the revolution be called <term>forward</term> (<foreign xml:lang="grc">προαγούμενα</foreign>), and that which is in the other direction <term>backward</term> (<foreign xml:lang="grc">ἑπόμενα</foreign>).
+                </li>
+                <li xml:id="spirals-def-7">
+                    Let the circle drawn with the <em>origin</em> as centre and the <em>first distance</em> as radius be called the <term>first circle</term>, that drawn with the same centre and twice the radius the <term>second circle</term>, and similarly for the succeeding circles.
+                </li>
+            </ol>
+        </p>
+    </paragraphs>
+
+    <!-- Original: Proposition 12. -->
+    <proposition xml:id="spirals-prop-12">
+        <statement>
+            <p>
+                If any number of straight lines drawn from the origin to meet the spiral make equal angles with one another, the lines will be in arithmetical progression.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        [The proof is obvious.]
+    </p>
+
+    <!-- page 167 (PDF 359) -->
+    <!-- Original: Proposition 13. -->
+    <proposition xml:id="spirals-prop-13">
+        <statement>
+            <p>
+                If a straight line touch the spiral, it will touch it in one point only.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>O</m> be the origin of the spiral, and <m>BC</m> a tangent to it.
+    </p>
+
+    <p>
+        If possible, let <m>BC</m> touch the spiral in two points <m>P</m>, <m>Q</m>. Join <m>OP</m>, <m>OQ</m>, and bisect the angle <m>POQ</m> by the straight line <m>OR</m> meeting the spiral in <m>R</m>.
+    </p>
+
+    <figure xml:id="spirals-fig-7">
+        <caption/>
+        <image source="spirals-figure-7" width="40%">
+            <description>
+                <p>The first turn of a spiral, starting at the origin <m>O</m>, curling round below and to the left of <m>O</m>, and rising through <m>P</m>, <m>R</m> and <m>Q</m> at the top before descending to <m>A</m>, at the right on the horizontal initial line <m>OA</m>. A straight line from <m>B</m>, at the left, to <m>C</m>, at the upper right, touches the curve at <m>P</m> and <m>Q</m>. <m>OP</m>, <m>OR</m> and <m>OQ</m> are joined; <m>OR</m> crosses the chord <m>PQ</m> at <m>K</m>, and the arc from <m>P</m> through <m>R</m> to <m>Q</m> is drawn dotted.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then [<xref ref="spirals-prop-12" text="custom">Prop. 12</xref>] <m>OR</m> is an arithmetic mean between <m>OP</m> and <m>OQ</m>, or
+        <md>
+            <mrow>OP + OQ = 2OR.</mrow>
+        </md>
+        But in any triangle <m>POQ</m>, if the bisector of the angle <m>POQ</m> meets <m>PQ</m> in <m>K</m>,
+        <md>
+            <mrow>OP + OQ > 2OK.</mrow>
+        </md>
+        <!-- Original: footnote * (its mark is printed in the display, after "2OK"; PreTeXt allows no footnote in mathematics, so the note is hung right after the display) --><fn>This is assumed as a known proposition; but it is easily proved.</fn>
+
+    </p>
+
+    <p>
+        Therefore <m>OK \lt OR</m>, and it follows that some point on <m>BC</m> between <m>P</m> and <m>Q</m> lies within the spiral. Hence <m>BC</m> cuts the spiral; which is contrary to the hypothesis.
+    </p>
+
+    <!-- Original: Proposition 14. -->
+    <proposition xml:id="spirals-prop-14">
+        <statement>
+            <p>
+                If <m>O</m> be the origin, and <m>P</m>, <m>Q</m> two points on the first turn of the spiral, and if <m>OP</m>, <m>OQ</m> produced meet the <sq>first circle</sq> <m>AKP'Q'</m> in <m>P'</m>, <m>Q'</m> respectively, <m>OA</m> being the initial line, then
+                <md>
+                    <mrow>OP : OQ = (\text{arc } AKP') : (\text{arc } AKQ').</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For, while the revolving line <m>OA</m> moves about <m>O</m>, the point <m>A</m> on it moves uniformly along the circumference of the circle
+        <!-- page 168 (PDF 360) -->
+        <m>AKP'Q'</m>, and at the same time the point describing the spiral moves uniformly along <m>OA</m>.
+    </p>
+
+    <figure xml:id="spirals-fig-8">
+        <caption/>
+        <image source="spirals-figure-8" width="45%">
+            <description>
+                <p>A circle with centre <m>O</m>, the <sq>first circle</sq>, with <m>A</m> on it at the right end of the horizontal radius <m>OA</m>, <m>K</m> at the lower left, and <m>P'</m>, <m>Q'</m> at the top. Inside it the first turn of the spiral starts at <m>O</m>, curls round below and to the left of <m>O</m>, and rises through <m>P</m> and <m>Q</m> before coming down to end at <m>A</m>. The lines <m>OP</m> and <m>OQ</m> are produced to <m>P'</m> and <m>Q'</m> on the circle.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Thus, while <m>A</m> describes the arc <m>AKP'</m>, the moving point on <m>OA</m> describes the length <m>OP</m>, and, while <m>A</m> describes the arc <m>AKQ'</m>, the moving point on <m>OA</m> describes the distance <m>OQ</m>.
+    </p>
+
+    <p>
+        Hence
+        <md>
+            <mrow>OP : OQ = (\text{arc } AKP') : (\text{arc } AKQ').</mrow>
+        </md>
+        [<xref ref="spirals-prop-2" text="custom">Prop. 2</xref>]<!-- The reference is printed at the right of the display. -->
+    </p>
+
+    <!-- Original: Proposition 15. -->
+    <proposition xml:id="spirals-prop-15">
+        <statement>
+            <p>
+                If <m>P</m>, <m>Q</m> be points on the second turn of the spiral, and <m>OP</m>, <m>OQ</m> meet the <sq>first circle</sq> <m>AKP'Q'</m> in <m>P'</m>, <m>Q'</m>, as in the last proposition, and if <m>c</m> be the circumference of the first circle, then
+                <md>
+                    <mrow>OP : OQ = c + (\text{arc } AKP') : c + (\text{arc } AKQ').</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For, while the moving point on <m>OA</m> describes the distance <m>OP</m>, the point <m>A</m> describes the whole of the circumference of the <sq>first circle</sq> together with the arc <m>AKP'</m>; and, while the moving point on <m>OA</m> describes the distance <m>OQ</m>, the point <m>A</m> describes the whole circumference of the <sq>first circle</sq> together with the arc <m>AKQ'</m>.
+    </p>
+
+    <!-- Original: Cor. (small capitals, run in; the text of the corollary is in roman type on the page) -->
+    <corollary xml:id="spirals-prop-15-cor">
+        <statement>
+            <p>
+                Similarly, if <m>P</m>, <m>Q</m> are on the <m>n</m>th turn of the spiral,
+                <md>
+                    <mrow>OP : OQ = (n - 1)\, c + (\text{arc } AKP') : (n - 1)\, c + (\text{arc } AKQ').</mrow>
+                </md>
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- page 169 (PDF 361) -->
+    <!-- Original: Propositions 16, 17. -->
+    <proposition xml:id="spirals-prop-16-17">
+        <statement>
+            <p>
+                If <m>BC</m> be the tangent at <m>P</m>, any point on the spiral, <m>PC</m> being the <sq>forward</sq> part of <m>BC</m>, and if <m>OP</m> be joined, the angle <m>OPC</m> is obtuse while the angle <m>OPB</m> is acute.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        I. Suppose <m>P</m> to be on the first turn of the spiral.
+    </p>
+
+    <p>
+        Let <m>OA</m> be the initial line, <m>AKP'</m> the <sq>first circle.</sq> Draw the circle <m>DLP</m> with centre <m>O</m> and radius <m>OP</m>, meeting <m>OA</m> in <m>D</m>. This circle must then, in the <sq>forward</sq> direction from <m>P</m>, fall within the spiral, and in the <sq>backward</sq> direction outside it, since the radii vectores of the spiral are on the <sq>forward</sq> side greater, and on the <sq>backward</sq> side less, than <m>OP</m>. Hence the angle <m>OPC</m> cannot be acute, since it cannot be less than the angle between <m>OP</m> and the tangent to the circle at <m>P</m>, which is a right angle.
+    </p>
+
+    <!-- The figure is printed within the paragraph above, after "in the 'forward' direction from P,". -->
+    <figure xml:id="spirals-fig-9">
+        <caption/>
+        <image source="spirals-figure-9" width="45%">
+            <description>
+                <p>Two circles with common centre <m>O</m>: the outer, the <sq>first circle</sq> <m>AKP'</m>, with <m>A</m> at the right end of the horizontal radius <m>OA</m>, <m>K</m> at the bottom and <m>P'</m> at the upper left; and the inner circle <m>DLP</m>, through <m>P</m>, with <m>D</m> on <m>OA</m> and <m>L</m> at the bottom. The first turn of the spiral starts at <m>O</m>, curls round to the left and passes through <m>P</m> and <m>R</m> before ending at <m>A</m>. A straight line from <m>B</m>, at the lower left, touches the spiral at <m>P</m> and goes up to <m>C</m>. <m>OP</m> is produced to <m>P'</m>; a line from <m>O</m> passes through <m>Q</m> on the inner circle, <m>R</m> on the spiral and <m>R'</m> on the outer circle to <m>C</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        It only remains therefore to prove that <m>OPC</m> is not a right angle.
+    </p>
+
+    <p>
+        If possible, let it be a right angle. <m>BC</m> will then touch the circle at <m>P</m>.
+    </p>
+
+    <p>
+        Therefore [<xref ref="spirals-prop-5" text="custom">Prop. 5</xref>] it is possible to draw a line <m>OQC</m> meeting the circle through <m>P</m> in <m>Q</m> and <m>BC</m> in <m>C</m>, such that
+        <md>
+            <mrow xml:id="spirals-prop-16-17-eq-1">CQ : OQ \lt (\text{arc } PQ) : (\text{arc } DLP) \dots\dots\dots\dots \tag{1}</mrow>
+        </md>
+    </p>
+
+    <!-- page 170 (PDF 362) -->
+    <p>
+        Suppose that <m>OC</m> meets the spiral in <m>R</m> and the <sq>first circle</sq> in <m>R'</m>; and produce <m>OP</m> to meet the <sq>first circle</sq> in <m>P'</m>.
+    </p>
+
+    <p>
+        From <xref ref="spirals-prop-16-17-eq-1" text="custom">(1)</xref> it follows, <em>componendo</em>, that
+        <md>
+            <mrow>CO : OQ \amp \lt (\text{arc } DLQ) : (\text{arc } DLP)</mrow>
+            <mrow>\amp \lt (\text{arc } AKR') : (\text{arc } AKP')</mrow>
+            <mrow>\amp \lt OR : OP.</mrow>
+        </md>
+        [<xref ref="spirals-prop-14" text="custom">Prop. 14</xref>]<!-- The reference is printed at the right of the last line of the display. -->
+        But this is impossible, because <m>OQ = OP</m>, and <m>OR \lt OC</m>.
+    </p>
+
+    <p>
+        Hence the angle <m>OPC</m> is not a right angle. It was also proved not to be acute.
+    </p>
+
+    <p>
+        Therefore the angle <m>OPC</m> is obtuse, and the angle <m>OPB</m> consequently acute.
+    </p>
+
+    <p>
+        II. If <m>P</m> is on the second, or the <m>n</m>th turn, the proof is the same, except that in the proportion <xref ref="spirals-prop-16-17-eq-1" text="custom">(1)</xref> above we have to substitute for the arc <m>DLP</m> an arc equal to <m>(p + \text{arc } DLP)</m> or <m>(\overline{n - 1} \,.\, p + \text{arc } DLP)</m>, where <m>p</m> is the perimeter of the circle
+        <!-- The figure is printed here, within the sentence. -->
+        <m>DLP</m> through <m>P</m>. Similarly, in the later steps, <m>p</m> or <m>(n - 1)\, p</m> will be added to each of the arcs <m>DLQ</m> and <m>DLP</m>, and <m>c</m> or <m>(n - 1)\, c</m> to each of the arcs <m>AKR'</m>, <m>AKP'</m>, where <m>c</m> is the circumference of the <sq>first circle</sq> <m>AKP'</m>.
+    </p>
+
+    <figure xml:id="spirals-fig-10">
+        <caption/>
+        <image source="spirals-figure-10" width="45%">
+            <description>
+                <p>The case of a point <m>P</m> on the second turn. About the centre <m>O</m>: a small circle through <m>A</m>, at the right on the horizontal initial line, with <m>K</m> at its foot; a larger circle through <m>P</m> and <m>D</m>, with <m>D</m> on the initial line produced and <m>L</m> at the foot. The spiral starts at <m>O</m>, makes a first turn ending at <m>A</m>, and a second turn rising through <m>P</m> at the upper left and <m>R</m> at the top. A straight line from <m>B</m>, at the lower left, touches the second turn at <m>P</m> and goes up to <m>C</m>. A line from <m>O</m> passes through <m>R'</m> on the small circle, <m>Q</m> on the larger circle and <m>R</m> on the spiral to <m>C</m>. The line <m>OP</m> crosses the small circle at <m>P'</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page 171 (PDF 363) -->
+    <!-- Original: Propositions 18, 19. -->
+    <proposition xml:id="spirals-prop-18-19">
+        <statement>
+            <p>
+                I. If <m>OA</m> be the initial line, <m>A</m> the end of the first turn of the spiral, and if the tangent to the spiral at <m>A</m> be drawn, the straight line <m>OB</m> drawn from <m>O</m> perpendicular to <m>OA</m> will meet the said tangent in some point <m>B</m>, and <m>OB</m> will be equal to the circumference of the <sq>first circle.</sq>
+            </p>
+            <p>
+                II. If <m>A'</m> be the end of the second turn, the perpendicular <m>OB</m> will meet the tangent at <m>A'</m> in some point <m>B'</m>, and <m>OB'</m> will be equal to <m>2</m> (circumference of <sq>second circle</sq>).
+            </p>
+            <p>
+                III. Generally, if <m>A_n</m> be the end of the <m>n</m>th turn, and <m>OB</m> meet the tangent at <m>A_n</m> in <m>B_n</m>, then
+                <md>
+                    <mrow>OB_n = nc_n,</mrow>
+                </md>
+                where <m>c_n</m> is the circumference of the <sq><m>n</m>th circle.</sq>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        I. Let <m>AKC</m> be the <sq>first circle.</sq> Then, since the <sq>backward</sq> angle between <m>OA</m> and the tangent at <m>A</m> is acute [<xref ref="spirals-prop-16-17" text="custom">Prop. 16</xref>], the tangent will meet the <sq>first circle</sq> in a second point <m>C</m>. And the angles <m>CAO</m>, <m>BOA</m> are together less than two right angles; therefore <m>OB</m> will meet <m>AC</m> produced in some point <m>B</m>.
+    </p>
+
+    <figure xml:id="spirals-fig-11">
+        <caption/>
+        <image source="spirals-figure-11" width="80%">
+            <description>
+                <p>A circle, the <sq>first circle</sq> <m>AKC</m>, with centre <m>O</m>; <m>A</m> is at the top, <m>K</m> at the lower right, and <m>C</m> just to the left of <m>A</m>. The first turn of the spiral starts at <m>O</m>, curls round below it and to the left, and rises to end at <m>A</m>. The horizontal line through <m>O</m> runs far to the left through <m>D</m> to <m>E</m>, its last part dotted. The tangent to the spiral at <m>A</m> passes through <m>C</m> and runs down to the left to <m>B</m>, above <m>D</m>, and up to the right to <m>F</m>. A horizontal line through <m>A</m> touches the circle. <m>OA</m> is joined; a line from <m>O</m> passes through <m>P</m> on the circle to <m>Q</m>, and lines from <m>O</m> run up through <m>Q'</m> and <m>F'</m> to <m>P'</m> and <m>G</m>, just to the left of <m>A</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then, if <m>c</m> be the circumference of the first circle, we have to prove that
+        <md>
+            <mrow>OB = c.</mrow>
+        </md>
+    </p>
+
+    <p>
+        If not, <m>OB</m> must be either greater or less than <m>c</m>.
+    </p>
+
+    <!-- page 172 (PDF 364) -->
+    <p>
+        (1) If possible, suppose <m>OB > c</m>.
+    </p>
+
+    <p>
+        Measure along <m>OB</m> a length <m>OD</m> less than <m>OB</m> but greater than <m>c</m>.
+    </p>
+
+    <p>
+        We have then a circle <m>AKC</m>, a chord <m>AC</m> in it less than the diameter, and a ratio <m>AO : OD</m> which is greater than the ratio <m>AO : OB</m> or (what is, by similar triangles, equal to it) the ratio of <m>\frac{1}{2}AC</m> to the perpendicular from <m>O</m> on <m>AC</m>. Therefore [<xref ref="spirals-prop-7" text="custom">Prop. 7</xref>] we can draw a straight line <m>OPF</m>, meeting the circle in <m>P</m> and <m>CA</m> produced in <m>F</m>, such that
+        <md>
+            <mrow>FP : PA = AO : OD.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Thus, alternately, since <m>AO = PO</m>,
+        <md>
+            <mrow>FP : PO \amp = PA : OD</mrow>
+            <mrow>\amp \lt (\text{arc } PA) : c,</mrow>
+        </md>
+        since <m>(\text{arc } PA) > PA</m>, and <m>OD > c</m>.
+    </p>
+
+    <p>
+        <em>Componendo</em>,
+        <md>
+            <mrow>FO : PO \amp \lt (c + \text{arc } PA) : c</mrow>
+            <mrow>\amp \lt OQ : OA,</mrow>
+        </md>
+        where <m>OF</m> meets the spiral in <m>Q</m>. [<xref ref="spirals-prop-15" text="custom">Prop. 15</xref>]
+    </p>
+
+    <p>
+        Therefore, since <m>OA = OP</m>, <m>FO \lt OQ</m>; which is impossible.
+    </p>
+
+    <p>
+        Hence
+        <md>
+            <mrow>OB \not> c.</mrow>
+        </md>
+    </p>
+
+    <p>
+        (2) If possible, suppose <m>OB \lt c</m>.
+    </p>
+
+    <p>
+        Measure <m>OE</m> along <m>OB</m> so that <m>OE</m> is greater than <m>OB</m> but less than <m>c</m>.
+    </p>
+
+    <p>
+        In this case, since the ratio <m>AO : OE</m> is less than the ratio <m>AO : OB</m> (or the ratio of <m>\frac{1}{2}AC</m> to the perpendicular from <m>O</m> on <m>AC</m>), we can [<xref ref="spirals-prop-8" text="custom">Prop. 8</xref>] draw a line <m>OF'P'G</m>, meeting <m>AC</m> in <m>F'</m>, the circle in <m>P'</m>, and the tangent at <m>A</m> to the circle in <m>G</m>, such that
+        <md>
+            <mrow>F'P' : AG = AO : OE.</mrow>
+        </md>
+        Let <m>OP'G</m> cut the spiral in <m>Q'</m>.
+    </p>
+
+    <p>
+        Then we have, alternately,
+        <md>
+            <mrow>F'P' : P'O \amp = AG : OE</mrow>
+            <mrow>\amp > (\text{arc } AP') : c,</mrow>
+        </md>
+        because <m>AG > (\text{arc } AP')</m>, and <m>OE \lt c</m>.
+    </p>
+
+    <!-- page 173 (PDF 365) -->
+    <p>
+        Therefore
+        <md>
+            <mrow>F'O : P'O \amp \lt (\text{arc } AKP') : c</mrow>
+            <mrow>\amp \lt OQ' : OA.</mrow>
+        </md>
+        [<xref ref="spirals-prop-14" text="custom">Prop. 14</xref>]<!-- The reference is printed at the right of the last line of the display. -->
+        But this is impossible, since <m>OA = OP'</m>, and <m>OQ' \lt OF'</m>.
+    </p>
+
+    <p>
+        Hence
+        <md>
+            <mrow>OB \not\lt c.</mrow>
+        </md>
+        Since therefore <m>OB</m> is neither greater nor less than <m>c</m>,
+        <md>
+            <mrow>OB = c.</mrow>
+        </md>
+    </p>
+
+    <p>
+        II. Let <m>A'K'C'</m> be the <sq>second circle,</sq> <m>A'C'</m> being the tangent to the spiral at <m>A'</m> (which will cut the second circle, since the <sq>backward</sq> angle <m>OA'C'</m> is acute). Thus, as before, the perpendicular <m>OB'</m> to <m>OA'</m> will meet <m>A'C'</m> produced in some point <m>B'</m>.
+    </p>
+
+    <p>
+        If then <m>c'</m> is the circumference of the <sq>second circle,</sq> we have to prove that <m>OB' = 2c'</m>.
+    </p>
+
+    <figure xml:id="spirals-fig-12">
+        <caption/>
+        <image source="spirals-figure-12" width="80%">
+            <description>
+                <p>Two concentric circles about the centre <m>O</m>: the <sq>first circle</sq>, through <m>A</m> at its top and <m>K</m> at the lower right, and the larger <sq>second circle</sq>, through <m>A'</m> at its top and <m>K'</m> at the lower right. The spiral starts at <m>O</m>, makes its first turn ending at <m>A</m>, and its second turn, passing through <m>P</m> at the upper right, ending at <m>A'</m>; <m>OA</m> is produced to <m>A'</m>. The tangent to the spiral at <m>A'</m> passes through <m>C'</m>, on the second circle just left of <m>A'</m>, and runs far to the left, and up to the right to <m>F</m>. The horizontal line through <m>O</m> runs far to the left through <m>D'</m> to <m>E'</m>, its last part dotted; a brace labelled <m>B'</m> spans the vertical distance between this line and the tangent at the left. A line from <m>O</m> passes through <m>P</m> and <m>Q</m> to <m>F</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        For, if not, <m>OB'</m> must be either greater or less than <m>2c'</m>.
+    </p>
+
+    <p>
+        (1) If possible, suppose <m>OB' > 2c'</m>.
+    </p>
+
+    <p>
+        Measure <m>OD'</m> along <m>OB'</m> so that <m>OD'</m> is less than <m>OB'</m> but greater than <m>2c'</m>.
+    </p>
+
+    <p>
+        Then, as in the case of the <sq>first circle</sq> above, we can draw a straight line <m>OPF</m> meeting the <sq>second circle</sq> in <m>P</m> and <m>C'A'</m> produced in <m>F</m>, such that
+        <md>
+            <mrow>FP : PA' = A'O : OD'.</mrow>
+        </md>
+    </p>
+
+    <!-- page 174 (PDF 366) -->
+    <p>
+        Let <m>OF</m> meet the spiral in <m>Q</m>.
+    </p>
+
+    <p>
+        We now have, since <m>A'O = PO</m>,
+        <md>
+            <mrow>FP : PO \amp = PA' : OD'</mrow>
+            <mrow>\amp \lt (\text{arc } A'P) : 2c',</mrow>
+        </md>
+        because <m>(\text{arc } A'P) > A'P</m> and <m>OD' > 2c'</m>.
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>FO : PO \amp \lt (2c' + \text{arc } A'P) : 2c'</mrow>
+            <mrow>\amp \lt OQ : OA'.</mrow>
+        </md>
+        [<xref ref="spirals-prop-15-cor" text="custom">Prop. 15, Cor.</xref>]<!-- The reference is printed at the right of the last line of the display. -->
+        Hence <m>FO \lt OQ</m>; which is impossible.
+    </p>
+
+    <p>
+        Thus
+        <md>
+            <mrow>OB' \not> 2c'.</mrow>
+        </md>
+        Similarly, as in the case of the <sq>first circle</sq>, we can prove that
+        <md>
+            <mrow>OB' \not\lt 2c'.</mrow>
+            <intertext>Therefore</intertext>
+            <mrow>OB' = 2c'.</mrow>
+        </md>
+    </p>
+
+    <p>
+        III. Proceeding, in like manner, to the <sq>third</sq> and succeeding circles, we shall prove that
+        <md>
+            <mrow>OB_n = nc_n.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 20. -->
+    <proposition xml:id="spirals-prop-20">
+        <statement>
+            <p>
+                I. If <m>P</m> be any point on the first turn of the spiral and <m>OT</m> be drawn perpendicular to <m>OP</m>, <m>OT</m> will meet the tangent at <m>P</m> to the spiral in some point <m>T</m>; and, if the circle drawn with centre <m>O</m> and radius <m>OP</m> meet the initial line in <m>K</m>, then <m>OT</m> is equal to the arc of this circle between <m>K</m> and <m>P</m> measured in the <sq>forward</sq> direction of the spiral.
+            </p>
+            <p>
+                II. Generally, if <m>P</m> be a point on the <m>n</m>th turn, and the notation be as before, while <m>p</m> represents the circumference of the circle with radius <m>OP</m>,
+                <md>
+                    <mrow>OT = (n - 1)\, p + \textit{arc } KP \;\textit{(measured ‘forward’)}.</mrow><!-- The quotation marks are typed in the display, where the sq element cannot go. -->
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        I. Let <m>P</m> be a point on the first turn of the spiral, <m>OA</m> the initial line, <m>PR</m> the tangent at <m>P</m> taken in the <sq>backward</sq> direction.
+    </p>
+
+    <p>
+        Then [<xref ref="spirals-prop-16-17" text="custom">Prop. 16</xref>] the angle <m>OPR</m> is acute. Therefore <m>PR</m>
+        <!-- page 175 (PDF 367) -->
+        meets the circle through <m>P</m> in some point <m>R</m>; and also <m>OT</m> will meet <m>PR</m> produced in some point <m>T</m>.
+    </p>
+
+    <p>
+        If now <m>OT</m> is not equal to the arc <m>KRP</m>, it must be either greater or less.
+    </p>
+
+    <figure xml:id="spirals-fig-13">
+        <caption/>
+        <image source="spirals-figure-13" width="55%">
+            <description>
+                <p>A circle with centre <m>O</m>, through <m>P</m> at its top, <m>R</m> at the upper left and <m>K</m> at the lower left. The first turn of the spiral starts at <m>O</m>, curls round below and to the left, and rises through <m>P</m> and <m>Q'</m>. The initial line runs from <m>O</m> down to the left through <m>K</m> to <m>A</m>. <m>OP</m> is vertical; <m>OT</m> is horizontal, running far to the left through <m>U</m> to <m>T</m>. The tangent at <m>P</m> runs from <m>T</m> through <m>R</m> and <m>P</m> up to <m>F</m>. A line from <m>O</m> passes through <m>Q</m> on the circle and <m>Q'</m> on the spiral to <m>F</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        (1) If possible, let <m>OT</m> be greater than the arc <m>KRP</m>.
+    </p>
+
+    <p>
+        Measure <m>OU</m> along <m>OT</m> less than <m>OT</m> but greater than the arc <m>KRP</m>.
+    </p>
+
+    <p>
+        Then, since the ratio <m>PO : OU</m> is greater than the ratio <m>PO : OT</m>, or (what is, by similar triangles, equal to it) the ratio of <m>\frac{1}{2}PR</m> to the perpendicular from <m>O</m> on <m>PR</m>, we can draw a line <m>OQF</m>, meeting the circle in <m>Q</m> and <m>RP</m> produced in <m>F</m>, such that
+        <md>
+            <mrow>FQ : PQ = PO : OU.</mrow>
+        </md>
+        [<xref ref="spirals-prop-7" text="custom">Prop. 7</xref>]<!-- The reference is printed at the right of the display. -->
+        Let <m>OF</m> meet the spiral in <m>Q'</m>.
+    </p>
+
+    <p>
+        We have then
+        <md>
+            <mrow>FQ : QO \amp = PQ : OU</mrow>
+            <mrow>\amp \lt (\text{arc } PQ) : (\text{arc } KRP), \text{ by hypothesis.}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <em>Componendo</em>,
+        <md>
+            <mrow>FO : QO \amp \lt (\text{arc } KRQ) : (\text{arc } KRP)</mrow>
+            <mrow>\amp \lt OQ' : OP.</mrow>
+        </md>
+        [<xref ref="spirals-prop-14" text="custom">Prop. 14</xref>]<!-- The reference is printed at the right of the last line of the display. -->
+        But <m>QO = OP</m>.
+    </p>
+
+    <!-- page 176 (PDF 368) -->
+    <p>
+        Therefore <m>FO \lt OQ'</m>; which is impossible.
+    </p>
+
+    <p>
+        Hence
+        <md>
+            <mrow>OT \not> (\text{arc } KRP).</mrow>
+        </md>
+    </p>
+
+    <p>
+        (2) The proof that <m>OT \not\lt (\text{arc } KRP)</m> follows the method of <xref ref="spirals-prop-18-19" text="custom">Prop. 18, I. (2)</xref>, exactly as the above follows that of <xref ref="spirals-prop-18-19" text="custom">Prop. 18, I. (1)</xref>.
+    </p>
+
+    <p>
+        Since then <m>OT</m> is neither greater nor less than the arc <m>KRP</m>, it is equal to it.
+    </p>
+
+    <p>
+        II. If <m>P</m> be on the second turn, the same method shows that
+        <md>
+            <mrow>OT = p + (\text{arc } KRP);</mrow>
+        </md>
+        and, similarly, we have, for a point <m>P</m> on the <m>n</m>th turn,
+        <md>
+            <mrow>OT = (n - 1)\, p + (\text{arc } KRP).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Propositions 21, 22, 23. -->
+    <proposition xml:id="spirals-prop-21-23">
+        <statement>
+            <p>
+                Given an area bounded by any arc of a spiral and the lines joining the extremities of the arc to the origin, it is possible to circumscribe about the area one figure, and to inscribe in it another figure, each consisting of similar sectors of circles, and such that the circumscribed figure exceeds the inscribed by less than any assigned area.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For let <m>BC</m> be any arc of the spiral, <m>O</m> the origin. Draw the circle with centre <m>O</m> and radius <m>OC</m>, where <m>C</m> is the <sq>forward</sq> end of the arc.
+    </p>
+
+    <p>
+        Then, by bisecting the angle <m>BOC</m>, bisecting the resulting angles, and so on continually, we shall ultimately arrive at an angle <m>COr</m> cutting off a sector of the circle less than any assigned area. Let <m>COr</m> be this sector.
+    </p>
+
+    <p>
+        Let the other lines dividing the angle <m>BOC</m> into equal parts meet the spiral in <m>P</m>, <m>Q</m>, and let <m>Or</m> meet it in <m>R</m>. With <m>O</m> as centre and radii <m>OB</m>, <m>OP</m>, <m>OQ</m>, <m>OR</m> respectively describe arcs of circles <m>Bp'</m>, <m>bBq'</m><!-- As printed: "bBq'"; the arc with radius OP is presumably meant, bPq'. -->, <m>pQr'</m>, <m>qRc'</m>, each meeting the adjacent radii as shown in the figure. In each case the arc in the <sq>forward</sq> direction from each point will fall within, and the arc in the <sq>backward</sq> direction outside, the spiral.
+    </p>
+
+    <!-- page 177 (PDF 369) -->
+    <p>
+        We have now a circumscribed figure and an inscribed figure each consisting of similar sectors of circles. To compare their areas, we take the successive sectors of each, beginning from <m>OC</m>, and compare them.
+    </p>
+
+    <figure xml:id="spirals-fig-14">
+        <caption/>
+        <image source="spirals-figure-14" width="45%">
+            <description>
+                <p>A circle with centre <m>O</m>. Radii from <m>O</m> run up to the arc at the top, cutting off equal angles; an arc of the spiral rises from <m>B</m>, at the left, through <m>P</m>, <m>Q</m> and <m>R</m> to <m>C</m>, on the circle at the right. About each of <m>B</m>, <m>P</m>, <m>Q</m>, <m>R</m> short circular arcs with centre <m>O</m> are drawn to the adjacent radii, their ends marked <m>b</m>, <m>p</m>, <m>q</m>, <m>r</m> (outside the spiral) and <m>p'</m>, <m>q'</m>, <m>r'</m>, <m>c'</m> (inside it), forming the steps of the circumscribed and inscribed figures.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The sector <m>OCr</m> in the circumscribed figure stands alone. And
+        <md>
+            <mrow>(\text{sector } ORq) \amp = (\text{sector } ORc'),</mrow>
+            <mrow>(\text{sector } OQp) \amp = (\text{sector } OQr'),</mrow>
+            <mrow>(\text{sector } OPb) \amp = (\text{sector } OPq'),</mrow>
+        </md>
+        while the sector <m>OBp'</m> in the inscribed figure stands alone.
+    </p>
+
+    <p>
+        Hence, if the equal sectors be taken away, the difference between the circumscribed and inscribed figures is equal to the difference between the sectors <m>OCr</m> and <m>OBp'</m>; and this difference is less than the sector <m>OCr</m>, which is itself less than any assigned area.
+    </p>
+
+    <p>
+        The proof is exactly the same whatever be the number of angles into which the angle <m>BOC</m> is divided, the only difference being that, when the arc begins from the origin, the smallest sectors <m>OPb</m>, <m>OPq'</m> in each figure are equal, and there is therefore no inscribed sector standing by itself, so that the difference between the circumscribed and inscribed figures is equal to the sector <m>OCr</m> itself.
+    </p>
+
+    <!-- The figure is printed at the right of the paragraph above. -->
+    <figure xml:id="spirals-fig-15">
+        <caption/>
+        <image source="spirals-figure-15" width="30%">
+            <description>
+                <p>The case of an arc beginning at the origin. From <m>O</m>, at the upper left, a horizontal radius runs to <m>B</m>, and a circular arc with centre <m>O</m> runs from <m>B</m> down to <m>C</m>, at the bottom. The spiral starts at <m>O</m> and passes through <m>P</m>, <m>Q</m>, <m>R</m> to <m>C</m>; radii from <m>O</m> through these points divide the angle <m>BOC</m> equally, and short circular arcs about <m>O</m> mark the points <m>b</m>, <m>p</m>, <m>q</m>, <m>r</m> and <m>q'</m>, <m>r'</m>, <m>c'</m> of the circumscribed and inscribed sectors.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page 178 (PDF 370) -->
+    <p>
+        Thus the proposition is universally true.
+    </p>
+
+    <!-- Original: Cor. (small capitals, run in; the first sentence is roman, the results (1) and (2) italic) -->
+    <corollary xml:id="spirals-prop-21-23-cor">
+        <statement>
+            <p>
+                Since the area bounded by the spiral is intermediate in magnitude between the circumscribed and inscribed figures, it follows that
+            </p>
+            <p>
+                (1) a figure can be circumscribed to the area such that it exceeds the area by less than any assigned space,
+            </p>
+            <p>
+                (2) a figure can be inscribed such that the area exceeds it by less than any assigned space.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition 24. -->
+    <proposition xml:id="spirals-prop-24">
+        <statement>
+            <p>
+                The area bounded by the first turn of the spiral and the initial line is equal to one-third of the <sq>first circle</sq> [<m>= \frac{1}{3}\pi\,(2\pi a)^2</m>, where the spiral is <m>r = a\theta</m>].
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- The bracket is roman; its words from "if OP be any radius vector" to "initial line" are italic. -->
+    <p>
+        [The same proof shows equally that, <em>if <m>OP</m> be any radius vector in the first turn of the spiral, the area of the portion of the spiral bounded thereby is equal to one-third of that sector of the circle drawn with radius <m>OP</m> which is bounded by the initial line and <m>OP</m>, measured in the <sq>forward</sq> direction from the initial line.</em>]
+    </p>
+
+    <p>
+        Let <m>O</m> be the origin, <m>OA</m> the initial line, <m>A</m> the extremity of the first turn.
+    </p>
+
+    <p>
+        Draw the <sq>first circle,</sq> i.e. the circle with <m>O</m> as centre and <m>OA</m> as radius.
+    </p>
+
+    <p>
+        Then, if <m>C_1</m> be the area of the first circle, <m>R_1</m> that of the first turn of the spiral bounded by <m>OA</m>, we have to prove that
+        <md>
+            <mrow>R_1 = \tfrac{1}{3} C_1.</mrow>
+        </md>
+    </p>
+
+    <p>
+        For, if not, <m>R_1</m> must be either greater or less than <m>C_1</m>.<!-- As printed: "C_1", not "1/3 C_1". -->
+    </p>
+
+    <p>
+        I. If possible, suppose <m>R_1 \lt \tfrac{1}{3} C_1</m>.
+    </p>
+
+    <p>
+        We can then circumscribe a figure about <m>R_1</m> made up of similar sectors of circles such that, if <m>F</m> be the area of this figure,
+        <md>
+            <mrow>F - R_1 \lt \tfrac{1}{3} C_1 - R_1,</mrow>
+        </md>
+        whence <m>F \lt \tfrac{1}{3} C_1</m>.
+    </p>
+
+    <!-- page 179 (PDF 371) -->
+    <p>
+        Let <m>OP</m>, <m>OQ, \dots</m> be the radii of the circular sectors, beginning from the smallest. The radius of the largest is of course <m>OA</m>.
+    </p>
+
+    <p>
+        The radii then form an ascending arithmetical progression in which the common difference is equal to the least term <m>OP</m>. If <m>n</m> be the number of the sectors, we have [by <xref ref="spirals-prop-10-cor-1" text="custom">Prop. 10, Cor. 1</xref>]
+        <md>
+            <mrow>n \,.\, OA^2 \lt 3\,(OP^2 + OQ^2 + \dots + OA^2);</mrow>
+        </md>
+        and, since the similar sectors are proportional to the squares on their radii, it follows that
+        <md>
+            <mrow>C_1 \lt 3F,</mrow>
+            <intertext>or</intertext>
+            <mrow>F > \tfrac{1}{3} C_1.</mrow>
+        </md>
+        But this is impossible, since <m>F</m> was less than <m>\tfrac{1}{3} C_1</m>.
+    </p>
+
+    <!-- The figure is printed after the first display of the paragraph above. -->
+    <figure xml:id="spirals-fig-16">
+        <caption/>
+        <image source="spirals-figure-16" width="50%">
+            <description>
+                <p>The <sq>first circle</sq> with centre <m>O</m>, divided into eight equal sectors by four diameters, one of them horizontal, ending at <m>A</m> on the right. The first turn of the spiral starts at <m>O</m>, passes through <m>P</m> and <m>Q</m> close to <m>O</m> below it, and winds round to end at <m>A</m>; <m>Y</m> is the point where it crosses the radius at the upper right. Arcs about <m>O</m> drawn in full, ending at <m>a</m>, <m>p</m>, <m>q</m> and further out, form the steps of the circumscribed figure; dotted arcs form those of the inscribed figure.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>R_1 \not\lt \tfrac{1}{3} C_1.</mrow>
+        </md>
+    </p>
+
+    <p>
+        II. If possible, suppose <m>R_1 > \tfrac{1}{3} C_1</m>.
+    </p>
+
+    <p>
+        We can then <em>inscribe</em> a figure made up of similar sectors of circles such that, if <m>f</m> be its area,
+        <md>
+            <mrow>R_1 - f \lt R_1 - \tfrac{1}{3} C_1,</mrow>
+        </md>
+        whence <m>f > \tfrac{1}{3} C_1</m>.
+    </p>
+
+    <p>
+        If there are <m>(n - 1)</m> sectors, their radii, as <m>OP</m>, <m>OQ, \dots</m>, form an ascending arithmetical progression in which the least term is equal to the common difference, and the greatest term, as <m>OY</m>, is equal to <m>(n - 1)\, OP</m>.
+    </p>
+
+    <!-- page 180 (PDF 372) -->
+    <p>
+        Thus [<xref ref="spirals-prop-10-cor-1" text="custom">Prop. 10, Cor. 1</xref>]
+        <md>
+            <mrow>n \,.\, OA^2 > 3\,(OP^2 + OQ^2 + \dots + OY^2),</mrow>
+            <intertext>whence</intertext>
+            <mrow>C_1 > 3f,</mrow>
+            <intertext>or</intertext>
+            <mrow>f \lt \tfrac{1}{3} C_1;</mrow>
+        </md>
+        which is impossible, since <m>f > \tfrac{1}{3} C_1</m>.
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>R_1 \not> \tfrac{1}{3} C_1.</mrow>
+        </md>
+        Since then <m>R_1</m> is neither greater nor less than <m>\tfrac{1}{3} C_1</m>,
+        <md>
+            <mrow>R_1 = \tfrac{1}{3} C_1.</mrow>
+        </md>
+    </p>
+
+    <p>
+        [Archimedes does not actually find the area of the spiral cut off by the radius vector <m>OP</m>, where <m>P</m> is any point on the first turn; but, in order to do this, we have only to substitute in the above proof the area of the sector <m>KLP</m> of the circle drawn with <m>O</m> as centre and <m>OP</m> as radius for the area <m>C_1</m> of the <sq>first circle</sq>, while the two figures made up of similar sectors have to be circumscribed about and inscribed in the portion <m>OEP</m> of the spiral. The same method of proof then applies exactly, and the area of <m>OEP</m> is seen to be <m>\tfrac{1}{3}\,(\text{sector } KLP)</m>.
+    </p>
+
+    <!-- The figure is printed within the paragraph above, after "we have only to substitute". -->
+    <figure xml:id="spirals-fig-17">
+        <caption/>
+        <image source="spirals-figure-17" width="45%">
+            <description>
+                <p>A circle with centre <m>O</m>, through <m>P</m> at its upper left, <m>K</m> at the right on the horizontal initial line <m>OA</m>, which is produced beyond the circle to <m>A</m>, and <m>L</m> at the bottom. The first turn of the spiral starts at <m>O</m>, curls round below it through <m>E</m>, and rises on the left to <m>P</m>, going on beyond the circle. <m>OP</m> is joined.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        We can prove also, by the same method, that, if <m>P</m> be a point on the second, or any later turn, as the <m>n</m>th, the <em>complete area described by the radius vector</em> from the beginning up to the time when it reaches the position <m>OP</m> is, if <m>C</m> denote the area of the complete circle with <m>O</m> as centre and <m>OP</m> as radius, <m>\tfrac{1}{3}\,(C + \text{sector } KLP)</m> or <m>\tfrac{1}{3}\,(\overline{n - 1} \,.\, C + \text{sector } KLP)</m> respectively.
+    </p>
+
+    <p>
+        The area so described by the radius vector is of course not the same thing as the area bounded by the last complete turn
+        <!-- page 181 (PDF 373) -->
+        of the spiral ending at <m>P</m> and the intercepted portion of the radius vector <m>OP</m>. Thus, suppose <m>R_1</m> to be the area bounded by the first turn of the spiral and <m>OA_1</m> (the first turn ending at <m>A_1</m> on the initial line), <m>R_2</m> the area <em>added</em> to this by the second complete turn ending at <m>A_2</m> on the initial line, and so on. <m>R_1</m> has then been described <em>twice</em> by the radius vector when it arrives at the position <m>OA_2</m>; when the radius vector arrives at the position <m>OA_3</m>, it has described <m>R_1</m> three times, the ring <m>R_2</m> twice, and the ring <m>R_3</m> once; and so on.
+    </p>
+
+    <p>
+        Thus, generally, if <m>C_n</m> denote the area of the <sq><m>n</m>th circle,</sq> we shall have
+        <md>
+            <mrow>\tfrac{1}{3} nC_n = R_n + 2R_{n-1} + 3R_{n-2} + \dots + nR_1,</mrow>
+        </md>
+        while the actual area bounded by the outside, or the complete <m>n</m>th, turn and the intercepted portion of <m>OA_n</m> will be equal to
+        <md>
+            <mrow>R_n + R_{n-1} + R_{n-2} + \dots + R_1.</mrow>
+        </md>
+    </p>
+
+    <p>
+        It can now be seen that the results of the later <xref ref="spirals-prop-25-27" text="custom">Props. 25</xref> and <xref ref="spirals-prop-25-27" text="custom">26</xref> may be obtained from the extension of <xref ref="spirals-prop-24" text="custom">Prop. 24</xref> just given.
+    </p>
+
+    <p>
+        To obtain the general result of <xref ref="spirals-prop-25-27" text="custom">Prop. 26</xref>, suppose <m>BC</m> to be an arc on any turn whatever of the spiral, being itself less than a complete turn, and suppose <m>B</m> to be beyond <m>A_n</m> the extremity of the <m>n</m>th complete turn, while <m>C</m> is <sq>forward</sq> from <m>B</m>.
+    </p>
+
+    <p>
+        Let <m>\frac{p}{q}</m> be the fraction of a turn between the end of the <m>n</m>th turn and the point <m>B</m>.
+    </p>
+
+    <p>
+        Then the <em>area described by the radius vector</em> up to the position <m>OB</m> (starting from the beginning of the spiral) is equal to
+        <md>
+            <mrow>\tfrac{1}{3} \left(n + \frac{p}{q}\right) (\text{circle with rad. } OB).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Also the <em>area described by the radius vector</em> from the beginning up to the position <m>OC</m> is
+        <md>
+            <mrow>\tfrac{1}{3} \left\{\left(n + \frac{p}{q}\right) (\text{circle with rad. } OC) + (\text{sector } B'MC)\right\}.</mrow>
+        </md>
+    </p>
+
+    <!-- page 182 (PDF 374) -->
+    <p>
+        The area bounded by <m>OB</m>, <m>OC</m> and the portion <m>BEC</m> of the spiral is equal to the difference between these two expressions; and, since the circles are to one another as <m>OB^2</m> to <m>OC^2</m>, the difference may be expressed as
+        <md>
+            <mrow>\tfrac{1}{3} \left\{\left(n + \frac{p}{q}\right) \left(1 - \frac{OB^2}{OC^2}\right) (\text{circle with rad. } OC) + (\text{sector } B'MC)\right\}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        But, by <xref ref="spirals-prop-15-cor" text="custom">Prop. 15, Cor.</xref>,
+        <md>
+            <mrow>\left(n + \frac{p}{q}\right) (\text{circle } B'MC) : \left\{\left(n + \frac{p}{q}\right) (\text{circle } B'MC) + (\text{sector } B'MC)\right\} \amp</mrow>
+            <mrow>\amp = OB : OC,</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="spirals-fig-18">
+        <caption/>
+        <image source="spirals-figure-18" width="50%">
+            <description>
+                <p>Three curves about the centre <m>O</m>: an inner circle through <m>L</m> at its top, <m>B</m> at the lower left and <m>C'</m> at the lower right; an outer circle through <m>M</m> at its top, <m>B'</m> at the lower left and <m>C</m> at the right; and between them the arc of the spiral, through <m>E</m> at the top, from <m>B</m> to <m>C</m>. A dotted horizontal line from <m>O</m> runs to the right through <m>A_n</m>. <m>OB</m> is produced to <m>B'</m>; <m>OC</m> crosses the inner circle at <m>C'</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        so that
+        <md>
+            <mrow>\left(n + \frac{p}{q}\right) (\text{circle } B'MC) : (\text{sector } B'MC) = OB : (OC - OB).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Thus
+        <md>
+            <mrow>\frac{\text{area } BEC}{\text{sector } B'MC} \amp = \tfrac{1}{3} \left\{\left(\frac{OB}{OC - OB}\right) \left(1 - \frac{OB^2}{OC^2}\right) + 1\right\}</mrow>
+            <mrow>\amp = \tfrac{1}{3} \,.\, \frac{OB\,(OC + OB) + OC^2}{OC^2}</mrow>
+            <mrow>\amp = \frac{OC \,.\, OB + \frac{1}{3}\,(OC - OB)^2}{OC^2}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        The result of <xref ref="spirals-prop-25-27" text="custom">Prop. 25</xref> is a particular case of this, and the result of <xref ref="spirals-prop-25-27" text="custom">Prop. 27</xref> follows immediately, as shown under that proposition.]
+    </p>
+
+    <!-- page 183 (PDF 375) -->
+    <!-- Original: Propositions 25, 26, 27. (Each enunciation is introduced by a roman bracketed label, "[Prop. 25.]" and so on; the enunciations are italic.) -->
+    <proposition xml:id="spirals-prop-25-27">
+        <statement>
+            <p>
+                <em>[Prop. 25.]</em> If <m>A_2</m> be the end of the second turn of the spiral, the area bounded by the second turn and <m>OA_2</m> is to the area of the <sq>second circle</sq> in the ratio of <m>7</m> to <m>12</m>, being the ratio of <m>\{r_2 r_1 + \frac{1}{3}\,(r_2 - r_1)^2\}</m> to <m>r_2^2</m>, where <m>r_1</m>, <m>r_2</m> are the radii of the <sq>first</sq> and <sq>second</sq> circles respectively.
+            </p>
+            <p>
+                <em>[Prop. 26.]</em> If <m>BC</m> be any arc measured in the <sq>forward</sq> direction on any turn of a spiral, not being greater than the complete turn, and if a circle be drawn with <m>O</m> as centre and <m>OC</m> as radius meeting <m>OB</m> in <m>B'</m>, then
+                <md>
+                    <mrow>(\textit{area of spiral between } OB, OC) : (\textit{sector } OB'C) \amp</mrow>
+                    <mrow>\amp = \{OC \,.\, OB + \tfrac{1}{3}\,(OC - OB)^2\} : OC^2.</mrow>
+                </md>
+            </p>
+            <p>
+                <em>[Prop. 27.]</em> If <m>R_1</m> be the area of the first turn of the spiral bounded by the initial line, <m>R_2</m> the area of the ring added by the second complete turn, <m>R_3</m> that of the ring added by the third turn, and so on, then
+                <md>
+                    <mrow>R_3 = 2R_2,\ R_4 = 3R_2,\ R_5 = 4R_2, \dots, R_n = (n - 1)\, R_2.</mrow>
+                </md>
+                Also
+                <md>
+                    <mrow>R_2 = 6R_1.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+    <!-- The labels "[Prop. 25.]" etc. are roman on the page; inside the italic statement they are marked em so that they come out upright. -->
+
+    <p>
+        [Archimedes' proof of <xref ref="spirals-prop-25-27" text="custom">Prop. 25</xref> is, <em>mutatis mutandis</em>, the same as his proof of the more general <xref ref="spirals-prop-25-27" text="custom">Prop. 26</xref>. The latter will accordingly be given here, and applied to <xref ref="spirals-prop-25-27" text="custom">Prop. 25</xref> as a particular case.]
+    </p>
+
+    <p>
+        Let <m>BC</m> be an arc measured in the <sq>forward</sq> direction on any turn of the spiral, <m>CKB'</m> the circle drawn with <m>O</m> as centre and <m>OC</m> as radius.
+    </p>
+
+    <p>
+        Take a circle such that the square of its radius is equal to <m>OC \,.\, OB + \frac{1}{3}\,(OC - OB)^2</m>, and let <m>\sigma</m> be a sector in it whose central angle is equal to the angle <m>BOC</m>.
+    </p>
+
+    <p>
+        Thus
+        <md>
+            <mrow>\sigma : (\text{sector } OB'C) = \{OC \,.\, OB + \tfrac{1}{3}\,(OC - OB)^2\} : OC^2,</mrow>
+        </md>
+        and we have therefore to prove that
+        <md>
+            <mrow>(\text{area of spiral } OBC) = \sigma.</mrow>
+        </md>
+    </p>
+
+    <p>
+        For, if not, the area of the spiral <m>OBC</m> (which we will call <m>S</m>) must be either greater or less than <m>\sigma</m>.
+    </p>
+
+    <!-- page 184 (PDF 376) -->
+    <p>
+        I. Suppose, if possible, <m>S \lt \sigma</m>.
+    </p>
+
+    <p>
+        Circumscribe to the area <m>S</m> a figure made up of similar sectors of circles, such that, if <m>F</m> be the area of the figure,
+        <md>
+            <mrow>F - S \lt \sigma - S,</mrow>
+            <intertext>whence</intertext>
+            <mrow>F \lt \sigma.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Let the radii of the successive sectors, starting from <m>OB</m>, be <m>OP</m>, <m>OQ, \dots OC</m>. Produce <m>OP</m>, <m>OQ, \dots</m> to meet the circle <m>CKB', \dots</m>
+    </p>
+
+    <figure xml:id="spirals-fig-19">
+        <caption/>
+        <image source="spirals-figure-19" width="85%">
+            <description>
+                <p>Two circles side by side. The left circle has centre <m>O</m>, with <m>B'</m> at its upper left, <m>C</m> at its upper right and <m>K</m> at the lower left. An arc of the spiral rises from <m>B</m>, inside the circle, through <m>P</m> and <m>Q</m> to <m>C</m> on the circle. Radii from <m>O</m> through <m>B</m>, <m>P</m>, <m>Q</m> and <m>Y</m> are produced to the circle; <m>OB</m> is produced to <m>B'</m>. Short circular arcs about <m>O</m>, some drawn in full and some dotted, mark the points <m>b</m>, <m>p</m>, <m>q</m> of the circumscribed figure and the inscribed figure. The right circle, separate, contains a sector marked <m>\sigma</m> with its vertex at the centre, its angle equal to the angle <m>BOC</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        If then the lines <m>OB</m>, <m>OP</m>, <m>OQ, \dots OC</m> be <m>n</m> in number, the number of sectors in the circumscribed figure will be <m>(n - 1)</m>, and the sector <m>OB'C</m> will also be divided into <m>(n - 1)</m> equal sectors. Also <m>OB</m>, <m>OP</m>, <m>OQ, \dots OC</m> will form an ascending arithmetical progression of <m>n</m> terms.
+    </p>
+
+    <p>
+        Therefore [see <xref ref="spirals-prop-11" text="custom">Prop. 11</xref> and <xref ref="spirals-prop-11-cor" text="custom">Cor.</xref>]
+        <md>
+            <mrow>(n - 1)\, OC^2 : (OP^2 + OQ^2 + \dots + OC^2) \amp</mrow>
+            <mrow>\amp \lt OC^2 : \{OC \,.\, OB + \tfrac{1}{3}\,(OC - OB)^2\}</mrow>
+            <mrow>\amp \lt (\text{sector } OB'C) : \sigma, \text{ by hypothesis.}</mrow>
+        </md>
+        Hence, since similar sectors are as the squares of their radii,
+        <md>
+            <mrow>(\text{sector } OB'C) : F \lt (\text{sector } OB'C) : \sigma,</mrow>
+            <intertext>so that</intertext>
+            <mrow>F > \sigma.</mrow>
+        </md>
+    </p>
+
+    <p>
+        But this is impossible, because <m>F \lt \sigma</m>.
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>S \not\lt \sigma.</mrow>
+        </md>
+    </p>
+
+    <!-- page 185 (PDF 377) -->
+    <p>
+        II. Suppose, if possible, <m>S > \sigma</m>.
+    </p>
+
+    <p>
+        Inscribe in the area <m>S</m> a figure made up of similar sectors of circles such that, if <m>f</m> be its area,
+        <md>
+            <mrow>S - f \lt S - \sigma,</mrow>
+            <intertext>whence</intertext>
+            <mrow>f > \sigma.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Suppose <m>OB</m>, <m>OP, \dots OY</m> to be the radii of the successive sectors making up the figure <m>f</m>, being <m>(n - 1)</m> in number.
+    </p>
+
+    <p>
+        We shall have in this case [see <xref ref="spirals-prop-11" text="custom">Prop. 11</xref> and <xref ref="spirals-prop-11-cor" text="custom">Cor.</xref>]
+        <md>
+            <mrow>(n - 1)\, OC^2 : (OB^2 + OP^2 + \dots + OY^2) \amp</mrow>
+            <mrow>\amp > OC^2 : \{OC \,.\, OB + \tfrac{1}{3}\,(OC - OB)^2\},</mrow>
+            <intertext>whence</intertext>
+            <mrow>(\text{sector } OB'C) : f \amp > (\text{sector } OB'C) : \sigma,</mrow>
+            <intertext>so that</intertext>
+            <mrow>f \amp \lt \sigma.</mrow>
+        </md>
+        But this is impossible, because <m>f > \sigma</m>.
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>S \not> \sigma.</mrow>
+        </md>
+        Since then <m>S</m> is neither greater nor less than <m>\sigma</m>, it follows that
+        <md>
+            <mrow>S = \sigma.</mrow>
+        </md>
+    </p>
+
+    <p>
+        In the particular case where <m>B</m> coincides with <m>A_1</m>, the end of the first turn of the spiral, and <m>C</m> with <m>A_2</m>, the end of the second turn, the sector <m>OB'C</m> becomes the complete <sq>second circle,</sq> that, namely, with <m>OA_2</m> (or <m>r_2</m>) as radius.
+    </p>
+
+    <p>
+        Thus
+        <md>
+            <mrow>(\text{area of spiral bounded by } OA_2) : (\text{‘second circle’}) \amp</mrow>
+            <mrow>\amp = \{r_2 r_1 + \tfrac{1}{3}\,(r_2 - r_1)^2\} : r_2^2</mrow>
+            <mrow>\amp = (2 + \tfrac{1}{3}) : 4 \quad (\text{since } r_2 = 2r_1)</mrow>
+            <mrow>\amp = 7 : 12.</mrow>
+        </md>
+        <!-- The quotation marks in this and the following displays are typed in the mathematics, where the sq element cannot go. -->
+    </p>
+
+    <p>
+        Again, the area of the spiral bounded by <m>OA_2</m> is equal to <m>R_1 + R_2</m> (i.e. the area bounded by the first turn and <m>OA_1</m>, together with the ring added by the second turn). Also the <sq>second circle</sq> is four times the <sq>first circle,</sq> and therefore equal to <m>12R_1</m>.
+    </p>
+
+    <p>
+        Hence
+        <md>
+            <mrow>(R_1 + R_2) : 12R_1 \amp = 7 : 12,</mrow>
+            <intertext>or</intertext>
+            <mrow>R_1 + R_2 \amp = 7R_1.</mrow>
+            <intertext>Thus</intertext>
+            <mrow xml:id="spirals-prop-25-27-eq-1">R_2 \amp = 6R_1 \dots\dots\dots\dots \tag{1}</mrow>
+        </md>
+    </p>
+
+    <!-- page 186 (PDF 378) -->
+    <p>
+        Next, for the third turn, we have
+        <md>
+            <mrow>(R_1 + R_2 + R_3) : (\text{‘third circle’}) \amp = \{r_3 r_2 + \tfrac{1}{3}\,(r_3 - r_2)^2\} : r_3^2</mrow>
+            <mrow>\amp = (3 \,.\, 2 + \tfrac{1}{3}) : 3^2</mrow>
+            <mrow>\amp = 19 : 27,</mrow>
+            <intertext>and</intertext>
+            <mrow>(\text{‘third circle’}) \amp = 9\, (\text{‘first circle’})</mrow>
+            <mrow>\amp = 27R_1;</mrow>
+            <intertext>therefore</intertext>
+            <mrow>R_1 + R_2 + R_3 \amp = 19R_1,</mrow>
+        </md>
+        and, by <xref ref="spirals-prop-25-27-eq-1" text="custom">(1)</xref> above, it follows that
+        <md>
+            <mrow>R_3 \amp = 12R_1</mrow>
+            <mrow xml:id="spirals-prop-25-27-eq-2">\amp = 2R_2 \dots\dots\dots\dots \tag{2}</mrow>
+        </md>
+        and so on.
+        <!-- The page prints "(2)," with a comma after the label (and "(1)." with a period on p. 185); the punctuation after a tag is not kept. -->
+    </p>
+
+    <p>
+        Generally, we have
+        <md>
+            <mrow>(R_1 + R_2 + \dots + R_n) : (n\text{th circle}) = \{r_n r_{n-1} + \tfrac{1}{3}\,(r_n - r_{n-1})^2\} : r_n^2,</mrow>
+            <mrow>(R_1 + R_2 + \dots + R_{n-1}) : (\overline{n - 1}\text{th circle}) \amp</mrow>
+            <mrow>\amp = \{r_{n-1}\, r_{n-2} + \tfrac{1}{3}\,(r_{n-1} - r_{n-2})^2\} : r_{n-1}^2,</mrow>
+            <intertext>and</intertext>
+            <mrow>(n\text{th circle}) : (\overline{n - 1}\text{th circle}) \amp = r_n^2 : r_{n-1}^2.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>(R_1 + R_2 + \dots + R_n) : (R_1 + R_2 + \dots + R_{n-1}) \amp</mrow>
+            <mrow>\amp = \{n\,(n - 1) + \tfrac{1}{3}\} : \{(n - 1)\,(n - 2) + \tfrac{1}{3}\}</mrow>
+            <mrow>\amp = \{3n\,(n - 1) + 1\} : \{3\,(n - 1)\,(n - 2) + 1\}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        <em>Dirimendo</em>,
+        <md>
+            <mrow>R_n : (R_1 + R_2 + \dots + R_{n-1}) \amp</mrow>
+            <mrow xml:id="spirals-prop-25-27-eq-alpha">\amp = 6\,(n - 1) : \{3\,(n - 1)\,(n - 2) + 1\} \dots\dots\dots \tag{\alpha}</mrow>
+        </md>
+        Similarly
+        <md>
+            <mrow>R_{n-1} : (R_1 + R_2 + \dots + R_{n-2}) = 6\,(n - 2) : \{3\,(n - 2)\,(n - 3) + 1\},</mrow>
+        </md>
+        from which we derive
+        <md>
+            <mrow>R_{n-1} : (R_1 + R_2 + \dots + R_{n-1}) \amp</mrow>
+            <mrow>\amp = 6\,(n - 2) : \{6\,(n - 2) + 3\,(n - 2)\,(n - 3) + 1\}</mrow>
+            <mrow xml:id="spirals-prop-25-27-eq-beta">\amp = 6\,(n - 2) : \{3\,(n - 1)\,(n - 2) + 1\} \dots\dots\dots \tag{\beta}</mrow>
+        </md>
+    </p>
+
+    <!-- page 187 (PDF 379) -->
+    <p>
+        Combining <xref ref="spirals-prop-25-27-eq-alpha" text="custom">(<m>\alpha</m>)</xref> and <xref ref="spirals-prop-25-27-eq-beta" text="custom">(<m>\beta</m>)</xref>, we obtain
+        <md>
+            <mrow>R_n : R_{n-1} = (n - 1) : (n - 2).</mrow>
+        </md>
+        Thus
+    </p>
+
+    <p>
+        <m>R_2</m>, <m>R_3</m>, <m>R_4, \dots R_n</m> are in the ratio of the successive numbers <m>1, 2, 3 \dots (n - 1)</m>.
+    </p>
+
+    <!-- Original: Proposition 28. -->
+    <proposition xml:id="spirals-prop-28">
+        <statement>
+            <p>
+                If <m>O</m> be the origin and <m>BC</m> any arc measured in the <sq>forward</sq> direction on any turn of the spiral, let two circles be drawn (1) with centre <m>O</m>, and radius <m>OB</m>, meeting <m>OC</m> in <m>C'</m>, and (2) with centre <m>O</m> and radius <m>OC</m>, meeting <m>OB</m> produced in <m>B'</m>. Then, if <m>E</m> denote the area bounded by the larger circular arc <m>B'C</m>, the line <m>B'B</m>, and the spiral <m>BC</m>, while <m>F</m> denotes the area bounded by the smaller arc <m>BC'</m>, the line <m>CC'</m> and the spiral <m>BC</m>,
+                <md>
+                    <mrow>E : F = \{OB + \tfrac{2}{3}\,(OC - OB)\} : \{OB + \tfrac{1}{3}\,(OC - OB)\}.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>\sigma</m> denote the area of the lesser sector <m>OBC'</m>; then the larger sector <m>OB'C</m> is equal to <m>\sigma + F + E</m>.
+    </p>
+
+    <figure xml:id="spirals-fig-20">
+        <caption/>
+        <image source="spirals-figure-20" width="40%">
+            <description>
+                <p>Two concentric circles with centre <m>O</m>. An arc of the spiral runs from <m>B</m>, on the inner circle at the upper left, to <m>C</m>, on the outer circle at the upper right. <m>OB</m> is produced to <m>B'</m> on the outer circle, and <m>OC</m> crosses the inner circle at <m>C'</m>. The sector <m>OBC'</m> of the inner circle is marked <m>\sigma</m>; the region between the inner arc <m>BC'</m> and the spiral is marked <m>F</m>, and the region between the spiral and the outer arc <m>B'C</m> is marked <m>E</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Thus [<xref ref="spirals-prop-25-27" text="custom">Prop. 26</xref>]
+        <md>
+            <mrow xml:id="spirals-prop-28-eq-1">(\sigma + F) : (\sigma + F + E) = \{OC \,.\, OB + \tfrac{1}{3}\,(OC - OB)^2\} : OC^2 \dots \tag{1}</mrow>
+        </md>
+        whence
+        <md>
+            <mrow>E : (\sigma + F) \amp = \{OC\,(OC - OB) - \tfrac{1}{3}\,(OC - OB)^2\}</mrow>
+            <mrow>\amp \qquad : \{OC \,.\, OB + \tfrac{1}{3}\,(OC - OB)^2\}</mrow>
+            <mrow>\amp = \{OB\,(OC - OB) + \tfrac{2}{3}\,(OC - OB)^2\}</mrow>
+            <mrow xml:id="spirals-prop-28-eq-2">\amp \qquad : \{OC \,.\, OB + \tfrac{1}{3}\,(OC - OB)^2\} \dots\dots\dots\dots \tag{2}</mrow>
+        </md>
+        <!-- As printed, "(1)," with a comma after the label. -->
+    </p>
+
+    <!-- page 188 (PDF 380) -->
+    <p>
+        Again
+        <md>
+            <mrow>(\sigma + F + E) : \sigma = OC^2 : OB^2.</mrow>
+        </md>
+        Therefore, by the first proportion above, <em>ex aequali</em>,
+        <md>
+            <mrow>(\sigma + F) : \sigma = \{OC \,.\, OB + \tfrac{1}{3}\,(OC - OB)^2\} : OB^2,</mrow>
+        </md>
+        whence
+        <md>
+            <mrow>(\sigma + F) : F \amp = \{OC \,.\, OB + \tfrac{1}{3}\,(OC - OB)^2\}</mrow>
+            <mrow>\amp \qquad : \{OB\,(OC - OB) + \tfrac{1}{3}\,(OC - OB)^2\}.</mrow>
+        </md>
+        Combining this with <xref ref="spirals-prop-28-eq-2" text="custom">(2)</xref> above, we obtain
+        <md>
+            <mrow>E : F \amp = \{OB\,(OC - OB) + \tfrac{2}{3}\,(OC - OB)^2\}</mrow>
+            <mrow>\amp \qquad : \{OB\,(OC - OB) + \tfrac{1}{3}\,(OC - OB)^2\}</mrow>
+            <mrow>\amp = \{OB + \tfrac{2}{3}\,(OC - OB)\} : \{OB + \tfrac{1}{3}\,(OC - OB)\}.</mrow>
+        </md>
+    </p>
+
 </chapter>

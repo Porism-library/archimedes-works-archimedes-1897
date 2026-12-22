@@ -1,0 +1,11 @@
+entry: spirals
+decisions:
+  - pdf_page: 344
+    pdf_pages: [344, 345, 348, 370, 377]
+    where: "footnote * on PDF 344, footnote * on PDF 345, Prop. 4 'Thus e.g.' (PDF 348), Prop. 24 'first circle, i.e.' (PDF 370), Prop. 25 '(i.e. the area bounded' (PDF 377)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "The page prints 'i.e.' and 'e.g.' in roman type in all five places (zoomed on PDF 348). The transcription had wrapped them in <em>, so the <em> is removed. The finding says no other entry marks i.e. with em, but several do (sand-reckoner, sphere-cylinder-1/2, conoids-spheroids). Those entries are outside this job and are left as they are."
+summary: "The one finding was real: i.e. and e.g. are roman on the page but had been wrapped in <em> in five places. The emphasis is removed and nothing else in the file is changed."
