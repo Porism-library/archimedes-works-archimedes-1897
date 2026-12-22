@@ -1,0 +1,24 @@
+entry: book-of-lemmas
+decisions:
+  - pdf_page: 496
+    where: "Prop. 4, enunciation, “what Archimedes called an ἄρβηλος*”"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The quotation contains a footnote, and <q> cannot hold an <fn>; the book uses <lq/>/<rq/> for every such quotation (as in ch1)."
+  - pdf_page: 502
+    where: "Prop. 8, footnote *, last sentence"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "Entry ch5 is still a placeholder; added the missing <!-- XREF: ... --> comment after the xref to Chapter V."
+  - pdf_page: 508
+    where: "Prop. 14, last display"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The quotation marks sit inside \\text in a display; <sq> cannot be used inside math, so the literal curly quotes are the only way to show them."
+summary: "Three findings from one reviewer. One fixed (a missing XREF comment for the placeholder entry ch5 on PDF 502); two rejected because PreTeXt cannot express them (a footnote inside <q>, and <sq> inside math)."
