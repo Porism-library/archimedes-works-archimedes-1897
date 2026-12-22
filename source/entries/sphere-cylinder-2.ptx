@@ -1,7 +1,2018 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: ON THE SPHERE AND CYLINDER. / BOOK II. (followed by a short rule) -->
 <chapter xml:id="sphere-cylinder-2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On the sphere and cylinder, Book II</title>
+
+    <!-- page 56 (PDF 248) -->
+    <!-- Original: the prefatory letter, unheaded; "ARCHIMEDES" in small capitals.  The quotation opened here closes at "the following." (page 57, PDF 249). -->
+    <p xml:id="sphere-cylinder-2-preface">
+        <lq/>Archimedes to Dositheus greeting.
+    </p>
+
     <p>
-        Not yet transcribed (printed pages 56-90).
+        On a former occasion you asked me to write out the proofs of the problems the enunciations of which I had myself sent to Conon. In point of fact they depend for the most part on the theorems of which I have already sent you the demonstrations, namely (1) that the surface of any sphere is four times the greatest circle in the sphere, (2) that the surface of any segment of a sphere is equal to a circle whose radius is equal to the straight line drawn from the vertex of the segment to the circumference of its base, (3) that the cylinder whose base is the greatest circle in any sphere and whose height is equal to the diameter of the sphere is itself in magnitude half as large again as the sphere, while its surface [including the two bases] is half as large again as the surface of the sphere, and (4) that any solid sector is equal to a cone whose base is the circle which is equal to the surface of the segment of the sphere included in the sector, and whose height is equal to the radius of the sphere. Such then of the theorems and problems as depend on these theorems I have written out in the book which I send herewith; those which are discovered by means of a different sort of investigation, those namely which relate to spirals and the conoids, I will endeavour to send you soon.
+    </p>
+
+    <!-- page 57 (PDF 249) -->
+    <p>
+        The first of the problems was as follows: <em>Given a sphere, to find a plane area equal to the surface of the sphere.</em>
+    </p>
+    <p>
+        The solution of this is obvious from the theorems aforesaid. For four times the greatest circle in the sphere is both a plane area and equal to the surface of the sphere.
+    </p>
+    <p>
+        The second problem was the following.<rq/>
+    </p>
+
+    <!-- Original: Proposition 1. (Problem.)  "(Problem.)" is kept as the title. -->
+    <proposition xml:id="sphere-cylinder-2-prop-1">
+        <title>Problem</title>
+        <statement>
+            <p>
+                Given a cone or a cylinder, to find a sphere equal to the cone or to the cylinder.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        If <m>V</m> be the given cone or cylinder, we can make a cylinder equal to <m>\tfrac{3}{2}V</m>. Let this cylinder be the cylinder whose base is the circle on <m>AB</m> as diameter and whose height is <m>OD</m>.
+    </p>
+    <p>
+        Now, if we could make another cylinder, equal to the cylinder (<m>OD</m>) but such that its height is equal to the diameter of its base, the problem would be solved, because this latter cylinder would be equal to <m>\tfrac{3}{2}V</m>, and the sphere whose diameter is equal to the height (or to the diameter of the base) of the same cylinder would then be the sphere required [I. 34, Cor.]<!-- XREF: sphere-cylinder-1, Prop. 34, Cor. -->.
+    </p>
+
+    <!-- Original: unnumbered figure, page 57 (PDF 249) -->
+    <figure xml:id="sphere-cylinder-2-figure-prop-1">
+        <caption/>
+        <image source="sphere-cylinder-2-figure-1" width="86%">
+            <description>
+                <p>Three drawings side by side. On the left, a cylinder shown by its elliptical base, with the diameter <m>EF</m> of the base, its centre <m>C</m>, and the vertical height <m>CG</m> rising from <m>C</m>. In the middle, a single vertical straight line <m>MN</m>, <m>M</m> at the top. On the right, a second cylinder shown by its smaller elliptical base, with diameter <m>AB</m>, centre <m>O</m>, and the vertical height <m>OD</m>, longer than <m>CG</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Suppose the problem solved, and let the cylinder (<m>CG</m>) be equal to the cylinder (<m>OD</m>), while <m>EF</m>, the diameter of the base, is equal to the height <m>CG</m>.
+    </p>
+
+    <!-- page 58 (PDF 250) -->
+    <p>
+        Then, since in equal cylinders the heights and bases are reciprocally proportional,
+        <md>
+            <mrow>AB^2 : EF^2 \amp = CG : OD</mrow>
+            <mrow xml:id="sphere-cylinder-2-p1-eq-1">\amp = EF : OD \tag{1}</mrow>
+        </md>
+        Suppose <m>MN</m> to be such a line that
+        <md>
+            <mrow xml:id="sphere-cylinder-2-p1-eq-2">EF^2 = AB \cdot MN \tag{2}</mrow>
+        </md>
+        Hence
+        <md>
+            <mrow>AB : EF = EF : MN,</mrow>
+        </md>
+        and, combining <xref ref="sphere-cylinder-2-p1-eq-1" text="custom">(1)</xref> and <xref ref="sphere-cylinder-2-p1-eq-2" text="custom">(2)</xref>, we have
+        <md>
+            <mrow>AB : MN = EF : OD,</mrow>
+        </md>
+        or
+        <md>
+            <mrow>AB : EF = MN : OD.</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>AB : EF = EF : MN = MN : OD,</mrow>
+        </md>
+        and <m>EF</m>, <m>MN</m> <em>are two mean proportionals between</em> <m>AB</m>, <m>OD</m>.
+    </p>
+    <p>
+        The synthesis of the problem is therefore as follows. Take two mean proportionals <m>EF</m>, <m>MN</m> between <m>AB</m> and <m>OD</m>, and describe a cylinder whose base is a circle on <m>EF</m> as diameter and whose height <m>CG</m> is equal to <m>EF</m>.
+    </p>
+    <p>
+        Then, since
+        <md>
+            <mrow>AB : EF = EF : MN = MN : OD,</mrow>
+            <mrow>EF^2 = AB \cdot MN,</mrow>
+        </md>
+        and therefore
+        <md>
+            <mrow>AB^2 : EF^2 \amp = AB : MN</mrow>
+            <mrow>\amp = EF : OD</mrow>
+            <mrow>\amp = CG : OD;</mrow>
+        </md>
+        whence the bases of the two cylinders (<m>OD</m>), (<m>CG</m>) are reciprocally proportional to their heights.
+    </p>
+    <p>
+        Therefore the cylinders are equal, and it follows that
+        <md>
+            <mrow>\text{cylinder } (CG) = \tfrac{3}{2}V.</mrow>
+        </md>
+    </p>
+    <p>
+        The sphere on <m>EF</m> as diameter is therefore the sphere required, being equal to <m>V</m>.
+    </p>
+
+    <!-- page 59 (PDF 251) -->
+    <!-- Original: Proposition 2. -->
+    <proposition xml:id="sphere-cylinder-2-prop-2">
+        <statement>
+            <p>
+                If <m>BAB'</m> be a segment of a sphere, <m>BB'</m> a diameter of the base of the segment, and <m>O</m> the centre of the sphere, and if <m>AA'</m> be the diameter of the sphere bisecting <m>BB'</m> in <m>M</m>, then the volume of the segment is equal to that of a cone whose base is the same as that of the segment and whose height is <m>h</m>, where
+                <md>
+                    <mrow>h : AM = OA' + A'M : A'M.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Measure <m>MH</m> along <m>MA</m> equal to <m>h</m>, and <m>MH'</m> along <m>MA'</m> equal to <m>h'</m>, where
+        <md>
+            <mrow>h' : A'M = OA + AM : AM.</mrow>
+        </md>
+    </p>
+    <p>
+        Suppose the three cones constructed which have <m>O</m>, <m>H</m>, <m>H'</m> for their apices and the base (<m>BB'</m>) of the segment for their common base. Join <m>AB</m>, <m>A'B</m>.
+    </p>
+
+    <!-- Original: unnumbered figure, page 59 (PDF 251) -->
+    <figure xml:id="sphere-cylinder-2-figure-prop-2">
+        <caption/>
+        <image source="sphere-cylinder-2-figure-2" width="88%">
+            <description>
+                <p>A circle with the horizontal diameter <m>A'A</m>, <m>A'</m> on the left, and centre <m>O</m>. The vertical chord <m>BB'</m> meets <m>A'A</m> at <m>M</m>, between <m>O</m> and <m>A</m>. The diameter is produced to <m>H</m>, a little beyond <m>A</m> on the right, and to <m>H'</m>, far off on the left. Straight lines join <m>H</m> and <m>H'</m> to <m>B</m> and <m>B'</m>, and <m>O</m> to <m>B</m> and <m>B'</m>; <m>AB</m> and <m>A'B</m> are joined. Below on the left, a separate triangle labelled <m>C</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let <m>C</m> be a cone whose base is equal to the surface of the segment <m>BAB'</m> of the sphere, i.e. to a circle with radius equal to <m>AB</m> [I. 42]<!-- XREF: sphere-cylinder-1, Prop. 42 -->, and whose height is equal to <m>OA</m>.
+    </p>
+    <p>
+        Then the cone <m>C</m> is equal to the solid sector <m>OBAB'</m> [I. 44]<!-- XREF: sphere-cylinder-1, Prop. 44 -->.
+    </p>
+    <p>
+        Now, since
+        <md>
+            <mrow>HM : MA = OA' + A'M : A'M,</mrow>
+        </md>
+        <em>dividendo</em>,
+        <md>
+            <mrow>HA : AM = OA : A'M,</mrow>
+        </md>
+        and, alternately,
+        <md>
+            <mrow>HA : AO = AM : MA',</mrow>
+        </md>
+        so that
+        <md>
+            <mrow>HO : OA \amp = AA' : A'M</mrow>
+            <mrow>\amp = AB^2 : BM^2</mrow>
+            <mrow>\amp = (\text{base of cone } C) : (\text{circle on } BB' \text{ as diameter}).</mrow>
+        </md>
+    </p>
+
+    <!-- page 60 (PDF 252) -->
+    <p>
+        But <m>OA</m> is equal to the height of the cone <m>C</m>; therefore, since cones are equal if their bases and heights are reciprocally proportional, it follows that the cone <m>C</m> (or the solid sector <m>OBAB'</m>) is equal to a cone whose base is the circle on <m>BB'</m> as diameter and whose height is equal to <m>OH</m>.
+    </p>
+    <p>
+        And this latter cone is equal to the sum of two others having the same base and with heights <m>OM</m>, <m>MH</m>, i.e. to the solid rhombus <m>OBHB'</m>.
+    </p>
+    <p>
+        Hence the sector <m>OBAB'</m> is equal to the rhombus <m>OBHB'</m>.
+    </p>
+    <p>
+        Taking away the common part, the cone <m>OBB'</m>,
+        <md>
+            <mrow>\text{the segment } BAB' = \text{the cone } HBB'.</mrow>
+        </md>
+    </p>
+    <p>
+        Similarly, by the same method, we can prove that
+        <md>
+            <mrow>\text{the segment } BA'B' = \text{the cone } H'BB'.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: "Alternative proof of the latter property." in italics, on a line of its own -->
+    <paragraphs xml:id="sphere-cylinder-2-prop-2-alt">
+        <title>Alternative proof of the latter property</title>
+        <p>
+            Suppose <m>D</m> to be a cone whose base is equal to the surface of the whole sphere and whose height is equal to <m>OA</m>.
+        </p>
+        <p>
+            Thus <m>D</m> is equal to the volume of the sphere. [I. 33, 34]<!-- XREF: sphere-cylinder-1, Props. 33, 34 --><!-- The reference is printed at the right of the line. -->
+        </p>
+        <p>
+            Now, since
+            <md>
+                <mrow>OA' + A'M : A'M = HM : MA,</mrow>
+            </md>
+            <em>dividendo</em> and <em>alternando</em>, as before,
+            <md>
+                <mrow>OA : AH = A'M : MA.</mrow>
+            </md>
+            Again, since
+            <md>
+                <mrow>H'M : MA' \amp = OA + AM : AM,</mrow>
+                <mrow>H'A' : OA \amp = A'M : MA</mrow>
+                <mrow>\amp = OA : AH, \text{ from above.}</mrow>
+            </md>
+            <em>Componendo</em>,
+            <md>
+                <mrow xml:id="sphere-cylinder-2-p2-eq-1">H'O : OA = OH : HA \tag{1}</mrow>
+            </md>
+            Alternately,
+            <md>
+                <mrow xml:id="sphere-cylinder-2-p2-eq-2">H'O : OH = OA : AH \tag{2}</mrow>
+            </md>
+            and, <em>componendo</em>,
+            <md>
+                <mrow>HH' : HO \amp = OH : HA,</mrow>
+                <mrow>\amp = H'O : OA, \text{ from } (1),</mrow>
+            </md>
+            whence
+            <md>
+                <mrow xml:id="sphere-cylinder-2-p2-eq-3">HH' \cdot OA = H'O \cdot OH \tag{3}</mrow>
+            </md>
+            Next, since
+            <md>
+                <mrow>H'O : OH \amp = OA : AH, \text{ by } (2),</mrow>
+                <mrow>\amp = A'M : MA,</mrow>
+            </md>
+            <md>
+                <mrow>(H'O + OH)^2 : H'O \cdot OH = (A'M + MA)^2 : A'M \cdot MA,</mrow>
+            </md>
+            <!-- page 61 (PDF 253) -->
+            whence, by means of <xref ref="sphere-cylinder-2-p2-eq-3" text="custom">(3)</xref>,
+            <md>
+                <mrow>HH'^2 : HH' \cdot OA = AA'^2 : A'M \cdot MA,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>HH' : OA = AA'^2 : BM^2.</mrow>
+            </md>
+            <!-- The "(1)" and "(2)" in the displays "= OA : AH, from above" ... "from (1)" and "by (2)" are printed as words of the display; they refer to (1) and (2) of this alternative proof. -->
+        </p>
+        <p>
+            Now the cone <m>D</m>, which is equal to the sphere, has for its base a circle whose radius is equal to <m>AA'</m>, and for its height a line equal to <m>OA</m>.
+        </p>
+        <p>
+            Hence this cone <m>D</m> is equal to a cone whose base is the circle on <m>BB'</m> as diameter and whose height is equal to <m>HH'</m>;
+            therefore
+            <md>
+                <mrow>\text{the cone } D = \text{the rhombus } HBH'B',</mrow>
+            </md>
+            or
+            <md>
+                <mrow>\text{the rhombus } HBH'B' = \text{the sphere}.</mrow>
+            </md>
+            But
+            <md>
+                <mrow>\text{the segment } BAB' = \text{the cone } HBB';</mrow>
+            </md>
+            therefore the remaining segment <m>BA'B' =</m> the cone <m>H'BB'</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Cor. (small capitals, run in) -->
+    <corollary xml:id="sphere-cylinder-2-prop-2-cor">
+        <statement>
+            <p>
+                The segment <m>BAB'</m> is to a cone with the same base and equal height in the ratio of <m>OA' + A'M</m> to <m>A'M</m>.
+            </p>
+        </statement>
+    </corollary>
+
+    <!-- Original: Proposition 3. (Problem.) -->
+    <proposition xml:id="sphere-cylinder-2-prop-3">
+        <title>Problem</title>
+        <statement>
+            <p>
+                To cut a given sphere by a plane so that the surfaces of the segments may have to one another a given ratio.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Suppose the problem solved. Let <m>AA'</m> be a diameter of a great circle of the sphere, and suppose that a plane perpendicular to <m>AA'</m> cuts the plane of the great circle in the straight
+    </p>
+
+    <!-- Original: unnumbered figure, page 61 (PDF 253), in the middle of the sentence -->
+    <figure xml:id="sphere-cylinder-2-figure-prop-3">
+        <caption/>
+        <image source="sphere-cylinder-2-figure-3" width="58%">
+            <description>
+                <p>A circle with the horizontal diameter <m>A'A</m>, <m>A'</m> on the left. The vertical chord <m>BB'</m>, <m>B</m> at the top, crosses <m>A'A</m> at <m>M</m>, to the right of the centre. <m>A'B</m> and <m>AB</m> are joined. To the right of the circle, two vertical straight lines: a short one labelled <m>H</m> and a longer one labelled <m>K</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        line <m>BB'</m>, and <m>AA'</m> in <m>M</m>, and that it divides the sphere so that the surface of the segment <m>BAB'</m> has to the surface of the segment <m>BA'B'</m> the given ratio.
+    </p>
+
+    <!-- page 62 (PDF 254) -->
+    <p>
+        Now these surfaces are respectively equal to circles with radii equal to <m>AB</m>, <m>A'B</m> [I. 42, 43]<!-- XREF: sphere-cylinder-1, Props. 42, 43 -->.
+    </p>
+    <p>
+        Hence the ratio <m>AB^2 : A'B^2</m> is equal to the given ratio, i.e. <m>AM</m> is to <m>MA'</m> in the given ratio.
+    </p>
+    <p>
+        Accordingly the synthesis proceeds as follows.
+    </p>
+    <p>
+        If <m>H : K</m> be the given ratio, divide <m>AA'</m> in <m>M</m> so that
+        <md>
+            <mrow>AM : MA' = H : K.</mrow>
+        </md>
+        Then
+        <md>
+            <mrow>AM : MA' \amp = AB^2 : A'B^2</mrow>
+            <mrow>\amp = (\text{circle with radius } AB) : (\text{circle with radius } A'B)</mrow>
+            <mrow>\amp = (\text{surface of segment } BAB') : (\text{surface of segment } BA'B').</mrow>
+        </md>
+    </p>
+    <p>
+        Thus the ratio of the surfaces of the segments is equal to the ratio <m>H : K</m>.
+    </p>
+
+    <!-- Original: Proposition 4. (Problem.) -->
+    <proposition xml:id="sphere-cylinder-2-prop-4">
+        <title>Problem</title>
+        <statement>
+            <p>
+                To cut a given sphere by a plane so that the volumes of the segments are to one another in a given ratio.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Suppose the problem solved, and let the required plane cut the great circle <m>ABA'</m> at right angles in the line <m>BB'</m>. Let <m>AA'</m> be that diameter of the great circle which bisects <m>BB'</m> at right angles (in <m>M</m>), and let <m>O</m> be the centre of the sphere.
+    </p>
+
+    <!-- Original: unnumbered figure, page 62 (PDF 254) -->
+    <figure xml:id="sphere-cylinder-2-figure-prop-4">
+        <caption/>
+        <image source="sphere-cylinder-2-figure-4" width="95%">
+            <description>
+                <p>A circle with the horizontal diameter <m>A'A</m> and centre <m>O</m>; the vertical chord <m>BB'</m> crosses the diameter at <m>M</m>, between <m>O</m> and <m>A</m>. The diameter is produced to the right through <m>E</m> and <m>H</m>, just beyond <m>A</m>, as far as <m>D</m>, and to the left as far as <m>H'</m>. Straight lines join <m>H'</m> to <m>B</m> and <m>B'</m>, and <m>H</m> to <m>B</m> and <m>B'</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Take <m>H</m> on <m>OA</m> produced, and <m>H'</m> on <m>OA'</m> produced, such that
+        <md>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-1">OA' + A'M : A'M = HM : MA, \tag{1}</mrow>
+        </md>
+        and
+        <md>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-2">OA + AM : AM = H'M : MA' \tag{2}</mrow>
+        </md>
+    </p>
+    <p>
+        Join <m>BH</m>, <m>B'H</m>, <m>BH'</m>, <m>B'H'</m>.
+    </p>
+
+    <!-- page 63 (PDF 255) -->
+    <p>
+        Then the cones <m>HBB'</m>, <m>H'BB'</m> are respectively equal to the segments <m>BAB'</m>, <m>BA'B'</m> of the sphere [<xref ref="sphere-cylinder-2-prop-2" text="custom">Prop. 2</xref>].
+    </p>
+    <p>
+        Hence the ratio of the cones, and therefore of their altitudes, is given, i.e.
+        <md>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-3">HM : H'M = \text{the given ratio} \tag{3}</mrow>
+        </md>
+    </p>
+    <p>
+        We have now three equations <xref ref="sphere-cylinder-2-p4-eq-1" text="custom">(1)</xref>, <xref ref="sphere-cylinder-2-p4-eq-2" text="custom">(2)</xref>, <xref ref="sphere-cylinder-2-p4-eq-3" text="custom">(3)</xref>, in which there appear three as yet undetermined points <m>M</m>, <m>H</m>, <m>H'</m>; and it is first necessary to find, by means of them, another equation in which only one of these points (<m>M</m>) appears, i.e. we have, so to speak, to <em>eliminate</em> <m>H</m>, <m>H'</m>.
+    </p>
+    <p>
+        Now, from <xref ref="sphere-cylinder-2-p4-eq-3" text="custom">(3)</xref>, it is clear that <m>HH' : H'M</m> is also a given ratio; and Archimedes' method of elimination is, <em>first</em>, to find values for each of the ratios <m>A'H' : H'M</m> and <m>HH' : H'A'</m> which are alike independent of <m>H</m>, <m>H'</m>, and then, <em>secondly</em>, to equate the ratio compounded of these two ratios to the known value of the ratio <m>HH' : H'M</m>.
+    </p>
+    <p xml:id="sphere-cylinder-2-p4-step-a">
+        (<em>a</em>) To find such a value for <m>A'H' : H'M</m>.
+    </p>
+    <p>
+        It is at once clear from equation <xref ref="sphere-cylinder-2-p4-eq-2" text="custom">(2)</xref> above that
+        <md>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-4">A'H' : H'M = OA : OA + AM \tag{4}</mrow>
+        </md>
+    </p>
+    <p xml:id="sphere-cylinder-2-p4-step-b">
+        (<em>b</em>) To find such a value for <m>HH' : A'H'</m>.
+    </p>
+    <p>
+        From <xref ref="sphere-cylinder-2-p4-eq-1" text="custom">(1)</xref> we derive
+        <md>
+            <mrow>A'M : MA \amp = OA' + A'M : HM</mrow>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-5">\amp = OA' : AH \tag{5}</mrow>
+        </md>
+        and, from <xref ref="sphere-cylinder-2-p4-eq-2" text="custom">(2)</xref>,
+        <md>
+            <mrow>A'M : MA \amp = H'M : OA + AM</mrow>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-6">\amp = A'H' : OA \tag{6}</mrow>
+        </md>
+        Thus
+        <md>
+            <mrow>HA : AO = OA' : A'H',</mrow>
+        </md>
+        whence
+        <md>
+            <mrow>OH : OA' = OH' : A'H',</mrow>
+        </md>
+        or
+        <md>
+            <mrow>OH : OH' = OA' : A'H'.</mrow>
+        </md>
+    </p>
+    <p>
+        It follows that
+        <md>
+            <mrow>HH' : OH' = OH' : A'H',</mrow>
+        </md>
+        or
+        <md>
+            <mrow>HH' \cdot H'A' = OH'^2.</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>HH' : H'A' \amp = OH'^2 : H'A'^2</mrow>
+            <mrow>\amp = AA'^2 : A'M^2, \text{ by means of } (6)</mrow>
+        </md>
+        <!-- No full stop is printed after "by means of (6)". -->
+    </p>
+
+    <!-- page 64 (PDF 256) -->
+    <p>
+        (<em>c</em>) To express the ratios <m>A'H' : H'M</m> and <m>HH' : H'M</m> more simply we make the following construction. Produce <m>OA</m> to <m>D</m> so that <m>OA = AD</m>. (<m>D</m> will lie beyond <m>H</m>, for <m>A'M \gt MA</m>, and therefore, by <xref ref="sphere-cylinder-2-p4-eq-5" text="custom">(5)</xref>, <m>OA \gt AH</m>.)
+    </p>
+    <p>
+        Then
+        <md>
+            <mrow>A'H' : H'M \amp = OA : OA + AM</mrow>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-7">\amp = AD : DM \tag{7}</mrow>
+        </md>
+    </p>
+    <p>
+        Now divide <m>AD</m> at <m>E</m> so that
+        <md>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-8">HH' : H'M = AD : DE \tag{8}</mrow>
+        </md>
+        Thus, using equations <xref ref="sphere-cylinder-2-p4-eq-8" text="custom">(8)</xref>, <xref ref="sphere-cylinder-2-p4-eq-7" text="custom">(7)</xref> and the value of <m>HH' : H'A'</m> above found, we have
+        <md>
+            <mrow>AD : DE \amp = HH' : H'M</mrow>
+            <mrow>\amp = (HH' : H'A') \cdot (A'H' : H'M)</mrow>
+            <mrow>\amp = (AA'^2 : A'M^2) \cdot (AD : DM).</mrow>
+        </md>
+        But
+        <md>
+            <mrow>AD : DE = (DM : DE) \cdot (AD : DM).</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow xml:id="sphere-cylinder-2-p4-eq-9">MD : DE = AA'^2 : A'M^2 \tag{9}</mrow>
+        </md>
+        And <m>D</m> is given, since <m>AD = OA</m>. Also <m>AD : DE</m> (being equal to <m>HH' : H'M</m>) is a given ratio. Therefore <m>DE</m> is given.
+    </p>
+    <p>
+        <em>Hence the problem reduces itself to the problem of dividing <m>A'D</m> into two parts at <m>M</m> so that</em>
+        <md>
+            <mrow>MD : (\text{a given length}) = (\text{a given area}) : A'M^2.</mrow>
+        </md>
+    </p>
+    <p>
+        Archimedes adds: <q>If the problem is propounded in this general form, it requires a <foreign xml:lang="grc">διορισμός</foreign> [i.e. it is necessary to investigate the limits of possibility], but, if there be added the conditions subsisting in the present case, it does not require a <foreign xml:lang="grc">διορισμός</foreign>.</q>
+    </p>
+    <p>
+        In the present case the problem is:
+    </p>
+    <p>
+        <em>Given a straight line <m>A'A</m> produced to <m>D</m> so that <m>A'A = 2AD</m>, and given a point <m>E</m> on <m>AD</m>, to cut <m>AA'</m> in a point <m>M</m> so that</em>
+        <md>
+            <mrow>AA'^2 : A'M^2 = MD : DE.</mrow>
+        </md>
+    </p>
+    <p>
+        <q>And the analysis and synthesis of both problems will be given at the end.</q><!-- Original: footnote * printed after "end", inside the quotation; PreTeXt allows no footnote inside q, so it hangs after the closing quotation mark. --><fn xml:id="sphere-cylinder-2-fn-p4-end">See the note following this proposition.</fn>
+    </p>
+    <p>
+        The synthesis of the main problem will be as follows. Let <m>R : S</m> be the given ratio, <m>R</m> being less than <m>S</m>. <m>AA'</m> being a
+        <!-- page 65 (PDF 257) -->
+        diameter of a great circle, and <m>O</m> the centre, produce <m>OA</m> to <m>D</m> so that <m>OA = AD</m>, and divide <m>AD</m> in <m>E</m> so that
+        <md>
+            <mrow>AE : ED = R : S.</mrow>
+        </md>
+    </p>
+    <p>
+        Then cut <m>AA'</m> in <m>M</m> so that
+        <md>
+            <mrow>MD : DE = AA'^2 : A'M^2.</mrow>
+        </md>
+    </p>
+    <p>
+        Through <m>M</m> erect a plane perpendicular to <m>AA'</m>; this plane will then divide the sphere into segments which will be to one another as <m>R</m> to <m>S</m>.
+    </p>
+    <p>
+        Take <m>H</m> on <m>A'A</m> produced, and <m>H'</m> on <m>AA'</m> produced, so that
+        <md>
+            <mrow xml:id="sphere-cylinder-2-p4-syn-eq-1">OA' + A'M : A'M \amp = HM : MA, \tag{1}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p4-syn-eq-2">OA + AM : AM \amp = H'M : MA' \tag{2}</mrow>
+        </md>
+        We have then to show that
+        <md>
+            <mrow>HM : MH' = R : S, \text{ or } AE : ED.</mrow>
+        </md>
+    </p>
+    <!-- "(a)" is printed with an italic a, not α, although the next step is "(β)": see the notes. -->
+    <p>
+        (<em>a</em>) We first find the value of <m>HH' : H'A'</m> as follows.
+    </p>
+    <p>
+        As was shown in the analysis <xref ref="sphere-cylinder-2-p4-step-b" text="custom">(<em>b</em>)</xref>,
+        <md>
+            <mrow>HH' \cdot H'A' = OH'^2,</mrow>
+        </md>
+        or
+        <md>
+            <mrow>HH' : H'A' \amp = OH'^2 : H'A'^2</mrow>
+            <mrow>\amp = AA'^2 : A'M^2</mrow>
+            <mrow>\amp = MD : DE, \text{ by construction.}</mrow>
+        </md>
+    </p>
+    <p>
+        (<m>\beta</m>) Next we have
+        <md>
+            <mrow>H'A' : H'M \amp = OA : OA + AM</mrow>
+            <mrow>\amp = AD : DM.</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>HH' : H'M \amp = (HH' : H'A') \cdot (H'A' : H'M)</mrow>
+            <mrow>\amp = (MD : DE) \cdot (AD : DM)</mrow>
+            <mrow>\amp = AD : DE,</mrow>
+        </md>
+        whence
+        <md>
+            <mrow>HM : MH' \amp = AE : ED</mrow>
+            <mrow>\amp = R : S. \qquad \text{Q. E. D.}</mrow>
+        </md>
+        <!-- "Q. E. D." is printed in small capitals at the right of the last line. -->
+    </p>
+
+    <!-- Original: a short rule, then "Note." in italics, run in -->
+    <paragraphs xml:id="sphere-cylinder-2-p4-note">
+        <title>Note</title>
+        <p>
+            The solution of the subsidiary problem to which the original problem of <xref ref="sphere-cylinder-2-prop-4" text="custom">Prop. 4</xref> is reduced, and of which Archimedes promises a discussion, is given in a highly interesting and important note by Eutocius, who introduces the subject with the following explanation.
+        </p>
+        <!-- page 66 (PDF 258) -->
+        <p>
+            <q>He [Archimedes] promised to give a solution of this problem at the end, but we do not find the promise kept in any of the copies. Hence we find that Dionysodorus too failed to light upon the promised discussion and, being unable to grapple with the omitted lemma, approached the original problem in a different way, which I shall describe later. Diocles also expressed in his work <pubtitle><foreign xml:lang="grc">περὶ πυρίων</foreign></pubtitle> the opinion that Archimedes made the promise but did not perform it, and tried to supply the omission himself. His attempt I shall also give in its order. It will however be seen to have no relation to the omitted discussion but to give, like Dionysodorus, a construction arrived at by a different method of proof. On the other hand, as the result of unremitting and extensive research, I found in a certain old book some theorems discussed which, although the reverse of clear owing to errors and in many ways faulty as regards the figures, nevertheless gave the substance of what I sought, and moreover to some extent kept to the Doric dialect affected by Archimedes, while they retained the names familiar in old usage, the parabola being called a section of a right-angled cone, and the hyperbola a section of an obtuse-angled cone; whence I was led to consider whether these theorems might not in fact be what he promised he would give at the end. For this reason I paid them the closer attention, and, after finding great difficulty with the actual text owing to the multitude of the mistakes above referred to, I made out the sense gradually and now proceed to set it out, as well as I can, in more familiar and clearer language. And first the theorem will be treated generally, in order that what Archimedes says about the limits of possibility may be made clear; after which there will follow the special application to the conditions stated in his analysis of the problem.</q>
+        </p>
+        <p>
+            The investigation which follows may be thus reproduced. The general problem is:
+        </p>
+        <p>
+            <em>Given two straight lines <m>AB</m>, <m>AC</m> and an area <m>D</m>, to divide <m>AB</m> at <m>M</m> so that</em>
+            <md>
+                <mrow>AM : AC = D : MB^2.</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 67 (PDF 259) -->
+    <!-- Original: Analysis. (bold, on a line of its own) -->
+    <paragraphs xml:id="sphere-cylinder-2-eutocius-analysis">
+        <title>Analysis</title>
+        <p>
+            Suppose <m>M</m> found, and suppose <m>AC</m> placed at right angles to <m>AB</m>. Join <m>CM</m> and produce it. Draw <m>EBN</m> through <m>B</m> parallel to <m>AC</m> meeting <m>CM</m> in <m>N</m>, and through <m>C</m> draw <m>CHE</m> parallel to <m>AB</m> meeting <m>EBN</m> in <m>E</m>. Complete the parallelogram <m>CENF</m>, and through <m>M</m> draw <m>PMH</m> parallel to <m>AC</m> meeting <m>FN</m> in <m>P</m>.
+        </p>
+        <p>
+            Measure <m>EL</m> along <m>EN</m> so that
+            <md>
+                <mrow>CE \cdot EL \text{ (or } AB \cdot EL) = D.</mrow>
+            </md>
+            Then, by hypothesis,
+            <md>
+                <mrow>AM : AC = CE \cdot EL : MB^2.</mrow>
+            </md>
+            And
+            <md>
+                <mrow>AM : AC \amp = CE : EN,</mrow>
+                <mrow>\amp \qquad \text{by similar triangles,}</mrow>
+                <mrow>\amp = CE \cdot EL : EL \cdot EN.</mrow>
+            </md>
+            It follows that
+            <md>
+                <mrow>PN^2 = MB^2 = EL \cdot EN.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered figure, page 67 (PDF 259), at the right of the lines from "Measure EL" to "= CE.EL : EL.EN." -->
+        <figure xml:id="sphere-cylinder-2-figure-eutocius-analysis">
+            <caption/>
+            <image source="sphere-cylinder-2-figure-5" width="40%">
+                <description>
+                    <p>A rectangle <m>CENF</m>: <m>C</m> at the bottom left, <m>E</m> at the bottom right, <m>N</m> at the top right, <m>F</m> at the top left. The horizontal line <m>AB</m> crosses it, <m>A</m> on <m>CF</m> and <m>B</m> on <m>EN</m>; the vertical line <m>PMH</m> crosses it, <m>P</m> on <m>FN</m> and <m>H</m> on <m>CE</m>, meeting <m>AB</m> at <m>M</m>. The diagonal <m>CMN</m> is drawn, and <m>L</m> is marked on <m>EN</m> just below <m>N</m>. Two curves start at <m>P</m>: one, the parabola, falls to <m>E</m>; the other, the hyperbola, falls more gently to <m>B</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Hence, if a parabola be described with vertex <m>E</m>, axis <m>EN</m>, and parameter equal to <m>EL</m>, it will pass through <m>P</m>; and it will be given in position, since <m>EL</m> is given.
+        </p>
+        <p>
+            Therefore <m>P</m> lies on a given parabola.
+        </p>
+        <p>
+            Next, since the rectangles <m>FH</m>, <m>AE</m> are equal,
+            <md>
+                <mrow>FP \cdot PH = AB \cdot BE.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence, if a rectangular hyperbola be described with <m>CE</m>, <m>CF</m> as asymptotes and passing through <m>B</m>, it will pass through <m>P</m>. And the hyperbola is given in position.
+        </p>
+        <p>
+            Therefore <m>P</m> lies on a given hyperbola.
+        </p>
+        <p>
+            Thus <m>P</m> is determined as the intersection of the parabola and hyperbola. And since <m>P</m> is thus given, <m>M</m> is also given.
+        </p>
+    </paragraphs>
+
+    <!-- Original: "διορισμός." in letter-spaced Greek italics, on a line of its own -->
+    <paragraphs xml:id="sphere-cylinder-2-eutocius-diorismos">
+        <title><foreign xml:lang="grc">διορισμός</foreign></title>
+        <p>
+            Now, since
+            <md>
+                <mrow>AM : AC \amp = D : MB^2,</mrow>
+                <mrow>AM \cdot MB^2 \amp = AC \cdot D.</mrow>
+            </md>
+            But <m>AC \cdot D</m> is given, and <em>it will be proved later that the maximum value of <m>AM \cdot MB^2</m> is that which it assumes when <m>BM = 2AM</m>.</em>
+        </p>
+        <!-- page 68 (PDF 260) -->
+        <p>
+            Hence <em>it is a necessary condition of the possibility of a solution that <m>AC \cdot D</m> must not be greater than <m>\tfrac{1}{3}AB \cdot (\tfrac{2}{3}AB)^2</m>, or <m>\tfrac{4}{27}AB^2</m>.</em>
+        </p>
+    </paragraphs>
+
+    <!-- Original: Synthesis. (bold, on a line of its own) -->
+    <paragraphs xml:id="sphere-cylinder-2-eutocius-synthesis">
+        <title>Synthesis</title>
+        <p>
+            If <m>O</m> be such a point on <m>AB</m> that <m>BO = 2AO</m>, we have seen that, in order that the solution may be possible,
+            <md>
+                <mrow>AC \cdot D \not\gt AO \cdot OB^2.</mrow>
+            </md>
+        </p>
+        <p>
+            Thus <m>AC \cdot D</m> is either equal to, or less than, <m>AO \cdot OB^2</m>.
+        </p>
+        <p>
+            (1) If <m>AC \cdot D = AO \cdot OB^2</m>, then the point <m>O</m> itself solves the problem.
+        </p>
+        <p>
+            (2) Let <m>AC \cdot D</m> be less than <m>AO \cdot OB^2</m>.
+        </p>
+        <p>
+            Place <m>AC</m> at right angles to <m>AB</m>. Join <m>CO</m>, and produce it to <m>R</m>. Draw <m>EBR</m> through <m>B</m> parallel to <m>AC</m> meeting <m>CO</m> in <m>R</m>, and through <m>C</m> draw <m>CE</m> parallel to <m>AB</m> meeting <m>EBR</m> in <m>E</m>. Complete the parallelogram <m>CERF</m>, and through <m>O</m> draw <m>QOK</m> parallel to <m>AC</m> meeting <m>FR</m> in <m>Q</m> and <m>CE</m> in <m>K</m>.
+        </p>
+
+        <!-- Original: unnumbered figure, page 68 (PDF 260), at the right of the lines from "and through C draw CE parallel" to "AC.D < AO.OB²" -->
+        <figure xml:id="sphere-cylinder-2-figure-eutocius-synthesis">
+            <caption/>
+            <image source="sphere-cylinder-2-figure-6" width="42%">
+                <description>
+                    <p>A rectangle <m>CERF</m>: <m>C</m> at the bottom left, <m>E</m> at the bottom right, <m>R</m> at the top right, <m>F</m> at the top left. On <m>CF</m>, from the top, <m>G</m> and <m>A</m>; on <m>ER</m>, from the top, <m>N</m>, <m>L</m>, <m>B</m>; on <m>FR</m>, <m>Q</m> and <m>Q'</m> close together; on <m>CE</m>, <m>K</m> and <m>H</m>. The horizontal lines <m>GN</m> and <m>AB</m> and the vertical lines <m>QOK</m> and through <m>P</m>, <m>M</m> to <m>H</m> are drawn, with <m>O</m> on <m>AB</m> below <m>Q</m>, and <m>M</m> on <m>AB</m> below <m>P</m>. The lines <m>COR</m> and <m>CMN</m> run from <m>C</m>. Two curves come down from near <m>Q</m> and <m>Q'</m> through <m>P</m>, one to <m>B</m> and the other to <m>E</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Then, since
+            <md>
+                <mrow>AC \cdot D \lt AO \cdot OB^2,</mrow>
+            </md>
+            measure <m>RQ'</m> along <m>RQ</m> so that
+            <md>
+                <mrow>AC \cdot D = AO \cdot Q'R^2,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>AO : AC = D : Q'R^2.</mrow>
+            </md>
+        </p>
+        <p>
+            Measure <m>EL</m> along <m>ER</m> so that
+            <md>
+                <mrow>D = CE \cdot EL \text{ (or } AB \cdot EL).</mrow>
+            </md>
+            Now, since
+            <md>
+                <mrow>AO : AC \amp = D : Q'R^2, \text{ by hypothesis,}</mrow>
+                <mrow>\amp = CE \cdot EL : Q'R^2,</mrow>
+            </md>
+            and
+            <md>
+                <mrow>AO : AC \amp = CE : ER, \text{ by similar triangles,}</mrow>
+                <mrow>\amp = CE \cdot EL : EL \cdot ER,</mrow>
+            </md>
+            it follows that
+            <md>
+                <mrow>Q'R^2 = EL \cdot ER.</mrow>
+            </md>
+        </p>
+        <!-- page 69 (PDF 261) -->
+        <p>
+            Describe a parabola with vertex <m>E</m>, axis <m>ER</m>, and parameter equal to <m>EL</m>. This parabola will then pass through <m>Q'</m>.
+        </p>
+        <p>
+            Again,
+            <md>
+                <mrow>\text{rect. } FK = \text{rect. } AE,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>FQ \cdot QK = AB \cdot BE;</mrow>
+            </md>
+            and, if we describe a rectangular hyperbola with asymptotes <m>CE</m>, <m>CF</m> and passing through <m>B</m>, it will also pass through <m>Q</m>.
+        </p>
+        <p>
+            Let the parabola and hyperbola intersect at <m>P</m>, and through <m>P</m> draw <m>PMH</m> parallel to <m>AC</m> meeting <m>AB</m> in <m>M</m> and <m>CE</m> in <m>H</m>, and <m>GPN</m> parallel to <m>AB</m> meeting <m>CF</m> in <m>G</m> and <m>ER</m> in <m>N</m>.
+        </p>
+        <p>
+            Then shall <m>M</m> be the required point of division.
+        </p>
+        <p>
+            Since
+            <md>
+                <mrow>PG \cdot PH \amp = AB \cdot BE,</mrow>
+                <mrow>\text{rect. } GM \amp = \text{rect. } ME,</mrow>
+            </md>
+            and therefore <m>CMN</m> is a straight line.
+        </p>
+        <p>
+            Thus
+            <md>
+                <mrow xml:id="sphere-cylinder-2-eutocius-eq-1">AB \cdot BE = PG \cdot PH = AM \cdot EN \tag{1}</mrow>
+            </md>
+            Again, by the property of the parabola,
+            <md>
+                <mrow>PN^2 = EL \cdot EN,</mrow>
+            </md>
+            or
+            <md>
+                <mrow xml:id="sphere-cylinder-2-eutocius-eq-2">MB^2 = EL \cdot EN \tag{2}</mrow>
+            </md>
+        </p>
+        <p>
+            From <xref ref="sphere-cylinder-2-eutocius-eq-1" text="custom">(1)</xref> and <xref ref="sphere-cylinder-2-eutocius-eq-2" text="custom">(2)</xref>
+            <md>
+                <mrow>AM : EL = AB \cdot BE : MB^2,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>AM \cdot AB : AB \cdot EL = AB \cdot AC : MB^2.</mrow>
+            </md>
+            Alternately,
+            <md>
+                <mrow>AM \cdot AB : AB \cdot AC = AB \cdot EL : MB^2,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>AM : AC = D : MB^2.</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: "Proof of" in bold, then "διορισμός." in letter-spaced Greek, on a line of its own -->
+    <paragraphs xml:id="sphere-cylinder-2-eutocius-proof-diorismos">
+        <title>Proof of <foreign xml:lang="grc">διορισμός</foreign></title>
+        <p>
+            It remains to be proved that, <em>if <m>AB</m> be divided at <m>O</m> so that <m>BO = 2AO</m>, then <m>AO \cdot OB^2</m> is the maximum value of <m>AM \cdot MB^2</m></em>,
+            or
+            <md>
+                <mrow>AO \cdot OB^2 \gt AM \cdot MB^2,</mrow>
+            </md>
+            <em>where <m>M</m> is any point on <m>AB</m> other than <m>O</m>.</em>
+        </p>
+        <!-- page 70 (PDF 262) -->
+        <p>
+            Suppose that
+            <md>
+                <mrow>AO : AC \amp = CE \cdot EL' : OB^2,</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>AO \cdot OB^2 = CE \cdot EL' \cdot AC.</mrow>
+            </md>
+        </p>
+        <p>
+            Join <m>CO</m>, and produce it to <m>N</m>; draw <m>EBN</m> through <m>B</m> parallel to <m>AC</m>, and complete the parallelogram <m>CENF</m>.
+        </p>
+        <p>
+            Through <m>O</m> draw <m>POH</m> parallel to <m>AC</m> meeting <m>FN</m> in <m>P</m> and <m>CE</m> in <m>H</m>.
+        </p>
+
+        <!-- Original: unnumbered figure, page 70 (PDF 262), at the right of the text from "draw EBN through B" to "touch the parabola at P." -->
+        <figure xml:id="sphere-cylinder-2-figure-eutocius-proof-diorismos">
+            <caption/>
+            <image source="sphere-cylinder-2-figure-7" width="52%">
+                <description>
+                    <p>A rectangle <m>CENF</m>, <m>C</m> at the bottom left, <m>E</m> at the bottom right, <m>N</m> at the top right, <m>F</m> at the top left, taller than it is wide. On <m>CF</m>, from the top, <m>G</m> and <m>A</m>; on <m>EN</m>, from the top, <m>R</m>, <m>L'</m>, <m>L</m>, <m>B</m>; on <m>CE</m>, <m>H</m>, <m>K</m>, <m>Y</m>. <m>P</m> is on <m>FN</m>. The horizontal lines <m>GQR</m> and <m>AB</m> and the vertical lines <m>PH</m> and <m>QK</m> are drawn; <m>O</m> is on <m>AB</m> below <m>P</m>, <m>M</m> on <m>AB</m> below <m>Q</m>, and <m>q</m> on <m>GR</m> to the left of <m>Q</m>. Lines run from <m>C</m> through <m>O</m> to <m>N</m> and through <m>M</m> to <m>R</m>. A long straight line from <m>W</m>, above <m>F</m> on <m>CF</m> produced, passes through <m>P</m> and <m>Y</m> to <m>T</m>, below <m>E</m> on <m>NE</m> produced. Curves through <m>P</m> descend towards <m>B</m> and <m>E</m>, one of them shown dotted, and a dotted curve also rises above <m>P</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            With vertex <m>E</m>, axis <m>EN</m>, and parameter <m>EL'</m>, describe a parabola. This will pass through <m>P</m>, as shown in the analysis above, and beyond <m>P</m> will meet the diameter <m>CF</m> of the parabola in some point.
+        </p>
+        <p>
+            Next draw a rectangular hyperbola with asymptotes <m>CE</m>, <m>CF</m> and passing through <m>B</m>. This hyperbola will also pass through <m>P</m>, as shown in the analysis.
+        </p>
+        <p>
+            Produce <m>NE</m> to <m>T</m> so that <m>TE = EN</m>. Join <m>TP</m> meeting <m>CE</m> in <m>Y</m>, and produce it to meet <m>CF</m> in <m>W</m>. Thus <m>TP</m> will touch the parabola at <m>P</m>.
+        </p>
+        <p>
+            Then, since
+            <md>
+                <mrow>BO \amp = 2AO,</mrow>
+                <mrow>TP \amp = 2PW.</mrow>
+            </md>
+            And
+            <md>
+                <mrow>TP = 2PY.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>PW = PY.</mrow>
+            </md>
+            Since, then, <m>WY</m> between the asymptotes is bisected at <m>P</m>, the point where it meets the hyperbola,
+            <md>
+                <mrow>WY \text{ is a tangent to the hyperbola.}</mrow>
+            </md>
+            Hence the hyperbola and parabola, having a common tangent at <m>P</m>, touch one another at <m>P</m>.
+        </p>
+        <!-- page 71 (PDF 263) -->
+        <p>
+            Now take any point <m>M</m> on <m>AB</m>, and through <m>M</m> draw <m>QMK</m> parallel to <m>AC</m> meeting the hyperbola in <m>Q</m> and <m>CE</m> in <m>K</m>. Lastly, draw <m>GqQR</m> through <m>Q</m> parallel to <m>AB</m> meeting <m>CF</m> in <m>G</m>, the parabola in <m>q</m>, and <m>EN</m> in <m>R</m>.
+        </p>
+        <p>
+            Then, since, by the property of the hyperbola, the rectangles <m>GK</m>, <m>AE</m> are equal, <m>CMR</m> is a straight line.
+        </p>
+        <p>
+            By the property of the parabola,
+            <md>
+                <mrow>qR^2 = EL' \cdot ER,</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>QR^2 \lt EL' \cdot ER.</mrow>
+            </md>
+            Suppose
+            <md>
+                <mrow>QR^2 = EL \cdot ER,</mrow>
+            </md>
+            and we have
+            <md>
+                <mrow>AM : AC \amp = CE : ER</mrow>
+                <mrow>\amp = CE \cdot EL : EL \cdot ER</mrow>
+                <mrow>\amp = CE \cdot EL : QR^2</mrow>
+                <mrow>\amp = CE \cdot EL : MB^2,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>AM \cdot MB^2 = CE \cdot EL \cdot AC.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>AM \cdot MB^2 \amp \lt CE \cdot EL' \cdot AC</mrow>
+                <mrow>\amp \lt AO \cdot OB^2.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>AC \cdot D \lt AO \cdot OB^2</m>, there are two solutions because there will be two points of intersection between the parabola and the hyperbola.
+        </p>
+        <p>
+            For, if we draw with vertex <m>E</m> and axis <m>EN</m> a parabola whose parameter is equal to <m>EL</m>, the parabola will pass through the point <m>Q</m> (see the last figure); and, since the parabola meets the diameter <m>CF</m> beyond <m>Q</m>, it must meet the hyperbola again (which has <m>CF</m> for its asymptote).
+        </p>
+        <p>
+            [If we put <m>AB = a</m>, <m>BM = x</m>, <m>AC = c</m>, and <m>D = b^2</m>, the proportion
+            <md>
+                <mrow>AM : AC = D : MB^2</mrow>
+            </md>
+            is seen to be equivalent to the equation
+            <md>
+                <mrow>x^2 (a - x) = b^2 c,</mrow>
+            </md>
+            being a <em>cubic equation</em> with the term containing <m>x</m> omitted.
+        </p>
+        <p>
+            Now suppose <m>EN</m>, <m>EC</m> to be axes of coordinates, <m>EN</m> being the axis of <m>y</m>.
+        </p>
+        <!-- page 72 (PDF 264) -->
+        <p>
+            Then the parabola used in the above solution is the parabola
+            <md>
+                <mrow>x^2 = \frac{b^2}{a} \cdot y,</mrow>
+            </md>
+            and the rectangular hyperbola is
+            <md>
+                <mrow>y (a - x) = ac.</mrow>
+            </md>
+            Thus the solution of the cubic equation and the conditions under which there are no positive solutions, or one, or two positive solutions are obtained by the use of the two conics.]
+        </p>
+    </paragraphs>
+
+    <!-- Original: the bracket opened here closes at the end of Diocles' solution (page 79, PDF 271). -->
+    <p>
+        [For the sake of completeness, and for their intrinsic interest, the solutions of the original problem in <xref ref="sphere-cylinder-2-prop-4" text="custom">Prop. 4</xref> given by Dionysodorus and Diocles are here appended.
+    </p>
+
+    <!-- Original: Dionysodorus' solution. (bold, on a line of its own) -->
+    <paragraphs xml:id="sphere-cylinder-2-dionysodorus">
+        <title>Dionysodorus' solution</title>
+        <p>
+            Let <m>AA'</m> be a diameter of the given sphere. It is required to find a plane cutting <m>AA'</m> at right angles (in a point <m>M</m>, suppose) so that the segments into which the sphere is divided are in a given ratio, as <m>CD : DE</m>.
+        </p>
+        <p>
+            Produce <m>A'A</m> to <m>F</m> so that <m>AF = OA</m>, where <m>O</m> is the centre of the sphere.
+        </p>
+
+        <!-- Original: unnumbered figure, page 72 (PDF 264) -->
+        <figure xml:id="sphere-cylinder-2-figure-dionysodorus">
+            <caption/>
+            <image source="sphere-cylinder-2-figure-8" width="70%">
+                <description>
+                    <p>A circle with the horizontal diameter <m>AA'</m>, centre <m>O</m>, on a horizontal line running from <m>F</m>, on the left of <m>A</m>, to <m>G</m>, on the right of <m>A'</m>. The vertical chord <m>BB'</m> meets <m>AA'</m> at <m>M</m>, between <m>A</m> and <m>O</m>, and is produced upward to <m>P</m>. A vertical line rises from <m>A</m> through <m>H</m> to <m>K</m>, and a vertical line from <m>A'</m> through <m>L</m> and <m>R</m> to <m>K'</m>. <m>HL</m> and <m>PR</m> are horizontal. A parabola rises from <m>F</m> through <m>K</m> and <m>P</m> to <m>K'</m>, and a hyperbola passes through <m>H</m> and <m>P</m>. Below the circle, a separate horizontal line <m>CE</m> with the point <m>D</m> marked on it.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Draw <m>AH</m> perpendicular to <m>AA'</m> and of such length that
+            <md>
+                <mrow>FA : AH = CE : ED,</mrow>
+            </md>
+            <!-- page 73 (PDF 265) -->
+            and produce <m>AH</m> to <m>K</m> so that
+            <md>
+                <mrow xml:id="sphere-cylinder-2-dion-eq-alpha">AK^2 = FA \cdot AH \tag{\alpha}</mrow>
+            </md>
+        </p>
+        <p>
+            With vertex <m>F</m>, axis <m>FA</m>, and parameter equal to <m>AH</m> describe a parabola. This will pass through <m>K</m>, by the equation <xref ref="sphere-cylinder-2-dion-eq-alpha" text="custom">(<m>\alpha</m>)</xref>.
+        </p>
+        <p>
+            Draw <m>A'K'</m> parallel to <m>AK</m> and meeting the parabola in <m>K'</m>; and with <m>A'F</m>, <m>A'K'</m> as asymptotes describe a rectangular hyperbola passing through <m>H</m>. This hyperbola will meet the parabola at some point, as <m>P</m>, between <m>K</m> and <m>K'</m>.
+        </p>
+        <p>
+            Draw <m>PM</m> perpendicular to <m>AA'</m> meeting the great circle in <m>B</m>, <m>B'</m>, and from <m>H</m>, <m>P</m> draw <m>HL</m>, <m>PR</m> both parallel to <m>AA'</m> and meeting <m>A'K'</m> in <m>L</m>, <m>R</m> respectively.
+        </p>
+        <p>
+            Then, by the property of the hyperbola,
+            <md>
+                <mrow>PR \cdot PM = AH \cdot HL,</mrow>
+            </md>
+            i.e.
+            <md>
+                <mrow>PM \cdot MA' = HA \cdot AA',</mrow>
+            </md>
+            or
+            <md>
+                <mrow>PM : AH = AA' : A'M,</mrow>
+            </md>
+            and
+            <md>
+                <mrow>PM^2 : AH^2 = AA'^2 : A'M^2.</mrow>
+            </md>
+        </p>
+        <p>
+            Also, by the property of the parabola,
+            <md>
+                <mrow>PM^2 = FM \cdot AH,</mrow>
+            </md>
+            i.e.
+            <md>
+                <mrow>FM : PM = PM : AH,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>FM : AH \amp = PM^2 : AH^2</mrow>
+                <mrow>\amp = AA'^2 : A'M^2, \text{ from above.}</mrow>
+            </md>
+        </p>
+        <p>
+            Thus, since circles are to one another as the squares of their radii, the cone whose base is the circle with <m>A'M</m> as radius and whose height is equal to <m>FM</m>, and the cone whose base is the circle with <m>AA'</m> as radius and whose height is equal to <m>AH</m>, have their bases and heights reciprocally proportional.
+        </p>
+        <p>
+            Hence the cones are equal; i.e., if we denote the first cone by the symbol <m>c\,(A'M), FM</m>, and so on,
+            <md>
+                <mrow>c\,(A'M), FM = c\,(AA'), AH.</mrow>
+            </md>
+            Now
+            <md>
+                <mrow>c\,(AA'), FA : c\,(AA'), AH \amp = FA : AH</mrow>
+                <mrow>\amp = CE : ED, \text{ by construction.}</mrow>
+            </md>
+        </p>
+        <!-- page 74 (PDF 266) -->
+        <p>
+            Therefore
+            <md>
+                <mrow xml:id="sphere-cylinder-2-dion-eq-beta">c\,(AA'), FA : c\,(A'M), FM = CE : ED \tag{\beta}</mrow>
+            </md>
+        </p>
+        <p>
+            But (1)
+            <md>
+                <mrow>c\,(AA'), FA = \text{the sphere}.</mrow>
+            </md>
+            [I. 34]<!-- XREF: sphere-cylinder-1, Prop. 34 --><!-- The reference is printed at the right of the display. -->
+        </p>
+        <p>
+            (2) <m>c\,(A'M), FM</m> can be proved equal to the segment of the sphere whose vertex is <m>A'</m> and height <m>A'M</m>.
+        </p>
+        <p>
+            For take <m>G</m> on <m>AA'</m> produced such that
+            <md>
+                <mrow>GM : MA' \amp = FM : MA</mrow>
+                <mrow>\amp = OA + AM : AM.</mrow>
+            </md>
+            Then the cone <m>GBB'</m> is equal to the segment <m>A'BB'</m> [<xref ref="sphere-cylinder-2-prop-2" text="custom">Prop. 2</xref>].
+        </p>
+        <p>
+            And
+            <md>
+                <mrow>FM : MG \amp = AM : MA', \text{ by hypothesis,}</mrow>
+                <mrow>\amp = BM^2 : A'M^2.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>(\text{circle with rad. } BM) : (\text{circle with rad. } A'M)</mrow>
+                <mrow>\amp = FM : MG,</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>c\,(A'M), FM \amp = c\,(BM), MG</mrow>
+                <mrow>\amp = \text{the segment } A'BB'.</mrow>
+            </md>
+        </p>
+        <p>
+            We have therefore, from the equation <xref ref="sphere-cylinder-2-dion-eq-beta" text="custom">(<m>\beta</m>)</xref> above,
+            <md>
+                <mrow>(\text{the sphere}) : (\text{segmt. } A'BB') = CE : ED,</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>(\text{segmt. } ABB') : (\text{segmt. } A'BB') = CD : DE.</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: Diocles' solution. (bold, on a line of its own) -->
+    <paragraphs xml:id="sphere-cylinder-2-diocles">
+        <title>Diocles' solution</title>
+        <p>
+            Diocles starts, like Archimedes, from the property, proved in <xref ref="sphere-cylinder-2-prop-2" text="custom">Prop. 2</xref>, that, if the plane of section cut a diameter <m>AA'</m> of the sphere at right angles in <m>M</m>, and if <m>H</m>, <m>H'</m> be taken on <m>OA</m>, <m>OA'</m> produced respectively so that
+            <md>
+                <mrow>OA' + A'M : A'M \amp = HM : MA,</mrow>
+                <mrow>OA + AM : AM \amp = H'M : MA',</mrow>
+            </md>
+            then the cones <m>HBB'</m>, <m>H'BB'</m> are respectively equal to the segments <m>ABB'</m>, <m>A'BB'</m>.
+        </p>
+        <!-- page 75 (PDF 267) -->
+        <p>
+            Then, drawing the inference that
+            <md>
+                <mrow>HA : AM \amp = OA' : A'M,</mrow>
+                <mrow>H'A' : A'M \amp = OA : AM,</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered figure, page 75 (PDF 267), in the middle of the sentence -->
+        <figure xml:id="sphere-cylinder-2-figure-diocles-1">
+            <caption/>
+            <image source="sphere-cylinder-2-figure-9" width="90%">
+                <description>
+                    <p>A circle with centre <m>O</m> and the horizontal diameter <m>AA'</m>, which is produced a little to the left of <m>A</m> to <m>H</m> and far to the right of <m>A'</m> to <m>H'</m>. The vertical chord <m>BB'</m> crosses the diameter at <m>M</m>, between <m>A</m> and <m>O</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            he proceeds to state the problem in the following form, slightly generalising it by the substitution of <em>any</em> given straight line for <m>OA</m> or <m>OA'</m>:
+        </p>
+        <p>
+            <em>Given a straight line <m>AA'</m>, its extremities <m>A</m>, <m>A'</m>, a ratio <m>C : D</m>, and another straight line as <m>AK</m>, to divide <m>AA'</m> at <m>M</m> and to find two points <m>H</m>, <m>H'</m> on <m>A'A</m> and <m>AA'</m> produced respectively so that the following relations may hold simultaneously,</em>
+            <!-- The three lines are joined by a brace at the right, before the dotted leaders and the labels. -->
+            <md>
+                <mrow xml:id="sphere-cylinder-2-diocles-eq-alpha">C : D \amp = HM : MH' \tag{\alpha}</mrow>
+                <mrow xml:id="sphere-cylinder-2-diocles-eq-beta">HA : AM \amp = AK : A'M \tag{\beta}</mrow>
+                <mrow xml:id="sphere-cylinder-2-diocles-eq-gamma">H'A' : A'M \amp = AK : AM \tag{\gamma}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: Analysis. (bold, on a line of its own) -->
+    <paragraphs xml:id="sphere-cylinder-2-diocles-analysis">
+        <title>Analysis</title>
+        <p>
+            Suppose the problem solved and the points <m>M</m>, <m>H</m>, <m>H'</m> all found.
+        </p>
+        <p>
+            Place <m>AK</m> at right angles to <m>AA'</m>, and draw <m>A'K'</m> parallel and equal to <m>AK</m>. Join <m>KM</m>, <m>K'M</m>, and produce them to meet <m>K'A'</m>, <m>KA</m> respectively in <m>E</m>, <m>F</m>. Join <m>KK'</m>, draw <m>EG</m> through <m>E</m> parallel to <m>A'A</m> meeting <m>KF</m> in <m>G</m>, and through <m>M</m> draw <m>QMN</m> parallel to <m>AK</m> meeting <m>EG</m> in <m>Q</m> and <m>KK'</m> in <m>N</m>.
+        </p>
+        <p>
+            Now
+            <md>
+                <mrow>HA : AM \amp = A'K' : A'M, \text{ by } (\beta),</mrow>
+                <mrow>\amp = FA : AM, \text{ by similar triangles,}</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>HA = FA.</mrow>
+            </md>
+            Similarly
+            <md>
+                <mrow>H'A' = A'E.</mrow>
+            </md>
+            Next,
+            <md>
+                <mrow>FA + AM : A'K' + A'M \amp = AM : A'M</mrow>
+                <mrow>\amp = AK + AM : EA' + A'M, \text{ by similar triangles.}</mrow>
+            </md>
+        </p>
+        <!-- page 76 (PDF 268) -->
+        <p>
+            Therefore
+            <md>
+                <mrow>(FA + AM) \cdot (EA' + A'M) = (KA + AM) \cdot (K'A' + A'M).</mrow>
+            </md>
+            Take <m>AR</m> along <m>AH</m> and <m>A'R'</m> along <m>A'H'</m> such that
+            <md>
+                <mrow>AR = A'R' = AK.</mrow>
+            </md>
+        </p>
+        <p>
+            Then, since <m>FA + AM = HM</m>, <m>EA' + A'M = MH'</m>, we have
+            <md>
+                <mrow xml:id="sphere-cylinder-2-diocles-eq-delta">HM \cdot MH' = RM \cdot MR' \tag{\delta}</mrow>
+            </md>
+            (Thus, if <m>R</m> falls between <m>A</m> and <m>H</m>, <m>R'</m> falls on the side of <m>H'</m> remote from <m>A'</m>, and <em>vice versa</em>.)
+        </p>
+
+        <!-- Original: unnumbered figure, page 76 (PDF 268) -->
+        <figure xml:id="sphere-cylinder-2-figure-diocles-2">
+            <caption/>
+            <image source="sphere-cylinder-2-figure-10" width="72%">
+                <description>
+                    <p>A horizontal line through, from left to right, <m>H</m>, <m>R</m>, <m>A</m>, <m>M</m>, <m>A'</m>, <m>H'</m>, <m>R'</m>. A rectangle stands on it: the vertical <m>AK</m> goes down from <m>A</m> to <m>K</m>, the vertical <m>A'K'</m> down from <m>A'</m> to <m>K'</m>, and <m>KK'</m> joins them, with <m>N</m> on it below <m>M</m>. Above the line, <m>F</m> is on <m>KA</m> produced upward, <m>G</m> on it below <m>F</m>, and <m>E</m> above <m>A'</m>, with <m>GQE</m> horizontal and <m>QMVN</m> vertical. The straight lines <m>KME</m> and <m>K'MF</m> cross the figure through <m>M</m>. A long straight line through <m>A'</m> and <m>V</m> runs from <m>P</m>, below <m>R</m> at the bottom left, to <m>P'</m>, above <m>R'</m> at the top right; <m>RP</m> and <m>R'P'</m> are perpendicular to the horizontal line. A curve (the ellipse) passes from <m>P</m> up through <m>Q</m> to <m>P'</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Now
+            <md>
+                <mrow>C : D \amp = HM : MH', \text{ by hypothesis,}</mrow>
+                <mrow>\amp = HM \cdot MH' : MH'^2</mrow>
+                <mrow>\amp = RM \cdot MR' : MH'^2, \text{ by } (\delta).</mrow>
+            </md>
+            Measure <m>MV</m> along <m>MN</m> so that <m>MV = A'M</m>. Join <m>A'V</m> and produce it both ways. Draw <m>RP</m>, <m>R'P'</m> perpendicular to <m>RR'</m> meeting <m>A'V</m> produced in <m>P</m>, <m>P'</m> respectively. Then, the angle <m>MA'V</m> being half a right angle, <m>PP'</m> is given in position, and, since <m>R</m>, <m>R'</m> are given, so are <m>P</m>, <m>P'</m>.
+        </p>
+        <p>
+            And, by parallels,
+            <md>
+                <mrow>P'V : PV = R'M : MR.</mrow>
+            </md>
+        </p>
+        <!-- page 77 (PDF 269) -->
+        <p>
+            Therefore
+            <md>
+                <mrow>PV \cdot P'V : PV^2 = RM \cdot MR' : RM^2.</mrow>
+            </md>
+            But
+            <md>
+                <mrow>PV^2 = 2RM^2.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>PV \cdot P'V = 2RM \cdot MR'.</mrow>
+            </md>
+            And it was shown that
+            <md>
+                <mrow>RM \cdot MR' : MH'^2 = C : D.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>PV \cdot P'V : MH'^2 = 2C : D.</mrow>
+            </md>
+            But
+            <md>
+                <mrow>MH' = A'M + A'E = VM + MQ = QV.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>QV^2 : PV \cdot P'V = D : 2C, \text{ a given ratio.}</mrow>
+            </md>
+            Thus, if we take a line <m>p</m> such that
+            <md>
+                <mrow>D : 2C = p : PP',</mrow>
+            </md>
+            <!-- Original: footnote * after "PP′", printed at the end of the display --><fn xml:id="sphere-cylinder-2-fn-diocles-error">There is a mistake in the Greek text here which seems to have escaped the notice of all the editors up to the present. The words are <foreign xml:lang="grc">ἐὰν ἄρα ποιήσωμεν, ὡς τὴν Δ πρὸς τὴν διπλασίαν τῆς Γ, οὕτως τὴν ΤΥ πρὸς ἄλλην τινὰ ὡς τὴν Φ</foreign>, i.e. (with the lettering above) <q>If we take a length <m>p</m> such that <m>D : 2C = PP' : p</m>.</q> This cannot be right, because we should then have <m>QV^2 : PV \cdot P'V = PP' : p</m>,<!-- This formula is set on a line of its own in the footnote; PreTeXt allows no display (md) in a footnote. --> whereas the two latter terms should be reversed, the correct property of the ellipse being <m>QV^2 : PV \cdot P'V = p : PP'</m>. [Apollonius I. 21]<!-- This formula is set on a line of its own in the footnote, with the reference at the right; PreTeXt allows no display (md) in a footnote. --> The mistake would appear to have originated as far back as Eutocius, but I think that Eutocius is more likely to have made the slip than Diocles himself, because any intelligent mathematician would be more likely to make such a slip in writing out another man's work than to overlook it if made by another.</fn>
+            and if we describe an ellipse with <m>PP'</m> as a diameter and <m>p</m> as the corresponding parameter [<m>= DD'^2/PP'</m> in the ordinary notation of geometrical conics], and such that the ordinates to <m>PP'</m> are inclined to it at an angle equal to half a right angle, i.e. are parallel to <m>QV</m> or <m>AK</m>, then the ellipse will pass through <m>Q</m>.
+        </p>
+        <p>
+            Hence <m>Q</m> lies on an ellipse given in position.
+        </p>
+        <p>
+            Again, since <m>EK</m> is a diagonal of the parallelogram <m>GK'</m>,
+            <md>
+                <mrow>GQ \cdot QN = AA' \cdot A'K'.</mrow>
+            </md>
+        </p>
+        <p>
+            If therefore a rectangular hyperbola be described with <m>KG</m>, <m>KK'</m> as asymptotes and passing through <m>A'</m>, it will also pass through <m>Q</m>.
+        </p>
+        <p>
+            Hence <m>Q</m> lies on a given rectangular hyperbola.
+        </p>
+        <p>
+            Thus <m>Q</m> is determined as the intersection of a given ellipse
+            <!-- page 78 (PDF 270) -->
+            and a given hyperbola, and is therefore given. Thus <m>M</m> is given, and <m>H</m>, <m>H'</m> can at once be found.
+        </p>
+    </paragraphs>
+
+    <!-- Original: Synthesis. (bold, on a line of its own) -->
+    <paragraphs xml:id="sphere-cylinder-2-diocles-synthesis">
+        <title>Synthesis</title>
+        <p>
+            Place <m>AA'</m>, <m>AK</m> at right angles, draw <m>A'K'</m> parallel and equal to <m>AK</m>, and join <m>KK'</m>.
+        </p>
+        <p>
+            Make <m>AR</m> (measured along <m>A'A</m> produced) and <m>A'R'</m> (measured along <m>AA'</m> produced) each equal to <m>AK</m>, and through <m>R</m>, <m>R'</m> draw perpendiculars to <m>RR'</m>.
+        </p>
+        <p>
+            Then through <m>A'</m> draw <m>PP'</m> making an angle (<m>AA'P</m>) with <m>AA'</m> equal to half a right angle and meeting the perpendiculars just drawn in <m>P</m>, <m>P'</m> respectively.
+        </p>
+        <p>
+            Take a length <m>p</m> such that
+            <md>
+                <mrow>D : 2C = p : PP',</mrow>
+            </md>
+            <!-- Original: footnote * after "PP′", printed at the end of the display --><fn xml:id="sphere-cylinder-2-fn-diocles-error-2">Here too the Greek text repeats the same error as that noted on <xref ref="sphere-cylinder-2-fn-diocles-error" text="custom">p. 77</xref>.</fn>
+            and with <m>PP'</m> as diameter and <m>p</m> as the corresponding parameter describe an ellipse such that the ordinates to <m>PP'</m> are inclined to it at an angle equal to <m>AA'P</m>, i.e. are parallel to <m>AK</m>.
+        </p>
+        <p>
+            With asymptotes <m>KA</m>, <m>KK'</m> draw a rectangular hyperbola passing through <m>A'</m>.
+        </p>
+        <p>
+            Let the hyperbola and ellipse meet in <m>Q</m>, and from <m>Q</m> draw <m>QMVN</m> perpendicular to <m>AA'</m> meeting <m>AA'</m> in <m>M</m>, <m>PP'</m> in <m>V</m> and <m>KK'</m> in <m>N</m>. Also draw <m>GQE</m> parallel to <m>AA'</m> meeting <m>AK</m>, <m>A'K'</m> respectively in <m>G</m>, <m>E</m>.
+        </p>
+        <p>
+            Produce <m>KA</m>, <m>K'M</m> to meet in <m>F</m>.
+        </p>
+        <p>
+            Then, from the property of the hyperbola,
+            <md>
+                <mrow>GQ \cdot QN = AA' \cdot A'K',</mrow>
+            </md>
+            and, since these rectangles are equal, <m>KME</m> is a straight line.
+        </p>
+        <p>
+            Measure <m>AH</m> along <m>AR</m> equal to <m>AF</m>, and <m>A'H'</m> along <m>A'R'</m> equal to <m>A'E</m>.
+        </p>
+        <p>
+            From the property of the ellipse,
+            <md>
+                <mrow>QV^2 : PV \cdot P'V \amp = p : PP'</mrow>
+                <mrow>\amp = D : 2C.</mrow>
+            </md>
+        </p>
+        <!-- page 79 (PDF 271) -->
+        <p>
+            And, by parallels,
+            <md>
+                <mrow>PV : P'V = RM : R'M,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>PV \cdot P'V : P'V^2 = RM \cdot MR' : R'M^2,</mrow>
+            </md>
+            while <m>P'V^2 = 2R'M^2</m>, since the angle <m>RA'P</m> is half a right angle.
+        </p>
+        <p>
+            Therefore
+            <md>
+                <mrow>PV \cdot P'V = 2RM \cdot MR',</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>QV^2 : 2RM \cdot MR' = D : 2C.</mrow>
+            </md>
+            But
+            <md>
+                <mrow>QV = EA' + A'M = MH'.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>RM \cdot MR' : MH'^2 = C : D.</mrow>
+            </md>
+            Again, by similar triangles,
+            <md>
+                <mrow>FA + AM : K'A' + A'M \amp = AM : A'M</mrow>
+                <mrow>\amp = KA + AM : EA' + A'M.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>(FA + AM) \cdot (EA' + A'M) = (KA + AM) \cdot (K'A' + A'M)</mrow>
+            </md>
+            or
+            <md>
+                <mrow>HM \cdot MH' = RM \cdot MR'.</mrow>
+            </md>
+            It follows that
+            <md>
+                <mrow>HM \cdot MH' : MH'^2 = C : D,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>HM : MH' = C : D \tag{\alpha}</mrow>
+            </md>
+            Also
+            <md>
+                <mrow>HA : AM \amp = FA : AM,</mrow>
+                <mrow>\amp = A'K' : A'M, \text{ by similar triangles} \tag{\beta}</mrow>
+            </md>
+            and
+            <md>
+                <mrow>H'A' : A'M \amp = EA' : A'M</mrow>
+                <mrow>\amp = AK : AM \tag{\gamma}</mrow>
+            </md>
+        </p>
+        <p>
+            Hence the points <m>M</m>, <m>H</m>, <m>H'</m> satisfy the three given relations.]
+        </p>
+    </paragraphs>
+
+    <!-- Original: Proposition 5. (Problem.) -->
+    <proposition xml:id="sphere-cylinder-2-prop-5">
+        <title>Problem</title>
+        <statement>
+            <p>
+                To construct a segment of a sphere similar to one segment and equal in volume to another.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>ABB'</m> be one segment whose vertex is <m>A</m> and whose base is the circle on <m>BB'</m> as diameter; and let <m>DEF</m> be another segment whose vertex is <m>D</m> and whose base is the circle on <m>EF</m>
+        <!-- page 80 (PDF 272) -->
+        as diameter. Let <m>AA'</m>, <m>DD'</m> be diameters of the great circles passing through <m>BB'</m>, <m>EF</m> respectively, and let <m>O</m>, <m>C</m> be the respective centres of the spheres.
+    </p>
+    <p>
+        Suppose it required to draw a segment similar to <m>DEF</m> and equal in volume to <m>ABB'</m>.
+    </p>
+
+    <!-- Original: "Analysis." in bold, run in -->
+    <paragraphs xml:id="sphere-cylinder-2-p5-analysis">
+        <title>Analysis</title>
+        <p>
+            Suppose the problem solved, and let <m>def</m> be the required segment, <m>d</m> being the vertex and <m>ef</m> the diameter of the base. Let <m>dd'</m> be the diameter of the sphere which bisects <m>ef</m> at right angles, <m>c</m> the centre of the sphere.
+        </p>
+
+        <!-- Original: unnumbered figure, page 80 (PDF 272) -->
+        <figure xml:id="sphere-cylinder-2-figure-prop-5">
+            <caption/>
+            <image source="sphere-cylinder-2-figure-11" width="100%">
+                <description>
+                    <p>Three circles side by side, each with a vertical diameter, a horizontal chord across it, and a cone whose apex lies above the chord on the diameter produced. On the left, the largest circle: diameter <m>dd'</m> with centre <m>c</m>, chord <m>ef</m> crossing it at <m>g</m>, and apex <m>k</m> above <m>d</m>, joined to <m>e</m> and <m>f</m>. In the middle, a circle with diameter <m>DD'</m>, centre <m>C</m>, chord <m>EF</m> crossing at <m>G</m>, and apex <m>K</m> above <m>D</m>, joined to <m>E</m> and <m>F</m>. On the right, a circle with diameter <m>AA'</m> (<m>A</m> at the top), centre <m>O</m>, chord <m>BB'</m> crossing at <m>M</m> below <m>O</m>, and apex <m>H</m> high above <m>A</m>, joined to <m>B</m> and <m>B'</m>. Below the middle and right circles, two horizontal straight lines: <m>S</m>, the shorter, above <m>R</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Let <m>M</m>, <m>G</m>, <m>g</m> be the points where <m>BB'</m>, <m>EF</m>, <m>ef</m> are bisected at right angles by <m>AA'</m>, <m>DD'</m>, <m>dd'</m> respectively, and produce <m>OA</m>, <m>CD</m>, <m>cd</m> respectively to <m>H</m>, <m>K</m>, <m>k</m>, so that
+            <!-- The three lines are joined by a brace at the right, followed by a comma. -->
+            <md>
+                <mrow>\left.\begin{aligned} OA' + A'M : A'M \amp = HM : MA \\ CD' + D'G : D'G \amp = KG : GD \\ cd' + d'g : d'g \amp = kg : gd \end{aligned}\right\},</mrow>
+            </md>
+            and suppose cones formed with vertices <m>H</m>, <m>K</m>, <m>k</m> and with the same bases as the respective segments. The cones will then be equal to the segments respectively [<xref ref="sphere-cylinder-2-prop-2" text="custom">Prop. 2</xref>].
+        </p>
+        <p>
+            Therefore, by hypothesis,
+            <md>
+                <mrow>\text{the cone } HBB' = \text{the cone } kef.</mrow>
+            </md>
+        </p>
+        <!-- page 81 (PDF 273) -->
+        <p>
+            Hence
+            <md>
+                <mrow>(\text{circle on diameter } BB') : (\text{circle on diameter } ef) = kg : HM,</mrow>
+            </md>
+            so that
+            <md>
+                <mrow xml:id="sphere-cylinder-2-p5-eq-1">BB'^2 : ef^2 = kg : HM \tag{1}</mrow>
+            </md>
+        </p>
+        <p>
+            But, since the segments <m>DEF</m>, <m>def</m> are similar, so are the cones <m>KEF</m>, <m>kef</m>.
+        </p>
+        <p>
+            Therefore
+            <md>
+                <mrow>KG : EF = kg : ef.</mrow>
+            </md>
+        </p>
+        <p>
+            And the ratio <m>KG : EF</m> is given. Therefore the ratio <m>kg : ef</m> is given.
+        </p>
+        <p>
+            Suppose a length <m>R</m> taken such that
+            <md>
+                <mrow xml:id="sphere-cylinder-2-p5-eq-2">kg : ef = HM : R \tag{2}</mrow>
+            </md>
+            Thus <m>R</m> is given.
+        </p>
+        <p>
+            Again, since <m>kg : HM = BB'^2 : ef^2 = ef : R</m>, by <xref ref="sphere-cylinder-2-p5-eq-1" text="custom">(1)</xref> and <xref ref="sphere-cylinder-2-p5-eq-2" text="custom">(2)</xref>, suppose a length <m>S</m> taken such that
+            <md>
+                <mrow>ef^2 = BB' \cdot S,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>BB'^2 : ef^2 = BB' : S.</mrow>
+            </md>
+            Thus
+            <md>
+                <mrow>BB' : ef = ef : S = S : R,</mrow>
+            </md>
+            and <m>ef</m>, <m>S</m> <em>are two mean proportionals in continued proportion between</em> <m>BB'</m>, <m>R</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: "Synthesis." in bold, run in -->
+    <paragraphs xml:id="sphere-cylinder-2-p5-synthesis">
+        <title>Synthesis</title>
+        <p>
+            Let <m>ABB'</m>, <m>DEF</m> be great circles, <m>AA'</m>, <m>DD'</m> the diameters bisecting <m>BB'</m>, <m>EF</m> at right angles in <m>M</m>, <m>G</m> respectively, and <m>O</m>, <m>C</m> the centres.
+        </p>
+        <p>
+            Take <m>H</m>, <m>K</m> in the same way as before, and construct the cones <m>HBB'</m>, <m>KEF</m>, which are therefore equal to the respective segments <m>ABB'</m>, <m>DEF</m>.
+        </p>
+        <p>
+            Let <m>R</m> be a straight line such that
+            <md>
+                <mrow>KG : EF = HM : R,</mrow>
+            </md>
+            and between <m>BB'</m>, <m>R</m> take two mean proportionals <m>ef</m>, <m>S</m>.
+        </p>
+        <p>
+            On <m>ef</m> as base describe a segment of a circle with vertex <m>d</m> and similar to the segment of a circle <m>DEF</m>. Complete the circle, and let <m>dd'</m> be the diameter through <m>d</m>, and <m>c</m> the centre. Conceive a sphere constructed of which <m>def</m> is a great circle, and through <m>ef</m> draw a plane at right angles to <m>dd'</m>.
+        </p>
+        <!-- page 82 (PDF 274) -->
+        <p>
+            Then shall <m>def</m> be the required segment of a sphere.
+        </p>
+        <p>
+            For the segments <m>DEF</m>, <m>def</m> of the spheres are similar, like the circular segments <m>DEF</m>, <m>def</m>.
+        </p>
+        <p>
+            Produce <m>cd</m> to <m>k</m> so that
+            <md>
+                <mrow>cd' + d'g : d'g = kg : gd.</mrow>
+            </md>
+            The cones <m>KEF</m>, <m>kef</m> are then similar.
+        </p>
+        <p>
+            Therefore
+            <md>
+                <mrow>kg : ef = KG : EF = HM : R,</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>kg : HM = ef : R.</mrow>
+            </md>
+        </p>
+        <p>
+            But, since <m>BB'</m>, <m>ef</m>, <m>S</m>, <m>R</m> are in continued proportion,
+            <md>
+                <mrow>BB'^2 : ef^2 \amp = BB' : S</mrow>
+                <mrow>\amp = ef : R</mrow>
+                <mrow>\amp = kg : HM.</mrow>
+            </md>
+        </p>
+        <p>
+            Thus the bases of the cones <m>HBB'</m>, <m>kef</m> are reciprocally proportional to their heights. The cones are therefore equal, and <m>def</m> is the segment required, being equal in volume to the cone <m>kef</m>. [<xref ref="sphere-cylinder-2-prop-2" text="custom">Prop. 2</xref>]<!-- The reference is printed at the right of the line. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: Proposition 6. (Problem.) -->
+    <proposition xml:id="sphere-cylinder-2-prop-6">
+        <title>Problem</title>
+        <statement>
+            <p>
+                Given two segments of spheres, to find a third segment of a sphere similar to one of the given segments and having its surface equal to that of the other.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>ABB'</m> be the segment to whose surface the surface of the required segment is to be equal, <m>ABA'B'</m> the great circle whose plane cuts the plane of the base of the segment <m>ABB'</m> at right angles in <m>BB'</m>. Let <m>AA'</m> be the diameter which bisects <m>BB'</m> at right angles.
+    </p>
+    <p>
+        Let <m>DEF</m> be the segment to which the required segment is to be similar, <m>DED'F</m> the great circle cutting the base of the segment at right angles in <m>EF</m>. Let <m>DD'</m> be the diameter bisecting <m>EF</m> at right angles in <m>G</m>.
+    </p>
+    <p>
+        Suppose the problem solved, <m>def</m> being a segment similar to <m>DEF</m> and having its surface equal to that of <m>ABB'</m>; and
+        <!-- page 83 (PDF 275) -->
+        complete the figure for <m>def</m> as for <m>DEF</m>, corresponding points being denoted by small and capital letters respectively.
+    </p>
+
+    <!-- Original: unnumbered figure, page 83 (PDF 275) -->
+    <figure xml:id="sphere-cylinder-2-figure-prop-6">
+        <caption/>
+        <image source="sphere-cylinder-2-figure-12" width="72%">
+            <description>
+                <p>Three circles. At the top, a small circle with the vertical diameter <m>DD'</m> and the horizontal chord <m>EF</m> crossing it at <m>G</m>; <m>DF</m> is joined. Below on the left, a large circle with the vertical diameter <m>dd'</m> and the chord <m>ef</m> crossing it at <m>g</m>; <m>df</m> is joined. On the right, a middle-sized circle with the vertical diameter <m>AA'</m> (<m>A</m> at the top) and the chord <m>B'B</m> crossing it at <m>M</m>; <m>AB</m> is joined.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Join <m>AB</m>, <m>DF</m>, <m>df</m>.
+    </p>
+    <p>
+        Now, since the surfaces of the segments <m>def</m>, <m>ABB'</m> are equal, so are the circles on <m>df</m>, <m>AB</m> as diameters; [I. 42, 43]<!-- XREF: sphere-cylinder-1, Props. 42, 43 --><!-- The reference is printed at the right of the line. -->
+        that is,
+        <md>
+            <mrow>df = AB.</mrow>
+        </md>
+    </p>
+    <p>
+        From the similarity of the segments <m>DEF</m>, <m>def</m> we obtain
+        <md>
+            <mrow>d'd : dg = D'D : DG,</mrow>
+        </md>
+        and
+        <md>
+            <mrow>dg : df = DG : DF;</mrow>
+        </md>
+        whence
+        <md>
+            <mrow>d'd : df = D'D : DF,</mrow>
+        </md>
+        or
+        <md>
+            <mrow>d'd : AB = D'D : DF.</mrow>
+        </md>
+        But <m>AB</m>, <m>D'D</m>, <m>DF</m> are all given;
+        therefore <m>d'd</m> is given.
+        <!-- "therefore d′d is given." is set on a line of its own, indented. -->
+    </p>
+    <p>
+        Accordingly the synthesis is as follows.
+    </p>
+    <p>
+        Take <m>d'd</m> such that
+        <md>
+            <mrow xml:id="sphere-cylinder-2-p6-eq-1">d'd : AB = D'D : DF \tag{1}</mrow>
+        </md>
+        Describe a circle on <m>d'd</m> as diameter, and conceive a sphere constructed of which this circle is a great circle.
+    </p>
+    <!-- page 84 (PDF 276) -->
+    <p>
+        Divide <m>d'd</m> at <m>g</m> so that
+        <md>
+            <mrow>d'g : gd = D'G : GD,</mrow>
+        </md>
+        and draw through <m>g</m> a plane perpendicular to <m>d'd</m> cutting off the segment <m>def</m> of the sphere and intersecting the plane of the great circle in <m>ef</m>. The segments <m>def</m>, <m>DEF</m> are thus similar,
+        and
+        <md>
+            <mrow>dg : df = DG : DF.</mrow>
+        </md>
+    </p>
+    <p>
+        But from above, <em>componendo</em>,
+        <md>
+            <mrow>d'd : dg = D'D : DG.</mrow>
+        </md>
+        Therefore, <em>ex aequali</em>,
+        <md>
+            <mrow>d'd : df = D'D : DF,</mrow>
+        </md>
+        whence, by <xref ref="sphere-cylinder-2-p6-eq-1" text="custom">(1)</xref>, <m>df = AB</m>.
+    </p>
+    <p>
+        Therefore the segment <m>def</m> has its surface equal to the surface of the segment <m>ABB'</m> [I. 42, 43]<!-- XREF: sphere-cylinder-1, Props. 42, 43 -->, while it is also similar to the segment <m>DEF</m>.
+    </p>
+
+    <!-- Original: Proposition 7. (Problem.) -->
+    <proposition xml:id="sphere-cylinder-2-prop-7">
+        <title>Problem</title>
+        <statement>
+            <p>
+                From a given sphere to cut off a segment by a plane so that the segment may have a given ratio to the cone which has the same base as the segment and equal height.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>AA'</m> be the diameter of a great circle of the sphere. It is required to draw a plane at right angles to <m>AA'</m> cutting off a segment, as <m>ABB'</m>, such that the segment <m>ABB'</m> has to the cone <m>ABB'</m> a given ratio.
+    </p>
+
+    <!-- Original: Analysis. (bold, on a line of its own) -->
+    <paragraphs xml:id="sphere-cylinder-2-p7-analysis">
+        <title>Analysis</title>
+        <p>
+            Suppose the problem solved, and let the plane of section cut the plane of the great circle in <m>BB'</m>, and the diameter <m>AA'</m> in <m>M</m>. Let <m>O</m> be the centre of the sphere.
+        </p>
+
+        <!-- Original: unnumbered figure, page 84 (PDF 276) -->
+        <figure xml:id="sphere-cylinder-2-figure-prop-7">
+            <caption/>
+            <image source="sphere-cylinder-2-figure-13" width="74%">
+                <description>
+                    <p>A circle with the horizontal diameter <m>A'A</m>, <m>A'</m> on the left, and centre <m>O</m>. The vertical chord <m>BB'</m> crosses it at <m>M</m>, between <m>O</m> and <m>A</m>. The diameter is produced beyond <m>A</m> to <m>H</m>, which is joined to <m>B</m> and <m>B'</m>; <m>AB</m> and <m>AB'</m> are joined. To the right, a separate vertical straight line <m>DE</m>, <m>D</m> at the top, with the point <m>F</m> marked on it.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Produce <m>OA</m> to <m>H</m> so that
+            <md>
+                <mrow xml:id="sphere-cylinder-2-p7-eq-1">OA' + A'M : A'M = HM : MA \tag{1}</mrow>
+            </md>
+        </p>
+        <!-- page 85 (PDF 277) -->
+        <p>
+            Thus the cone <m>HBB'</m> is equal to the segment <m>ABB'</m>. [<xref ref="sphere-cylinder-2-prop-2" text="custom">Prop. 2</xref>]<!-- The reference is printed at the right of the line. -->
+        </p>
+        <p>
+            Therefore the given ratio must be equal to the ratio of the cone <m>HBB'</m> to the cone <m>ABB'</m>, <em>i.e.</em> to the ratio <m>HM : MA</m>.
+        </p>
+        <p>
+            Hence the ratio <m>OA' + A'M : A'M</m> is given; and therefore <m>A'M</m> is given.
+        </p>
+    </paragraphs>
+
+    <!-- Original: "διορισμός." in letter-spaced Greek italics, on a line of its own -->
+    <paragraphs xml:id="sphere-cylinder-2-p7-diorismos">
+        <title><foreign xml:lang="grc">διορισμός</foreign></title>
+        <p>
+            Now
+            <md>
+                <mrow>OA' : A'M \gt OA' : A'A,</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>OA' + A'M : A'M \amp \gt OA' + A'A : A'A</mrow>
+                <mrow>\amp \gt 3 : 2.</mrow>
+            </md>
+        </p>
+        <p>
+            Thus, <em>in order that a solution may be possible, it is a necessary condition that the given ratio must be greater than</em> <m>3 : 2</m>.
+        </p>
+        <p>
+            The <alert>synthesis</alert><!-- "synthesis" is printed in bold type in the middle of the sentence. --> proceeds thus.
+        </p>
+        <p>
+            Let <m>AA'</m> be a diameter of a great circle of the sphere, <m>O</m> the centre.
+        </p>
+        <p>
+            Take a line <m>DE</m>, and a point <m>F</m> on it, such that <m>DE : EF</m> is equal to the given ratio, being greater than <m>3 : 2</m>.
+        </p>
+        <p>
+            Now, since
+            <md>
+                <mrow>OA' + A'A : A'A \amp = 3 : 2,</mrow>
+                <mrow>DE : EF \amp \gt OA' + A'A : A'A,</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>DF : FE \gt OA' : A'A.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence a point <m>M</m> can be found on <m>AA'</m> such that
+            <md>
+                <mrow xml:id="sphere-cylinder-2-p7-eq-2">DF : FE = OA' : A'M \tag{2}</mrow>
+            </md>
+        </p>
+        <p>
+            Through <m>M</m> draw a plane at right angles to <m>AA'</m> intersecting the plane of the great circle in <m>BB'</m>, and cutting off from the sphere the segment <m>ABB'</m>.
+        </p>
+        <p>
+            As before, take <m>H</m> on <m>OA</m> produced such that
+            <md>
+                <mrow>OA' + A'M : A'M = HM : MA.</mrow>
+            </md>
+        </p>
+        <p>
+            Therefore <m>HM : MA = DE : EF</m>, by means of <xref ref="sphere-cylinder-2-p7-eq-2" text="custom">(2)</xref>.
+        </p>
+        <p>
+            It follows that the cone <m>HBB'</m>, or the segment <m>ABB'</m>, is to the cone <m>ABB'</m> in the given ratio <m>DE : EF</m>.
+        </p>
+    </paragraphs>
+
+    <!-- page 86 (PDF 278) -->
+    <!-- Original: Proposition 8. -->
+    <proposition xml:id="sphere-cylinder-2-prop-8">
+        <statement>
+            <p>
+                If a sphere be cut by a plane not passing through the centre into two segments <m>A'BB'</m>, <m>ABB'</m>, of which <m>A'BB'</m> is the greater, then the ratio
+                <md>
+                    <mrow>(\text{segmt. } A'BB') : (\text{segmt. } ABB')</mrow>
+                    <mrow>\amp \lt (\text{surface of } A'BB')^2 : (\text{surface of } ABB')^2</mrow>
+                    <mrow>\amp \text{but} \gt (\text{surface of } A'BB')^{\frac{3}{2}} : (\text{surface of } ABB')^{\frac{3}{2}}.</mrow>
+                </md>
+                <!-- Original: footnote * at the end of the display --><fn xml:id="sphere-cylinder-2-fn-p8">This is expressed in Archimedes' phrase by saying that the greater segment has to the lesser a ratio <q>less than the duplicate (<foreign xml:lang="grc">διπλάσιον</foreign>) of that which the surface of the greater segment has to the surface of the lesser, but greater than the sesquialterate (<foreign xml:lang="grc">ἡμιόλιον</foreign>) [of that ratio].</q></fn>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the plane of section cut a great circle <m>A'BAB'</m> at right angles in <m>BB'</m>, and let <m>AA'</m> be the diameter bisecting <m>BB'</m> at right angles in <m>M</m>.
+    </p>
+    <p>
+        Let <m>O</m> be the centre of the sphere.
+    </p>
+    <p>
+        Join <m>A'B</m>, <m>AB</m>.
+    </p>
+
+    <!-- Original: unnumbered figure, page 86 (PDF 278) -->
+    <figure xml:id="sphere-cylinder-2-figure-prop-8">
+        <caption/>
+        <image source="sphere-cylinder-2-figure-14" width="90%">
+            <description>
+                <p>A circle with the horizontal diameter <m>A'A</m> and centre <m>O</m>; the vertical chord <m>BB'</m> crosses it at <m>M</m>, between <m>O</m> and <m>A</m>, and <m>N</m> is marked between <m>M</m> and <m>A</m>. The diameter is produced a little beyond <m>A</m> to <m>H</m>, and far to the left beyond <m>A'</m> through <m>K</m> to <m>H'</m>. Straight lines join <m>H'</m> and <m>H</m> to <m>B</m> and <m>B'</m>; <m>A'B</m> and <m>AB</m> are joined.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        As usual, take <m>H</m> on <m>OA</m> produced, and <m>H'</m> on <m>OA'</m> produced, so that
+        <md>
+            <mrow xml:id="sphere-cylinder-2-p8-eq-1">OA' + A'M : A'M \amp = HM : MA \tag{1}</mrow>
+            <mrow xml:id="sphere-cylinder-2-p8-eq-2">OA + AM : AM \amp = H'M : MA' \tag{2}</mrow>
+        </md>
+        and conceive cones drawn each with the same base as the two segments and with apices <m>H</m>, <m>H'</m> respectively. The cones are then respectively equal to the segments [<xref ref="sphere-cylinder-2-prop-2" text="custom">Prop. 2</xref>], and they are in the ratio of their heights <m>HM</m>, <m>H'M</m>.
+    </p>
+    <p>
+        Also
+        <md>
+            <mrow>(\text{surface of } A'BB') : (\text{surface of } ABB') \amp = A'B^2 : AB^2</mrow>
+            <mrow>\amp = A'M : AM.</mrow>
+        </md>
+        [I. 42, 43]<!-- XREF: sphere-cylinder-1, Props. 42, 43 --><!-- The reference is printed at the right of the first line of the display. -->
+    </p>
+
+    <!-- page 87 (PDF 279) -->
+    <p>
+        We have therefore to prove
+    </p>
+    <p xml:id="sphere-cylinder-2-p8-part-a">
+        (<em>a</em>) that
+        <md>
+            <mrow>H'M : MH \lt A'M^2 : MA^2,</mrow>
+        </md>
+    </p>
+    <p xml:id="sphere-cylinder-2-p8-part-b">
+        (<em>b</em>) that
+        <md>
+            <mrow>H'M : MH \gt A'M^{\frac{3}{2}} : MA^{\frac{3}{2}}.</mrow>
+        </md>
+    </p>
+    <p>
+        (<em>a</em>) From <xref ref="sphere-cylinder-2-p8-eq-2" text="custom">(2)</xref> above,
+        <md>
+            <mrow>A'M : AM \amp = H'M : OA + AM</mrow>
+            <mrow>\amp = H'A' : OA', \text{ since } OA = OA'.</mrow>
+        </md>
+    </p>
+    <p>
+        Since <m>A'M \gt AM</m>, <m>H'A' \gt OA'</m>; therefore, if we take <m>K</m> on <m>H'A'</m> so that <m>OA' = A'K</m>, <m>K</m> will fall between <m>H'</m> and <m>A'</m>.
+    </p>
+    <p>
+        And, by <xref ref="sphere-cylinder-2-p8-eq-1" text="custom">(1)</xref>,
+        <md>
+            <mrow>A'M : AM = KM : MH.</mrow>
+        </md>
+        Thus
+        <md>
+            <mrow>KM : MH \amp = H'A' : A'K, \text{ since } A'K = OA',</mrow>
+            <mrow>\amp \gt H'M : MK.</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>H'M \cdot MH \lt KM^2.</mrow>
+        </md>
+        It follows that
+        <md>
+            <mrow>H'M \cdot MH : MH^2 \lt KM^2 : MH^2,</mrow>
+        </md>
+        or
+        <md>
+            <mrow>H'M : MH \amp \lt KM^2 : MH^2</mrow>
+            <mrow>\amp \lt A'M^2 : AM^2, \text{ by } (1).</mrow>
+        </md>
+    </p>
+    <p>
+        (<em>b</em>) Since
+        <md>
+            <mrow>OA' \amp = OA,</mrow>
+            <mrow>A'M \cdot MA \amp \lt A'O \cdot OA,</mrow>
+        </md>
+        or
+        <md>
+            <mrow>A'M : OA' \amp \lt OA : AM</mrow>
+            <mrow>\amp \lt H'A' : A'M, \text{ by means of } (2).</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>A'M^2 \amp \lt H'A' \cdot OA'</mrow>
+            <mrow>\amp \lt H'A' \cdot A'K.</mrow>
+        </md>
+    </p>
+    <p>
+        Take a point <m>N</m> on <m>A'A</m> such that
+        <md>
+            <mrow>A'N^2 = H'A' \cdot A'K.</mrow>
+        </md>
+        Thus
+        <md>
+            <mrow xml:id="sphere-cylinder-2-p8-eq-3">H'A' : A'K = A'N^2 : A'K^2 \tag{3}</mrow>
+        </md>
+        Also
+        <md>
+            <mrow>H'A' : A'N = A'N : A'K,</mrow>
+        </md>
+        and, <em>componendo</em>,
+        <md>
+            <mrow>H'N : A'N = NK : A'K,</mrow>
+        </md>
+        whence
+        <md>
+            <mrow>A'N^2 : A'K^2 = H'N^2 : NK^2.</mrow>
+        </md>
+    </p>
+    <!-- page 88 (PDF 280) -->
+    <p>
+        Therefore, by <xref ref="sphere-cylinder-2-p8-eq-3" text="custom">(3)</xref>,
+        <md>
+            <mrow>H'A' : A'K = H'N^2 : NK^2.</mrow>
+        </md>
+        Now
+        <md>
+            <mrow>H'M : MK \gt H'N : NK.</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>H'M^2 : MK^2 \amp \gt H'A' : A'K</mrow>
+            <mrow>\amp \gt H'A' : OA'</mrow>
+            <mrow>\amp \gt A'M : MA, \text{ by } (2), \text{ as above,}</mrow>
+            <mrow>\amp \gt OA' + A'M : MH, \text{ by } (1),</mrow>
+            <mrow>\amp \gt KM : MH.</mrow>
+        </md>
+        Hence
+        <md>
+            <mrow>H'M^2 : MH^2 \amp = (H'M^2 : MK^2) \cdot (KM^2 : MH^2)</mrow>
+            <mrow>\amp \gt (KM : MH) \cdot (KM^2 : MH^2).</mrow>
+        </md>
+        It follows that
+        <md>
+            <mrow>H'M : MH \amp \gt KM^{\frac{3}{2}} : MH^{\frac{3}{2}}</mrow>
+            <mrow>\amp \gt A'M^{\frac{3}{2}} : AM^{\frac{3}{2}}, \text{ by } (1).</mrow>
+        </md>
+    </p>
+    <p>
+        [The text of Archimedes adds an alternative proof of this proposition, which is here omitted because it is in fact neither clearer nor shorter than the above.]
+    </p>
+
+    <!-- Original: Proposition 9. -->
+    <proposition xml:id="sphere-cylinder-2-prop-9">
+        <statement>
+            <p>
+                Of all segments of spheres which have equal surfaces the hemisphere is the greatest in volume.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>ABA'B'</m> be a great circle of a sphere, <m>AA'</m> being a diameter, and <m>O</m> the centre. Let the sphere be cut by a plane, not passing through <m>O</m>, perpendicular to <m>AA'</m> (at <m>M</m>), and intersecting the plane of the great circle in <m>BB'</m>. The segment <m>ABB'</m> may then be either less than a hemisphere as in <xref ref="sphere-cylinder-2-figure-prop-9" text="custom">Fig. 1</xref>, or greater than a hemisphere as in <xref ref="sphere-cylinder-2-figure-prop-9" text="custom">Fig. 2</xref>.
+    </p>
+    <p>
+        Let <m>DED'E'</m> be a great circle of another sphere, <m>DD'</m> being a diameter and <m>C</m> the centre. Let the sphere be cut by a plane through <m>C</m> perpendicular to <m>DD'</m> and intersecting the plane of the great circle in the diameter <m>EE'</m>.
+    </p>
+    <!-- page 89 (PDF 281) -->
+    <p>
+        Suppose the surfaces of the segment <m>ABB'</m> and of the hemisphere <m>DEE'</m> to be equal.
+    </p>
+
+    <!-- Original: unnumbered drawings, page 89 (PDF 281); the text calls the left one "Fig. 1" and the upper right one "Fig. 2", but the page prints no labels. -->
+    <figure xml:id="sphere-cylinder-2-figure-prop-9">
+        <caption/>
+        <image source="sphere-cylinder-2-figure-15" width="100%">
+            <description>
+                <p>Three drawings. On the left, the larger (Fig. 1): a circle with the horizontal diameter <m>A'A</m>, on a line running from <m>K</m>, beyond <m>A'</m> on the left, to <m>H</m>, beyond <m>A</m> on the right; on the diameter, from left to right, <m>O</m>, <m>R</m>, <m>M</m>; the vertical chord <m>BB'</m> passes through <m>M</m>, near <m>A</m>, and <m>H</m> is joined to <m>B</m> and <m>B'</m>, <m>A</m> to <m>B</m>. At the top right (Fig. 2): a smaller circle with the horizontal diameter <m>A'A</m>, on a line from <m>K</m> on the left to <m>H</m> far on the right; on it, from left to right, <m>M</m>, <m>R</m>, <m>O</m>; the chord <m>BB'</m> passes through <m>M</m>, near <m>A'</m>, and <m>H</m> is joined to <m>B</m> and <m>B'</m>, <m>A</m> to <m>B</m>. At the bottom right: a circle with the horizontal diameter <m>D'D</m> produced to <m>F</m>, centre <m>C</m>, and the vertical diameter <m>EE'</m>; <m>F</m> is joined to <m>E</m> and <m>E'</m>, and <m>D</m> to <m>E</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Since the surfaces are equal, <m>AB = DE</m>. [I. 42, 43]<!-- XREF: sphere-cylinder-1, Props. 42, 43 --><!-- The reference is printed at the right of the line. -->
+    </p>
+    <p>
+        Now, in <xref ref="sphere-cylinder-2-figure-prop-9" text="custom">Fig. 1</xref>,
+        <md>
+            <mrow>AB^2 \gt 2AM^2 \text{ and } \lt 2AO^2,</mrow>
+        </md>
+        and, in <xref ref="sphere-cylinder-2-figure-prop-9" text="custom">Fig. 2</xref>,
+        <md>
+            <mrow>AB^2 \lt 2AM^2 \text{ and } \gt 2AO^2.</mrow>
+        </md>
+    </p>
+    <p>
+        Hence, if <m>R</m> be taken on <m>AA'</m> such that
+        <md>
+            <mrow>AR^2 = \tfrac{1}{2}AB^2,</mrow>
+        </md>
+        <m>R</m> will fall between <m>O</m> and <m>M</m>.
+    </p>
+    <p>
+        Also, since <m>AB^2 = DE^2</m>, <m>AR = CD</m>.
+    </p>
+    <p>
+        Produce <m>OA'</m> to <m>K</m> so that <m>OA' = A'K</m>, and produce <m>A'A</m> to <m>H</m> so that
+        <md>
+            <mrow>A'K : A'M = HA : AM,</mrow>
+        </md>
+        or, <em>componendo</em>,
+        <md>
+            <mrow xml:id="sphere-cylinder-2-p9-eq-1">A'K + A'M : A'M = HM : MA \tag{1}</mrow>
+        </md>
+    </p>
+    <p>
+        Thus the cone <m>HBB'</m> is equal to the segment <m>ABB'</m>. [<xref ref="sphere-cylinder-2-prop-2" text="custom">Prop. 2</xref>]<!-- The reference is printed at the right, on a line of its own. -->
+    </p>
+    <p>
+        Again, produce <m>CD</m> to <m>F</m> so that <m>CD = DF</m>, and the cone <m>FEE'</m> will be equal to the hemisphere <m>DEE'</m>. [<xref ref="sphere-cylinder-2-prop-2" text="custom">Prop. 2</xref>]<!-- The reference is printed at the right of the line. -->
+    </p>
+    <p>
+        Now
+        <md>
+            <mrow>AR \cdot RA' \gt AM \cdot MA',</mrow>
+        </md>
+        and
+        <md>
+            <mrow>AR^2 = \tfrac{1}{2}AB^2 = \tfrac{1}{2}AM \cdot AA' = AM \cdot A'K.</mrow>
+        </md>
+    </p>
+    <!-- page 90 (PDF 282) -->
+    <p>
+        Hence
+        <md>
+            <mrow>AR \cdot RA' + RA^2 \gt AM \cdot MA' + AM \cdot A'K,</mrow>
+        </md>
+        or
+        <md>
+            <mrow>AA' \cdot AR \amp \gt AM \cdot MK</mrow>
+            <mrow>\amp \gt HM \cdot A'M, \text{ by } (1).</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>AA' : A'M \gt HM : AR,</mrow>
+        </md>
+        or
+        <md>
+            <mrow>AB^2 : BM^2 \gt HM : AR,</mrow>
+        </md>
+        i.e.
+        <md>
+            <mrow>AR^2 : BM^2 \amp \gt HM : 2AR, \text{ since } AB^2 = 2AR^2,</mrow>
+            <mrow>\amp \gt HM : CF.</mrow>
+        </md>
+    </p>
+    <p>
+        Thus, since <m>AR = CD</m>, or <m>CE</m>,
+        <md>
+            <mrow>(\text{circle on diam. } EE') : (\text{circle on diam. } BB') \gt HM : CF.</mrow>
+        </md>
+        It follows that
+        <md>
+            <mrow>(\text{the cone } FEE') \gt (\text{the cone } HBB'),</mrow>
+        </md>
+        and therefore the hemisphere <m>DEE'</m> is greater in volume than the segment <m>ABB'</m>.
     </p>
 </chapter>
