@@ -1,7 +1,405 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: ON FLOATING BODIES. / BOOK I. (followed by a short rule) -->
 <chapter xml:id="floating-bodies-1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On floating bodies, Book I</title>
+
+    <!-- page 253 (PDF 445) -->
+    <!-- Original: "Postulate 1." in italics, on a line of its own -->
+    <paragraphs xml:id="floating-bodies-1-post-1">
+        <title>Postulate 1</title>
+        <p>
+            <q>Let it be supposed that a fluid is of such a character that, its parts lying evenly and being continuous, that part which is thrust the less is driven along by that which is thrust the more; and that each of its parts is thrust by the fluid which is above it in a perpendicular direction if the fluid be sunk in anything and compressed by anything else.</q>
+        </p>
+    </paragraphs>
+
+    <!-- Original: Proposition 1. -->
+    <proposition xml:id="floating-bodies-1-prop-1">
+        <statement>
+            <p>
+                If a surface be cut by a plane always passing through a certain point, and if the section be always a circumference [of a circle] whose centre is the aforesaid point, the surface is that of a sphere.
+            </p>
+        </statement>
+    </proposition>
+
     <p>
-        Not yet transcribed (printed pages 253-262).
+        For, if not, there will be some two lines drawn from the point to the surface which are not equal.
+    </p>
+
+    <p>
+        Suppose <m>O</m> to be the fixed point, and <m>A</m>, <m>B</m> to be two points on the surface such that <m>OA</m>, <m>OB</m> are unequal. Let the surface be cut by a plane passing through <m>OA</m>, <m>OB</m>. Then the section is, by hypothesis, a circle whose centre is <m>O</m>.
+    </p>
+
+    <p>
+        Thus <m>OA = OB</m>; which is contrary to the assumption. Therefore the surface cannot but be a sphere.
+    </p>
+
+    <!-- page 254 (PDF 446) -->
+    <!-- Original: Proposition 2. -->
+    <proposition xml:id="floating-bodies-1-prop-2">
+        <statement>
+            <p>
+                The surface of any fluid at rest is the surface of a sphere whose centre is the same as that of the earth.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Suppose the surface of the fluid cut by a plane through <m>O</m>, the centre of the earth, in the curve <m>ABCD</m>.
+    </p>
+
+    <p>
+        <m>ABCD</m> shall be the circumference of a circle.
+    </p>
+
+    <p>
+        For, if not, some of the lines drawn from <m>O</m> to the curve will be unequal. Take one of them, <m>OB</m>, such that <m>OB</m> is greater than some of the lines from <m>O</m> to the curve and less than others. Draw a circle with <m>OB</m> as radius. Let it be <m>EBF</m>, which will therefore fall partly within and partly without the surface of the fluid.
+    </p>
+
+    <figure xml:id="floating-bodies-1-fig-1">
+        <caption/>
+        <image source="floating-bodies-1-figure-1" width="53%">
+            <description>
+                <p>A horizontal line through <m>O</m>, with the points <m>E</m>, <m>A</m>, <m>P</m> to the left of <m>O</m> and <m>D</m>, <m>F</m> to the right. Two arcs stand on it: the curve <m>ABCD</m> of the fluid's surface, from <m>A</m> to <m>D</m>, and the semicircle <m>EBF</m> with centre <m>O</m>, from <m>E</m> to <m>F</m>; they cross at <m>B</m>, on the left, and at <m>C</m>, on the right, and between them the curve lies below the semicircle. The line <m>OB</m> is drawn, and the line <m>OGH</m>, meeting the curve at <m>G</m> and the semicircle at <m>H</m>, makes with <m>OB</m> an angle equal to the angle <m>EOB</m>. A smaller arc <m>PQR</m> with centre <m>O</m> runs from <m>P</m>, on the base line, through <m>Q</m> on <m>OB</m> to <m>R</m> on <m>OH</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Draw <m>OGH</m> making with <m>OB</m> an angle equal to the angle <m>EOB</m>, and meeting the surface in <m>H</m> and the circle in <m>G</m>. Draw also in the plane an arc of a circle <m>PQR</m> with centre <m>O</m> and within the fluid.
+    </p>
+
+    <p>
+        Then the parts of the fluid along <m>PQR</m> are uniform and continuous, and the part <m>PQ</m> is compressed by the part between it and <m>AB</m>, while the part <m>QR</m> is compressed by the part between <m>QR</m> and <m>BH</m>. Therefore the parts along <m>PQ</m>, <m>QR</m> will be unequally compressed, and the part which is compressed the less will be set in motion by that which is compressed the more.
+    </p>
+
+    <p>
+        Therefore there will not be rest; which is contrary to the hypothesis.
+    </p>
+
+    <p>
+        Hence the section of the surface will be the circumference of a circle whose centre is <m>O</m>; and so will all other sections by planes through <m>O</m>.
+    </p>
+
+    <p>
+        Therefore the surface is that of a sphere with centre <m>O</m>.
+    </p>
+
+    <!-- page 255 (PDF 447) -->
+    <!-- Original: Proposition 3. -->
+    <proposition xml:id="floating-bodies-1-prop-3">
+        <statement>
+            <p>
+                Of solids those which, size for size, are of equal weight with a fluid will, if let down into the fluid, be immersed so that they do not project above the surface but do not sink lower.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        If possible, let a certain solid <m>EFHG</m> of equal weight, volume for volume, with the fluid remain immersed in it so that part of it, <m>EBCF</m>, projects above the surface.
+    </p>
+
+    <p>
+        Draw through <m>O</m>, the centre of the earth, and through the solid a plane cutting the surface of the fluid in the circle <m>ABCD</m>.
+    </p>
+
+    <p>
+        Conceive a pyramid with vertex <m>O</m> and base a parallelogram at the surface of the fluid, such that it includes the immersed portion of the solid. Let this pyramid be cut by the plane of <m>ABCD</m> in <m>OL</m>, <m>OM</m>. Also let a sphere within the fluid and below <m>GH</m> be described with centre <m>O</m>, and let the plane of <m>ABCD</m> cut this sphere in <m>PQR</m>.
+    </p>
+
+    <figure xml:id="floating-bodies-1-fig-2">
+        <caption/>
+        <image source="floating-bodies-1-figure-2" width="54%">
+            <description>
+                <p>A semicircle on the diameter <m>AD</m>, with centre <m>O</m>; the arc is the section of the fluid's surface. From <m>O</m> three lines go up to the arc: <m>OL</m> on the left, <m>OM</m> upright in the middle, and <m>ON</m> on the right, marking the two pyramids. Between <m>OL</m> and <m>OM</m> a tilted rectangle <m>EFHG</m> crosses the arc, with <m>E</m> and <m>F</m> above it, <m>G</m> and <m>H</m> below it, and <m>B</m>, <m>C</m> where its sides meet the arc. Between <m>OM</m> and <m>ON</m> a smaller tilted figure <m>STUV</m> hangs below the arc, with <m>S</m> and <m>V</m> on the arc and <m>T</m>, <m>U</m> below. A small arc <m>PQR</m> with centre <m>O</m> crosses <m>OL</m> at <m>P</m>, <m>OM</m> at <m>Q</m> and <m>ON</m> at <m>R</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Conceive also another pyramid in the fluid with vertex <m>O</m>, continuous with the former pyramid and equal and similar to it. Let the pyramid so described be cut in <m>OM</m>, <m>ON</m> by the plane of <m>ABCD</m>.
+    </p>
+
+    <p>
+        Lastly, let <m>STUV</m> be a part of the fluid within the second pyramid equal and similar to the part <m>BGHC</m> of the solid, and let <m>SV</m> be at the surface of the fluid.
+    </p>
+
+    <p>
+        Then the pressures on <m>PQ</m>, <m>QR</m> are unequal, that on <m>PQ</m> being the greater. Hence the part at <m>QR</m> will be set in motion
+        <!-- page 256 (PDF 448) -->
+        by that at <m>PQ</m>, and the fluid will not be at rest; which is contrary to the hypothesis.
+    </p>
+
+    <p>
+        Therefore the solid will not stand out above the surface.
+    </p>
+
+    <p>
+        Nor will it sink further, because all the parts of the fluid will be under the same pressure.
+    </p>
+
+    <!-- Original: Proposition 4. -->
+    <proposition xml:id="floating-bodies-1-prop-4">
+        <statement>
+            <p>
+                A solid lighter than a fluid will, if immersed in it, not be completely submerged, but part of it will project above the surface.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        In this case, after the manner of the previous proposition, we assume the solid, if possible, to be completely submerged and the fluid to be at rest in that position, and we conceive (1) a pyramid with its vertex at <m>O</m>, the centre of the earth, including the solid, (2) another pyramid continuous with the former and equal and similar to it, with the same vertex <m>O</m>, (3) a portion of the fluid within this latter pyramid equal to the immersed solid in the other pyramid, (4) a sphere with centre <m>O</m> whose surface is below the immersed solid and the part of the fluid in the second pyramid corresponding thereto. We suppose a plane to be drawn through the centre <m>O</m> cutting the surface of the fluid in the circle <m>ABC</m>, the solid in <m>S</m>, the first pyramid in <m>OA</m>, <m>OB</m>, the second pyramid in <m>OB</m>, <m>OC</m>, the portion of the fluid in the second pyramid in <m>K</m>, and the inner sphere in <m>PQR</m>.
+    </p>
+
+    <p>
+        Then the pressures on the parts of the fluid at <m>PQ</m>, <m>QR</m> are unequal, since <m>S</m> is lighter than <m>K</m>. Hence there will not be rest; which is contrary to the hypothesis.
+    </p>
+
+    <figure xml:id="floating-bodies-1-fig-3">
+        <caption/>
+        <image source="floating-bodies-1-figure-3" width="51%">
+            <description>
+                <p>A semicircle on a horizontal diameter with centre <m>O</m> at its middle; the arc is the section <m>ABC</m> of the fluid's surface. Lines from <m>O</m> go up to <m>A</m> on the left, <m>B</m> at the top and <m>C</m> on the right, making two equal sectors. In the left sector a small tilted square is labelled <m>S</m> (the solid), and in the right sector a small tilted square is labelled <m>K</m> (the equal portion of fluid). A small arc with centre <m>O</m> crosses <m>OA</m> at <m>P</m>, <m>OB</m> at <m>Q</m> and <m>OC</m> at <m>R</m>, below both squares.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Therefore the solid <m>S</m> cannot, in a condition of rest, be completely submerged.
+    </p>
+
+    <!-- page 257 (PDF 449) -->
+    <!-- Original: Proposition 5. -->
+    <proposition xml:id="floating-bodies-1-prop-5">
+        <statement>
+            <p>
+                Any solid lighter than a fluid will, if placed in the fluid, be so far immersed that the weight of the solid will be equal to the weight of the fluid displaced.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For let the solid be <m>EGHF</m>, and let <m>BGHC</m> be the portion of it immersed when the fluid is at rest. As in <xref ref="floating-bodies-1-prop-3" text="custom">Prop. 3</xref>, conceive a pyramid with vertex <m>O</m> including the solid, and another pyramid with the same vertex continuous with the former and equal and similar to it. Suppose a portion of the fluid <m>STUV</m> at the base of the second pyramid to be equal and similar to the immersed portion of the solid; and let the construction be the same as in <xref ref="floating-bodies-1-prop-3" text="custom">Prop. 3</xref>.
+    </p>
+
+    <figure xml:id="floating-bodies-1-fig-4">
+        <caption/>
+        <image source="floating-bodies-1-figure-4" width="54%">
+            <description>
+                <p>The same figure as for Proposition 3: a semicircle on the diameter <m>AD</m> with centre <m>O</m>, lines <m>OL</m>, <m>OM</m>, <m>ON</m> from <m>O</m> to the arc, the solid <m>EFHG</m> crossing the arc at <m>B</m> and <m>C</m> between <m>OL</m> and <m>OM</m>, the portion of fluid <m>STUV</m> below the arc between <m>OM</m> and <m>ON</m>, and a small arc <m>PQR</m> with centre <m>O</m> crossing the three lines.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Then, since the pressure on the parts of the fluid at <m>PQ</m>, <m>QR</m> must be equal in order that the fluid may be at rest, it follows that the weight of the portion <m>STUV</m> of the fluid must be equal to the weight of the solid <m>EGHF</m>. And the former is equal to the weight of the fluid displaced by the immersed portion of the solid <m>BGHC</m>.
+    </p>
+
+    <!-- Original: Proposition 6. -->
+    <proposition xml:id="floating-bodies-1-prop-6">
+        <statement>
+            <p>
+                If a solid lighter than a fluid be forcibly immersed in it, the solid will be driven upwards by a force equal to the difference between its weight and the weight of the fluid displaced.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For let <m>A</m> be completely immersed in the fluid, and let <m>G</m> represent the weight of <m>A</m>, and <m>(G + H)</m> the weight of an equal volume of the fluid. Take a solid <m>D</m>, whose weight is <m>H</m>
+        <!-- page 258 (PDF 450) -->
+        and add it to <m>A</m>. Then the weight of <m>(A + D)</m> is less than that of an equal volume of the fluid; and, if <m>(A + D)</m> is immersed in the fluid, it will project so that its weight will be equal to the weight of the fluid displaced. But its weight is <m>(G + H)</m>.
+    </p>
+
+    <figure xml:id="floating-bodies-1-fig-5">
+        <caption/>
+        <image source="floating-bodies-1-figure-5" width="44%">
+            <description>
+                <p>Two drawings side by side. On the left, an upright solid made of two blocks, <m>D</m> above and <m>A</m> below, each narrowing to a point where they meet; a curved line <m>BC</m>, the surface of the fluid, passes through that point, so that <m>A</m> is below the surface and <m>D</m> above it. On the right, a narrow upright rectangle divided across into a short upper part <m>G</m> and a longer lower part <m>H</m>, standing for the weights.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Therefore the weight of the fluid displaced is <m>(G + H)</m>, and hence the volume of the fluid displaced is the volume of the solid <m>A</m>. There will accordingly be rest with <m>A</m> immersed and <m>D</m> projecting.
+    </p>
+
+    <p>
+        Thus the weight of <m>D</m> balances the upward force exerted by the fluid on <m>A</m>, and therefore the latter force is equal to <m>H</m>, which is the difference between the weight of <m>A</m> and the weight of the fluid which <m>A</m> displaces.
+    </p>
+
+    <!-- Original: Proposition 7. -->
+    <proposition xml:id="floating-bodies-1-prop-7">
+        <statement>
+            <p>
+                A solid heavier than a fluid will, if placed in it, descend to the bottom of the fluid, and the solid will, when weighed in the fluid, be lighter than its true weight by the weight of the fluid displaced.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        (1) The first part of the proposition is obvious, since the part of the fluid under the solid will be under greater pressure, and therefore the other parts will give way until the solid reaches the bottom.
+    </p>
+
+    <p>
+        (2) Let <m>A</m> be a solid heavier than the same volume of the fluid, and let <m>(G + H)</m> represent its weight, while <m>G</m> represents the weight of the same volume of the fluid.
+    </p>
+
+    <!-- page 259 (PDF 451) -->
+    <p>
+        Take a solid <m>B</m> lighter than the same volume of the fluid, and such that the weight of <m>B</m> is <m>G</m>, while the weight of the same volume of the fluid is <m>(G + H)</m>.
+    </p>
+
+    <figure xml:id="floating-bodies-1-fig-6">
+        <caption/>
+        <image source="floating-bodies-1-figure-6" width="48%">
+            <description>
+                <p>Three drawings in a row: on the left an upright rectangle <m>A</m>; in the middle an upright line divided by a short cross stroke into an upper part <m>G</m> and a lower part <m>H</m>, standing for the weights; on the right an upright rectangle <m>B</m>, a little wider than <m>A</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let <m>A</m> and <m>B</m> be now combined into one solid and immersed. Then, since <m>(A + B)</m> will be of the same weight as the same volume of fluid, both weights being equal to <m>(G + H) + G</m>, it follows that <m>(A + B)</m> will remain stationary in the fluid.
+    </p>
+
+    <p>
+        Therefore the force which causes <m>A</m> by itself to sink must be equal to the upward force exerted by the fluid on <m>B</m> by itself. This latter is equal to the difference between <m>(G + H)</m> and <m>G</m> [<xref ref="floating-bodies-1-prop-6" text="custom">Prop. 6</xref>]. Hence <m>A</m> is depressed by a force equal to <m>H</m>, i.e. its weight in the fluid is <m>H</m>, or the difference between <m>(G + H)</m> and <m>G</m>.
+    </p>
+
+    <!-- Original: a short centred rule here; Heath's bracketed note follows, closed by "]" and a second short rule on PDF 453 -->
+    <p xml:id="floating-bodies-1-crown-note">
+        [This proposition may, I think, safely be regarded as decisive of the question how Archimedes determined the proportions of gold and silver contained in the famous crown (cf. <xref ref="ch1" text="custom">Introduction, Chapter I.</xref>). The proposition suggests in fact the following method.
+    </p>
+
+    <p>
+        Let <m>W</m> represent the weight of the crown, <m>w_1</m> and <m>w_2</m> the weights of the gold and silver in it respectively, so that <m>W = w_1 + w_2</m>.
+    </p>
+
+    <p>
+        (1) Take a weight <m>W</m> of pure gold and weigh it in a fluid. The apparent loss of weight is then equal to the weight of the fluid displaced. If <m>F_1</m> denote this weight, <m>F_1</m> is thus known as the result of the operation of weighing.
+    </p>
+
+    <p>
+        It follows that the weight of fluid displaced by a weight <m>w_1</m> of gold is <m>\frac{w_1}{W} \cdot F_1</m>.
+    </p>
+
+    <!-- page 260 (PDF 452) -->
+    <p>
+        (2) Take a weight <m>W</m> of pure silver and perform the same operation. If <m>F_2</m> be the loss of weight when the silver is weighed in the fluid, we find in like manner that the weight of fluid displaced by <m>w_2</m> is <m>\frac{w_2}{W} \cdot F_2</m>.
+    </p>
+
+    <p>
+        (3) Lastly, weigh the crown itself in the fluid, and let <m>F</m> be the loss of weight. Therefore the weight of fluid displaced by the crown is <m>F</m>.
+    </p>
+
+    <p>
+        It follows that
+        <md>
+            <mrow>\frac{w_1}{W} \cdot F_1 + \frac{w_2}{W} \cdot F_2 = F,</mrow>
+            <intertext>or</intertext>
+            <mrow>w_1 F_1 + w_2 F_2 = (w_1 + w_2) F,</mrow>
+            <intertext>whence</intertext>
+            <mrow>\frac{w_1}{w_2} = \frac{F_2 - F}{F - F_1}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        This procedure corresponds pretty closely to that described in the poem <pubtitle>de ponderibus et mensuris</pubtitle> (written probably about 500 A.D.)<!-- Original: footnote * --><fn>Torelli's <pubtitle>Archimedes</pubtitle>, p. 364; Hultsch, <pubtitle>Metrol. Script.</pubtitle> II. 95 sq., and Prolegomena § 118.</fn> purporting to explain Archimedes' method. According to the author of this poem, we first take two equal weights of pure gold and pure silver respectively and weigh them against each other when both immersed in water; this gives the relation between their weights in water and therefore between their loss of weight in water. Next we take the mixture of gold and silver and an equal weight of pure silver and weigh them against each other in water in the same manner.
+    </p>
+
+    <p>
+        The other version of the method used by Archimedes is that given by Vitruvius<!-- Original: footnote † --><fn><pubtitle>De architect.</pubtitle> IX. 3.</fn>, according to which he measured successively the <em>volumes</em> of fluid displaced by three equal weights, (1) the crown, (2) the same weight of gold, (3) the same weight of silver, respectively. Thus, if as before the weight of the crown is <m>W</m>, and it contains weights <m>w_1</m> and <m>w_2</m> of gold and silver respectively,
+    </p>
+
+    <p>
+        (1) the crown displaces a certain quantity of fluid, <m>V</m> say.
+    </p>
+
+    <p>
+        (2) the weight <m>W</m> of gold displaces a certain volume of
+        <!-- page 261 (PDF 453) -->
+        fluid, <m>V_1</m> say; therefore a weight <m>w_1</m> of gold displaces a volume <m>\frac{w_1}{W} \cdot V_1</m> of fluid.
+    </p>
+
+    <p>
+        (3) the weight <m>W</m> of silver displaces a certain volume of fluid, say <m>V_2</m>; therefore a weight <m>w_2</m> of silver displaces a volume <m>\frac{w_2}{W} \cdot V_2</m> of fluid.
+    </p>
+
+    <p>
+        It follows that
+        <md>
+            <mrow>V = \frac{w_1}{W} \cdot V_1 + \frac{w_2}{W} \cdot V_2,</mrow>
+            <intertext>whence, since</intertext>
+            <mrow>W = w_1 + w_2,</mrow>
+            <mrow>\frac{w_1}{w_2} = \frac{V_2 - V}{V - V_1};</mrow>
+        </md>
+        and this ratio is obviously equal to that before obtained, viz. <m>\frac{F_2 - F}{F - F_1}</m>.]
+    </p>
+
+    <!-- Original: "Postulate 2." in italics, on a line of its own, after a short rule that closes the note above -->
+    <paragraphs xml:id="floating-bodies-1-post-2">
+        <title>Postulate 2</title>
+        <p>
+            <q>Let it be granted that bodies which are forced upwards in a fluid are forced upwards along the perpendicular [to the surface] which passes through their centre of gravity.</q>
+        </p>
+    </paragraphs>
+
+    <!-- Original: Proposition 8. -->
+    <proposition xml:id="floating-bodies-1-prop-8">
+        <statement>
+            <p>
+                If a solid in the form of a segment of a sphere, and of a substance lighter than a fluid, be immersed in it so that its base does not touch the surface, the solid will rest in such a position that its axis is perpendicular to the surface; and, if the solid be forced into such a position that its base touches the fluid on one side and be then set free, it will not remain in that position but will return to the symmetrical position.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        [The proof of this proposition is wanting in the Latin version of Tartaglia. Commandinus supplied a proof of his own in his edition.]
+    </p>
+
+    <!-- Original: Proposition 9. -->
+    <proposition xml:id="floating-bodies-1-prop-9">
+        <statement>
+            <p>
+                If a solid in the form of a segment of a sphere, and of a substance lighter than a fluid, be immersed in it so that its base is completely below the surface, the solid will rest in such a position that its axis is perpendicular to the surface.
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- page 262 (PDF 454) -->
+    <p>
+        [The proof of this proposition has only survived in a mutilated form. It deals moreover with only one case out of three which are distinguished at the beginning, viz. that in which the segment is greater than a hemisphere, while figures only are given for the cases where the segment is equal to, or less than, a hemisphere.]
+    </p>
+
+    <p>
+        Suppose, first, that the segment is greater than a hemisphere. Let it be cut by a plane through its axis and the centre of the earth; and, if possible, let it be at rest in the position shown in the figure, where <m>AB</m> is the intersection of the plane with the base of the segment, <m>DE</m> its axis, <m>C</m> the centre of the sphere of which the segment is a part, <m>O</m> the centre of the earth.
+    </p>
+
+    <figure xml:id="floating-bodies-1-fig-7">
+        <caption/>
+        <image source="floating-bodies-1-figure-7" width="57%">
+            <description>
+                <p>A large arc on a horizontal base line, with <m>O</m>, the centre of the earth, at the middle of the base: the surface of the fluid. Across its top lies a segment of a smaller sphere, greater than a hemisphere, tilted: its base <m>AB</m> slopes up from <m>A</m> on the left to <m>B</m> on the right, and its arc rises above the fluid's surface to <m>D</m>. The axis <m>DE</m> runs from <m>D</m> to <m>E</m>, the middle of <m>AB</m>, leaning to the right. An upright line from <m>O</m> passes through <m>C</m>, the centre of the sphere, and through <m>F</m>, inside the part above the surface, to the top of the segment's arc. <m>G</m> lies on the axis <m>DE</m> a little above <m>C</m>; the line from <m>F</m> through <m>G</m> is produced down to <m>H</m>, a dot a little to the left of <m>C</m>, joined to <m>C</m> by a dotted line, and a line joins <m>H</m> to <m>O</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The centre of gravity of the portion of the segment outside the fluid, as <m>F</m>, lies on <m>OC</m> produced, its axis passing through <m>C</m>.
+    </p>
+
+    <p>
+        Let <m>G</m> be the centre of gravity of the segment. Join <m>FG</m>, and produce it to <m>H</m> so that
+        <md>
+            <mrow>FG : GH = (\text{volume of immersed portion}) : (\text{rest of solid}).</mrow>
+        </md>
+        Join <m>OH</m>.
+    </p>
+
+    <p>
+        Then the weight of the portion of the solid outside the fluid acts along <m>FO</m>, and the pressure of the fluid on the immersed portion along <m>OH</m>, while the weight of the immersed portion acts along <m>HO</m> and is by hypothesis less than the pressure of the fluid acting along <m>OH</m>.
+    </p>
+
+    <p>
+        Hence there will not be equilibrium, but the part of the segment towards <m>A</m> will ascend and the part towards <m>B</m> descend, until <m>DE</m> assumes a position perpendicular to the surface of the fluid,<!-- As printed: the entry ends with a comma (the text of Prop. 9 is mutilated, as Heath's note says); Book II begins on the next page. -->
     </p>
 </chapter>
