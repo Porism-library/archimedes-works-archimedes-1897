@@ -148,9 +148,6 @@
             <md>
                 <mrow>\frac{2a + x}{a + x} \cdot y^2\,(a - x) + \frac{2a - x}{a - x} \cdot y^2\,(a + x) = 4ab^2.</mrow>
             </md>
-        </p>
-
-        <p>
             <m>A</m>, <m>A'</m> are the points of contact of two parallel tangent planes to a spheroid; the plane of the paper is the plane through <m>AA'</m> and the
             <!-- page xlv (PDF 49) -->
             axis of the spheroid, and <m>PP'</m> is the intersection of this plane with another plane at right angles to it (and therefore parallel to the tangent planes), which latter plane divides the spheroid into two segments whose axes are <m>AN</m>, <m>A'N</m>. Another plane is drawn through the centre and parallel to the tangent plane, cutting the spheroid into two halves. Lastly cones are drawn whose bases are the sections of the spheroid by the parallel planes as shown in the figure.
