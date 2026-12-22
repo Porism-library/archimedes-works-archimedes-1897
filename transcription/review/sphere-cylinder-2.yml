@@ -1,0 +1,25 @@
+entry: sphere-cylinder-2
+decisions:
+  - pdf_page: 250
+    pdf_pages: [250, 252, 254, 255, 256, 257, 261, 265, 266, 267, 268, 271, 273, 275, 276, 277, 278, 279, 281]
+    where: "every display with a hand \\tag: Prop. 1 (1), (2); Prop. 2 alt. proof (1)-(3); Prop. 4 (2)-(9) and synthesis (2); Eutocius (1), (2); Dionysodorus (α), (β); Diocles (α)-(δ) and synthesis (α)-(γ); Props. 5 (1), (2); 6 (1); 7 (1), (2); 8 (1)-(3); 9 (1)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "Each page prints the sentence's punctuation after the label ('....(1).', '(5);', '(2),', '(α),'); it was dropped. It is now set inside the mrow before \\tag, as the file already did for 'HM : MA, \\tag{1}' on pp. 62, 65 (where a comma is printed before the leaders too, and those rows are left unchanged)."
+  - pdf_page: 251
+    where: "after Prop. 2: 'which have O, H H' for their apices'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The page prints no comma after H at the line end; the supplied comma is removed, with a comment saying so."
+  - pdf_page: 261
+    where: "Proof of διορισμός: 'or' before AO.OB² > AM.MB²"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "The 'or' is italic on the page, part of the italic statement (the 'or' lines above on the same page are roman); now <em>or</em>."
+summary: "All three findings were confirmed on the page images and fixed: the sentence punctuation after the tagged-equation labels restored on 19 pages, a supplied comma removed on p. 59, and an italic 'or' set in em on p. 69. Only one findings file (claude) was present. Shell access was denied, so ./scan zoom was not used and the file was not validated; the pages were read at 150 dpi, where each point was clear."
