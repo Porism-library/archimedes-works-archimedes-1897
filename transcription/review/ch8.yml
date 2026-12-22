@@ -1,0 +1,45 @@
+entry: ch8
+decisions:
+  - pdf_page: 164
+    where: "Rectangles, παραπέσῃ (also PDF 168, Spheres, τῶν τῇ ἴσῃ ἐπιφανείᾳ)"
+    pdf_pages: [164, 168]
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Both places already keep the grammatical reading with a comment saying the subscripts are not visible on the page. This is the handling the standing rule asks for when a mark does not change the sense. No change."
+  - pdf_page: 166
+    where: "Circles, chords: ἐὰν εἰς τὸν κύκλον εὐθεῖα γραμμὴ ἐμπέσῃ"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoom shows ἐμπέση with no subscript, while τῷ κύκλῳ in the line below has one. Kept the grammatical ἐμπέσῃ and added a comment saying what the page prints, as the file already does for παραπέσῃ and τμαθῇ."
+  - pdf_page: 168
+    where: "Spheres, etc.: ὁ μέγιστος κύκλος τῶν ἐν τῇ σφαίρᾳ"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoom shows τῆ without a subscript; σφαίρᾳ has one. Kept τῇ and added a comment saying what the page prints."
+  - pdf_page: 178
+    where: "Constructions: διαιρήσθω (διῃρήσθω)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "At 300 dpi there is at most a faint mark under the η. The sense is unchanged, and the same word on PDF 181 shows the subscript. Kept διῃρήσθω and added a comment describing the page."
+  - pdf_page: 180
+    where: "2. Subtraction and differences: ἐὰν νοηθῇ ἀφῃρημένος"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoom shows ἀφηρημένος with no subscript, while νοηθῇ beside it has one. Kept ἀφῃρημένος and added a comment."
+  - pdf_page: 180
+    where: "2. Subtraction and differences: κοινὸν ἀφῃρήσθω τὸ χωρίον"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoom shows ἀφηρήσθω with no subscript. Kept ἀφῃρήσθω and added a comment."
+summary: "All the findings concern iota subscripts that the page leaves out and the transcription supplies. Following the file's existing practice, the grammatical forms are kept, and each silent case now has a comment recording what the page prints. The two cases that already had comments needed no change."
