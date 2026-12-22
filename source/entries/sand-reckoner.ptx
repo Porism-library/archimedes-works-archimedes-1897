@@ -1,7 +1,728 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: THE SAND-RECKONER. (followed by a short rule) -->
 <chapter xml:id="sand-reckoner" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The Sand-reckoner</title>
-    <p>
-        Not yet transcribed (printed pages 221-232).
-    </p>
+
+    <introduction>
+        <!-- page 221 (PDF 413) -->
+        <!-- Original: "THERE" in small capitals, after the opening quotation mark -->
+        <p>
+            <lq/>There are some, king Gelon, who think that the number of the sand is infinite in multitude; and I mean by the sand not only that which exists about Syracuse and the rest of Sicily but also that which is found in every region whether inhabited or uninhabited. Again there are some who, without regarding it as infinite, yet think that no number has been named which is great enough to exceed its multitude. And it is clear that they who hold this view, if they imagined a mass made up of sand in other respects as large as the mass of the earth, including in it all the seas and the hollows of the earth filled up to a height equal to that of the highest of the mountains, would be many times further still from recognising that any number could be expressed which exceeded the multitude of the sand so taken. But I will try to show you by means of geometrical proofs, which you will be able to follow, that, of the numbers named by me and given in the work which I sent to Zeuxippus, some exceed not only the number of the mass of sand equal in magnitude to the earth filled up in the way described, but also that of a mass equal in magnitude to the universe. Now you are aware that <sq>universe</sq> is the name given by most astronomers to the sphere whose centre is the centre of the earth and whose radius is equal to the straight line between the centre of the sun and the centre of the earth. This is the common account (<foreign xml:lang="grc">τὰ γραφόμενα</foreign>), as you have heard from astronomers. But Aristarchus of Samos brought out a
+            <!-- page 222 (PDF 414) -->
+            book consisting of some hypotheses, in which the premisses lead to the result that the universe is many times greater than that now so called. His hypotheses are that the fixed stars and the sun remain unmoved, that the earth revolves about the sun in the circumference of a circle, the sun lying in the middle of the orbit, and that the sphere of the fixed stars, situated about the same centre as the sun, is so great that the circle in which he supposes the earth to revolve bears such a proportion to the distance of the fixed stars as the centre of the sphere bears to its surface. Now it is easy to see that this is impossible; for, since the centre of the sphere has no magnitude, we cannot conceive it to bear any ratio whatever to the surface of the sphere. We must however take Aristarchus to mean this: since we conceive the earth to be, as it were, the centre of the universe, the ratio which the earth bears to what we describe as the <sq>universe</sq> is the same as the ratio which the sphere containing the circle in which he supposes the earth to revolve bears to the sphere of the fixed stars. For he adapts the proofs of his results to a hypothesis of this kind, and in particular he appears to suppose the magnitude of the sphere in which he represents the earth as moving to be equal to what we call the <sq>universe.</sq>
+        </p>
+        <p>
+            I say then that, even if a sphere were made up of the sand, as great as Aristarchus supposes the sphere of the fixed stars to be, I shall still prove that, of the numbers named in the <pubtitle>Principles</pubtitle><!-- Original: footnote * --><fn xml:id="sand-reckoner-fn-principles"><foreign xml:lang="grc">Ἀρχαί</foreign> was apparently the title of the work sent to Zeuxippus. Cf. the note attached to the enumeration of lost works of Archimedes in the Introduction, <xref ref="ch2" text="custom">Chapter II.</xref>, <foreign xml:lang="la">ad fin.</foreign><!-- XREF: page xxxviii (PDF 42), the note on the Ἀρχαί at the end of the list of lost works in ch2 --></fn>, some exceed in multitude the number of the sand which is equal in magnitude to the sphere referred to, provided that the following assumptions be made.
+        </p>
+
+        <!-- Original: "1." upright, statement in italics, unheaded -->
+        <assumption xml:id="sand-reckoner-assumption-1">
+            <statement>
+                <p>
+                    The perimeter of the earth is about 3,000,000 stadia and not greater.
+                </p>
+            </statement>
+        </assumption>
+        <p>
+            It is true that some have tried, as you are of course aware, to prove that the said perimeter is about 300,000 stadia. But I go further and, putting the magnitude of the earth at ten times the size that my predecessors thought it, I suppose its perimeter to be about 3,000,000 stadia and not greater.
+        </p>
+
+        <!-- page 223 (PDF 415) -->
+        <!-- Original: "2." upright, statement in italics, unheaded -->
+        <assumption xml:id="sand-reckoner-assumption-2">
+            <statement>
+                <p>
+                    The diameter of the earth is greater than the diameter of the moon, and the diameter of the sun is greater than the diameter of the earth.
+                </p>
+            </statement>
+        </assumption>
+        <p>
+            In this assumption I follow most of the earlier astronomers.
+        </p>
+
+        <!-- Original: "3." upright, statement in italics, unheaded -->
+        <assumption xml:id="sand-reckoner-assumption-3">
+            <statement>
+                <p>
+                    The diameter of the sun is about 30 times the diameter of the moon and not greater.
+                </p>
+            </statement>
+        </assumption>
+        <p>
+            It is true that, of the earlier astronomers, Eudoxus declared it to be about nine times as great, and Pheidias my father<!-- Original: footnote * --><fn xml:id="sand-reckoner-fn-pheidias"><foreign xml:lang="grc">τοῦ ἀμοῦ πατρὸς</foreign> is the correction of Blass for <foreign xml:lang="grc">τοῦ Ἀκούπατρος</foreign> (<pubtitle>Jahrb. f. Philol.</pubtitle> CXXVII.<!-- printed in small capitals: cxxvii. --> 1883).</fn> twelve times, while Aristarchus tried to prove that the diameter of the sun is greater than 18 times but less than 20 times the diameter of the moon. But I go even further than Aristarchus, in order that the truth of my proposition may be established beyond dispute, and I suppose the diameter of the sun to be about 30 times that of the moon and not greater.
+        </p>
+
+        <!-- Original: "4." upright, statement in italics, "(sphere of the)" upright, unheaded -->
+        <assumption xml:id="sand-reckoner-assumption-4">
+            <statement>
+                <p>
+                    The diameter of the sun is greater than the side of the chiliagon inscribed in the greatest circle in the (sphere of the) universe.
+                </p>
+            </statement>
+        </assumption>
+        <p>
+            I make this assumption<!-- Original: footnote † --><fn xml:id="sand-reckoner-fn-assumption">This is not, strictly speaking, an assumption; it is a proposition proved later (<xref ref="sand-reckoner-proposition-chiliagon" text="custom">pp. 224<mdash/>6</xref>) by means of the result of an experiment about to be described.</fn> because Aristarchus discovered that the sun appeared to be about <m>\tfrac{1}{720}</m>th part of the circle of the zodiac, and I myself tried, by a method which I will now describe, to find experimentally (<foreign xml:lang="grc">ὀργανικῶς</foreign>) the angle subtended by the sun and having its vertex at the eye (<foreign xml:lang="grc">τὰν γωνίαν, εἰς ἂν ὁ ἅλιος ἐναρμόζει τὰν κορυφὰν ἔχουσαν ποτὶ τᾷ ὄψει</foreign>).<rq/>
+        </p>
+        <p>
+            [Up to this point the treatise has been literally translated because of the historical interest attaching to the <foreign xml:lang="la">ipsissima verba</foreign> of Archimedes on such a subject. The rest of the work can now be more freely reproduced, and, before proceeding to the mathematical contents of it, it is only necessary to remark that Archimedes next describes how he arrived at a higher and a lower limit for the angle subtended by the sun. This he did
+            <!-- page 224 (PDF 416) -->
+            by taking a long rod or ruler (<foreign xml:lang="grc">κανών</foreign>), fastening on the end of it a small cylinder or disc, pointing the rod in the direction of the sun just after its rising (so that it was possible to look directly at it), then putting the cylinder at such a distance that it just concealed, and just failed to conceal, the sun, and lastly measuring the angles subtended by the cylinder. He explains also the correction which he thought it necessary to make because <q>the eye does not see from one point but from a certain area</q> (<foreign xml:lang="grc">ἐπεὶ αἱ ὄψιες οὐκ ἀφ᾽ ἑνὸς σαμείου βλέποντι, ἀλλὰ ἀπό τινος μεγέθεος</foreign>).]
+        </p>
+        <p>
+            The result of the experiment was to show that the angle subtended by the diameter of the sun was less than <m>\tfrac{1}{164}</m>th part, and greater than <m>\tfrac{1}{200}</m>th part, of a right angle.
+        </p>
+
+        <!-- Original: unheaded statement in italics, "(on this assumption)" upright -->
+        <proposition xml:id="sand-reckoner-proposition-chiliagon">
+            <statement>
+                <p>
+                    To prove that (on this assumption) the diameter of the sun is greater than the side of a chiliagon, or figure with 1000 equal sides, inscribed in a great circle of the <sq>universe.</sq>
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Suppose the plane of the paper to be the plane passing through the centre of the sun, the centre of the earth and the eye, at the time when the sun has just risen above the horizon. Let the plane cut the earth in the circle <m>EHL</m> and the sun in the circle <m>FKG</m>, the centres of the earth and sun being <m>C</m>, <m>O</m> respectively, and <m>E</m> being the position of the eye.
+        </p>
+        <p>
+            Further, let the plane cut the sphere of the <sq>universe</sq> (i.e. the sphere whose centre is <m>C</m> and radius <m>CO</m>) in the great circle <m>AOB</m>.
+        </p>
+        <p>
+            Draw from <m>E</m> two tangents to the circle <m>FKG</m> touching it at <m>P</m>, <m>Q</m>, and from <m>C</m> draw two other tangents to the same circle touching it in <m>F</m>, <m>G</m> respectively.
+        </p>
+        <p>
+            Let <m>CO</m> meet the sections of the earth and sun in <m>H</m>, <m>K</m> respectively; and let <m>CF</m>, <m>CG</m> produced meet the great circle <m>AOB</m> in <m>A</m>, <m>B</m>.
+        </p>
+        <p>
+            Join <m>EO</m>, <m>OF</m>, <m>OG</m>, <m>OP</m>, <m>OQ</m>, <m>AB</m>, and let <m>AB</m> meet <m>CO</m> in <m>M</m>.
+        </p>
+        <p>
+            Now <m>CO \gt EO</m>, since the sun is just above the horizon. Therefore
+            <md>
+                <mrow>\angle PEQ \gt \angle FCG.</mrow>
+            </md>
+        </p>
+
+        <!-- page 225 (PDF 417) -->
+        <!-- Original: the two lines joined by a right brace, with "where R represents a right angle." beside it -->
+        <p>
+            <md>
+                <mrow>\left.\begin{aligned} \text{And}\quad \angle PEQ \amp \gt \tfrac{1}{200}R\\ \text{but}\quad \amp \lt \tfrac{1}{164}R \end{aligned}\right\}\ \text{where } R \text{ represents a right angle.}</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered figure, page 225 (PDF 417) -->
+        <figure xml:id="sand-reckoner-figure-sun">
+            <caption/>
+            <image source="sand-reckoner-figure-1" width="80%">
+                <description>
+                    <p>
+                        On the left a small circle, the earth, with centre C, the point E on its circumference above and L below, and H where the line CO crosses it. On the right a larger circle, the sun, with centre O, the point K where CO enters it, and the points of contact F, P above and Q, G below. An arc of the great circle through A, O, B, with centre C, passes through O. Tangents CF and CG are produced to A and B; tangents EP and EQ are drawn from E; the lines EO, OF, OG, OP, OQ are joined, and the chord AB crosses CO at M.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Thus
+            <md>
+                <mrow>\angle FCG \lt \tfrac{1}{164}R, \text{ \textit{a fortiori},}</mrow>
+            </md>
+            and the chord <m>AB</m> subtends an arc of the great circle which is less than <m>\tfrac{1}{656}</m>th of the circumference of that circle, i.e.
+            <md>
+                <mrow>AB \lt \text{(side of 656-sided polygon inscribed in the circle).}</mrow>
+            </md>
+        </p>
+        <p>
+            Now the perimeter of any polygon inscribed in the great circle is less than <m>\tfrac{44}{7}CO</m>. [Cf. <pubtitle>Measurement of a circle</pubtitle>, Prop. 3.]<!-- XREF: Measurement of a circle, Proposition 3 (measurement-circle-proposition-3) -->
+        </p>
+        <p>
+            Therefore
+            <md>
+                <mrow>AB : CO \lt 11 : 1148,</mrow>
+            </md>
+            and, <foreign xml:lang="la">a fortiori</foreign>,
+            <md>
+                <mrow xml:id="sand-reckoner-eq-alpha">AB \lt \tfrac{1}{100}CO \tag{\alpha}</mrow>
+            </md>
+        </p>
+        <p>
+            Again, since <m>CA = CO</m>, and <m>AM</m> is perpendicular to <m>CO</m>, while <m>OF</m> is perpendicular to <m>CA</m>,
+            <md>
+                <mrow>AM = OF.</mrow>
+            </md>
+        </p>
+        <p>
+            Therefore
+            <md>
+                <mrow>AB = 2AM = \text{(diameter of sun).}</mrow>
+            </md>
+        </p>
+        <p>
+            Thus
+            <!-- "by (α)" refers to sand-reckoner-eq-alpha; a link cannot be made inside mathematics -->
+            <md>
+                <mrow>\text{(diameter of sun)} \lt \tfrac{1}{100}CO, \text{ by } (\alpha),</mrow>
+            </md>
+            and, <foreign xml:lang="la">a fortiori</foreign>,
+            <!-- "[Assumption 2]" refers to sand-reckoner-assumption-2 -->
+            <md>
+                <mrow>\text{(diameter of earth)} \lt \tfrac{1}{100}CO. \qquad \text{[Assumption 2]}</mrow>
+            </md>
+        </p>
+
+        <!-- page 226 (PDF 418) -->
+        <p>
+            <md>
+                <mrow>\text{Hence}\qquad CH + OK \amp \lt \tfrac{1}{100}CO,</mrow>
+                <mrow>\text{so that}\qquad HK \amp \gt \tfrac{99}{100}CO,</mrow>
+                <mrow>\text{or}\qquad CO : HK \amp \lt 100 : 99.</mrow>
+                <mrow>\text{And}\qquad CO \amp \gt CF,</mrow>
+                <mrow>\text{while}\qquad HK \amp \lt EQ.</mrow>
+            </md>
+        </p>
+        <p>
+            Therefore
+            <md>
+                <mrow xml:id="sand-reckoner-eq-beta">CF : EQ \lt 100 : 99 \tag{\beta}</mrow>
+            </md>
+        </p>
+        <p>
+            Now in the right-angled triangles <m>CFO</m>, <m>EQO</m>, of the sides about the right angles,
+            <md>
+                <mrow>OF = OQ, \text{ but } EQ \lt CF \text{ (since } EO \lt CO\text{).}</mrow>
+            </md>
+        </p>
+        <!-- Original: the footnote mark * is printed after "EQ" at the end of the second line of the display below; the footnote is attached after the display -->
+        <p>
+            <md>
+                <mrow>\text{Therefore}\qquad \angle OEQ : \angle OCF \amp \gt CO : EO,</mrow>
+                <mrow>\text{but}\qquad \amp \lt CF : EQ.</mrow>
+            </md><!-- Original: footnote * --><fn xml:id="sand-reckoner-fn-proposition">The proposition here assumed is of course equivalent to the trigonometrical formula which states that, if <m>\alpha</m>, <m>\beta</m> are the circular measures of two angles, each less than a right angle, of which <m>\alpha</m> is the greater, then <m>\dfrac{\tan\alpha}{\tan\beta} \gt \dfrac{\alpha}{\beta} \gt \dfrac{\sin\alpha}{\sin\beta}</m>.<!-- Original: this formula is set on a line of its own in the footnote; a footnote cannot hold a display --></fn>
+        </p>
+        <p>
+            Doubling the angles,
+            <!-- "by (β) above" refers to sand-reckoner-eq-beta; a link cannot be made inside mathematics -->
+            <md>
+                <mrow>\angle PEQ : \angle ACB \amp \lt CF : EQ</mrow>
+                <mrow>\amp \lt 100 : 99, \text{ by } (\beta) \text{ above.}</mrow>
+            </md>
+        </p>
+        <p>
+            <md>
+                <mrow>\text{But}\qquad \angle PEQ \amp \gt \tfrac{1}{200}R, \text{ by hypothesis.}</mrow>
+                <mrow>\text{Therefore}\qquad \angle ACB \amp \gt \tfrac{99}{20000}R</mrow>
+                <mrow>\amp \gt \tfrac{1}{203}R.</mrow>
+            </md>
+        </p>
+        <p>
+            It follows that the arc <m>AB</m> is greater than <m>\tfrac{1}{812}</m>th of the circumference of the great circle <m>AOB</m>.
+        </p>
+        <p>
+            Hence, <foreign xml:lang="la">a fortiori</foreign>,
+            <md>
+                <mrow>AB \gt \text{(side of chiliagon inscribed in great circle),}</mrow>
+            </md>
+            and <m>AB</m> is equal to the diameter of the sun, as proved above.
+        </p>
+
+        <!-- Original: a short rule, then an unheaded statement in italics -->
+        <proposition xml:id="sand-reckoner-proposition-universe">
+            <statement>
+                <p>
+                    The following results can now be proved:
+                    <md>
+                        <mrow>\text{(diameter of ‘universe’)} \lt 10{,}000\ \text{(diameter of earth),}</mrow>
+                        <intertext>and</intertext>
+                        <mrow>\text{(diameter of ‘universe’)} \lt 10{,}000{,}000{,}000\ \text{stadia.}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </proposition>
+
+        <!-- page 227 (PDF 419) -->
+        <p>
+            (1) Suppose, for brevity, that <m>d_u</m> represents the diameter of the <sq>universe,</sq> <m>d_s</m> that of the sun, <m>d_e</m> that of the earth, and <m>d_m</m> that of the moon.
+        </p>
+        <!-- "[Assumption 3]" and "[Assumption 2]" refer to sand-reckoner-assumption-3 and -2 -->
+        <p>
+            <md>
+                <mrow>\text{By hypothesis,}\qquad d_s \amp \not\gt 30d_m, \qquad \text{[Assumption 3]}</mrow>
+                <mrow>\text{and}\qquad d_e \amp \gt d_m; \qquad \text{[Assumption 2]}</mrow>
+                <mrow>\text{therefore}\qquad d_s \amp \lt 30d_e.</mrow>
+            </md>
+        </p>
+        <p>
+            Now, by the last proposition,
+            <md>
+                <mrow>d_s \amp \gt \text{(side of chiliagon inscribed in great circle),}</mrow>
+                <mrow>\text{so that}\qquad \text{(perimeter of chiliagon)} \amp \lt 1000d_s</mrow>
+                <mrow>\amp \lt 30{,}000d_e.</mrow>
+            </md>
+        </p>
+        <p>
+            But the perimeter of any regular polygon with more sides than 6 inscribed in a circle is greater than that of the inscribed regular hexagon, and therefore greater than three times the diameter. Hence
+            <md>
+                <mrow>\text{(perimeter of chiliagon)} \gt 3d_u.</mrow>
+            </md>
+        </p>
+        <p>
+            It follows that
+            <md>
+                <mrow>d_u \lt 10{,}000d_e.</mrow>
+            </md>
+        </p>
+        <!-- "[Assumption 1]" refers to sand-reckoner-assumption-1 -->
+        <p>
+            <md>
+                <mrow>\text{(2)}\quad \text{(Perimeter of earth)} \amp \not\gt 3{,}000{,}000 \text{ stadia.} \qquad \text{[Assumption 1]}</mrow>
+                <mrow>\text{and}\qquad \text{(perimeter of earth)} \amp \gt 3d_e.</mrow>
+                <mrow>\text{Therefore}\qquad d_e \amp \lt 1{,}000{,}000 \text{ stadia,}</mrow>
+                <mrow>\text{whence}\qquad d_u \amp \lt 10{,}000{,}000{,}000 \text{ stadia.}</mrow>
+            </md>
+        </p>
+
+        <!-- Original: a short rule, then "Assumption 5." in italics on a line of its own -->
+        <assumption xml:id="sand-reckoner-assumption-5">
+            <statement>
+                <p>
+                    Suppose a quantity of sand taken not greater than a poppy-seed, and suppose that it contains not more than 10,000 grains.
+                </p>
+                <p>
+                    Next suppose the diameter of the poppy-seed to be not less than <m>\tfrac{1}{40}</m>th of a finger-breadth.
+                </p>
+            </statement>
+        </assumption>
+    </introduction>
+
+    <!-- Original: "Orders and periods of numbers." bold, on a line of its own, unnumbered -->
+    <section xml:id="sand-reckoner-section-orders-periods">
+        <title>Orders and periods of numbers</title>
+
+        <p>
+            I. We have traditional names for numbers up to a myriad (10,000); we can therefore express numbers up to a myriad myriads (100,000,000). Let these numbers be called numbers of the <em>first order</em>.
+        </p>
+        <p>
+            Suppose the 100,000,000 to be the unit of the <em>second order</em>, and let the <em>second order</em> consist of the numbers from that unit up to <m>(100{,}000{,}000)^2</m>.
+        </p>
+        <!-- page 228 (PDF 420) -->
+        <p>
+            Let this again be the unit of the <em>third order</em> of numbers ending with <m>(100{,}000{,}000)^3</m>; and so on, until we reach the 100,000,000<em>th order</em> of numbers ending with <m>(100{,}000{,}000)^{100{,}000{,}000}</m>, which we will call <m>P</m>.
+        </p>
+        <p>
+            II. Suppose the numbers from 1 to <m>P</m> just described to form the <em>first period</em>.
+        </p>
+        <p>
+            Let <m>P</m> be the unit of the <em>first order of the second period</em>, and let this consist of the numbers from <m>P</m> up to <m>100{,}000{,}000P</m>.
+        </p>
+        <p>
+            Let the last number be the unit of the <em>second order of the second period</em>, and let this end with <m>(100{,}000{,}000)^2P</m>.
+        </p>
+        <p>
+            We can go on in this way till we reach the 100,000,000<em>th order of the second period</em> ending with <m>(100{,}000{,}000)^{100{,}000{,}000}P</m>, or <m>P^2</m>.
+        </p>
+        <p>
+            III. Taking <m>P^2</m> as the unit of the <em>first order of the third period</em>, we proceed in the same way till we reach the 100,000,000<em>th order of the third period</em> ending with <m>P^3</m>.
+        </p>
+        <p>
+            IV. Taking <m>P^3</m> as the unit of the <em>first order of the fourth period</em>, we continue the same process until we arrive at the 100,000,000<em>th order of the</em> 100,000,000<em>th period</em> ending with <m>P^{100{,}000{,}000}</m>. This last number is expressed by Archimedes as <q>a myriad-myriad units of the myriad-myriad-th order of the myriad-myriad-th period (<foreign xml:lang="grc">αἱ μυριακισμυριοστᾶς περιόδου μυριακισμυριοστῶν ἀριθμῶν μυρίαι μυριάδες</foreign>),</q> which is easily seen to be 100,000,000 times the product of <m>(100{,}000{,}000)^{99{,}999{,}999}</m> and <m>P^{99{,}999{,}999}</m>, i.e. <m>P^{100{,}000{,}000}</m>.
+        </p>
+        <p>
+            [The scheme of numbers thus described can be exhibited more clearly by means of <em>indices</em> as follows.
+        </p>
+        <!-- Original: the period headings ("FIRST PERIOD." and so on) are in small capitals; the order names in italics; the printed ditto marks are set as „ ; vertical rows of dots mark omitted lines -->
+        <tabular>
+            <row>
+                <cell colspan="4">First period.</cell>
+            </row>
+            <row>
+                <cell><em>First order.</em></cell>
+                <cell>Numbers</cell>
+                <cell>from</cell>
+                <cell><m>1</m> to <m>10^8</m>.</cell>
+            </row>
+            <row>
+                <cell><em>Second order.</em></cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell><m>10^8</m> to <m>10^{16}</m>.</cell>
+            </row>
+            <row>
+                <cell><em>Third order.</em></cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell><m>10^{16}</m> to <m>10^{24}</m>.</cell>
+            </row>
+            <row>
+                <cell><m>\vdots</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>(10^8)</m><em>th order.</em></cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell><m>10^{8\,.\,(10^8-1)}</m> to <m>10^{8\,.\,10^8}</m> (<m>P</m>, say).</cell>
+            </row>
+            <!-- page 229 (PDF 421) -->
+            <row>
+                <cell colspan="4">Second period.</cell>
+            </row>
+            <row>
+                <cell><em>First order.</em></cell>
+                <cell>Numbers</cell>
+                <cell>from</cell>
+                <cell><m>P\,.\,1</m> to <m>P\,.\,10^8</m>.</cell>
+            </row>
+            <row>
+                <cell><em>Second order.</em></cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell><m>P\,.\,10^8</m> to <m>P\,.\,10^{16}</m>.</cell>
+            </row>
+            <row>
+                <cell><m>\vdots</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>(10^8)</m><em>th order.</em></cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell><line><m>P\,.\,10^{8\,.\,(10^8-1)}</m> to</line><line><m>P\,.\,10^{8\,.\,10^8}</m> (or <m>P^2</m>).</line></cell>
+            </row>
+            <row>
+                <cell><m>\vdots</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell colspan="4"><m>(10^8)</m>th period.</cell>
+            </row>
+            <row>
+                <cell><em>First order.</em></cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell><m>P^{10^8-1}\,.\,1</m> to <m>P^{10^8-1}\,.\,10^8</m>.</cell>
+            </row>
+            <row>
+                <cell><em>Second order.</em></cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell><m>P^{10^8-1}\,.\,10^8</m> to <m>P^{10^8-1}\,.\,10^{16}</m>.</cell>
+            </row>
+            <row>
+                <cell><m>\vdots</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell><m>(10^8)</m><em>th order.</em></cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell><line><m>P^{10^8-1}\,.\,10^{8\,.\,(10^8-1)}</m> to</line><line><m>P^{10^8-1}\,.\,10^{8\,.\,10^8}</m> (i.e. <m>P^{10^8}</m>).</line></cell>
+            </row>
+        </tabular>
+        <p>
+            The prodigious extent of this scheme will be appreciated when it is considered that the last number in the <em>first period</em> would be represented now by 1 followed by 800,000,000 ciphers, while the last number of the <m>(10^8)</m><em>th period</em> would require 100,000,000 times as many ciphers, i.e. 80,000 million millions of ciphers.]
+        </p>
+    </section>
+
+    <!-- Original: "Octads." bold, on a line of its own, unnumbered -->
+    <section xml:id="sand-reckoner-section-octads">
+        <title>Octads</title>
+
+        <p>
+            Consider the series of terms in continued proportion of which the first is 1 and the second 10 [i.e. the geometrical progression <m>1, 10^1, 10^2, 10^3, \ldots</m>]. The <em>first octad</em> of these terms [<em>i.e.</em> <m>1, 10^1, 10^2, \ldots 10^7</m>] fall accordingly under the <em>first order of the first period</em><!-- the e of "period" is broken in the print --> above described, the <em>second octad</em> [i.e. <m>10^8, 10^9, \ldots 10^{15}</m>] under the <em>second order of the first period</em>, the first term of the octad being the unit of the corresponding order in each case. Similarly for the <em>third octad</em>, and so on. We can, in the same way, place any number of octads.
+        </p>
+
+        <!-- Original: "Theorem." bold, on a line of its own; statement in italics, the square brackets and their contents upright -->
+        <theorem xml:id="sand-reckoner-theorem-product">
+            <statement>
+                <p>
+                    If there be any number of terms of a series in continued proportion, say <m>A_1, A_2, A_3, \ldots A_m, \ldots A_n, \ldots A_{m+n-1}, \ldots</m> of which <m>A_1 = 1</m>, <m>A_2 = 10</m> [so that the series forms the geometrical progression <m>1, 10^1, 10^2, \ldots 10^{m-1}, \ldots 10^{n-1}, \ldots 10^{m+n-2}, \ldots</m>], and if any two terms as <m>A_m</m>, <m>A_n</m> be taken and multiplied, the product
+                    <!-- page 230 (PDF 422) -->
+                    <m>A_m \,.\, A_n</m> will be a term in the same series and will be as many terms distant from <m>A_n</m> as <m>A_m</m> is distant from <m>A_1</m>; also it will be distant from <m>A_1</m> by a number of terms less by one than the sum of the numbers of terms by which <m>A_m</m> and <m>A_n</m> respectively are distant from <m>A_1</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Take the term which is distant from <m>A_n</m> by the same number of terms as <m>A_m</m> is distant from <m>A_1</m>. This number of terms is <m>m</m> (the first and last being both counted). Thus the term to be taken is <m>m</m> terms distant from <m>A_n</m>, and is therefore the term <m>A_{m+n-1}</m>.
+        </p>
+        <p>
+            We have therefore to prove that
+            <md>
+                <mrow>A_m \,.\, A_n = A_{m+n-1}.</mrow>
+            </md>
+        </p>
+        <p>
+            Now terms equally distant from other terms in the continued proportion are proportional.
+        </p>
+        <p>
+            Thus
+            <md>
+                <mrow>\frac{A_m}{A_1} = \frac{A_{m+n-1}}{A_n}.</mrow>
+            </md>
+        </p>
+        <p>
+            But
+            <md>
+                <mrow>A_m = A_m \,.\, A_1, \text{ since } A_1 = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            Therefore
+            <md>
+                <mrow xml:id="sand-reckoner-eq-1">A_{m+n-1} = A_m \,.\, A_n \tag{1}</mrow>
+            </md>
+        </p>
+        <p>
+            The second result is now obvious, since <m>A_m</m> is <m>m</m> terms distant from <m>A_1</m>, <m>A_n</m> is <m>n</m> terms distant from <m>A_1</m>, and <m>A_{m+n-1}</m> is <m>(m + n - 1)</m> terms distant from <m>A_1</m>.
+        </p>
+    </section>
+
+    <!-- Original: "Application to the number of the sand." bold, on a line of its own, unnumbered -->
+    <section xml:id="sand-reckoner-section-application">
+        <title>Application to the number of the sand</title>
+
+        <p>
+            By <xref ref="sand-reckoner-assumption-5" text="custom">Assumption 5</xref> [<xref ref="sand-reckoner-assumption-5" text="custom">p. 227</xref>],
+            <md>
+                <mrow>\text{(diam. of poppy-seed)} \not\lt \tfrac{1}{40}\ \text{(finger-breadth);}</mrow>
+            </md>
+            and, since spheres are to one another in the triplicate ratio of their diameters, it follows that
+            <!-- Original: the second to the last lines of the display are joined by a right brace, with "grains of sand." beside it -->
+            <md>
+                <mrow>\text{(sphere of diam. 1 finger-breadth)} \amp \not\gt 64{,}000 \text{ poppy-seeds}</mrow>
+                <mrow>\amp \left.\begin{aligned} \amp \not\gt 64{,}000 \times 10{,}000\\ \amp \not\gt 640{,}000{,}000\\ \amp \not\gt 6 \text{ units of } \textit{second}\\ \amp \qquad \textit{order} + 40{,}000{,}000\\ \amp \qquad \text{units of } \textit{first order}\\ (\textit{a fortiori}) \amp \lt 10 \text{ units of } \textit{second}\\ \amp \qquad \textit{order} \text{ of numbers.} \end{aligned}\right\}\ \begin{array}{l}\text{grains}\\ \text{of}\\ \text{sand.}\end{array}</mrow>
+            </md>
+        </p>
+
+        <!-- page 231 (PDF 423) -->
+        <p>
+            We now gradually increase the diameter of the supposed sphere, multiplying it by 100 each time. Thus, remembering that the sphere is thereby multiplied by <m>100^3</m> or 1,000,000, the number of grains of sand which would be contained in a sphere with each successive diameter may be arrived at as follows.
+        </p>
+        <!-- Original: two columns separated by a vertical rule; the long lines of the right column are broken in print, here kept whole -->
+        <tabular>
+            <col/>
+            <col right="minor"/>
+            <col/>
+            <col halign="right"/>
+            <row>
+                <cell/>
+                <cell><em>Diameter of sphere.</em></cell>
+                <cell colspan="2"><em>Corresponding number of grains of sand.</em></cell>
+            </row>
+            <row>
+                <cell>(1)</cell>
+                <cell>100 finger-breadths</cell>
+                <cell><m>\lt 1{,}000{,}000 \times 10</m> units of <em>second order</em></cell>
+                <cell/>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> (7th term of series) <m>\times</m> (10th term of series)</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> 16th term of series</cell>
+                <cell>[i.e. <m>10^{15}</m>]</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> [<m>10^7</m> or] 10,000,000 units of the <em>second order</em>.</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>(2)</cell>
+                <cell>10,000 finger-breadths</cell>
+                <cell><m>\lt 1{,}000{,}000 \times</m> (last number)</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> (7th term of series) <m>\times</m> (16th term)</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> 22nd term of series</cell>
+                <cell>[i.e. <m>10^{21}</m>]</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> [<m>10^5</m> or] 100,000 units of <em>third order</em>.</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>(3)</cell>
+                <cell><line>1 stadium</line><line>(<m>\lt</m> 10,000 finger-breadths)</line></cell>
+                <cell><m>\lt</m> 100,000 units of <em>third order</em>.</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>(4)</cell>
+                <cell>100 stadia</cell>
+                <cell><m>\lt 1{,}000{,}000 \times</m> (last number)</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> (7th term of series) <m>\times</m> (22nd term)</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> 28th term of series</cell>
+                <cell>[<m>10^{27}</m>]</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> [<m>10^3</m> or] 1,000 units of <em>fourth order</em>.</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>(5)</cell>
+                <cell>10,000 stadia</cell>
+                <cell><m>\lt 1{,}000{,}000 \times</m> (last number)</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> (7th term of series) <m>\times</m> (28th term)</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> 34th term of series</cell>
+                <cell>[<m>10^{33}</m>]</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> 10 units of <em>fifth order</em>.</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>(6)</cell>
+                <cell>1,000,000 stadia</cell>
+                <cell><m>\lt</m> (7th term of series) <m>\times</m> (34th term)</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> 40th term</cell>
+                <cell>[<m>10^{39}</m>]</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> [<m>10^7</m> or] 10,000,000 units of <em>fifth order</em>.</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>(7)</cell>
+                <cell>100,000,000 stadia</cell>
+                <cell><m>\lt</m> (7th term of series) <m>\times</m> (40th term)</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> 46th term</cell>
+                <cell>[<m>10^{45}</m>]</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> [<m>10^5</m> or] 100,000 units of <em>sixth order</em>.</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>(8)</cell>
+                <cell>10,000,000,000 stadia</cell>
+                <cell><m>\lt</m> (7th term of series) <m>\times</m> (46th term)</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> 52nd term of series</cell>
+                <cell>[<m>10^{51}</m>]</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\lt</m> [<m>10^3</m> or] 1,000 units of <em>seventh order</em>.</cell>
+                <cell/>
+            </row>
+        </tabular>
+        <p>
+            But, by the proposition above [<xref ref="sand-reckoner-proposition-universe" text="custom">p. 227</xref>],
+            <md>
+                <mrow>\text{(diameter of ‘universe’)} \lt 10{,}000{,}000{,}000 \text{ stadia.}</mrow>
+            </md>
+        </p>
+        <p>
+            Hence <em>the number of grains of sand which could be contained in a sphere of the size of our <sq>universe</sq> is less than</em> 1,000 <em>units of the seventh order of numbers</em> [or <m>10^{51}</m>].
+        </p>
+
+        <!-- page 232 (PDF 424) -->
+        <p>
+            From this we can prove further that <em>a sphere of the size attributed by Aristarchus to the sphere of the fixed stars would contain a number of grains of sand less than</em> 10,000,000 <em>units of the eighth order of numbers</em> [or <m>10^{56+7} = 10^{63}</m>].
+        </p>
+        <p>
+            For, by hypothesis,
+            <md>
+                <mrow>\text{(earth)} : \text{(‘universe’)} = \text{(‘universe’)} : \text{(sphere of fixed stars).}</mrow>
+            </md>
+            And [<xref ref="sand-reckoner-proposition-universe" text="custom">p. 227</xref>]
+            <md>
+                <mrow>\text{(diameter of ‘universe’)} \lt 10{,}000\ \text{(diam. of earth);}</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>\text{(diam. of sphere of fixed stars)} \lt 10{,}000\ \text{(diam. of ‘universe’).}</mrow>
+            </md>
+        </p>
+        <p>
+            Therefore
+            <md>
+                <mrow>\text{(sphere of fixed stars)} \lt (10{,}000)^3 \,.\, \text{(‘universe’).}</mrow>
+            </md>
+            It follows that the number of grains of sand which would be contained in a sphere equal to the sphere of the fixed stars
+            <md>
+                <mrow>\amp \lt (10{,}000)^3 \times 1{,}000 \text{ units of } \textit{seventh order}</mrow>
+                <mrow>\amp \lt \text{(13th term of series)} \times \text{(52nd term of series)}</mrow>
+                <mrow>\amp \lt \text{64th term of series} \qquad \text{[i.e. } 10^{63}\text{]}</mrow>
+                <mrow>\amp \lt [10^7 \text{ or] } 10{,}000{,}000 \text{ units of } \textit{eighth order} \text{ of numbers.}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: "Conclusion." bold, on a line of its own, unnumbered -->
+    <section xml:id="sand-reckoner-section-conclusion">
+        <title>Conclusion</title>
+
+        <p>
+            <q>I conceive that these things, king Gelon, will appear incredible to the great majority of people who have not studied mathematics, but that to those who are conversant therewith and have given thought to the question of the distances and sizes of the earth the sun and moon and the whole universe the proof will carry conviction. And it was for this reason that I thought the subject would be not inappropriate for your consideration.</q>
+        </p>
+    </section>
 </chapter>
