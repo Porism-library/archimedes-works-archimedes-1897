@@ -2,7 +2,785 @@
 <!-- Original: III. The relation of Archimedes to his predecessors -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The relation of Archimedes to his predecessors</title>
+
+    <introduction>
+    <!-- page xxxix (PDF 43) -->
     <p>
-        Not yet transcribed (printed pages xxxix-lxvii).
+        An extraordinarily large proportion of the subject matter of the writings of Archimedes represents entirely new discoveries of his own. Though his range of subjects was almost encyclopaedic, embracing geometry (plane and solid), arithmetic, mechanics, hydrostatics and astronomy, he was no compiler, no writer of text-books; and in this respect he differs even from his great successor Apollonius, whose work, like that of Euclid before him, largely consisted of systematising and generalising the methods used, and the results obtained, in the isolated efforts of earlier geometers. There is in Archimedes no mere working-up of existing materials; his objective is always some new thing, some definite addition to the sum of knowledge, and his complete originality cannot fail to strike any one who reads his works intelligently, without any corroborative evidence such as is found in the introductory letters prefixed to most of them. These introductions, however, are eminently characteristic of the man and of his work; their directness and simplicity, the complete absence of egoism and of any effort to magnify his own achievements by comparison with those of others or by emphasising their failures where he himself succeeded: all these things intensify the same impression. Thus his manner is to state simply what particular discoveries made by his predecessors had suggested to him the possibility of extending them in new directions; e.g. he says that, in connexion with the efforts of earlier geometers to square the circle and other figures, it occurred to him that no one had endeavoured to square a parabola, and he accordingly attempted the problem and finally solved it. In like manner, he speaks, in the preface of his treatise <xref ref="sphere-cylinder-1" text="custom">On the
+        <!-- page xl (PDF 44) -->
+        Sphere and Cylinder</xref>, of his discoveries with reference to those solids as supplementing the theorems about the pyramid, the cone and the cylinder proved by Eudoxus. He does not hesitate to say that certain problems baffled him for a long time, and that the solution of some took him many years to effect; and in one place (in the preface to the book <xref ref="spirals" text="custom">On Spirals</xref>) he positively insists, for the sake of pointing a moral, on specifying two propositions which he had enunciated and which proved on further investigation to be wrong. The same preface contains a generous eulogy of Conon, declaring that, but for his untimely death, Conon would have solved certain problems before him and would have enriched geometry by many other discoveries in the meantime.
     </p>
+
+    <p>
+        In some of his subjects Archimedes had no fore-runners, e.g. in hydrostatics, where he invented the whole science, and (so far as mathematical demonstration was concerned) in his mechanical investigations. In these cases therefore he had, in laying the foundations of the subject, to adopt a form more closely resembling that of an elementary textbook, but in the later parts he at once applied himself to specialised investigations.
+    </p>
+
+    <p>
+        Thus the historian of mathematics, in dealing with Archimedes' obligations to his predecessors, has a comparatively easy task before him. But it is necessary, first, to give some description of the use which Archimedes made of the general methods which had found acceptance with the earlier geometers, and, secondly, to refer to some particular results which he mentions as having been previously discovered and as lying at the root of his own investigations, or which he tacitly assumes as known.
+    </p>
+    </introduction>
+
+    <!-- Original: § 1 -->
+    <section xml:id="ch3-section-traditional-methods">
+        <title>Use of traditional geometrical methods</title>
+
+        <p>
+            In my edition of the <pubtitle>Conics</pubtitle> of Apollonius<!-- Original: footnote * --><fn><pubtitle>Apollonius of Perga</pubtitle>, pp. ci sqq.</fn>, I endeavoured, following the lead given in Zeuthen's work, <pubtitle>Die Lehre von den Kegelschnitten im Altertum</pubtitle>, to give some account of what has been fitly called the <em>geometrical algebra</em> which played such an important part in the works of the Greek geometers. The two main methods included under the term were (1) the use of the <em>theory of proportions</em>, and (2) the method of <em>application of areas</em>, and it was shown that, while both methods are fully expounded in the <pubtitle>Elements</pubtitle> of Euclid, the second was much the older of the two, being attributed by the pupils of Eudemus (quoted by Proclus) to the
+            <!-- page xli (PDF 45) -->
+            Pythagoreans. It was pointed out that the <em>application of areas</em>, as set forth in the second Book of Euclid and extended in the sixth, was made by Apollonius the means of expressing what he takes as the fundamental properties of the conic sections, namely the properties which we express by the Cartesian equations
+            <md>
+                <mrow>y^2 = px,</mrow>
+                <mrow>y^2 = px \mp \frac{p}{d} x^2,</mrow>
+            </md>
+            referred to any diameter and the tangent at its extremity as axes; and the latter equation was compared with the results obtained in the 27th, 28th and 29th Props. of Euclid's Book VI, which are equivalent to the solution, by geometrical means, of the quadratic equations
+            <md>
+                <mrow>ax \pm \frac{b}{c} x^2 = D.</mrow>
+            </md>
+        </p>
+
+        <p>
+            It was also shown that Archimedes does not, as a rule, connect his description of the central conics with the method of application of areas, as Apollonius does, but that Archimedes generally expresses the fundamental property in the form of a proportion
+            <md>
+                <mrow>\frac{y^2}{x \,.\, x_1} = \frac{y'^2}{x' \,.\, x_1'},</mrow>
+            </md>
+            and, in the case of the ellipse,
+            <md>
+                <mrow>\frac{y^2}{x \,.\, x_1} = \frac{b^2}{a^2},</mrow>
+            </md>
+            where <m>x</m>, <m>x_1</m> are the abscissae measured from the ends of the diameter of reference.
+        </p>
+
+        <p>
+            It results from this that the application of areas is of much less frequent occurrence in Archimedes than in Apollonius. It is however used by the former in all but the most general form. The simplest form of <q>applying a rectangle</q> to a given straight line which shall be equal to a given area occurs e.g. in the proposition <xref ref="equilibrium-planes-2" text="custom">On the equilibrium of Planes</xref> II. 1<!-- XREF: On the equilibrium of planes, Book II, Prop. 1 (entry equilibrium-planes-2) -->; and the same mode of expression is used (as in Apollonius) for the property <m>y^2 = px</m> in the parabola, <m>px</m> being described in Archimedes' phrase as the rectangle <q>applied to</q> (<foreign xml:lang="grc">παραπίπτον παρά</foreign>) a line equal to <m>p</m> and <q>having at its width</q> (<foreign xml:lang="grc">πλάτος ἔχον</foreign>) the abscissa (<m>x</m>). Then in Props. 2, 25, 26, 29<!-- XREF: On conoids and spheroids, Props. 2, 25, 26, 29 (entry conoids-spheroids) --> of the book <xref ref="conoids-spheroids" text="custom">On Conoids and Spheroids</xref> we have the complete expression which is the equivalent of solving the equation
+            <md>
+                <mrow>ax + x^2 = b^2,</mrow>
+            </md>
+            <q>let a rectangle be applied (to a certain straight line) exceeding by
+            <!-- page xlii (PDF 46) -->
+            a square figure (<foreign xml:lang="grc">παραπεπτωκέτω χωρίον ὑπερβάλλον εἴδει τετραγώνῳ</foreign>) and equal to (a certain rectangle).</q> Thus a rectangle of this sort has to be made (in Prop. 25<!-- XREF: On conoids and spheroids, Prop. 25 (entry conoids-spheroids) -->) equal to what we have above called <m>x \,.\, x_1</m> in the case of the hyperbola, which is the same thing as <m>x\,(a + x)</m> or <m>ax + x^2</m>, where <m>a</m> is the length of the transverse axis. But, curiously enough, we do not find in Archimedes the application of a rectangle <q><em>falling short</em> by a square figure,</q> which we should obtain in the case of the ellipse if we substituted <m>x\,(a - x)</m> for <m>x \,.\, x_1</m>. In the case of the ellipse the area <m>x \,.\, x_1</m> is represented (<xref ref="conoids-spheroids" text="custom">On Conoids and Spheroids</xref>, Prop. 29<!-- XREF: On conoids and spheroids, Prop. 29 (entry conoids-spheroids) -->) as a gnomon which is the difference between the rectangle <m>h \,.\, h_1</m> (where <m>h</m>, <m>h_1</m> are the abscissae of the ordinate bounding a segment of an ellipse) and a rectangle applied to <m>h_1 - h</m> and exceeding by a square figure whose side is <m>h - x</m>; and the rectangle <m>h \,.\, h_1</m> is simply constructed from the sides <m>h</m>, <m>h_1</m>. Thus Archimedes avoids<!-- Original: footnote * --><fn>The object of Archimedes was no doubt to make the Lemma in Prop. 2<!-- XREF: On conoids and spheroids, Prop. 2 (entry conoids-spheroids) --> (dealing with the summation of a series of terms of the form <m>a \,.\, rx + (rx)^2</m>, where <m>r</m> successively takes the values 1, 2, 3, ...) serve for the hyperboloid of revolution and the spheroid as well.</fn> the application of a rectangle <em>falling short</em> by a square, using for <m>x \,.\, x_1</m> the rather complicated form
+            <md>
+                <mrow>h \,.\, h_1 - \{(h_1 - h)\,(h - x) + (h - x)^2\}.</mrow>
+            </md>
+            It is easy to see that this last expression is equal to <m>x \,.\, x_1</m>, for it reduces to
+            <md>
+                <mrow>\amp h \,.\, h_1 - \{h_1\,(h - x) - x\,(h - x)\}</mrow>
+                <mrow>\amp = x\,(h_1 + h) - x^2,</mrow>
+                <mrow>\amp = ax - x^2, \text{ since } h_1 + h = a,</mrow>
+                <mrow>\amp = x \,.\, x_1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            It will readily be understood that the transformation of rectangles and squares in accordance with the methods of Euclid, Book II, is just as important to Archimedes as to other geometers, and there is no need to enlarge on that form of geometrical algebra.
+        </p>
+
+        <p>
+            The theory of <em>proportions</em>, as expounded in the fifth and sixth Books of Euclid, including the transformation of ratios (denoted by the terms <em>componendo</em>, <em>dividendo</em>, etc.) and the composition or multiplication of ratios, made it possible for the ancient geometers to deal with magnitudes in general and to work out relations between them with an effectiveness not much inferior to that of modern algebra. Thus the addition and subtraction of ratios could be effected by procedure equivalent to what we should in algebra
+            <!-- page xliii (PDF 47) -->
+            call bringing to a common denominator. Next, the composition or multiplication of ratios could be indefinitely extended, and hence the algebraical operations of multiplication and division found easy and convenient expression in the geometrical algebra. As a particular case, suppose that there is a series of magnitudes in continued proportion (i.e. in geometrical progression) as <m>a_0, a_1, a_2, \ldots a_n</m>, so that
+            <md>
+                <mrow>\frac{a_0}{a_1} = \frac{a_1}{a_2} = \ldots = \frac{a_{n-1}}{a_n}.</mrow>
+            </md>
+            We have then, by multiplication,
+            <md>
+                <mrow>\frac{a_n}{a_0} = \left(\frac{a_1}{a_0}\right)^n, \text{ or } \frac{a_1}{a_0} = \sqrt[n]{\frac{a_n}{a_0}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            It is easy to understand how powerful such a method as that of proportions would become in the hands of an Archimedes, and a few instances are here appended in order to illustrate the mastery with which he uses it.
+        </p>
+
+        <p>
+            1. A good example of a reduction in the order of a ratio after the manner just shown is furnished by <xref ref="equilibrium-planes-2" text="custom">On the equilibrium of Planes</xref> II. 10<!-- XREF: On the equilibrium of planes, Book II, Prop. 10 (entry equilibrium-planes-2) -->. Here Archimedes has a ratio which we will call <m>a^3/b^3</m>, where <m>a^2/b^2 = c/d</m>; and he reduces the ratio between cubes to a ratio between straight lines by taking two lines <m>x</m>, <m>y</m> such that
+            <md>
+                <mrow>\frac{c}{x} = \frac{x}{d} = \frac{d}{y}.</mrow>
+            </md>
+            It follows from this that
+            <md>
+                <mrow>\left(\frac{c}{x}\right)^2 = \frac{c}{d} = \frac{a^2}{b^2},</mrow>
+            </md>
+            or
+            <md>
+                <mrow>\frac{a}{b} = \frac{c}{x};</mrow>
+            </md>
+            and hence
+            <md>
+                <mrow>\frac{a^3}{b^3} = \left(\frac{c}{x}\right)^3 = \frac{c}{x} \cdot \frac{x}{d} \cdot \frac{d}{y} = \frac{c}{y}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            2. In the last example we have an instance of the use of auxiliary fixed lines for the purpose of simplifying ratios and thereby, as it were, economising power in order to grapple the more successfully with a complicated problem. With the aid of such auxiliary lines or (what is the same thing) auxiliary fixed points in a figure, combined with the use of proportions, Archimedes is able to effect some remarkable <em>eliminations</em>.
+        </p>
+
+        <p>
+            Thus in the proposition <xref ref="sphere-cylinder-2" text="custom">On the Sphere and Cylinder</xref> II. 4<!-- XREF: On the sphere and cylinder, Book II, Prop. 4 (entry sphere-cylinder-2) --> he obtains three relations connecting three as yet undetermined points, and
+            <!-- page xliv (PDF 48) -->
+            proceeds at once to eliminate two of the points, so that the problem is then reduced to finding the remaining point by means of one equation. Expressed in an algebraical form, the three original relations amount to the three equations
+            <md>
+                <mrow>\left.\begin{array}{c} \dfrac{3a - x}{2a - x} = \dfrac{y}{x} \\[2ex] \dfrac{a + x}{x} = \dfrac{z}{2a - x} \\[2ex] \dfrac{y}{z} = \dfrac{m}{n} \end{array}\right\},</mrow>
+            </md>
+            and the result, after the elimination of <m>y</m> and <m>z</m>, is stated by Archimedes in a form equivalent to
+            <md>
+                <mrow>\frac{m + n}{n} \cdot \frac{a + x}{a} = \frac{4a^2}{(2a - x)^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Again the proposition <xref ref="equilibrium-planes-2" text="custom">On the equilibrium of Planes</xref> II. 9<!-- XREF: On the equilibrium of planes, Book II, Prop. 9 (entry equilibrium-planes-2) --> proves by the same method of proportions that, if <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m>, <m>x</m>, <m>y</m>, are straight lines satisfying the conditions
+            <md>
+                <mrow>\left.\begin{array}{rc} \amp \dfrac{a}{b} = \dfrac{b}{c} = \dfrac{c}{d}, \quad (a \gt b \gt c \gt d) \\[2ex] \amp \dfrac{d}{a - d} = \dfrac{x}{\frac{3}{5}(a - c)}, \\[2ex] \text{and} \amp \dfrac{2a + 4b + 6c + 3d}{5a + 10b + 10c + 5d} = \dfrac{y}{a - c}, \end{array}\right\}</mrow>
+            </md>
+            then
+            <md>
+                <mrow>x + y = \tfrac{2}{5} a.</mrow>
+            </md>
+            The proposition is merely brought in as a subsidiary lemma to the proposition following, and is not of any intrinsic importance; but a glance at the proof (which again introduces an auxiliary line) will show that it is a really extraordinary instance of the manipulation of proportions.
+        </p>
+
+        <p>
+            3. Yet another instance is worth giving here. It amounts to the proof that, if
+            <md>
+                <mrow>\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1,</mrow>
+            </md>
+            then
+            <md>
+                <mrow>\frac{2a + x}{a + x} \cdot y^2\,(a - x) + \frac{2a - x}{a - x} \cdot y^2\,(a + x) = 4ab^2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <m>A</m>, <m>A'</m> are the points of contact of two parallel tangent planes to a spheroid; the plane of the paper is the plane through <m>AA'</m> and the
+            <!-- page xlv (PDF 49) -->
+            axis of the spheroid, and <m>PP'</m> is the intersection of this plane with another plane at right angles to it (and therefore parallel to the tangent planes), which latter plane divides the spheroid into two segments whose axes are <m>AN</m>, <m>A'N</m>. Another plane is drawn through the centre and parallel to the tangent plane, cutting the spheroid into two halves. Lastly cones are drawn whose bases are the sections of the spheroid by the parallel planes as shown in the figure.
+        </p>
+
+        <!-- Original: unnumbered figure, page xlv (PDF 49); printed within the sentence above, between "drawn through" and "the centre" -->
+        <figure xml:id="ch3-figure-1">
+            <caption/>
+            <image source="ch3-figure-1" width="45%">
+                <description><p>An ellipse, the section of the spheroid through its axis, with its major axis slanting. Vertical tangent lines touch it at <m>A'</m> on the left and <m>A</m> on the right. Two vertical chords, parallel to the tangents: <m>BB'</m> through the centre <m>C</m>, and <m>PP'</m> to the right of it, meeting <m>A'A</m> at <m>N</m>. The segment <m>CN</m> is marked <m>x</m> and <m>NP</m> is marked <m>y</m>. Straight lines join <m>A</m> to <m>B</m>, <m>P</m>, <m>B'</m>, <m>P'</m>, and <m>A'</m> to <m>B</m>, <m>P</m>, <m>B'</m>, <m>P'</m>, outlining the cones on the chords.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Archimedes' proposition takes the following form [<xref ref="conoids-spheroids" text="custom">On Conoids and Spheroids</xref>, Props. 31, 32<!-- XREF: On conoids and spheroids, Props. 31, 32 (entry conoids-spheroids) -->].
+        </p>
+
+        <p>
+            <m>APP'</m> being the smaller segment of the two whose common base is the section through <m>PP'</m>, and <m>x</m>, <m>y</m> being the coordinates of <m>P</m>, he has proved in preceding propositions that
+            <md>
+                <mrow xml:id="ch3-eq-alpha">\frac{\text{(volume of) segment } APP'}{\text{(volume of) cone } APP'} = \frac{2a + x}{a + x} \tag{$\alpha$}</mrow>
+            </md>
+            and
+            <md>
+                <mrow xml:id="ch3-eq-beta">\frac{\text{half spheroid } ABB'}{\text{cone } ABB'} = 2; \tag{$\beta$}</mrow>
+            </md>
+            and he seeks to prove that
+            <md>
+                <mrow>\frac{\text{segment } A'PP'}{\text{cone } A'PP'} = \frac{2a - x}{a - x}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The method is as follows.
+        </p>
+
+        <p>
+            We have
+            <md>
+                <mrow>\frac{\text{cone } ABB'}{\text{cone } APP'} = \frac{a}{a - x} \cdot \frac{b^2}{y^2} = \frac{a}{a - x} \cdot \frac{a^2}{a^2 - x^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If we suppose
+            <md>
+                <mrow xml:id="ch3-eq-gamma">\frac{z}{a} = \frac{a}{a - x} \tag{$\gamma$}</mrow>
+            </md>
+            the ratio of the cones becomes <m>\dfrac{za}{a^2 - x^2}</m>.
+        </p>
+
+        <!-- page xlvi (PDF 50) -->
+        <p>
+            Next, by hypothesis <xref ref="ch3-eq-alpha" text="custom">(<m>\alpha</m>)</xref>,
+            <md>
+                <mrow>\frac{\text{cone } APP'}{\text{segmt. } APP'} = \frac{a + x}{2a + x}.</mrow>
+            </md>
+            Therefore, <em>ex aequali</em>,
+            <md>
+                <mrow>\frac{\text{cone } ABB'}{\text{segmt. } APP'} = \frac{za}{(a - x)\,(2a + x)}.</mrow>
+            </md>
+            It follows from <xref ref="ch3-eq-beta" text="custom">(<m>\beta</m>)</xref> that
+            <md>
+                <mrow>\frac{\text{spheroid}}{\text{segmt. } APP'} = \frac{4za}{(a - x)\,(2a + x)},</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>\frac{\text{segmt. } A'PP'}{\text{segmt. } APP'} \amp = \frac{4za - (a - x)\,(2a + x)}{(a - x)\,(2a + x)}</mrow>
+                <mrow>\amp = \frac{z\,(2a - x) + (2a + x)\,(z - \overline{a - x})}{(a - x)\,(2a + x)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now we have to obtain the ratio of the segment <m>A'PP'</m> to the <em>cone</em> <m>A'PP'</m>, and the comparison between the segment <m>APP'</m> and the cone <m>A'PP'</m> is made by combining two ratios <em>ex aequali</em>. Thus
+            <md>
+                <mrow>\frac{\text{segmt. } APP'}{\text{cone } APP'} = \frac{2a + x}{a + x}, \text{ by } (\alpha),</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\frac{\text{cone } APP'}{\text{cone } A'PP'} = \frac{a - x}{a + x}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus combining the last <em>three</em> proportions, <em>ex aequali</em>, we have
+            <md>
+                <mrow>\frac{\text{segmt. } A'PP'}{\text{cone } A'PP'} \amp = \frac{z\,(2a - x) + (2a + x)\,(z - \overline{a - x})}{a^2 + 2ax + x^2}</mrow>
+                <mrow>\amp = \frac{z\,(2a - x) + (2a + x)\,(z - \overline{a - x})}{z\,(a - x) + (2a + x)\,x},</mrow>
+            </md>
+            since
+            <md>
+                <mrow>a^2 = z\,(a - x), \text{ by } (\gamma).</mrow>
+            </md>
+        </p>
+
+        <p>
+            [The object of the transformation of the numerator and denominator of the last fraction, by which <m>z\,(2a - x)</m> and <m>z\,(a - x)</m> are made the first terms, is now obvious, because <m>\dfrac{2a - x}{a - x}</m> is the fraction which Archimedes wishes to arrive at, and, in order to prove that the required ratio is equal to this, it is only necessary to show that
+            <md>
+                <mrow>\frac{2a - x}{a - x} = \frac{z - (a - x)}{x}.]</mrow>
+            </md>
+        </p>
+
+        <!-- page xlvii (PDF 51) -->
+        <p>
+            Now
+            <md>
+                <mrow>\frac{2a - x}{a - x} \amp = 1 + \frac{a}{a - x}</mrow>
+                <mrow>\amp = 1 + \frac{z}{a}, \text{ by } (\gamma),</mrow>
+                <mrow>\amp = \frac{a + z}{a}</mrow>
+                <mrow>\amp = \frac{z - (a - x)}{x} \ (\textit{dividendo}),</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>\frac{\text{segmt. } A'PP'}{\text{cone } A'PP'} = \frac{2a - x}{a - x}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            4. One use by Euclid of the method of proportions deserves mention because Archimedes <em>does not</em> use it in similar circumstances. Archimedes (<xref ref="quadrature-parabola" text="custom">Quadrature of the Parabola</xref>, Prop. 23<!-- XREF: Quadrature of the parabola, Prop. 23 (entry quadrature-parabola) -->) sums a particular geometric series
+            <md>
+                <mrow>a + a\left(\tfrac{1}{4}\right) + a\left(\tfrac{1}{4}\right)^2 + \ldots + a\left(\tfrac{1}{4}\right)^{n-1}</mrow>
+            </md>
+            in a manner somewhat similar to that of our text-books, whereas Euclid (IX. 35) sums any geometric series of any number of terms by means of proportions thus.
+        </p>
+
+        <p>
+            Suppose <m>a_1, a_2, \ldots a_n, a_{n+1}</m> to be <m>(n + 1)</m> terms of a geometric series in which <m>a_{n+1}</m> is the greatest term. Then
+            <md>
+                <mrow>\frac{a_{n+1}}{a_n} = \frac{a_n}{a_{n-1}} = \frac{a_{n-1}}{a_{n-2}} = \ldots = \frac{a_2}{a_1}.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>\frac{a_{n+1} - a_n}{a_n} = \frac{a_n - a_{n-1}}{a_{n-1}} = \ldots = \frac{a_2 - a_1}{a_1}.</mrow>
+            </md>
+            Adding all the antecedents and all the consequents, we have
+            <md>
+                <mrow>\frac{a_{n+1} - a_1}{a_1 + a_2 + a_3 + \ldots + a_n} = \frac{a_2 - a_1}{a_1},</mrow>
+            </md>
+            which gives the sum of <m>n</m> terms of the series.
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="ch3-section-quadrature-cubature">
+        <title>Earlier discoveries affecting quadrature and cubature</title>
+
+        <p>
+            Archimedes quotes the theorem that <em>circles are to one another as the squares on their diameters</em> as having being proved by earlier geometers, and he also says that it was proved by means of a certain lemma which he states as follows: <q>Of unequal lines, unequal surfaces, or unequal solids, the greater exceeds the less by such a magnitude as is capable, if added [continually] to itself, of exceeding
+            <!-- page xlviii (PDF 52) -->
+            any given magnitude of those which are comparable with one another (<foreign xml:lang="grc">τῶν πρὸς ἄλληλα λεγομένων</foreign>).</q> We know that Hippocrates of Chios proved the theorem that circles are to one another as the squares on their diameters, but no clear conclusion can be established as to the method which he used. On the other hand, Eudoxus (who is mentioned in the preface to <xref ref="sphere-cylinder-1" text="custom">The Sphere and Cylinder</xref> as having proved two theorems in solid geometry to be mentioned presently) is generally credited with the invention of the <em>method of exhaustion</em> by which Euclid proves the proposition in question in XII. 2. The lemma stated by Archimedes to have been used in the original proof is not however found in that form in Euclid and is not used in the proof of XII. 2, where the lemma used is that proved by him in X. 1, viz. that <q>Given two unequal magnitudes, if from the greater [a part] be subtracted greater than the half, if from the remainder [a part] greater than the half be subtracted, and so on continually, there will be left some magnitude which will be less than the lesser given magnitude.</q> This last lemma is frequently assumed by Archimedes, and the application of it to equilateral polygons inscribed in a circle or sector in the manner of XII. 2 is referred to as having been handed down in the <pubtitle>Elements</pubtitle><!-- Original: footnote * --><fn><xref ref="sphere-cylinder-1" text="custom">On the Sphere and Cylinder</xref>, I. 6<!-- XREF: On the sphere and cylinder, Book I, Prop. 6 (entry sphere-cylinder-1) -->.</fn>, by which it is clear that only Euclid's <pubtitle>Elements</pubtitle> can be meant. The apparent difficulty caused by the mention of <em>two</em> lemmas in connexion with the theorem in question can, however, I think, be explained by reference to the proof of X. 1 in Euclid. He there takes the lesser magnitude and says that it is possible, by multiplying it, to make it some time exceed the greater, and this statement he clearly bases on the 4th definition of Book V. to the effect that <q>magnitudes are said to bear a ratio to one another, which can, if multiplied, exceed one another.</q> Since then the smaller magnitude in X. 1 may be regarded as the difference between some two unequal magnitudes, it is clear that the lemma first quoted by Archimedes is in substance used to prove the lemma in X. 1 which appears to play so much larger a part in the investigations in quadrature and cubature which have come down to us.
+        </p>
+
+        <p>
+            The two theorems which Archimedes attributes to Eudoxus by name<!-- Original: footnote † --><fn><em>ibid.</em> Preface.<!-- XREF: On the sphere and cylinder, Book I, Preface (entry sphere-cylinder-1) --></fn> are
+        </p>
+
+        <!-- The numbered propositions (1)-(8) are clauses of the running text with italic statements, not headed blocks; kept as paragraphs. -->
+        <p xml:id="ch3-p-prop-1">
+            (1) that <em>any pyramid is one third part of the prism which has the same base as the pyramid and equal height</em>, and
+        </p>
+
+        <!-- page xlix (PDF 53) -->
+        <p xml:id="ch3-p-prop-2">
+            (2) that <em>any cone is one third part of the cylinder which has the same base as the cone and equal height.</em>
+        </p>
+
+        <p>
+            The other theorems in solid geometry which Archimedes quotes as having been proved by earlier geometers are<!-- Original: footnote * --><fn>Lemmas placed between Props. 16 and 17 of Book I. <xref ref="sphere-cylinder-1" text="custom">On the Sphere and Cylinder</xref><!-- XREF: On the sphere and cylinder, Book I, the Lemmas between Props. 16 and 17 (entry sphere-cylinder-1) -->.</fn>:
+        </p>
+
+        <p xml:id="ch3-p-prop-3">
+            (3) <em>Cones of equal height are in the ratio of their bases, and conversely.</em>
+        </p>
+
+        <p xml:id="ch3-p-prop-4">
+            (4) <em>If a cylinder be divided by a plane parallel to the base, cylinder is to cylinder as axis to axis.</em>
+        </p>
+
+        <p xml:id="ch3-p-prop-5">
+            (5) <em>Cones which have the same bases as cylinders and equal height with them are to one another as the cylinders.</em>
+        </p>
+
+        <p xml:id="ch3-p-prop-6">
+            (6) <em>The bases of equal cones are reciprocally proportional to their heights, and conversely.</em>
+        </p>
+
+        <p xml:id="ch3-p-prop-7">
+            (7) <em>Cones the diameters of whose bases have the same ratio as their axes are in the triplicate ratio of the diameters of their bases.</em>
+        </p>
+
+        <p>
+            In the preface to the <xref ref="quadrature-parabola" text="custom">Quadrature of the Parabola</xref> he says that earlier geometers had also proved that
+        </p>
+
+        <p xml:id="ch3-p-prop-8">
+            (8) <em>Spheres have to one another the triplicate ratio of their diameters</em>; and he adds that this proposition and the first of those which he attributes to Eudoxus, numbered <xref ref="ch3-p-prop-1" text="custom">(1)</xref> above, were proved by means of the same lemma, viz. that the difference between any two unequal magnitudes can be so multiplied as to exceed any given magnitude, while (if the text of Heiberg is right) the second of the propositions of Eudoxus, numbered <xref ref="ch3-p-prop-2" text="custom">(2)</xref>, was proved by means of <q>a lemma similar to that aforesaid.</q> As a matter of fact, all the propositions (1) to (8) are given in Euclid's twelfth Book, except (5), which, however, is an easy deduction from (2); and (1), (2), (3), and (7) all depend upon the same lemma [X. 1] as that used in Eucl. XII. 2.
+        </p>
+
+        <p>
+            The proofs of the above seven propositions, excluding (5), as given by Euclid are too long to quote here, but the following sketch will show the line taken in the proofs and the order of the propositions. Suppose <m>ABCD</m> to be a pyramid with a triangular base, and suppose it to be cut by two planes, one bisecting <m>AB</m>, <m>AC</m>, <m>AD</m> in <m>F</m>, <m>G</m>, <m>E</m> respectively, and the other bisecting <m>BC</m>, <m>BD</m>, <m>BA</m> in <m>H</m>, <m>K</m>, <m>F</m> respectively. These planes are then each parallel to one face, and they cut off two pyramids each similar to the original
+            <!-- page l (PDF 54) -->
+            pyramid and equal to one another, while the remainder of the pyramid is proved to form two equal prisms which, taken together, are greater than one half of the original pyramid [XII. 3]. It is next proved [XII. 4] that, if there are two pyramids with triangular bases and equal height, and if they are each divided in the manner shown into two equal pyramids each similar to the whole and two prisms, the sum of the prisms in one pyramid is to the sum of the prisms in the other in the ratio of the bases of the whole pyramids respectively. Thus, if we divide in the same manner the two pyramids which remain in each, then all the pyramids which remain, and so on continually, it follows on the one hand, by X. 1, that we shall ultimately have pyramids remaining which are together less than any assigned solid, while on the other hand the sums of all the prisms resulting from the successive subdivisions are in the ratio of the bases of the original pyramids. Accordingly Euclid is able to use the regular method of exhaustion exemplified in XII. 2, and to establish the proposition [XII. 5] that pyramids with the same height and with triangular bases are to one another as their bases. The proposition is then extended [XII. 6] to pyramids with the same height and with polygonal bases. Next [XII. 7] a prism with a triangular base is divided into three pyramids which are shown to be equal by means of XII. 5; and it follows, as a corollary, that any pyramid is one third part of the prism which has the same base and equal height. Again, two similar and similarly situated pyramids are taken and the solid parallelepipeds are completed, which are then seen to be six times as large as the pyramids respectively; and, since (by XI. 33) similar parallelepipeds are in the triplicate ratio of corresponding sides, it follows that the same
+            <!-- page li (PDF 55) -->
+            is true of the pyramids [XII. 8]. A corollary gives the obvious extension to the case of similar pyramids with polygonal bases. The proposition [XII. 9] that, in equal pyramids with triangular bases, the bases are reciprocally proportional to the heights is proved by the same method of completing the parallelepipeds and using XI. 34; and similarly for the converse. It is next proved [XII. 10] that, if in the circle which is the base of a cylinder a square be described, and then polygons be successively described by bisecting the arcs remaining in each case, and so doubling the number of sides, and if prisms of the same height as the cylinder be erected on the square and the polygons as bases respectively, the prism with the square base will be greater than half the cylinder, the next prism will add to it more than half of the remainder, and so on. And each prism is triple of the pyramid with the same base and altitude. Thus the same method of exhaustion as that in XII. 2 proves that any cone is one third part of the cylinder with the same base and equal height. Exactly the same method is used to prove [XII. 11] that cones and cylinders which have the same height are to one another as their bases, and [XII. 12] that similar cones and cylinders are to one another in the triplicate ratio of the diameters of their bases (the latter proposition depending of course on the similar proposition XII. 8 for pyramids). The next three propositions are proved without fresh recourse to X. 1. Thus the criterion of equimultiples laid down in Def. 5 of Book V. is used to prove [XII. 13] that, if a cylinder be cut by a plane parallel to its bases, the resulting cylinders are to one another as their axes. It is an easy deduction [XII. 14] that cones and cylinders which have equal bases are proportional to their heights, and [XII. 15] that in equal cones and cylinders the bases are reciprocally proportional to the heights, and, conversely, that cones or cylinders having this property are equal. Lastly, to prove that spheres are to one another in the triplicate ratio of their diameters [XII. 18], a new procedure is adopted, involving two preliminary propositions. In the first of these [XII. 16] it is proved, by an application of the usual lemma X. 1, that, if two concentric circles are given (however nearly equal), an equilateral polygon can be inscribed in the outer circle whose sides do not touch the inner; the second proposition [XII. 17] uses the result of the first to prove that, given two concentric spheres, it is possible to inscribe a certain polyhedron in the outer
+            <!-- page lii (PDF 56) -->
+            so that it does not anywhere touch the inner, and a corollary adds the proof that, if a similar polyhedron be inscribed in a second sphere, the volumes of the polyhedra are to one another in the triplicate ratio of the diameters of the respective spheres. This last property is then applied [XII. 18] to prove that spheres are in the triplicate ratio of their diameters.
+        </p>
+
+        <!-- Original: unnumbered figure, page l (PDF 54); printed within the sentence above, between "taken together," and "are greater" -->
+        <figure xml:id="ch3-figure-2">
+            <caption/>
+            <image source="ch3-figure-2" width="50%">
+                <description><p>The pyramid <m>ABCD</m> with vertex <m>A</m> at the top and base <m>BCD</m>, <m>B</m> at the lower left, <m>D</m> at the lower right and <m>C</m> behind, inside the outline. <m>F</m> is the midpoint of <m>AB</m>, <m>G</m> of <m>AC</m>, <m>E</m> of <m>AD</m>; <m>H</m> lies on <m>BC</m>, <m>K</m> on <m>BD</m>, and <m>L</m> on <m>CD</m>. Straight lines joining these points outline the small pyramid <m>AFGE</m> at the top, the small pyramid <m>FBHK</m> at the lower left, and the two prisms that fill the rest of the pyramid.</p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="ch3-section-conic-sections">
+        <title>Conic Sections</title>
+
+        <p>
+            In my edition of the <pubtitle>Conics</pubtitle> of Apollonius there is a complete account of all the propositions in conics which are used by Archimedes, classified under three headings, (1) those propositions which he expressly attributes to earlier writers, (2) those which are assumed without any such reference, (3) those which appear to represent new developments of the theory of conics due to Archimedes himself. As all these properties will appear in this volume in their proper places, it will suffice here to state only such propositions as come under the first heading and a few under the second which may safely be supposed to have been previously known.
+        </p>
+
+        <p>
+            Archimedes says that the following propositions <q>are proved in the elements of conics,</q> i.e. in the earlier treatises of Euclid and Aristaeus.
+        </p>
+
+        <p>
+            1. In the <em>parabola</em>
+        </p>
+
+        <p>
+            (<m>a</m>) if <m>PV</m> be the diameter of a segment and <m>QVq</m> the chord parallel to the tangent at <m>P</m>, then <m>QV = Vq</m>;
+        </p>
+
+        <p>
+            (<m>b</m>) if the tangent at <m>Q</m> meet <m>VP</m> produced in <m>T</m>, then <m>PV = PT</m>;
+        </p>
+
+        <p>
+            (<m>c</m>) if two chords <m>QVq</m>, <m>Q'V'q'</m> each parallel to the tangent at <m>P</m> meet the diameter <m>PV</m> in <m>V</m>, <m>V'</m> respectively,
+            <md>
+                <mrow>PV : PV' = QV^2 : Q'V'^2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            2. If straight lines drawn from the same point touch <em>any conic section</em> whatever, and if two chords parallel to the respective tangents intersect one another, then the rectangles under the segments of the chords are to one another as the squares on the parallel tangents respectively.
+        </p>
+
+        <p>
+            3. The following proposition is quoted as proved <q>in the conics.</q> If in a parabola <m>p_a</m> be the parameter of the principal ordinates,
+            <!-- page liii (PDF 57) -->
+            <m>QQ'</m> any chord not perpendicular to the axis which is bisected in <m>V</m> by the diameter <m>PV</m>, <m>p</m> the parameter of the ordinates to <m>PV</m>, and if <m>QD</m> be drawn perpendicular to <m>PV</m>, then
+            <md>
+                <mrow>QV^2 : QD^2 = p : p_a.</mrow>
+            </md>
+        </p>
+
+        <p>
+            [<xref ref="conoids-spheroids" text="custom">On Conoids and Spheroids</xref>, Prop. 3<!-- XREF: On conoids and spheroids, Prop. 3 (entry conoids-spheroids) -->, which see.]
+        </p>
+
+        <p>
+            The properties of a parabola, <m>PN^2 = p_a \,.\, AN</m>, and <m>QV^2 = p \,.\, PV</m>, were already well known before the time of Archimedes. In fact the former property was used by Menaechmus, the discoverer of conic sections, in his duplication of the cube.
+        </p>
+
+        <p>
+            It may be taken as certain that the following properties of the ellipse and hyperbola were proved in the <pubtitle>Conics</pubtitle> of Euclid.
+        </p>
+
+        <p>
+            1. For the ellipse
+            <md>
+                <mrow>PN^2 : AN \,.\, A'N = P'N'^2 : AN' \,.\, A'N' = CB^2 : CA^2</mrow>
+            </md>
+            and
+            <md>
+                <mrow>QV^2 : PV \,.\, P'V = Q'V'^2 : PV' \,.\, P'V' = CD^2 : CP^2.</mrow>
+            </md>
+            (Either proposition could in fact be derived from the proposition about the rectangles under the segments of intersecting chords above referred to.)
+        </p>
+
+        <p>
+            2. For the hyperbola
+            <md>
+                <mrow>PN^2 : AN \,.\, A'N = P'N'^2 : AN' \,.\, A'N'</mrow>
+            </md>
+            and
+            <md>
+                <mrow>QV^2 : PV \,.\, P'V = Q'V'^2 : PV' \,.\, P'V',</mrow>
+            </md>
+            though in this case the absence of the conception of the double hyperbola as one curve (first found in Apollonius) prevented Euclid, and Archimedes also, from equating the respective ratios to those of the squares on the parallel semidiameters.
+        </p>
+
+        <p>
+            3. In a hyperbola, if <m>P</m> be any point on the curve and <m>PK</m>, <m>PL</m> be each drawn parallel to one asymptote and meeting the other,
+            <md>
+                <mrow>PK \,.\, PL = (\text{const.})</mrow>
+            </md>
+            This property, in the particular case of the rectangular hyperbola, was known to Menaechmus.
+        </p>
+
+        <p>
+            It is probable also that the property of the subnormal of the parabola (<m>NG = \frac{1}{2} p_a</m>) was known to Archimedes' predecessors. It is tacitly assumed, <xref ref="floating-bodies-2" text="custom">On floating bodies</xref>, II. 4<!-- XREF: On floating bodies, Book II, Prop. 4 (entry floating-bodies-2) -->, etc.
+        </p>
+
+        <p>
+            From the assumption that, in the hyperbola, <m>AT \lt AN</m> (where <m>N</m> is the foot of the ordinate from <m>P</m>, and <m>T</m> the point in which the
+            <!-- page liv (PDF 58) -->
+            tangent at <m>P</m> meets the transverse axis) we may perhaps infer that the harmonic property
+            <md>
+                <mrow>TP : TP' = PV : P'V,</mrow>
+            </md>
+            or at least the particular case of it,
+            <md>
+                <mrow>TA : TA' = AN : A'N,</mrow>
+            </md>
+            was known before Archimedes' time.
+        </p>
+
+        <p>
+            Lastly, with reference to the genesis of conic sections from cones and cylinders, Euclid had already stated in his <pubtitle>Phaenomena</pubtitle> that, <q>if a cone or cylinder be cut by a plane not parallel to the base, the resulting section is a section of an acute-angled cone [an ellipse] which is similar to a <foreign xml:lang="grc">θυρεός</foreign>.</q> Though it is not probable that Euclid had in mind any other than a right cone, the statement should be compared with <xref ref="conoids-spheroids" text="custom">On Conoids and Spheroids</xref>, Props. 7, 8, 9<!-- XREF: On conoids and spheroids, Props. 7, 8, 9 (entry conoids-spheroids) -->.
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="ch3-section-surfaces-second-degree">
+        <title>Surfaces of the second degree</title>
+
+        <p>
+            Prop. 11 of the treatise <xref ref="conoids-spheroids" text="custom">On Conoids and Spheroids</xref><!-- XREF: On conoids and spheroids, Prop. 11 (entry conoids-spheroids) --> states without proof the nature of certain plane sections of the conicoids of revolution. Besides the obvious facts (1) that sections perpendicular to the axis of revolution are circles, and (2) that sections through the axis are the same as the generating conic, Archimedes asserts the following.
+        </p>
+
+        <p xml:id="ch3-p-section-theorem-1">
+            1. In a paraboloid of revolution any plane section parallel to the axis is a parabola equal to the generating parabola.
+        </p>
+
+        <p xml:id="ch3-p-section-theorem-2">
+            2. In a hyperboloid of revolution any plane section parallel to the axis is a hyperbola similar to the generating hyperbola.
+        </p>
+
+        <p xml:id="ch3-p-section-theorem-3">
+            3. In a hyperboloid of revolution a plane section through the vertex of the enveloping cone is a hyperbola which is not similar to the generating hyperbola.
+        </p>
+
+        <p xml:id="ch3-p-section-theorem-4">
+            4. In any spheroid a plane section parallel to the axis is an ellipse similar to the generating ellipse.
+        </p>
+
+        <p>
+            Archimedes adds that <q>the proofs of all these propositions are manifest (<foreign xml:lang="grc">φανεραί</foreign>).</q> The proofs may in fact be supplied as follows.
+        </p>
+
+        <paragraphs xml:id="ch3-paragraphs-paraboloid">
+            <title>1. Section of a paraboloid of revolution by a plane parallel to the axis</title>
+
+            <!-- page lv (PDF 59) -->
+            <p>
+                Suppose that the plane of the paper represents the plane section through the axis <m>AN</m> which intersects the given plane section at right angles, and let <m>A'O</m> be the line of intersection. Let <m>POP'</m> be any double ordinate to <m>AN</m> in the section through the axis, meeting <m>A'O</m> and <m>AN</m> at right angles in <m>O</m>, <m>N</m> respectively. Draw <m>A'M</m> perpendicular to <m>AN</m>.
+            </p>
+
+            <!-- Original: unnumbered figure, page lv (PDF 59), set at the right of the paragraphs above and below -->
+            <figure xml:id="ch3-figure-3">
+                <caption/>
+                <image source="ch3-figure-3" width="25%">
+                    <description><p>The section of the paraboloid through its axis: a parabola with vertex <m>A</m> at the left, opening to the right, and its axis <m>AMN</m> drawn horizontally. A vertical double ordinate <m>PP'</m> crosses the axis at <m>N</m>. <m>A'</m> is a point on the upper branch between <m>A</m> and <m>P</m>; a horizontal line from <m>A'</m> meets <m>PN</m> at <m>O</m>, and a vertical line from <m>A'</m> meets the axis at <m>M</m>.</p></description>
+                </image>
+            </figure>
+
+            <p>
+                Suppose a perpendicular drawn from <m>O</m> to <m>A'O</m> in the plane of the given section parallel to the axis, and let <m>y</m> be the length intercepted by the surface on this perpendicular.
+            </p>
+
+            <p>
+                Then, since the extremity of <m>y</m> is on the circular section whose diameter is <m>PP'</m>,
+                <md>
+                    <mrow>y^2 = PO \,.\, OP'.</mrow>
+                </md>
+            </p>
+
+            <p>
+                If <m>A'O = x</m>, and if <m>p</m> is the principal parameter of the generating parabola, we have then
+                <md>
+                    <mrow>y^2 \amp = PN^2 - ON^2</mrow>
+                    <mrow>\amp = PN^2 - A'M^2</mrow>
+                    <mrow>\amp = p\,(AN - AM)</mrow>
+                    <mrow>\amp = px,</mrow>
+                </md>
+                so that the section is a parabola equal to the generating parabola.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-paragraphs-hyperboloid-parallel">
+            <title>2. Section of a hyperboloid of revolution by a plane parallel to the axis</title>
+
+            <p>
+                Take, as before, the plane section through the axis which intersects
+                <!-- here the original prints the second figure of the page (ch3-figure-4) -->
+                the given plane section at right angles in <m>A'O</m>. Let the hyperbola
+                <!-- page lvi (PDF 60) -->
+                <m>PAP'</m> in the plane of the paper represent the plane section through the axis, and let <m>C</m> be the centre (or the vertex of the enveloping cone). Draw <m>CC'</m> perpendicular to <m>CA</m>, and produce <m>OA'</m> to meet it in <m>C'</m>. Let the rest of the construction be as before.
+            </p>
+
+            <!-- Original: unnumbered figure, page lv (PDF 59), printed within the sentence above, between "which intersects" and "the given plane section" -->
+            <figure xml:id="ch3-figure-4">
+                <caption/>
+                <image source="ch3-figure-4" width="40%">
+                    <description><p>The section of the hyperboloid through its axis: the branch <m>PAP'</m> of a hyperbola, vertex <m>A</m>, opening to the right, with the axis <m>CAMN</m> drawn horizontally from the centre <m>C</m> at the left. A vertical double ordinate <m>PP'</m> crosses the axis at <m>N</m>. <m>A'</m> is a point on the upper branch; a horizontal line through <m>A'</m> runs from <m>C'</m>, above <m>C</m>, through <m>A'</m> to <m>O</m> on <m>PN</m> and beyond. <m>CC'</m> is vertical, and a vertical line from <m>A'</m> meets the axis at <m>M</m>.</p></description>
+                </image>
+            </figure>
+
+            <p>
+                Suppose that
+                <md>
+                    <mrow>CA = a, \quad C'A' = a', \quad C'O = x,</mrow>
+                </md>
+                and let <m>y</m> have the same meaning as before.
+            </p>
+
+            <p>
+                Then
+                <md>
+                    <mrow>y^2 = PO \,.\, OP' = PN^2 - A'M^2.</mrow>
+                </md>
+                And, by the property of the original hyperbola,
+                <md>
+                    <mrow>PN^2 : CN^2 - CA^2 = A'M^2 : CM^2 - CA^2 \text{ (which is constant).}</mrow>
+                </md>
+            </p>
+
+            <p>
+                Thus
+                <md>
+                    <mrow>A'M^2 : CM^2 - CA^2 \amp = PN^2 : CN^2 - CA^2</mrow>
+                    <mrow>\amp = PN^2 - A'M^2 : CN^2 - CM^2</mrow>
+                    <mrow>\amp = y^2 : x^2 - a'^2,</mrow>
+                </md>
+                whence it appears that the section is a hyperbola similar to the original one.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-paragraphs-hyperboloid-centre">
+            <title>3. Section of a hyperboloid of revolution by a plane passing through the centre (or the vertex of the enveloping cone)</title>
+
+            <p>
+                I think there can be no doubt that Archimedes would have proved his proposition about this section by means of the same general property of conics which he uses to prove Props. 3 and 12<ndash/>14<!-- XREF: On conoids and spheroids, Props. 3 and 12-14 (entry conoids-spheroids) --> of the same treatise, and which he enunciates at the beginning of Prop. 3 as a known theorem proved in the <q>elements of conics,</q> viz. that the rectangles under the segments of intersecting chords are as the squares of the parallel tangents.
+            </p>
+
+            <p>
+                Let the plane of the paper represent the plane section through the axis which intersects the given plane passing through the centre at right angles. Let <m>CA'O</m> be the line of intersection, <m>C</m> being the centre, and <m>A'</m> being the point where <m>CA'O</m> meets the surface. Suppose <m>CAMN</m> to be the axis of the hyperboloid, and <m>POp</m>, <m>P'O'p'</m> two double ordinates to it in the plane section through the axis, meeting <m>CA'O</m> in <m>O</m>, <m>O'</m> respectively; similarly let <m>A'M</m> be the ordinate from <m>A'</m>. Draw the tangents at <m>A</m> and <m>A'</m> to the section through the axis meeting in <m>T</m>, and let <m>QOq</m>, <m>Q'O'q'</m> be the two double ordinates in the same section which are parallel to the tangent at <m>A'</m> and pass through <m>O</m>, <m>O'</m> respectively.
+            </p>
+
+            <p>
+                Suppose, as before, that <m>y</m>, <m>y'</m> are the lengths cut off by the
+                <!-- page lvii (PDF 61) -->
+                surface from the perpendiculars at <m>O</m> and <m>O'</m> to <m>OC</m> in the plane of the given section through <m>CA'O</m>, and that
+                <md>
+                    <mrow>CO = x, \quad CO' = x', \quad CA = a, \quad CA' = a'.</mrow>
+                </md>
+            </p>
+
+            <!-- Original: unnumbered figure, page lvii (PDF 61) -->
+            <figure xml:id="ch3-figure-5">
+                <caption/>
+                <image source="ch3-figure-5" width="45%">
+                    <description><p>The section of the hyperboloid through its axis: a branch of a hyperbola with vertex <m>A</m>, opening to the right, and the axis <m>CAMNN'</m> drawn horizontally from the centre <m>C</m> at the left; <m>CC'</m> is vertical, and a horizontal line runs from <m>C'</m> through <m>A'</m> and <m>U</m>. A line from <m>C</m> rises through <m>A'</m>, <m>O</m> and <m>O'</m>. Vertical double ordinates <m>Pp</m> through <m>N</m> and <m>P'p'</m> through <m>N'</m> cross it at <m>O</m> and <m>O'</m>. Two parallel slanting chords <m>Qq</m> through <m>O</m> and <m>Q'q'</m> through <m>O'</m> run from the upper right down to the branch near <m>A</m>. The tangents at <m>A</m> and <m>A'</m> meet at <m>T</m>, and <m>A'M</m> is the ordinate from <m>A'</m>; <m>U</m> lies on <m>Pp</m>.</p></description>
+                </image>
+            </figure>
+
+            <p>
+                Then, by the property of the intersecting chords, we have, since <m>QO = Oq</m>,
+                <md>
+                    <mrow>PO \,.\, Op : QO^2 \amp = TA^2 : TA'^2</mrow>
+                    <mrow>\amp = P'O' \,.\, O'p' : Q'O'^2.</mrow>
+                </md>
+                Also
+                <md>
+                    <mrow>y^2 = PO \,.\, Op, \quad y'^2 = P'O' \,.\, O'p',</mrow>
+                </md>
+                and, by the property of the hyperbola,
+                <md>
+                    <mrow>QO^2 : x^2 - a'^2 = Q'O'^2 : x'^2 - a'^2.</mrow>
+                </md>
+            </p>
+
+            <p>
+                It follows, <em>ex aequali</em>, that
+                <md>
+                    <mrow xml:id="ch3-eq-alpha-section">y^2 : x^2 - a'^2 = y'^2 : x'^2 - a'^2 \tag{$\alpha$}</mrow>
+                </md>
+                and therefore that the section is a hyperbola.
+            </p>
+
+            <p>
+                To prove that this hyperbola is not similar to the generating hyperbola, we draw <m>CC'</m> perpendicular to <m>CA</m>, and <m>C'A'</m> parallel to <m>CA</m> meeting <m>CC'</m> in <m>C'</m> and <m>Pp</m> in <m>U</m>.
+            </p>
+
+            <p>
+                If then the hyperbola <xref ref="ch3-eq-alpha-section" text="custom">(<m>\alpha</m>)</xref> is similar to the original hyperbola, it must by the last proposition be similar to the hyperbolic section made by the plane through <m>C'A'U</m> at right angles to the plane of the paper.
+            </p>
+
+            <p>
+                Now
+                <md>
+                    <mrow>CO^2 - CA'^2 \amp = (C'U^2 - C'A'^2) + (CC' + OU)^2 - CC'^2</mrow>
+                    <mrow>\amp \gt C'U^2 - C'A'^2,</mrow>
+                </md>
+                and
+                <md>
+                    <mrow>PO \,.\, Op \lt PU \,.\, Up.</mrow>
+                </md>
+            </p>
+
+            <!-- page lviii (PDF 62) -->
+            <p>
+                Therefore
+                <md>
+                    <mrow>PO \,.\, Op : CO^2 - CA'^2 \lt PU \,.\, Up : C'U^2 - C'A'^2,</mrow>
+                </md>
+                and it follows that the hyperbolas are not similar<!-- Original: footnote * --><fn>I think Archimedes is more likely to have used this proof than one on the lines suggested by Zeuthen (p. 421). The latter uses the equation of the hyperbola simply and proceeds thus. If <m>y</m> have the same meaning as above, and if the coordinates of <m>P</m> referred to <m>CA</m>, <m>CC'</m> as axes be <m>z</m>, <m>x</m>, while those of <m>O</m> referred to the same axes are <m>z</m>, <m>x'</m>, we have, for the point <m>P</m>, <m>\displaystyle x^2 = \kappa\,(z^2 - a^2),</m><!-- display in the original --> where <m>\kappa</m> is constant. <!-- new paragraph in the original --> Also, since the angle <m>A'CA</m> is given, <m>x' = \alpha z</m>, where <m>\alpha</m> is constant. <!-- new paragraph in the original --> Thus <m>\displaystyle y^2 = x^2 - x'^2 = (\kappa - \alpha^2)\,z^2 - \kappa a^2.</m><!-- display in the original --> <!-- new paragraph in the original --> Now <m>z</m> is proportional to <m>CO</m>, being in fact equal to <m>\dfrac{CO}{\sqrt{1 + \alpha^2}}</m>, and the equation becomes <m>\displaystyle y^2 = \frac{\kappa - \alpha^2}{1 + \alpha^2} \cdot CO^2 - \kappa a^2 \qquad (1),</m><!-- display in the original, labelled (1) with a dotted leader --> which is clearly a hyperbola, since <m>\alpha^2 \lt \kappa</m>. <!-- new paragraph in the original --> Now, though the Greeks could have worked out the proof in a geometrical form equivalent to the above, I think that it is alien from the manner in which Archimedes regarded the equations to central conics. These he always expressed in the form of a proportion <m>\displaystyle \frac{y^2}{x^2 \sim a^2} = \frac{y'^2}{x'^2 \sim a^2} \quad \left[= \frac{b^2}{a^2} \text{ in the case of the ellipse}\right],</m><!-- display in the original --> and never in the form of an equation between areas like that used by Apollonius, viz. <m>\displaystyle y^2 = px \pm \frac{p}{d} x^2.</m><!-- display in the original --> <!-- new paragraph in the original --> Moreover the occurrence of the two different constants and the necessity of expressing them geometrically as ratios between areas and lines respectively would have made the proof very long and complicated; and, as a matter of fact, Archimedes never does express the ratio <m>y^2/(x^2 - a^2)</m> in the case of the <em>hyperbola</em> in the form of a ratio between constant areas like <m>b^2/a^2</m>. Lastly, when the equation of the given section through <m>CA'O</m> was found in the form (1), assuming that the Greeks had actually found the geometrical equivalent, it would still have been held necessary, I think, to verify that <m>\displaystyle CA'^2 = \frac{\kappa\,(1 + \alpha^2)}{\kappa - \alpha^2} \cdot a^2,</m><!-- display in the original --> before it was finally pronounced that the hyperbola represented by the equation and the section made by the plane were one and the same thing.</fn>.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch3-paragraphs-spheroid">
+            <title>4. Section of a spheroid by a plane parallel to the axis</title>
+
+            <p>
+                That this is an ellipse similar to the generating ellipse can of course be proved in exactly the same way as theorem <xref ref="ch3-paragraphs-hyperboloid-parallel" text="custom">(2)</xref> above for the hyperboloid.
+            </p>
+        </paragraphs>
+
+        <!-- page lix (PDF 63) -->
+        <p>
+            We are now in a position to consider the meaning of Archimedes' remark that <q>the proofs of all these properties are manifest.</q> In the first place, it is not likely that <q>manifest</q> means <q>known</q> as having been proved by earlier geometers; for Archimedes' habit is to be precise in stating the fact whenever he uses important propositions due to his immediate predecessors, as witness his references to Eudoxus, to the <pubtitle>Elements</pubtitle> [of Euclid], and to the <q>elements of conics.</q> When we consider the remark with reference to the cases of the sections parallel to the axes of the surfaces respectively, a natural interpretation of it is to suppose that Archimedes meant simply that the theorems are such as can easily be deduced from the fundamental properties of the three conics now expressed by their equations, coupled with the consideration that the sections by planes perpendicular to the axes are circles. But I think that this particular explanation of the <q>manifest</q> character of the proofs is not so applicable to the third of the theorems stating that any plane section of a hyperboloid of revolution through the vertex of the enveloping cone but not through the axis is a hyperbola. This fact is indeed no more <q>manifest</q> in the ordinary sense of the term than is the like theorem about the spheroid, viz. that any section through the centre but not through the axis is an ellipse. But this latter theorem is not given along with the other in Prop. 11 as being <q>manifest</q>; the proof of it is included in the more general proposition (14)<!-- XREF: On conoids and spheroids, Prop. 14 (entry conoids-spheroids) --> that any section of a spheroid not perpendicular to the axis is an ellipse, and that parallel sections are similar. Nor, seeing that the propositions are essentially similar in character, can I think it possible that Archimedes wished it to be understood, as Zeuthen suggests, that the proposition about the hyperboloid alone, and not the other, should be proved directly by means of the geometrical equivalent of the Cartesian equation of the conic, and not by means of the property of the rectangles under the segments of intersecting chords, used earlier [Prop. 3]<!-- XREF: On conoids and spheroids, Prop. 3 (entry conoids-spheroids) --> with reference to the parabola and later for the case of the spheroid and the elliptic sections of the conoids and spheroids generally. This is the more unlikely, I think, because the proof by means of the equation of the conic alone would present much more difficulty to the Greek, and therefore could hardly be called <q>manifest.</q>
+        </p>
+
+        <p>
+            It seems necessary therefore to seek for another explanation, and I think it is the following. The theorems, numbered <xref ref="ch3-p-section-theorem-1" text="custom">1</xref>, <xref ref="ch3-p-section-theorem-2" text="custom">2</xref>, and
+            <!-- page lx (PDF 64) -->
+            <xref ref="ch3-p-section-theorem-4" text="custom">4</xref> above, about sections of conoids and spheroids parallel to the axis are used afterwards in Props. 15<ndash/>17<!-- XREF: On conoids and spheroids, Props. 15-17 (entry conoids-spheroids) --> relating to tangent planes; whereas the theorem <xref ref="ch3-p-section-theorem-3" text="custom">(3)</xref> about the section of the hyperboloid by a plane through the centre but not through the axis is not used in connexion with tangent planes, but only for formally proving that a straight line drawn from any point on a hyperboloid parallel to any transverse diameter of the hyperboloid falls, on the convex side of the surface, without it, and on the concave side within it. Hence it does not seem so probable that the four theorems were collected in Prop. 11 on account of the use made of them later, as that they were inserted in the particular place with special reference to the three propositions (12<ndash/>14)<!-- XREF: On conoids and spheroids, Props. 12-14 (entry conoids-spheroids) --> immediately following and treating of the elliptic sections of the three surfaces. The main object of the whole treatise was the determination of the volumes of segments of the three solids cut off by planes, and hence it was first necessary to determine all the sections which were ellipses or circles and therefore could form the bases of the segments. Thus in Props. 12<ndash/>14 Archimedes addresses himself to finding the elliptic sections, but, before he does this, he gives the theorems grouped in Prop. 11 by way of clearing the ground, so as to enable the propositions about elliptic sections to be enunciated with the utmost precision. Prop. 11 contains, in fact, <em>explanations</em> directed to defining the scope of the three following propositions rather than theorems definitely enunciated for their own sake; Archimedes thinks it necessary to explain, before passing to elliptic sections, that sections perpendicular to the axis of each surface are not ellipses but circles, and that some sections of each of the two conoids are neither ellipses nor circles, but parabolas and hyperbolas respectively. It is as if he had said, <q>My object being to find the volumes of segments of the three solids cut off by circular or elliptic sections, I proceed to consider the various elliptic sections; but I should first explain that sections at right angles to the axis are not ellipses but circles, while sections of the conoids by planes drawn in a certain manner are neither ellipses nor circles, but parabolas and hyperbolas respectively. With these last sections I am not concerned in the next propositions, and I need not therefore cumber my book with the proofs; but, as some of them can be easily supplied by the help of the ordinary properties of conics, and others by means of the methods illustrated in the propositions now about to be given, I leave them as an exercise for the reader.</q> This will, I think, completely explain the assumption
+            <!-- page lxi (PDF 65) -->
+            of all the theorems except that concerning the sections of a <em>spheroid</em> parallel to the axis; and I think this is mentioned along with the others for symmetry, and because it can be proved in the same way as the corresponding one for the hyperboloid, whereas, if mention of it had been postponed till Prop. 14 about the elliptic sections of a spheroid generally, it would still require a proposition for itself, since the axes of the sections dealt with in Prop. 14 make an angle with the axis of the spheroid and are not parallel to it.
+        </p>
+
+        <p>
+            At the same time the fact that Archimedes omits the proofs of the theorems about sections of conoids and spheroids parallel to the axis as <q>manifest</q> is in itself sufficient to raise the presumption that contemporary geometers were familiar with the idea of three dimensions and knew how to apply it in practice. This is no matter for surprise, seeing that we find Archytas, in his solution of the problem of the two mean proportionals, using the intersection of a certain cone with a curve of double curvature traced on a right circular cylinder<!-- Original: footnote * --><fn>Cf. Eutocius on Archimedes (Vol. III. pp. 98<mdash/>102), or <pubtitle>Apollonius of Perga</pubtitle>, pp. xxii.<mdash/>xxiii.</fn>. But, when we look for other instances of early investigations in geometry of three dimensions, we find practically nothing except a few vague indications as to the contents of a lost treatise of Euclid's consisting of two Books entitled <pubtitle>Surface-loci</pubtitle> (<foreign xml:lang="grc">τόποι πρὸς ἐπιφανείᾳ</foreign><!-- the accent of the last word is worn and seems to stand over the final alpha; read as the usual form -->)<!-- Original: footnote † --><fn>By this term we conclude that the Greeks meant <q>loci which are surfaces</q> as distinct from loci which are lines. Cf. Proclus' definition of a locus as <q>a position of a line or a surface involving one and the same property</q> (<foreign xml:lang="grc">γραμμῆς ἢ ἐπιφανείας θέσις ποιοῦσα ἓν καὶ ταὐτὸν σύμπτωμα</foreign>), p. 394. Pappus (pp. 660<mdash/>2) gives, quoting from the <pubtitle>Plane Loci</pubtitle> of Apollonius, a classification of loci according to their <em>order</em> in relation to that of which they are the loci. Thus, he says, loci are (1) <foreign xml:lang="grc">ἐφεκτικοί</foreign>, i.e. <em>fixed</em>, e.g. in this sense the locus of a point is a point, of a line a line, and so on; (2) <foreign xml:lang="grc">διεξοδικοί</foreign> or <em>moving along</em>, a line being in this sense the locus of a point, a surface of a line, and a solid of a surface; (3) <foreign xml:lang="grc">ἀναστροφικοί</foreign>, <em>turning backwards</em>, i.e., presumably, moving backwards and forwards, a surface being in this sense the locus of a point, and a solid of a line. Thus a <em>surface-locus</em> might apparently be either the locus of a point or the locus of a line moving in space.</fn>. This treatise is mentioned by Pappus among other works by Aristaeus, Euclid and Apollonius grouped as forming the so-called <foreign xml:lang="grc">τόπος ἀναλυόμενος</foreign><!-- Original: footnote ‡ --><fn>Pappus, pp. 634, 636.</fn>. As the other works in the list which were on plane subjects dealt only with straight lines, circles and conic sections, it is <em>a priori</em> likely that the <em>surface-loci</em> of
+            <!-- page lxii (PDF 66) -->
+            Euclid included at least such loci as were cones, cylinders and spheres. Beyond this, all is conjecture based upon two lemmas given by Pappus in connexion with the treatise.
+        </p>
+
+        <!-- Run-in italic heading on a line of its own, with the title Surface-loci in roman -->
+        <p>
+            <em>First lemma to the</em> <pubtitle>Surface-loci</pubtitle> <em>of Euclid</em><!-- Original: footnote * --><fn>Pappus, p. 1004.</fn>.
+        </p>
+
+        <p>
+            The text of this lemma and the attached figure are not satisfactory as they stand, but they have been explained by Tannery in a way which requires a change in the figure, but only the very slightest alteration in the text, as follows<!-- Original: footnote † --><fn><pubtitle>Bulletin des sciences math.</pubtitle>, 2e Série<!-- printed with a superior e: 2^e -->, VI. 149.</fn>.
+        </p>
+
+        <p>
+            <q>If <m>AB</m> be a straight line and <m>CD</m> be parallel to a straight line given in position, and if the ratio <m>AD \,.\, DB : DC^2</m> be [given], the point <m>C</m> lies on a conic section. If now <m>AB</m> be no longer given in position and <m>A</m>, <m>B</m> be no longer given but lie on straight lines <m>AE</m>, <m>EB</m> given in position<!-- the footnote mark ‡ stands here in the original; PreTeXt allows no footnote inside a quotation, so the footnote is attached after the closing quotation mark -->, the point <m>C</m> raised above [the plane containing <m>AE</m>, <m>EB</m>] is on a surface given in position. And this was proved.</q><!-- Original: footnote ‡ --><fn>The words of the Greek text are <foreign xml:lang="grc">γένηται δὲ πρὸς θέσει εὐθεῖα ταῖς</foreign> AE, EB, and the above translation only requires <foreign xml:lang="grc">εὐθείαις</foreign> instead of <foreign xml:lang="grc">εὐθεῖα</foreign>. The figure in the text is so drawn that <m>ADB</m>, <m>AEB</m> are represented as two parallel lines, and <m>CD</m> is represented as perpendicular to <m>ADB</m> and meeting <m>AEB</m> in <m>E</m>.</fn>
+        </p>
+
+        <!-- Original: unnumbered figure, page lxii (PDF 66), set at the right of the quotation above -->
+        <figure xml:id="ch3-figure-6">
+            <caption/>
+            <image source="ch3-figure-6" width="35%">
+                <description><p>Two straight lines meeting at <m>E</m> at the top and spreading downward, both drawn beyond the figure. A horizontal segment <m>AB</m> has <m>A</m> on the left line and <m>B</m> on the right line. <m>D</m> is a point on <m>AB</m>, and a short segment <m>DC</m> rises from <m>D</m>, leaning to the left, to the point <m>C</m>.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            According to this interpretation, it is asserted that, if <m>AB</m> moves with one extremity on each of the lines <m>AE</m>, <m>EB</m> which are fixed, while <m>DC</m> is in a fixed direction and <m>AD \,.\, DB : DC^2</m> is constant, then <m>C</m> lies on a certain surface. So far as the first sentence is concerned, <m>AB</m> remains of constant length, but it is not made precisely clear whether, when <m>AB</m> is no longer given in position, its length may also vary<!-- Original: footnote § --><fn>The words are simply <q>if <m>AB</m> <em>be deprived of its position</em> (<foreign xml:lang="grc">στερηθῇ τῆς θέσεως</foreign>) and the points <m>A</m>, <m>B</m> be deprived of their [character of] being given</q> (<foreign xml:lang="grc">στερηθῇ τοῦ δοθέντος εἶναι</foreign>).</fn>. If however <m>AB</m> remains of constant length for all positions which it assumes, the surface which is the locus of <m>C</m> would be a complicated one which we cannot suppose that Euclid could have profitably investigated. It may, therefore, be that Pappus purposely left the enunciation somewhat vague in order to make it appear to cover several surface-loci which, though belonging to the same type, were separately discussed by Euclid as involving
+            <!-- page lxiii (PDF 67) -->
+            in each case somewhat different sets of conditions limiting the generality of the theorem.
+        </p>
+
+        <p>
+            It is at least open to conjecture, as Zeuthen has pointed out<!-- Original: footnote * --><fn>Zeuthen, <pubtitle>Die Lehre von den Kegelschnitten</pubtitle>, pp. 425 sqq.</fn>, that two cases of the type were considered by Euclid, namely, (1) that in which <m>AB</m> remains of constant length while the two fixed straight lines on which <m>A</m>, <m>B</m> respectively move are parallel instead of meeting in a point, and (2) that in which the two fixed straight lines meet in a point while <m>AB</m> moves always parallel to itself and varies in length accordingly.
+        </p>
+
+        <p>
+            (1) In the first case, where the length of <m>AB</m> is constant and the two fixed lines parallel, we should have a surface described by a conic moving bodily<!-- Original: footnote † --><fn>This would give a surface generated by a moving line, <foreign xml:lang="grc">διεξοδικὸς γραμμῆς</foreign> as Pappus has it.</fn>. This surface would be a cylindrical surface, though it would only have been called a <q>cylinder</q> by the ancients in the case where the moving conic was an <em>ellipse</em>, since the essence of a <q>cylinder</q> was that it could be bounded between two parallel circular sections. If then the moving conic was an ellipse, it would not be difficult to find the circular sections of the cylinder; this could be done by first taking a section at right angles to the axis, after which it could be proved, after the manner of Archimedes, <xref ref="conoids-spheroids" text="custom">On Conoids and Spheroids</xref>, Prop. 9<!-- XREF: On conoids and spheroids, Prop. 9 (entry conoids-spheroids) -->, first that the section is an ellipse or a circle, and then, in the former case, that a section made by a plane drawn at a certain inclination to the ellipse and passing through, or parallel to, the major axis is a circle. There was nothing to prevent Euclid from investigating the surface similarly generated by a moving hyperbola or parabola; but there would be no circular sections, and hence the surfaces might perhaps not have been considered as of very great importance.
+        </p>
+
+        <p>
+            (2) In the second case, where <m>AE</m>, <m>BE</m> meet at a point and <m>AB</m> moves always parallel to itself, the surface generated is of course a cone. Some particular cases of this sort may easily have been discussed by Euclid, but he could hardly have dealt with the general case, where <m>DC</m> has any direction whatever, up to the point of showing that the surface was really a cone in the sense in which the Greeks understood the term, or (in other words) of finding the circular sections. To do this it would have been necessary to determine the principal planes, or to solve the discriminating
+            <!-- page lxiv (PDF 68) -->
+            cubic, which we cannot suppose Euclid to have done. Moreover, if Euclid had found the circular sections in the most general case, Archimedes would simply have referred to the fact instead of setting himself to do the same thing in the particular case where the plane of symmetry is given. These remarks apply to the case where the conic which is the locus of <m>C</m> is an ellipse; there is still less ground for supposing that Euclid could have proved the existence of circular sections where the conic was a hyperbola, for there is no evidence that Euclid even knew that hyperbolas and parabolas could be obtained by cutting an oblique circular cone.
+        </p>
+
+        <!-- Run-in italic heading on a line of its own, with the title Surface-loci in roman -->
+        <p>
+            <em>Second lemma to the</em> <pubtitle>Surface-loci</pubtitle>.
+        </p>
+
+        <p>
+            In this Pappus states, and gives a complete proof of the proposition, that <em>the locus of a point whose distance from a given point is in a given ratio to its distance from a fixed line is a conic section, which is an ellipse, a parabola, or a hyperbola according as the given ratio is less than, equal to, or greater than unity</em><!-- Original: footnote * --><fn>See Pappus, pp. 1006<mdash/>1014, and Hultsch's Appendix, pp. 1270<mdash/>1273; or cf. <pubtitle>Apollonius of Perga</pubtitle>, pp. xxxvi.<mdash/>xxxviii.</fn>. Two conjectures are possible as to the application of this theorem by Euclid in the treatise referred to.
+        </p>
+
+        <p>
+            (1) Consider a plane and a straight line meeting it at any angle. Imagine any plane drawn at right angles to the straight line and meeting the first plane in another straight line which we will call <m>X</m>. If then the given straight line meets the plane at right angles to it in the point <m>S</m>, a conic can be described in that plane with <m>S</m> for focus and <m>X</m> for directrix; and, as the perpendicular on <m>X</m> from any point on the conic is in a constant ratio to the perpendicular from the same point on the original plane, all points on the conic have the property that their distances from <m>S</m> are in a given ratio to their distances from the given plane respectively. Similarly, by taking planes cutting the given straight line at right angles in any number of other points besides <m>S</m>, we see that <em>the locus of a point whose distance from a given straight line is in a given ratio to its distance from a given plane is a cone whose vertex is the point in which the given line meets the given plane, while the plane of symmetry passes through the given line and is at right angles to the given plane.</em> If the given ratio was such that the guiding conic was an ellipse, the circular sections of the surface
+            <!-- page lxv (PDF 69) -->
+            could, in that case at least, be found by the same method as that used by Archimedes (<xref ref="conoids-spheroids" text="custom">On Conoids and Spheroids</xref>, Prop. 8<!-- XREF: On conoids and spheroids, Prop. 8 (entry conoids-spheroids) -->) in the rather more general case where the perpendicular from the vertex of the cone on the plane of the given elliptic section does not necessarily pass through the focus.
+        </p>
+
+        <p>
+            (2) Another natural conjecture would be to suppose that, by means of the proposition given by Pappus, Euclid found <em>the locus of a point whose distance from a given point is in a given ratio to its distance from a fixed plane.</em> This would have given surfaces identical with the conoids and spheroids discussed by Archimedes excluding the spheroid generated by the revolution of an ellipse about the <em>minor</em> axis. We are thus brought to the same point as Chasles who conjectured that the <pubtitle>Surface-loci</pubtitle> of Euclid dealt with surfaces of revolution of the second degree and sections of the same<!-- Original: footnote * --><fn><pubtitle>Aperçu historique</pubtitle>, pp. 273, 4.</fn>. Recent writers have generally regarded this theory as improbable. Thus Heiberg says that the conoids and spheroids were without any doubt discovered by Archimedes himself; otherwise he would not have held it necessary to give exact definitions of them in his introductory letter to Dositheus; hence they could not have been the subject of Euclid's treatise<!-- Original: footnote † --><fn><pubtitle>Litterargeschichtliche Studien über Euklid</pubtitle>, p. 79.</fn>. I confess I think that the argument of Heiberg, so far from being conclusive against the probability of Chasles' conjecture, is not of any great weight. To suppose that Euclid found, by means of the theorem enunciated and proved by Pappus, the locus of a point whose distance from a given point is in a given ratio to its distance from a fixed plane does not oblige us to assume either that he gave a name to the loci or that he investigated them further than to show that sections through the perpendicular from the given point on the given plane were conics, while sections at right angles to the same perpendicular were circles; and of course these facts would readily suggest themselves. Seeing however that the object of Archimedes was to find the volumes of segments of each surface, it is not surprising that he should have preferred to give a definition of them which would indicate their form more directly than a description of them as loci would have done; and we have a parallel case in the distinction drawn between conics as such and conics regarded as loci, which is illustrated by the different titles of Euclid's <pubtitle>Conics</pubtitle> and the <pubtitle>Solid Loci</pubtitle> of Aristaeus, and also by the fact that Apollonius,
+            <!-- page lxvi (PDF 70) -->
+            though he speaks in his preface of some of the theorems in his <pubtitle>Conics</pubtitle> as useful for the synthesis of <sq>solid loci</sq> and goes on to mention the <sq>locus with respect to three or four lines,</sq> yet enunciates no proposition stating that the locus of such and such a point is a conic. There was a further special reason for defining the conoids and spheroids as surfaces described by the revolution of a conic about its axis, namely that this definition enabled Archimedes to include the spheroid which he calls <sq>flat</sq> (<foreign xml:lang="grc">ἐπιπλατὺ σφαιροειδές</foreign>), i.e. the spheroid described by the revolution of an ellipse about its <em>minor</em> axis, which is not one of the loci which the hypothesis assumes Euclid to have discovered. Archimedes' new definition had the incidental effect of making the nature of the sections through and perpendicular to the axis of revolution even more obvious than it would be from Euclid's supposed way of treating the surfaces; and this would account for Archimedes' omission to state that the two classes of sections had been known before, for there would have been no point in attributing to Euclid the proof of propositions which, with the new definition of the surfaces, became self-evident. The further definitions given by Archimedes may be explained on the same principle. Thus the <em>axis</em>, as defined by him, has special reference to his definition of the surfaces, since it means the <em>axis of revolution</em>, whereas the axis of a <em>conic</em> is for Archimedes a <em>diameter</em>. The <em>enveloping cone</em> of the hyperboloid, which is generated by the revolution of the asymptotes about the axis, and the centre regarded as the point of intersection of the asymptotes were useful to Archimedes' discussion of the surfaces, but need not have been brought into Euclid's description of the surfaces as loci. Similarly with the <em>axis</em> and <em>vertex</em> of a <em>segment</em> of each surface. And, generally, it seems to me that all the definitions given by Archimedes can be explained in like manner without prejudice to the supposed discovery of three of the surfaces by Euclid.
+        </p>
+
+        <p>
+            I think, then, that we may still regard it as possible that Euclid's <pubtitle>Surface-loci</pubtitle> was concerned, not only with cones, cylinders and (probably) spheres, but also (to a limited extent) with three other surfaces of revolution of the second degree, viz. the paraboloid, the hyperboloid and the prolate spheroid. Unfortunately however we are confined to the statement of possibilities; and certainty can hardly be attained unless as the result of the discovery of fresh documents.
+        </p>
+    </section>
+
+    <!-- Original: § 5 -->
+    <section xml:id="ch3-section-mean-proportionals">
+        <title>Two mean proportionals in continued proportion</title>
+
+        <!-- page lxvii (PDF 71) -->
+        <p>
+            Archimedes assumes the construction of two mean proportionals in two propositions (<xref ref="sphere-cylinder-2" text="custom">On the Sphere and Cylinder</xref> II. 1, 5<!-- XREF: On the sphere and cylinder, Book II, Props. 1 and 5 (entry sphere-cylinder-2) -->). Perhaps he was content to use the constructions given by Archytas, Menaechmus<!-- Original: footnote * --><fn>The constructions of Archytas and Menaechmus are given by Eutocius [<pubtitle>Archimedes</pubtitle>, Vol. III. pp. 92<mdash/>102]; or see <pubtitle>Apollonius of Perga</pubtitle>, pp. xix<mdash/>xxiii.</fn>, and Eudoxus. It is worth noting, however, that Archimedes does not introduce the two geometric means where they are merely convenient but not necessary; thus, when (<xref ref="sphere-cylinder-1" text="custom">On the Sphere and Cylinder</xref> I. 34<!-- XREF: On the sphere and cylinder, Book I, Prop. 34 (entry sphere-cylinder-1) -->) he has to substitute for a ratio <m>\left(\dfrac{\beta}{\gamma}\right)^{\frac{1}{3}}</m>, where <m>\beta \gt \gamma</m>, a ratio between lines, and it is sufficient for his purpose that the required ratio cannot be <em>greater</em> than <m>\left(\dfrac{\beta}{\gamma}\right)^{\frac{1}{3}}</m> but may be less, he takes two <em>arithmetic</em> means between <m>\beta</m>, <m>\gamma</m>, as <m>\delta</m>, <m>\epsilon</m>, and then assumes<!-- Original: footnote † --><fn>The proposition is proved by Eutocius; see the note to <xref ref="sphere-cylinder-1" text="custom">On the Sphere and Cylinder</xref> I. 34 (p. 42)<!-- XREF: page 42 (PDF 234), Eutocius' note to On the sphere and cylinder, Book I, Prop. 34 (entry sphere-cylinder-1) -->.</fn> as a known result that
+            <md>
+                <mrow>\frac{\beta^3}{\delta^3} \lt \frac{\beta}{\gamma}.</mrow>
+            </md>
+        </p>
+    </section>
 </chapter>
