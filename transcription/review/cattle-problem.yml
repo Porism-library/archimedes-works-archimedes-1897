@@ -1,0 +1,3 @@
+entry: cattle-problem
+decisions: []
+summary: "No findings to settle: the only reviewer (claude) reported none, and there were no codex or checks findings. Spot checks of PDF pages 511, 513 and 516 against the scan (equations (α)–(ι), system (A), the ξ² system) found no errors, so the transcription is unchanged."
