@@ -9,6 +9,7 @@
         <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
         <macros>
             \newcommand{\digitframe}[1]{\mathord{\langle}\overline{\underline{\,#1\,}}\mathord{\rangle}}
+            \newcommand{\myriad}[1]{\overset{\text{#1}}{\mathrm{M}}}
         </macros>
     </docinfo>
 

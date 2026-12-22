@@ -2,7 +2,1195 @@
 <!-- Original: IV. Arithmetic in Archimedes -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Arithmetic in Archimedes</title>
+
+    <introduction>
+    <!-- page lxviii (PDF 72) -->
     <p>
-        Not yet transcribed (printed pages lxviii-xcix).
+        Two of the treatises, the <xref ref="measurement-circle" text="custom"><em>Measurement of a circle</em></xref> and the <xref ref="sand-reckoner" text="custom"><em>Sand-reckoner</em></xref>, are mostly arithmetical in content. Of the <em>Sand-reckoner</em> nothing need be said here, because the system for expressing numbers of any magnitude which it unfolds and applies cannot be better described than in the book itself; in the <em>Measurement of a circle</em>, however, which involves a great deal of manipulation of numbers of considerable size though expressible by means of the ordinary Greek notation for numerals, Archimedes merely gives the results of the various arithmetical operations, multiplication, extraction of the square root, etc., without setting out any of the operations themselves. Various interesting questions are accordingly involved, and, for the convenience of the reader, I shall first give a short account of the Greek system of numerals and of the methods by which other Greek mathematicians usually performed the various operations included under the general term <foreign xml:lang="grc">λογιστική</foreign> (the art of <em>calculating</em>), in order to lead up to an explanation (1) of the way in which Archimedes worked out approximations to the square roots of large numbers, (2) of his method of arriving at the two approximate values of <m>\sqrt{3}</m> which he simply sets down without any hint as to how they were obtained<!-- Original: footnote * --><fn>In writing this chapter I have been under particular obligations to Hultsch's articles <pubtitle>Arithmetica</pubtitle> and <pubtitle>Archimedes</pubtitle> in Pauly-Wissowa's <pubtitle>Real-Encyclopädie</pubtitle>, II. 1, as well as to the same scholar's articles (1) <pubtitle>Die Näherungswerthe irrationaler Quadratwurzeln bei Archimedes</pubtitle> in the <pubtitle>Nachrichten von der kgl. Gesellschaft der Wissenschaften zu Göttingen</pubtitle> (1893), pp. 367 sqq., and (2) <pubtitle>Zur Kreismessung des Archimedes</pubtitle> in the <pubtitle>Zeitschrift für Math. u. Physik</pubtitle> (<pubtitle>Hist. litt. Abtheilung</pubtitle>) XXXIX. (1894), pp. 121 sqq. and 161 sqq. I have also made use, in the earlier part of the chapter, of Nesselmann's work <pubtitle>Die Algebra der Griechen</pubtitle> and the histories of Cantor and Gow.</fn>.
     </p>
+    </introduction>
+
+    <!-- Original: § 1 -->
+    <section xml:id="ch4-section-greek-numeral-system">
+        <title>Greek numeral system</title>
+
+        <!-- page lxix (PDF 73) -->
+        <p>
+            It is well known that the Greeks expressed all numbers from 1 to 999 by means of the letters of the alphabet reinforced by the addition of three other signs, according to the following scheme, in which however the accent on each letter might be replaced by a short horizontal stroke above it, as <m>\overline{\text{α}}</m>.
+            <md>
+                <mrow>\amp \text{αʹ, βʹ, γʹ, δʹ, εʹ, ϛʹ, ζʹ, ηʹ, θʹ} \amp \amp \text{are } 1, 2, 3, 4, 5, 6, 7, 8, 9 \text{ respectively.}</mrow>
+                <mrow>\amp \text{ιʹ, κʹ, λʹ, μʹ, νʹ, ξʹ, οʹ, πʹ, ϟʹ} \amp \amp \text{,,} \quad 10, 20, 30, \ldots\ldots 90 \qquad \text{,,}</mrow>
+                <mrow>\amp \text{ρʹ, σʹ, τʹ, υʹ, φʹ, χʹ, ψʹ, ωʹ, ϡʹ} \amp \amp \text{,,} \quad 100, 200, 300, \ldots\ldots 900 \qquad \text{,,}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Intermediate numbers were expressed by simple juxtaposition (representing in this case addition), the largest number being placed on the left, the next largest following it, and so on in order. Thus the number 153 would be expressed by <foreign xml:lang="grc">ρνγʹ</foreign> or <m>\overline{\text{ρνγ}}</m>. There was no sign for zero, and therefore 780 was <foreign xml:lang="grc">ψπʹ</foreign>, and 306 <foreign xml:lang="grc">τϛʹ</foreign> simply.
+        </p>
+
+        <p>
+            Thousands (<foreign xml:lang="grc">χιλιάδες</foreign>) were taken as units of a higher order, and 1,000, 2,000, ... up to 9,000 (spoken of as <foreign xml:lang="grc">χίλιοι, δισχίλιοι, κ.τ.λ.</foreign>) were represented by the same letters as the first nine natural numbers but with a small dash in front and below the line; thus e.g. <foreign xml:lang="grc">͵δʹ</foreign> was 4,000, and, on the same principle of juxtaposition as before, 1,823 was expressed by <foreign xml:lang="grc">͵αωκγʹ</foreign> or <foreign xml:lang="grc">͵αωκγ</foreign><!-- Misprint kept as printed: the page shows no stroke over this second form of 1,823, though the sense (accent "replaced by a short horizontal stroke above") calls for one. -->, 1,007 by <foreign xml:lang="grc">͵αζʹ</foreign>, and so on.
+        </p>
+
+        <p>
+            Above 9,999 came a <em>myriad</em> (<foreign xml:lang="grc">μυριάς</foreign>), and 10,000 and higher numbers were expressed by using the ordinary numerals with the substantive <foreign xml:lang="grc">μυριάδες</foreign> taken as a new denomination (though the words <foreign xml:lang="grc">μύριοι, δισμύριοι, τρισμύριοι, κ.τ.λ.</foreign> are also found, following the analogy of <foreign xml:lang="grc">χίλιοι, δισχίλιοι</foreign> and so on). Various abbreviations were used for the word <foreign xml:lang="grc">μυριάς</foreign>, the most common being M or M<foreign xml:lang="grc">υ</foreign>; and, where this was used, the number of myriads, or the multiple of 10,000, was generally written over the abbreviation, though sometimes before it and even after it. Thus 349,450 was <m>\myriad{λδ}\text{͵θυνʹ}</m><!-- Original: footnote * --><fn>Diophantus denoted myriads followed by thousands by the ordinary signs for numbers of units, only separating them by a dot from the thousands. Thus for 3,069,000 he writes <m>\overline{\text{τϛ}}\,.\,\text{͵θ}</m>, and <m>\overline{\text{λγ}}\,.\,\overline{\text{͵αψοϛ}}</m> for 331,776. Sometimes myriads were represented by the ordinary letters with two dots above, as <m>\ddot{\rho} = 100</m> myriads (1,000,000), and myriads of myriads with two pairs of dots, as <m>\ddot{\ddot{\iota}}</m> for 10 myriad-myriads (1,000,000,000).</fn>.
+        </p>
+
+        <p>
+            <em>Fractions</em> (<foreign xml:lang="grc">λεπτά</foreign>) were written in a variety of ways. The most usual was to express the denominator by the ordinary numeral with two accents affixed. When the numerator was unity, and it was therefore simply a question of a symbol for a single word such as
+            <!-- page lxx (PDF 74) -->
+            <foreign xml:lang="grc">τρίτον</foreign>, <m>\frac{1}{3}</m>, there was no need to express the numerator, and the symbol was <foreign xml:lang="grc">γ″</foreign>; similarly <m>\text{ϛ″} = \frac{1}{6}</m>, <m>\text{ιε″} = \frac{1}{15}</m>, and so on. When the numerator was not unity and a certain number of fourths, fifths, etc., had to be expressed, the ordinary numeral was used for the numerator; thus <m>\text{θʹ ια″} = \frac{9}{11}</m>, <m>\text{ιʹ οα″} = \frac{10}{71}</m>. In Heron's <pubtitle>Geometry</pubtitle> the denominator was written twice in the latter class of fractions; thus <m>\frac{2}{5}</m> (<foreign xml:lang="grc">δύο πέμπτα</foreign>) was <foreign xml:lang="grc">βʹε″ε″</foreign>, <m>\frac{23}{33}</m> (<foreign xml:lang="grc">λεπτὰ τριακοστότριτα κγʹ</foreign> or <foreign xml:lang="grc">εἰκοσιτρία τριακοστότριτα</foreign>) was <foreign xml:lang="grc">κγʹ λγ″ λγ″</foreign>. The sign for <m>\frac{1}{2}</m>, <foreign xml:lang="grc">ἥμισυ</foreign>, is in Archimedes, Diophantus and Eutocius <m>\llcorner''</m>, in Heron <m>\mathrm{C}</m> or a sign similar to a capital <m>\mathsf{S}</m><!-- Original: footnote * --><fn>Diophantus has a general method of expressing fractions which is the exact reverse of modern practice; the denominator is written <em>above</em> the numerator, thus <m>\overset{\text{γ}}{\overline{\text{ε}}} = 5/3</m>, <m>\overset{\text{κε}}{\overline{\text{κα}}} = 21/25</m>, and <m>\overset{\text{α . ωιϛ}}{\overline{\text{ρκζ . φξη}}} = 1{,}270{,}568/10{,}816</m>. Sometimes he writes down the numerator and then introduces the denominator with <foreign xml:lang="grc">ἐν μορίῳ</foreign> or <foreign xml:lang="grc">μορίου</foreign>, e.g. <m>\overline{\text{τϛ}}\,.\,\overline{\text{͵θ}}\ \text{μορ.}\ \overline{\text{λγ}}\,.\,\overline{\text{͵αψοϛ}} = 3{,}069{,}000/331{,}776</m>.</fn>.
+        </p>
+
+        <p>
+            A favourite way of expressing fractions with numerators greater than unity was to separate them into component fractions with numerator unity, when juxtaposition as usual meant addition. Thus <m>\frac{3}{4}</m> was written <m>\llcorner''\text{δ″} = \frac{1}{2} + \frac{1}{4}</m>; <m>\frac{15}{16}</m> was <m>\mathrm{C}\,\text{δ″η″ιϛ″} = \frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \frac{1}{16}</m>; Eutocius writes <m>\llcorner''\text{ξδ″}</m> or <m>\frac{1}{2} + \frac{1}{64}</m> for <m>\frac{33}{64}</m>, and so on. Sometimes the same fraction was separated into several different sums; thus in Heron (p. 119, ed. Hultsch) <m>\frac{163}{224}</m> is variously expressed as
+            <md>
+                <mrow>\amp \amp \amp (a)\quad \frac{1}{2} + \frac{1}{7} + \frac{1}{14} + \frac{1}{112} + \frac{1}{224},</mrow>
+                <mrow>\amp \amp \amp (b)\quad \frac{1}{2} + \frac{1}{8} + \frac{1}{16} + \frac{1}{32} + \frac{1}{112},</mrow>
+                <mrow>\amp \text{and} \amp \amp (c)\quad \frac{1}{2} + \frac{1}{6} + \frac{1}{21} + \frac{1}{112} + \frac{1}{224}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>Sexagesimal fractions.</em> This system has to be mentioned because the only instances of the working out of some arithmetical operations which have been handed down to us are calculations expressed in terms of such fractions; and moreover they are of special interest as having much in common with the modern system of <em>decimal</em> fractions, with the difference of course that the submultiple is 60 instead of 10. The scheme of sexagesimal fractions was used by the Greeks in astronomical calculations and appears fully developed in the <foreign xml:lang="grc">σύνταξις</foreign> of Ptolemy. The circumference of a circle, and along with it the four right angles subtended by it at the centre, are divided into 360 parts (<foreign xml:lang="grc">τμήματα</foreign> or <foreign xml:lang="grc">μοῖραι</foreign>) or as we should say <em>degrees</em>, each <foreign xml:lang="grc">μοῖρα</foreign> into 60 parts called (<em>first</em>) <em>sixtieths</em>, (<foreign xml:lang="grc">πρῶτα</foreign>) <foreign xml:lang="grc">ἑξηκοστά</foreign>, or <em>minutes</em> (<foreign xml:lang="grc">λεπτά</foreign>), each of these again into <foreign xml:lang="grc">δεύτερα ἑξηκοστά</foreign> (<em>seconds</em>), and so on. A similar division of the radius of the circle into 60
+            <!-- page lxxi (PDF 75) -->
+            parts (<foreign xml:lang="grc">τμήματα</foreign>) was also made, and these were each subdivided into sixtieths, and so on. Thus a convenient fractional system was available for general arithmetical calculations, expressed in units of any magnitude or character, so many of the fractions which we should represent by <m>\frac{1}{60}</m>, so many of those which we should write <m>\left(\frac{1}{60}\right)^2</m>, <m>\left(\frac{1}{60}\right)^3</m>, and so on to any extent. It is therefore not surprising that Ptolemy should say in one place <q>In general we shall use the method of numbers according to the sexagesimal manner because of the inconvenience of the [ordinary] fractions.</q> For it is clear that the successive submultiples by 60 formed a sort of frame with fixed compartments into which any fractions whatever could be located, and it is easy to see that e.g. in additions and subtractions the sexagesimal fractions were almost as easy to work with as decimals are now, 60 units of one denomination being equal to one unit of the next higher denomination, and <q>carrying</q> and <q>borrowing</q> being no less simple than it is when the number of units of one denomination necessary to make one of the next higher is 10 instead of 60. In expressing the units of the circumference, <em>degrees</em>, <foreign xml:lang="grc">μοῖραι</foreign> or the symbol <m>\mathring{\text{μ}}</m> was generally used along with the ordinary numeral which had a stroke above it; <em>minutes</em>, <em>seconds</em>, etc. were expressed by one, two, etc. accents affixed to the numerals. Thus <m>\mathring{\text{μ}}\,\overline{\text{β}} = 2^\circ</m>, <m>\text{μοιρῶν}\ \overline{\text{μζ}}\ \text{μβʹ}\ \text{μ″} = 47^\circ\,42'\,40''</m>. Also where there was <em>no</em> unit in any particular denomination <m>\mathrm{O}</m> was used, signifying <foreign xml:lang="grc">οὐδεμία μοῖρα</foreign>, <foreign xml:lang="grc">οὐδὲν ἑξηκοστόν</foreign> and the like; thus <m>\overline{\mathrm{O}}\ \text{αʹ}\ \text{β″}\ \mathrm{O}''' = 0^\circ\,1'\,2''\,0'''</m>. Similarly, for the units representing the divisions of the radius the word <foreign xml:lang="grc">τμήματα</foreign> or some equivalent was used, and the fractions were represented as before; thus <m>\text{τμημάτων}\ \overline{\text{ξζ}}\ \text{δʹ}\ \text{νε″} = 67 \text{ (units) } 4'\,55''</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="ch4-section-addition-subtraction">
+        <title>Addition and Subtraction</title>
+
+        <p>
+            There is no doubt that, in writing down numbers for these purposes, the several powers of 10 were kept separate in a manner corresponding practically to our system of numerals, and the hundreds, thousands, etc., were written in separate vertical rows. The following would therefore be a typical form of a sum in addition;
+            <md>
+                <mrow>\begin{array}{ccccl@{\ }r}
+                \amp \text{͵α} \amp \text{υ} \amp \text{κ} \amp \text{δʹ} = \amp 1424\\
+                \amp \amp \text{ρ} \amp \amp \text{γʹ} \amp 103\\
+                \myriad{α} \amp \text{͵β} \amp \text{σ} \amp \text{π} \amp \text{αʹ} \amp 12281\\
+                \myriad{γ} \amp \amp \amp \text{λʹ} \amp \amp 30030\\
+                \hline
+                \myriad{δ} \amp \text{͵γ} \amp \text{ω} \amp \text{λ} \amp \text{ηʹ} \amp 43838
+                \end{array}</mrow>
+            </md>
+            <!-- page lxxii (PDF 76) -->
+            and the mental part of the work would be the same for the Greek as for us.
+        </p>
+
+        <p>
+            Similarly a subtraction would be represented as follows:
+            <md>
+                <mrow>\begin{array}{ccccl@{\ }r}
+                \myriad{θ} \amp \text{͵γ} \amp \text{χ} \amp \text{λ} \amp \text{ϛʹ} = \amp 93636\\
+                \myriad{β} \amp \text{͵γ} \amp \text{υ} \amp \amp \text{θʹ} \amp 23409\\
+                \hline
+                \myriad{ζ} \amp \amp \text{σ} \amp \text{κ} \amp \text{ζʹ} \amp 70227
+                \end{array}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="ch4-section-multiplication">
+        <title>Multiplication</title>
+
+        <p>
+            A number of instances are given in Eutocius' commentary on the <xref ref="measurement-circle" text="custom"><em>Measurement of a circle</em></xref>, and the similarity to our procedure is just as marked as in the above cases of addition and subtraction. The multiplicand is written first, and below it the multiplier preceded by <foreign xml:lang="grc">ἐπί</foreign> (= <q>into</q>). Then the highest power of 10 in the multiplier is taken and multiplied into the terms containing the separate multiples of the successive powers of 10, beginning with the highest and descending to the lowest; after which the next highest power of 10 in the multiplier is multiplied into the various denominations in the multiplicand in the same order. The same procedure is followed where either or both of the numbers to be multiplied contain fractions. Two instances from Eutocius are appended from which the whole procedure will be understood.
+            <md>
+                <mrow>\begin{array}{lr@{\qquad}rr}
+                (1) \amp \text{ψπʹ} \amp 780 \amp \\
+                \amp \text{ἐπὶ ψπʹ} \amp \times\, 780 \amp \\
+                \hline
+                \amp \myriad{μθ}\myriad{ε}\text{͵ϛʹ} \amp 490000 \amp 56000\\
+                \amp \myriad{ε}\text{͵ϛ͵ϛυʹ} \amp 56000 \amp 6400\\
+                \hline
+                \amp \text{ὁμοῦ}\ \myriad{ξ}\text{͵ηυʹ} \amp \textit{sum}\ \ 608400 \amp
+                \end{array}</mrow>
+            </md>
+            <md>
+                <mrow>\begin{array}{ll@{\qquad}rrrrr}
+                (2) \amp \amp \amp \amp \amp \amp \\
+                \amp \text{͵γιγʹ}\ \llcorner''\text{δ″} \amp 3013\frac{1}{2}\,\frac{1}{4} \amp [= 3013\frac{3}{4}] \amp \amp \amp \\
+                \amp \text{ἐπὶ ͵γιγʹ}\ \llcorner''\text{δ″} \amp \times\, 3013\frac{1}{2}\,\frac{1}{4} \amp \amp \amp \amp \\
+                \hline
+                \amp \myriad{ϡ}\myriad{γ}\text{͵θ͵αφψνʹ} \amp 9{,}000{,}000 \amp 30{,}000 \amp 9{,}000 \amp 1500 \amp 750\\
+                \amp \myriad{γ}\text{ρλεʹβʹ}\ \llcorner'' \amp 30{,}000 \amp 100 \amp 30 \amp 5 \amp 2\frac{1}{2}\\
+                \amp \text{͵θλθʹαʹ}\ \llcorner''\ \llcorner''\text{δ″} \amp 9{,}000 \amp 30 \amp 9 \amp 1\frac{1}{2} \amp \frac{1}{2} + \frac{1}{4}\\
+                \amp \text{͵αφʹεʹαʹ}\ \llcorner''\text{δ″η″} \amp 1{,}500 \amp 5 \amp 1\frac{1}{2} \amp \frac{1}{4} \amp \frac{1}{8}\\
+                \amp \text{ψνʹβʹ}\ \llcorner''\ \llcorner''\text{δ″η″ιϛ″} \amp 750 \amp 2\frac{1}{2} \amp \frac{1}{2} + \frac{1}{4} \amp \frac{1}{8} \amp \frac{1}{16}\\
+                \hline
+                \end{array}</mrow>
+                <mrow>[\text{ὁμοῦ}]\ \myriad{ϡη}\text{͵βχπθʹ ιϛ″}\qquad [9{,}041{,}250 + 30{,}137\tfrac{1}{2} + 9{,}041\tfrac{1}{4} + 1506 + \tfrac{1}{2} + \tfrac{1}{4} + \tfrac{1}{8}</mrow>
+                <mrow>+ 753 + \tfrac{1}{4} + \tfrac{1}{8} + \tfrac{1}{16}]</mrow>
+                <mrow>= 9{,}082{,}689\tfrac{1}{16}.</mrow>
+            </md>
+        </p>
+
+        <!-- page lxxiii (PDF 77) -->
+        <p>
+            One instance of a similar multiplication of numbers involving fractions may be given from Heron (pp. 80, 81). It is only one of many, and, for brevity, the Greek notation will be omitted. Heron has to find the product of <m>4\frac{33}{64}</m> and <m>7\frac{62}{64}</m>, and proceeds as follows:
+            <md>
+                <mrow>4 \,.\, 7 = 28,</mrow>
+                <mrow>4 \cdot \frac{62}{64} = \frac{248}{64},</mrow>
+                <mrow>\frac{33}{64} \cdot 7 = \frac{231}{64},</mrow>
+                <mrow>\frac{33}{64} \cdot \frac{62}{64} = \frac{2046}{64} \cdot \frac{1}{64} = \frac{31}{64} + \frac{62}{64} \cdot \frac{1}{64}.</mrow>
+            </md>
+            The result is accordingly
+            <md>
+                <mrow>28 + \frac{510}{64} + \frac{62}{64} \cdot \frac{1}{64} \amp = 28 + 7 + \frac{62}{64} + \frac{62}{64} \cdot \frac{1}{64}</mrow>
+                <mrow>\amp = 35 + \frac{62}{64} + \frac{62}{64} \cdot \frac{1}{64}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The multiplication of <m>37^\circ\,4'\,55''</m> (in the sexagesimal system) by itself is performed by Theon of Alexandria in his commentary on Ptolemy's <foreign xml:lang="grc">σύνταξις</foreign> in an exactly similar manner.
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="ch4-section-division">
+        <title>Division</title>
+
+        <p>
+            The operation of dividing by a number of one digit only was easy for the Greeks as for us, and what we call <q>long division</q> was with them performed, <em>mutatis mutandis</em>, in the same way as now with the help of multiplication and subtraction. Suppose, for instance, that the operation in the first case of multiplication given above had to be reversed and that <m>\myriad{ξ}\text{͵ηυʹ}</m> (608,400) had to be divided by <foreign xml:lang="grc">ψπʹ</foreign> (780). The terms involving the different powers of 10 would be mentally kept separate as in addition and subtraction, and the first question would be, how many times will 7 hundreds go into 60 myriads, due allowance being made for the fact that the 7 hundreds have 80 behind them and that 780 is not far short of 8 hundreds? The answer is 7 hundreds or <foreign xml:lang="grc">ψʹ</foreign>, and this multiplied by the divisor <foreign xml:lang="grc">ψπʹ</foreign> (780) would give <m>\myriad{νδ}\text{͵ϛʹ}</m> (546,000) which, subtracted from <m>\myriad{ξ}\text{͵ηυʹ}</m> (608,400), leaves the remainder <m>\myriad{ϛ}\text{͵βυʹ}</m> (62,400). This remainder has then to be divided by 780 or a number approaching 8 hundreds, and 8 tens or <foreign xml:lang="grc">πʹ</foreign> would have to be tried. In the particular case the result would then be complete, the quotient being <foreign xml:lang="grc">ψπʹ</foreign> (780), and there being no remainder, since <foreign xml:lang="grc">πʹ</foreign> (80) multiplied by <foreign xml:lang="grc">ψπʹ</foreign> (780) gives the exact figure <m>\myriad{ϛ}\text{͵βυʹ}</m> (62,400).
+        </p>
+
+        <!-- page lxxiv (PDF 78) -->
+        <p>
+            An actual case of long division where the dividend and divisor contain sexagesimal fractions is described by Theon. The problem is to divide <m>1515\ 20'\ 15''</m> by <m>25\ 12'\ 10''</m>, and Theon's account of the process comes to this.
+            <!-- The original sets short vertical rules beside each term of the quotient, and a rule under each subtrahend; the rules are written as underlines. -->
+            <md>
+                <mrow>\begin{array}{lrrrrll}
+                \text{Divisor} \amp \amp \amp \text{Dividend} \amp \amp \amp \text{Quotient}\\
+                \underline{25\ 12'\ 10''} \amp \amp 1515 \amp 20' \amp 15'' \amp \amp \text{First term } 60\\
+                \amp 25 \,.\, 60 = \amp \underline{1500} \amp \amp \amp \amp \\
+                \amp \text{Remainder} \amp 15 = \amp \underline{900'} \amp \amp \amp \\
+                \amp \text{Sum} \amp \amp 920' \amp \amp \amp \\
+                \amp 12' \,.\, 60 = \amp \amp \underline{720'} \amp \amp \amp \\
+                \amp \text{Remainder} \amp \amp 200' \amp \amp \amp \\
+                \amp 10'' \,.\, 60 = \amp \amp \underline{10'} \amp \amp \amp \\
+                \amp \text{Remainder} \amp \amp 190' \amp \amp \amp \text{Second term } 7'\\
+                \amp 25 \,.\, 7' = \amp \amp \underline{175'} \amp \amp \amp \\
+                \amp \amp \amp 15' = \amp \underline{900''} \amp \amp \\
+                \amp \text{Sum} \amp \amp \amp 915'' \amp \amp \\
+                \amp 12' \,.\, 7' \amp \amp \amp \underline{84''} \amp \amp \\
+                \amp \text{Remainder} \amp \amp \amp 831'' \amp \amp \\
+                \amp 10'' \,.\, 7' \amp \amp \amp \underline{1''\,10'''} \amp \amp \\
+                \amp \text{Remainder} \amp \amp \amp 829''\,50''' \amp \amp \text{Third term } 33''\\
+                \amp 25 \,.\, 33'' \amp \amp \amp \underline{825''} \amp \amp \\
+                \amp \text{Remainder} \amp \amp \amp 4''\,50''' = \amp 290''' \amp \\
+                \amp 12' \,.\, 33'' \amp \amp \amp \amp \underline{396'''} \amp \\
+                \amp \amp \amp \amp \text{(too great by)} \amp 106''' \amp
+                \end{array}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus the quotient is something less than <m>60\ 7'\ 33''</m>. It will be observed that the difference between this operation of Theon's and that followed in dividing <m>\myriad{ξ}\text{͵ηυʹ}</m> (608,400) by <foreign xml:lang="grc">ψπʹ</foreign> (780) as above is that Theon makes <em>three</em> subtractions for one term of the quotient, whereas the remainder was arrived at in the other case after <em>one</em> subtraction. The result is that, though Theon's method is quite clear, it is longer, and moreover makes it less easy to foresee what will be the proper figure to try in the quotient, so that more time would be apt to be lost in making unsuccessful trials.
+        </p>
+    </section>
+
+    <!-- Original: § 5 -->
+    <section xml:id="ch4-section-square-root">
+        <title>Extraction of the square root</title>
+
+        <p>
+            We are now in a position to see how the operation of extracting the square root would be likely to be attacked. First, as in the case of division, the given whole number whose square root is required would be separated, so to speak, into compartments each containing
+            <!-- page lxxv (PDF 79) -->
+            such and such a number of units and of the separate powers of 10. Thus there would be so many units, so many tens, so many hundreds, etc., and it would have to be borne in mind that the squares of numbers from 1 to 9 would lie between 1 and 99, the squares of numbers from 10 to 90 between 100 and 9900, and so on. Then the first term of the square root would be some number of tens or hundreds or thousands, and so on, and would have to be found in much the same way as the first term of a quotient in a <q>long division,</q> by trial if necessary. If <m>A</m> is the number whose square root is required, while <m>a</m> represents the first term or denomination of the square root and <m>x</m> the next term or denomination still to be found, it would be necessary to use the identity <m>(a + x)^2 = a^2 + 2ax + x^2</m> and to find <m>x</m> so that <m>2ax + x^2</m> might be somewhat less than the remainder <m>A - a^2</m>. Thus by trial the highest possible value of <m>x</m> satisfying the condition would be easily found. If that value were <m>b</m>, the further quantity <m>2ab + b^2</m> would have to be subtracted from the first remainder <m>A - a^2</m>, and from the second remainder thus left a third term or denomination of the square root would have to be derived, and so on. That this was the actual procedure adopted is clear from a simple case given by Theon in his commentary on the <foreign xml:lang="grc">σύνταξις</foreign>. Here the square root of 144 is in question, and it is obtained by means of Eucl. II. 4. The highest possible denomination (i.e. power of 10) in the square root is 10; <m>10^2</m> subtracted from 144 leaves 44, and this must contain not only twice the product of 10 and the next term of the square root but also the square of that next term itself. Now, since <m>2 \,.\, 10</m> itself produces 20, the division of 44 by 20 suggests 2 as the next term of the square root; and this turns out to be the exact figure required, since
+            <md>
+                <mrow>2 \,.\, 20 + 2^2 = 44.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The same procedure is illustrated by Theon's explanation of Ptolemy's method of extracting square roots according to the sexagesimal system of fractions. The problem is to find approximately the square root of 4500 <foreign xml:lang="grc">μοῖραι</foreign> or degrees, and a geometrical figure is used which makes clear the essentially Euclidean basis of the whole method. Nesselmann gives a complete reproduction of the passage of Theon, but the following purely arithmetical representation of its purport will probably be found clearer, when looked at side by side with the figure.
+        </p>
+
+        <p>
+            Ptolemy has first found the integral part of <m>\sqrt{4500}</m> to be 67.
+            <!-- page lxxvi (PDF 80) -->
+            Now <m>67^2 = 4489</m>, so that the remainder is 11. Suppose now that the rest of the square root is expressed by means of the usual sexagesimal fractions, and that we may therefore put
+            <md>
+                <mrow>\sqrt{4500} = \sqrt{67^2 + 11} = 67 + \frac{x}{60} + \frac{y}{60^2},</mrow>
+            </md>
+            where <m>x</m>, <m>y</m> are yet to be found. Thus <m>x</m> must be such that <m>\dfrac{2 \,.\, 67x}{60}</m> is somewhat less than 11, or <m>x</m> must be somewhat less than <m>\dfrac{11 \,.\, 60}{2 \,.\, 67}</m> or <m>\dfrac{330}{67}</m>, which is at the same time greater than 4. On trial, it turns out that 4 will satisfy the conditions of the problem, namely that <m>\left(67 + \dfrac{4}{60}\right)^2</m> must be less than 4500, so that a remainder will be left by means of which <m>y</m> may be found.
+        </p>
+
+        <!-- The figure stands here in the original, unnumbered and without a caption. -->
+        <figure xml:id="ch4-figure-1">
+            <caption/>
+            <image source="ch4-figure-1" width="50%">
+                <description><p>A square <m>\alpha\beta\gamma\delta</m> divided into gnomons. The square in the upper left corner, on <m>\alpha\eta</m>, is marked <m>67^0</m> along its top and 4489 inside. Beside it and below it are rectangles marked <m>4'</m> along the outer edge and <m>268'</m> inside, with the small square at <m>\zeta</m> marked <m>16''</m>. Outside these are strips along the right side and the bottom, marked <m>55''</m> along the outer edge and <m>3688''\ 40'''</m> inside, with the points <m>\kappa</m>, <m>\lambda</m>, <m>\theta</m>, <m>\epsilon</m> at their corners.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Now <m>11 - \dfrac{2 \,.\, 67 \,.\, 4}{60} - \left(\dfrac{4}{60}\right)^2</m> is the remainder, and this is equal to
+            <md>
+                <mrow>\frac{11 \,.\, 60^2 - 2 \,.\, 67 \,.\, 4 \,.\, 60 - 16}{60^2} = \frac{7424}{60^2}.</mrow>
+            </md>
+            Thus we must suppose that <m>2\left(67 + \dfrac{4}{60}\right)\dfrac{y}{60^2}</m> approximates to <m>\dfrac{7424}{60^2}</m>, or that <m>8048y</m> is approximately equal to <m>7424 \,.\, 60</m>.
+            <!-- page lxxvii (PDF 81) -->
+            Therefore <m>y</m> is approximately equal to 55. We have then to subtract
+            <md>
+                <mrow>2\left(67 + \frac{4}{60}\right)\frac{55}{60^2} + \left(\frac{55}{60^2}\right)^2, \text{ or } \frac{442640}{60^3} + \frac{3025}{60^4},</mrow>
+            </md>
+            from the remainder <m>\dfrac{7424}{60^2}</m> above found.
+        </p>
+
+        <p>
+            The subtraction of <m>\dfrac{442640}{60^3}</m> from <m>\dfrac{7424}{60^2}</m> gives <m>\dfrac{2800}{60^3}</m>, or <m>\dfrac{46}{60^2} + \dfrac{40}{60^3}</m>; but Theon does not go further and subtract the remaining <m>\dfrac{3025}{60^4}</m>, instead of which he merely remarks that the square of <m>\dfrac{55}{60^2}</m> approximates to <m>\dfrac{46}{60^2} + \dfrac{40}{60^3}</m>. As a matter of fact, if we deduct the <m>\dfrac{3025}{60^4}</m> from <m>\dfrac{2800}{60^3}</m>, so as to obtain the correct remainder, it is found to be <m>\dfrac{164975}{60^4}</m>.
+        </p>
+
+        <p>
+            To show the power of this method of extracting square roots by means of sexagesimal fractions, it is only necessary to mention that Ptolemy gives <m>\dfrac{103}{60} + \dfrac{55}{60^2} + \dfrac{23}{60^3}</m> as an approximation to <m>\sqrt{3}</m>, which approximation is equivalent to 1·7320509 in the ordinary decimal notation and is therefore correct to 6 places.
+        </p>
+
+        <p>
+            But it is now time to pass to the question how Archimedes obtained the two approximations to the value of <m>\sqrt{3}</m> which he assumes in the <xref ref="measurement-circle" text="custom"><em>Measurement of a circle</em></xref>. In dealing with this subject I shall follow the historical method of explanation adopted by Hultsch, in preference to any of the mostly <em>a priori</em> theories which the ingenuity of a multitude of writers has devised at different times.
+        </p>
+    </section>
+
+    <!-- Original: § 6 -->
+    <section xml:id="ch4-section-early-surds">
+        <title>Early investigations of surds or incommensurables</title>
+
+        <p xml:id="ch4-p-plato-diagonal">
+            From a passage in Proclus' commentary on Eucl. I.<!-- Original: footnote * --><fn>p. 65 (ed. Friedlein).</fn> we learn that it was Pythagoras who discovered the <em>theory of irrationals</em> (<foreign xml:lang="grc">ἡ τῶν ἀλόγων πραγματεία</foreign>). Further Plato says (<pubtitle>Theaetetus</pubtitle> 147 D), <q>On square roots this Theodorus [of Cyrene] wrote a work in
+            <!-- page lxxviii (PDF 82) -->
+            which he proved to us, with reference to those of 3 or 5 [square] feet that they are incommensurable in length with the side of one square foot, and proceeded similarly to select, one by one, each [of the other incommensurable roots] as far as the root of 17 square feet, beyond which for some reason he did not go.</q> The reason why <m>\sqrt{2}</m> is not mentioned as an incommensurable square root must be, as Cantor says, that it was before known to be such. We may therefore conclude that it was the square root of 2 which was geometrically constructed by Pythagoras and proved to be incommensurable with the side of a square in which it represented the diagonal. A clue to the method by which Pythagoras investigated the value of <m>\sqrt{2}</m> is found by Cantor and Hultsch in the famous passage of Plato (<pubtitle>Rep.</pubtitle> VIII. 546 B, C) about the <sq>geometrical</sq> or <sq>nuptial</sq> number. Thus, when Plato contrasts the <foreign xml:lang="grc">ῥητὴ</foreign> and <foreign xml:lang="grc">ἄρρητος διάμετρος τῆς πεμπάδος</foreign>, he is referring to the diagonal of a square whose side contains five units of length; the <foreign xml:lang="grc">ἄρρητος διάμετρος</foreign>, or the irrational diagonal, is then <m>\sqrt{50}</m> itself, and the nearest rational number is <m>\sqrt{50 - 1}</m>, which is the <foreign xml:lang="grc">ῥητὴ διάμετρος</foreign>. We have herein the explanation of the way in which Pythagoras must have made the first and most readily comprehensible approximation to <m>\sqrt{2}</m>; he must have taken, instead of 2, an improper fraction equal to it but such that the denominator was a square in any case, while the numerator was as near as possible to a complete square. Thus Pythagoras chose <m>\dfrac{50}{25}</m>, and the first approximation to <m>\sqrt{2}</m> was accordingly <m>\dfrac{7}{5}</m>, it being moreover obvious that <m>\sqrt{2} > \dfrac{7}{5}</m>. Again, Pythagoras cannot have been unaware of the truth of the proposition, proved in Eucl. II. 4, that <m>(a + b)^2 = a^2 + 2ab + b^2</m>, where <m>a</m>, <m>b</m> are any two straight lines, for this proposition depends solely upon propositions in Book I. which precede the Pythagorean proposition I. 47 and which, as the basis of I. 47, must necessarily have been in substance known to its author. A slightly different geometrical proof would give the formula <m>(a - b)^2 = a^2 - 2ab + b^2</m>, which must have been equally well known to Pythagoras. It could not therefore have escaped the discoverer of the first approximation <m>\sqrt{50 - 1}</m><!-- The radical is printed short here, over 50 only; the vinculum is supplied over 50 - 1, as printed in the same expression above and as the sense (the rational diagonal 7) requires. --> for <m>\sqrt{50}</m> that the use of the formula with the <em>positive</em> sign would give a much nearer approximation, viz. <m>7 + \dfrac{1}{14}</m>, which is only
+            <!-- page lxxix (PDF 83) -->
+            greater than <m>\sqrt{50}</m> to the extent of <m>\left(\dfrac{1}{14}\right)^2</m>. Thus we may properly assign to Pythagoras the discovery of the fact represented by
+            <md>
+                <mrow>7\,\frac{1}{14} > \sqrt{50} > 7.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The consequential result that <m>\sqrt{2} > \dfrac{1}{5}\sqrt{50 - 1}</m> is used by Aristarchus of Samos in the 7th proposition of his work <pubtitle>On the size and distances of the sun and moon</pubtitle><!-- Original: footnote * --><fn>Part of the proof of this proposition was a sort of foretaste of the first part of Prop. 3 of Archimedes' <xref ref="measurement-circle" text="custom"><pubtitle>Measurement of a circle</pubtitle></xref><!-- XREF: Measurement of a circle, Prop. 3 (entry measurement-circle) -->, and the substance of it is accordingly appended as reproduced by Hultsch. <!-- new paragraph in the original --> <m>ABEK</m> is a square, <m>KB</m> a diagonal, <m>\angle HBE = \frac{1}{2} \angle KBE</m>, <m>\angle FBE = 3^\circ</m>, and <m>AC</m> is perpendicular to <m>BF</m> so that the triangles <m>ACB</m>, <m>BEF</m> are similar. <!-- new paragraph in the original --> Aristarchus seeks to prove that <m>AB : BC > 18 : 1.</m><!-- display in the original --> If <m>R</m> denote a right angle, the angles <m>KBE</m>, <m>HBE</m>, <m>FBE</m> are respectively <m>\frac{30}{60}R</m>, <m>\frac{15}{60}R</m>, <m>\frac{2}{60}R</m>. <!-- new paragraph in the original --> Then <m>HE : FE > \angle HBE : \angle FBE.</m><!-- display in the original (set on the line "Then") --> <!-- new paragraph in the original --> [This is assumed as a known lemma by Aristarchus as well as Archimedes.] <!-- new paragraph in the original --> Therefore <m>HE : FE > 15 : 2 \qquad (\alpha).</m><!-- display in the original, label (α) after a dotted leader --> Now, by construction, <m>BK^2 = 2BE^2.</m><!-- display in the original --> Also [Eucl. VI. 3] <m>BK : BE = KH : HE;</m><!-- display in the original --> whence <m>KH = \sqrt{2}\,HE.</m><!-- display in the original --> And, since <m>\displaystyle\sqrt{2} > \sqrt{\frac{50 - 1}{25}},</m><!-- display in the original --> <m>KH : HE > 7 : 5,</m><!-- display in the original --> so that <m>KE : EH > 12 : 5 \qquad (\beta).</m><!-- display in the original, label (β) after a dotted leader --> <!-- new paragraph in the original --> From (<m>\alpha</m>) and (<m>\beta</m>), <em>ex aequali</em>, <m>KE : FE > 18 : 1.</m><!-- display in the original --> <!-- new paragraph in the original --> Therefore, since <m>BF > BE</m> (or <m>KE</m>),<!-- display in the original --> <m>BF : FE > 18 : 1,</m><!-- display in the original --> so that, by similar triangles, <m>AB : BC > 18 : 1.</m><!-- display in the original --> <!-- The figure is printed beside the first paragraphs of this footnote; PreTeXt allows no figure in a footnote, so it follows the paragraph in the text. --></fn>.
+        </p>
+
+        <!-- The figure of the footnote on PDF 83 (p. lxxix), printed in the footnote beside its first paragraphs, unnumbered and without a caption. -->
+        <figure xml:id="ch4-figure-2">
+            <caption/>
+            <image source="ch4-figure-2" width="35%">
+                <description><p>The square <m>ABEK</m> with its diagonal <m>BK</m> and a quadrant of a circle with centre <m>B</m> through <m>A</m> and <m>E</m>. Lines from <m>B</m> meet the side <m>KE</m> at <m>H</m> and <m>F</m>; <m>BF</m> cuts the quadrant at <m>D</m>, and <m>AC</m> is the perpendicular from <m>A</m> to <m>BF</m>.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            With reference to the investigations of the values of <m>\sqrt{3}</m>, <m>\sqrt{5}</m>, <m>\sqrt{6}, \ldots\ldots \sqrt{17}</m> by Theodorus, it is pretty certain that <m>\sqrt{3}</m> was geometrically represented by him, in the same way as it appears
+            <!-- page lxxx (PDF 84) -->
+            afterwards in Archimedes, as the perpendicular from an angular point of an equilateral triangle on the opposite side. It would thus be readily comparable with the side of the <q>1 square foot</q> mentioned by Plato. The fact also that it is the side of three square <em>feet</em> (<foreign xml:lang="grc">τρίπους δύναμις</foreign>) which was proved to be incommensurable suggests that there was some special reason in Theodorus' proof for specifying <em>feet</em>, instead of units of length simply; and the explanation is probably that Theodorus subdivided the sides of his triangles in the same way as the Greek foot was divided into halves, fourths, eighths and sixteenths. Presumably therefore, exactly as Pythagoras had approximated to <m>\sqrt{2}</m> by putting <m>\dfrac{50}{25}</m> for 2, Theodorus started from the identity <m>3 = \dfrac{48}{16}</m>. It would then be clear that
+            <md>
+                <mrow>\sqrt{3} \lt \sqrt{\frac{48 + 1}{16}}, \text{ i.e. } \frac{7}{4}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            To investigate <m>\sqrt{48}</m> further, Theodorus would put it in the form <m>\sqrt{49 - 1}</m><!-- The radical is printed short here, over 49 only; the vinculum is supplied over 49 - 1, as in the display below. -->, as Pythagoras put <m>\sqrt{50}</m> into the form <m>\sqrt{49 + 1}</m>, and the result would be
+            <md>
+                <mrow>\sqrt{48}\,\left(= \sqrt{49 - 1}\right) \lt 7 - \frac{1}{14}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We know of no further investigations into incommensurable square roots until we come to Archimedes.
+        </p>
+    </section>
+
+    <!-- Original: § 7 -->
+    <section xml:id="ch4-section-archimedes-root-3">
+        <title>Archimedes' approximations to <m>\sqrt{3}</m></title>
+
+        <p>
+            Seeing that Aristarchus of Samos was still content to use the first and very rough approximation to <m>\sqrt{2}</m> discovered by Pythagoras, it is all the more astounding that Aristarchus' younger contemporary Archimedes should all at once, without a word of explanation, give out that
+            <md>
+                <mrow>\frac{1351}{780} > \sqrt{3} > \frac{265}{153},</mrow>
+            </md>
+            as he does in the <xref ref="measurement-circle" text="custom"><em>Measurement of a circle</em></xref>.
+        </p>
+
+        <p>
+            In order to lead up to the explanation of the probable steps by which Archimedes obtained these approximations, Hultsch adopts the same method of <em>analysis</em> as was used by the Greek geometers in solving problems, the method, that is, of supposing the problem solved and following out the necessary consequences. To compare
+            <!-- page lxxxi (PDF 85) -->
+            the two fractions <m>\dfrac{265}{153}</m> and <m>\dfrac{1351}{780}</m>, we first divide both denominators into their smallest factors, and we obtain
+            <md>
+                <mrow>780 \amp = 2 \,.\, 2 \,.\, 3 \,.\, 5 \,.\, 13,</mrow>
+                <mrow>153 \amp = 3 \,.\, 3 \,.\, 17.</mrow>
+            </md>
+            We observe also that <m>2 \,.\, 2 \,.\, 13 = 52</m>, while <m>3 \,.\, 17 = 51</m>, and we may therefore show the relations between the numbers thus,
+            <md>
+                <mrow>780 \amp = 3 \,.\, 5 \,.\, 52,</mrow>
+                <mrow>153 \amp = 3 \,.\, 51.</mrow>
+            </md>
+            For convenience of comparison we multiply the numerator and denominator of <m>\dfrac{265}{153}</m> by 5; the two original fractions are then
+            <md>
+                <mrow>\frac{1351}{15 \,.\, 52} \text{ and } \frac{1325}{15 \,.\, 51},</mrow>
+            </md>
+            so that we can put Archimedes' assumption in the form
+            <md>
+                <mrow>\frac{1351}{52} > 15\sqrt{3} > \frac{1325}{51},</mrow>
+            </md>
+            and this is seen to be equivalent to
+            <md>
+                <mrow>26 - \frac{1}{52} > 15\sqrt{3} > 26 - \frac{1}{51}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now <m>26 - \dfrac{1}{52} = \sqrt{26^2 - 1 + \left(\dfrac{1}{52}\right)^2}</m>, and the latter expression is an approximation to <m>\sqrt{26^2 - 1}</m>.
+        </p>
+
+        <p>
+            We have then
+            <md>
+                <mrow>26 - \frac{1}{52} > \sqrt{26^2 - 1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            As <m>26 - \dfrac{1}{52}</m> was compared with <m>15\sqrt{3}</m>, and we want an approximation to <m>\sqrt{3}</m> itself, we divide by 15 and so obtain
+            <md>
+                <mrow>\frac{1}{15}\left(26 - \frac{1}{52}\right) > \frac{1}{15}\sqrt{26^2 - 1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But <m>\dfrac{1}{15}\sqrt{26^2 - 1} = \sqrt{\dfrac{676 - 1}{225}} = \sqrt{\dfrac{675}{225}} = \sqrt{3}</m>, and it follows that
+            <md>
+                <mrow>\frac{1}{15}\left(26 - \frac{1}{52}\right) > \sqrt{3}.</mrow>
+            </md>
+            The lower limit for <m>\sqrt{3}</m> was given by
+            <md>
+                <mrow>\sqrt{3} > \frac{1}{15}\left(26 - \frac{1}{51}\right),</mrow>
+            </md>
+            <!-- page lxxxii (PDF 86) -->
+            and a glance at this suggests that it may have been arrived at by simply substituting <m>(52 - 1)</m> for 52.
+        </p>
+
+        <p>
+            Now as a matter of fact the following proposition is true.
+        </p>
+
+        <!-- Original: an unheaded proposition, set in italics in the running text -->
+        <theorem xml:id="ch4-theorem-hultsch">
+            <statement>
+                <p>
+                    If <m>a^2 \pm b</m> is a whole number which is not a square, while <m>a^2</m> is the nearest square number (above or below the first number, as the case may be), then
+                    <md>
+                        <mrow>a \pm \frac{b}{2a} > \sqrt{a^2 \pm b} > a \pm \frac{b}{2a \pm 1}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Hultsch proves this pair of inequalities in a series of propositions formulated after the Greek manner, and there can be little doubt that Archimedes had discovered and proved the same results in substance, if not in the same form. The following circumstances confirm the probability of this assumption.
+        </p>
+
+        <p>
+            (1) Certain approximations given by Heron show that he knew and frequently used the formula
+            <md>
+                <mrow>\sqrt{a^2 \pm b} \backsim a \pm \frac{b}{2a},</mrow>
+            </md>
+            (where the sign <m>\backsim</m> denotes <q>is approximately equal to</q>).
+        </p>
+
+        <p>
+            Thus he gives
+            <md>
+                <mrow>\sqrt{50} \amp \backsim 7 + \frac{1}{14},</mrow>
+                <mrow>\sqrt{63} \amp \backsim 8 - \frac{1}{16},</mrow>
+                <mrow>\sqrt{75} \amp \backsim 8 + \frac{11}{16}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            (2) The formula <m>\sqrt{a^2 + b} \backsim a + \dfrac{b}{2a + 1}</m> is used by the Arabian Alkarkhī (11th century) who drew from Greek sources (Cantor, p. 719 sq.).
+        </p>
+
+        <p>
+            It can therefore hardly be accidental that the formula
+            <md>
+                <mrow>a \pm \frac{b}{2a} > \sqrt{a^2 \pm b} > a \pm \frac{b}{2a \pm 1}</mrow>
+            </md>
+            gives us what we want in order to obtain the two Archimedean approximations to <m>\sqrt{3}</m>, and that in direct connexion with one another<!-- Original: footnote * --><fn>Most of the <em>a priori</em> theories as to the origin of the approximations are open to the serious objection that, as a rule, they give series of approximate values in which the two now in question do not follow consecutively, but are separated by others which do not appear in Archimedes. Hultsch's explanation is much preferable as being free from this objection. But it is fair to say that the actual formula used by Hultsch appears in Hunrath's solution of the puzzle <!-- page lxxxiii (PDF 87): the footnote continues --> (<pubtitle>Die Berechnung irrationaler Quadratwurzeln vor der Herrschaft der Decimalbrüche</pubtitle>, Kiel, 1884, p. 21; cf. <pubtitle>Ueber das Ausziehen der Quadratwurzel bei Griechen und Indern</pubtitle>, Hadersleben, 1883), and the same formula is implicitly used in one of the solutions suggested by Tannery (<pubtitle>Sur la mesure du cercle d'Archimède</pubtitle> in <pubtitle>Mémoires de la société des sciences physiques et naturelles de Bordeaux</pubtitle>, 2e<!-- printed 2 with a superscript e --> série, IV. (1882), p. 313<ndash/>337).</fn>.
+        </p>
+
+        <!-- page lxxxiii (PDF 87) -->
+        <p>
+            We are now in a position to work out the synthesis as follows. From the geometrical representation of <m>\sqrt{3}</m> as the perpendicular from an angle of an equilateral triangle on the opposite side we obtain <m>\sqrt{2^2 - 1} = \sqrt{3}</m> and, as a first approximation,
+            <md>
+                <mrow>2 - \frac{1}{4} > \sqrt{3}.</mrow>
+            </md>
+            Using our formula we can transform this at once into
+            <md>
+                <mrow>\sqrt{3} > 2 - \frac{1}{4 - 1}, \text{ or } 2 - \frac{1}{3}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Archimedes would then square <m>\left(2 - \dfrac{1}{3}\right)</m>, or <m>\dfrac{5}{3}</m>, and would obtain <m>\dfrac{25}{9}</m>, which he would compare with 3, or <m>\dfrac{27}{9}</m>; i.e. he would put <m>\sqrt{3} = \sqrt{\dfrac{25 + 2}{9}}</m> and would obtain
+            <md>
+                <mrow>\frac{1}{3}\left(5 + \frac{1}{5}\right) > \sqrt{3}, \text{ i.e. } \frac{26}{15} > \sqrt{3}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            To obtain a still nearer approximation, he would proceed in the same manner and compare <m>\left(\dfrac{26}{15}\right)^2</m>, or <m>\dfrac{676}{225}</m>, with 3, or <m>\dfrac{675}{225}</m>, whence it would appear that
+            <md>
+                <mrow>\sqrt{3} = \sqrt{\frac{26^2 - 1}{225}},</mrow>
+            </md>
+            and therefore that
+            <md>
+                <mrow>\frac{1}{15}\left(26 - \frac{1}{52}\right) > \sqrt{3},</mrow>
+            </md>
+            that is,
+            <md>
+                <mrow>\frac{1351}{780} > \sqrt{3}.</mrow>
+            </md>
+            The application of the formula would then give the result
+            <md>
+                <mrow>\sqrt{3} > \frac{1}{15}\left(26 - \frac{1}{52 - 1}\right),</mrow>
+            </md>
+            that is,
+            <md>
+                <mrow>\sqrt{3} > \frac{1326 - 1}{15 \,.\, 51}, \text{ or } \frac{265}{153}.</mrow>
+            </md>
+            The complete result would therefore be
+            <md>
+                <mrow>\frac{1351}{780} > \sqrt{3} > \frac{265}{153}.</mrow>
+            </md>
+        </p>
+
+        <!-- page lxxxiv (PDF 88) -->
+        <p>
+            Thus Archimedes probably passed from the first approximation <m>\dfrac{7}{4}</m> to <m>\dfrac{5}{3}</m>, from <m>\dfrac{5}{3}</m> to <m>\dfrac{26}{15}</m>, and from <m>\dfrac{26}{15}</m> directly to <m>\dfrac{1351}{780}</m>, the closest approximation of all, from which again he derived the less close approximation <m>\dfrac{265}{153}</m>. The reason why he did not proceed to a still nearer approximation than <m>\dfrac{1351}{780}</m> is probably that the squaring of this fraction would have brought in numbers much too large to be conveniently used in the rest of his calculations. A similar reason will account for his having started from <m>\dfrac{5}{3}</m> instead of <m>\dfrac{7}{4}</m>; if he had used the latter, he would first have obtained, by the same method, <m>\sqrt{3} = \sqrt{\dfrac{49 - 1}{16}}</m>, and thence <m>\dfrac{7 - \frac{1}{14}}{4} > \sqrt{3}</m>, or <m>\dfrac{97}{56} > \sqrt{3}</m>; the squaring of <m>\dfrac{97}{56}</m> would have given <m>\sqrt{3} = \dfrac{\sqrt{97^2 - 1}}{56}</m>, and the corresponding approximation would have given <m>\dfrac{18817}{56 \,.\, 194}</m>, where again the numbers are inconveniently large for his purpose.
+        </p>
+    </section>
+
+    <!-- Original: § 8 -->
+    <section xml:id="ch4-section-large-roots">
+        <title>Approximations to the square roots of large numbers</title>
+
+        <p>
+            Archimedes gives in the <xref ref="measurement-circle" text="custom"><em>Measurement of a circle</em></xref> the following approximate values:
+            <md>
+                <mrow xml:id="ch4-eq-1">3013\tfrac{3}{4} > \sqrt{9082321}, \tag{1}</mrow>
+                <mrow xml:id="ch4-eq-2">1838\tfrac{9}{11} > \sqrt{3380929}, \tag{2}</mrow>
+                <mrow xml:id="ch4-eq-3">1009\tfrac{1}{6} > \sqrt{1018405}, \tag{3}</mrow>
+                <mrow xml:id="ch4-eq-4">2017\tfrac{1}{4} > \sqrt{4069284\tfrac{1}{36}}, \tag{4}</mrow>
+                <mrow xml:id="ch4-eq-5">591\tfrac{1}{8} \lt \sqrt{349450}, \tag{5}</mrow>
+                <mrow xml:id="ch4-eq-6">1172\tfrac{1}{8} \lt \sqrt{1373943\tfrac{33}{64}}, \tag{6}</mrow>
+                <mrow xml:id="ch4-eq-7">2339\tfrac{1}{4} \lt \sqrt{5472132\tfrac{1}{16}}. \tag{7}</mrow>
+            </md>
+            <!-- The labels (1) to (7) are printed at the left of the lines. -->
+        </p>
+
+        <p>
+            There is no doubt that in obtaining the integral portion of the square root of these numbers Archimedes used the method based on the Euclidean theorem <m>(a + b)^2 = a^2 + 2ab + b^2</m> which has
+            <!-- page lxxxv (PDF 89) -->
+            already been exemplified in the instance given above from Theon, where an approximation to <m>\sqrt{4500}</m> is found in sexagesimal fractions. The method does not substantially differ from that now followed; but whereas, to take the first case, <m>\sqrt{9082321}</m>, we can at once see what will be the number of digits in the square root by marking off pairs of digits in the given number, beginning from the end, the absence of a sign for 0 in Greek made the number of digits in the square root less easy to ascertain because, as written in Greek, the number <m>\myriad{ϡη}\text{͵βτκαʹ}</m> only contains six signs representing digits instead of seven. Even in the Greek notation however it would not be difficult to see that, of the denominations, units, tens, hundreds, etc. in the square root, the units would correspond to <foreign xml:lang="grc">καʹ</foreign> in the original number, the tens to <foreign xml:lang="grc">͵βτ</foreign>, the hundreds to <m>\myriad{η}</m>, and the thousands to <m>\myriad{ϡ}</m>. Thus it would be clear that the square root of 9082321 must be of the form
+            <md>
+                <mrow>1000x + 100y + 10z + w,</mrow>
+            </md>
+            where <m>x</m>, <m>y</m>, <m>z</m>, <m>w</m> can only have one or other of the values <m>0, 1, 2, \ldots 9</m>. Supposing then that <m>x</m> is found, the remainder <m>N - (1000x)^2</m>, where <m>N</m> is the given number, must next contain <m>2 \,.\, 1000x \,.\, 100y</m> and <m>(100y)^2</m>, then <m>2\,(1000x + 100y) \,.\, 10z</m> and <m>(10z)^2</m>, after which the remainder must contain two more numbers similarly formed.
+        </p>
+
+        <p>
+            In the particular case <xref ref="ch4-eq-1" text="custom">(1)</xref> clearly <m>x = 3</m>. The subtraction of <m>(3000)^2</m> leaves 82321, which must contain <m>2 \,.\, 3000 \,.\, 100y</m>. But, even if <m>y</m> is as small as 1, this product would be 600,000, which is greater than 82321. Hence there is no digit representing <em>hundreds</em> in the square root. To find <m>z</m>, we know that 82321 must contain
+            <md>
+                <mrow>2 \,.\, 3000 \,.\, 10z + (10z)^2,</mrow>
+            </md>
+            and <m>z</m> has to be obtained by dividing 82321 by 60,000. Therefore <m>z = 1</m>. Again, to find <m>w</m>, we know that the remainder
+            <md>
+                <mrow>(82321 - 2 \,.\, 3000 \,.\, 10 - 10^2),</mrow>
+            </md>
+            or 22221, must contain <m>2 \,.\, 3010w + w^2</m>, and dividing 22221 by <m>2 \,.\, 3010</m> we see that <m>w = 3</m>. Thus 3013 is the integral portion of the square root, and the remainder is <m>22221 - (2 \,.\, 3010 \,.\, 3 + 3^2)</m>, or 4152.
+        </p>
+
+        <p>
+            The conditions of the proposition now require that the approximate value to be taken for the square root must not be less than
+            <!-- page lxxxvi (PDF 90) -->
+            the real value, and therefore the fractional part to be added to 3013 must be if anything too great. Now it is easy to see that the fraction to be added is greater than <m>\dfrac{1}{2}</m> because <m>2 \,.\, 3013 \,.\, \dfrac{1}{2} + \left(\dfrac{1}{2}\right)^2</m> is less than the remainder 4152. Suppose then that the number required (which is nearer to 3014 than to 3013) is <m>3014 - \dfrac{p}{q}</m>, and <m>\dfrac{p}{q}</m> has to be if anything too small.
+        </p>
+
+        <p>
+            Now
+            <md>
+                <mrow>(3014)^2 \amp = (3013)^2 + 2 \,.\, 3013 + 1 = (3013)^2 + 6027</mrow>
+                <mrow>\amp = 9082321 - 4152 + 6027,</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>9082321 = (3014)^2 - 1875.</mrow>
+            </md>
+        </p>
+
+        <p>
+            By applying Archimedes' formula <m>\sqrt{a^2 \pm b} \lt a \pm \dfrac{b}{2a}</m>, we obtain
+            <md>
+                <mrow>3014 - \frac{1875}{2 \,.\, 3014} > \sqrt{9082321}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The required value <m>\dfrac{p}{q}</m> has therefore to be not greater than <m>\dfrac{1875}{6028}</m>. It remains to be explained why Archimedes put for <m>\dfrac{p}{q}</m> the value <m>\dfrac{1}{4}</m> which is equal to <m>\dfrac{1507}{6028}</m>. In the first place, he evidently preferred fractions with unity for numerator and some power of 2 for denominator because they contributed to ease in working, e.g. when two such fractions, being equal to each other, had to be added. (The exceptions, the fractions <m>\dfrac{9}{11}</m> and <m>\dfrac{1}{6}</m>, are to be explained by exceptional circumstances presently to be mentioned.) Further, in the particular case, it must be remembered that in the subsequent work 2911 had to be added to <m>3014 - \dfrac{p}{q}</m> and the sum divided by 780, or <m>2 \,.\, 2 \,.\, 3 \,.\, 5 \,.\, 13</m>. It would obviously lead to simplification if a factor could be divided out, e.g. the best for the purpose, 13. Now, dividing <m>2911 + 3014</m>, or 5925, by 13, we obtain the quotient 455, and a remainder 10, so that <m>10 - \dfrac{p}{q}</m> remains to be divided by 13. Therefore <m>\dfrac{p}{q}</m> has to be so chosen that <m>10q - p</m> is divisible by 13, while <m>\dfrac{p}{q}</m> approximates to, but is not greater than, <m>\dfrac{1875}{6028}</m>. The solution <m>p = 1</m>, <m>q = 4</m> would therefore be natural and easy.
+        </p>
+
+        <!-- page lxxxvii (PDF 91) -->
+        <paragraphs xml:id="ch4-paragraphs-root-2">
+            <title>(2) <m>\sqrt{3380929}</m></title>
+            <!-- Original: heading of case (2), on a line of its own -->
+
+            <p>
+                The usual process for extraction of the square root gave as the integral part of it 1838, and as the remainder 2685. As before, it was easy to see that the exact root was nearer to 1839 than to 1838, and that
+                <md>
+                    <mrow>\sqrt{3380929} = 1838^2 + 2685 \amp = 1839^2 - 2 \,.\, 1838 - 1 + 2685</mrow>
+                    <mrow>\amp = 1839^2 - 992.</mrow>
+                </md>
+                <!-- As printed: the line begins with the root sign over 3380929, which the sense does not require. -->
+                The Archimedean formula then gave
+                <md>
+                    <mrow>1839 - \frac{992}{2 \,.\, 1839} > \sqrt{3380929}.</mrow>
+                </md>
+                It could not have escaped Archimedes that <m>\dfrac{1}{4}</m> was a near approximation to <m>\dfrac{992}{3678}</m> or <m>\dfrac{1984}{7356}</m>, since <m>\dfrac{1}{4} = \dfrac{1839}{7356}</m>; and <m>\dfrac{1}{4}</m> would have satisfied the necessary condition that the fraction to be taken must be less than the real value. Thus it is clear that, in taking <m>\dfrac{2}{11}</m> as the approximate value of the fraction, Archimedes had in view the simplification of the subsequent work by the elimination of a factor. If the fraction be denoted by <m>\dfrac{p}{q}</m>, the sum of <m>1839 - \dfrac{p}{q}</m> and 1823, or <m>3662 - \dfrac{p}{q}</m>, had to be divided by 240, i.e. by <m>6 \,.\, 40</m>. Division of 3662 by 40 gave 22 as remainder, and then <m>p</m>, <m>q</m> had to be so chosen that <m>22 - \dfrac{p}{q}</m> was conveniently divisible by 40, while <m>\dfrac{p}{q}</m> was less than but approximately equal to <m>\dfrac{992}{3678}</m>. The solution <m>p = 2</m>, <m>q = 11</m> was easily seen to satisfy the conditions.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch4-paragraphs-root-3">
+            <title>(3) <m>\sqrt{1018405}</m></title>
+            <!-- Original: heading of case (3), on a line of its own -->
+
+            <p>
+                The usual procedure gave <m>1018405 = 1009^2 + 324</m> and the approximation
+                <md>
+                    <mrow>1009\,\frac{324}{2018} > \sqrt{1018405}.</mrow>
+                </md>
+                It was here necessary that the fraction to replace <m>\dfrac{324}{2018}</m> should be greater but approximately equal to it, and <m>\dfrac{1}{6}</m> satisfied the conditions, while the subsequent work did not require any change in it.
+            </p>
+        </paragraphs>
+
+        <!-- page lxxxviii (PDF 92) -->
+        <paragraphs xml:id="ch4-paragraphs-root-4">
+            <title>(4) <m>\sqrt{4069284\tfrac{1}{36}}</m></title>
+            <!-- Original: heading of case (4), on a line of its own -->
+
+            <p>
+                The usual process gave <m>4069284\tfrac{1}{36} = 2017^2 + 995\tfrac{1}{36}</m>; it followed that
+                <md>
+                    <mrow>2017 + \frac{36 \,.\, 995 + 1}{36 \,.\, 2 \,.\, 2017} > \sqrt{4069284\tfrac{1}{36}},</mrow>
+                </md>
+                and <m>2017\tfrac{1}{4}</m> was an obvious value to take as an approximation somewhat greater than the left side of the inequality.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch4-paragraphs-root-5">
+            <title>(5) <m>\sqrt{349450}</m></title>
+            <!-- Original: heading of case (5), on a line of its own -->
+
+            <p>
+                In the case of this and the two following roots an approximation had to be obtained which was <em>less</em>, instead of greater, than the true value. Thus Archimedes had to use the second part of the formula
+                <md>
+                    <mrow>a \pm \frac{b}{2a} > \sqrt{a^2 \pm b} > a \pm \frac{b}{2a \pm 1}.</mrow>
+                </md>
+                In the particular case of <m>\sqrt{349450}</m> the integral part of the root is 591, and the remainder is 169. This gave the result
+                <md>
+                    <mrow>591 + \frac{169}{2 \,.\, 591} > \sqrt{349450} > 591 + \frac{169}{2 \,.\, 591 + 1},</mrow>
+                </md>
+                and since <m>169 = 13^2</m>, while <m>2 \,.\, 591 + 1 = 7 \,.\, 13^2</m>, it resulted without further calculation that
+                <md>
+                    <mrow>\sqrt{349450} > 591\tfrac{1}{7}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Why then did Archimedes take, instead of this approximation, another which was not so close, viz. <m>591\tfrac{1}{8}</m>? The answer which the subsequent working and the other approximations in the first part of the proof suggest is that he preferred, for convenience of calculation, to use for his approximations fractions of the form <m>\dfrac{1}{2^n}</m> only. But he could not have failed to see that to take the nearest fraction of this form, <m>\dfrac{1}{8}</m>, instead of <m>\dfrac{1}{7}</m> might conceivably affect his final result and make it less near the truth than it need be. As a matter of fact, as Hultsch shows, it does not affect the result to take <m>591\tfrac{1}{7}</m> and to work onwards from that figure. Hence we must suppose that Archimedes had satisfied himself, by taking <m>591\tfrac{1}{7}</m> and proceeding on that basis for some distance, that he would not be introducing any appreciable error in taking the more convenient though less accurate approximation <m>591\tfrac{1}{8}</m>.
+            </p>
+        </paragraphs>
+
+        <!-- page lxxxix (PDF 93) -->
+        <paragraphs xml:id="ch4-paragraphs-root-6">
+            <title>(6) <m>\sqrt{1373943\tfrac{33}{64}}</m></title>
+            <!-- Original: heading of case (6), on a line of its own -->
+
+            <p>
+                In this case the integral portion of the root is 1172, and the remainder <m>359\tfrac{33}{64}</m>. Thus, if <m>R</m> denote the root,
+                <md>
+                    <mrow>R \amp > 1172 + \frac{359\tfrac{33}{64}}{2 \,.\, 1172 + 1}</mrow>
+                    <mrow>\amp > 1172 + \frac{359}{2 \,.\, 1172 + 1}, \text{ \textit{a fortiori}.}</mrow>
+                </md>
+                Now <m>2 \,.\, 1172 + 1 = 2345</m>; the fraction accordingly becomes <m>\dfrac{359}{2345}</m>, and <m>\dfrac{1}{7}\left(= \dfrac{359}{2513}\right)</m> satisfies the necessary conditions, viz. that it must be approximately equal to, but not greater than, the given fraction. Here again Archimedes would have taken <m>1172\tfrac{1}{7}</m> as the approximate value but that, for the same reason as in the last case, <m>1172\tfrac{1}{8}</m> was more convenient.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch4-paragraphs-root-7">
+            <title>(7) <m>\sqrt{5472132\tfrac{1}{16}}</m></title>
+            <!-- Original: heading of case (7), on a line of its own -->
+
+            <p>
+                The integral portion of the root is here 2339, and the remainder <m>1211\tfrac{1}{16}</m>, so that, if <m>R</m> is the exact root,
+                <md>
+                    <mrow>R \amp > 2339 + \frac{1211\tfrac{1}{16}}{2 \,.\, 2339 + 1}</mrow>
+                    <mrow>\amp > 2339\tfrac{1}{4}, \text{ \textit{a fortiori}.}</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <p>
+            A few words may be added concerning Archimedes' ultimate reduction of the inequalities
+            <md>
+                <mrow>3 + \frac{667\tfrac{1}{2}}{4673\tfrac{1}{2}} > \pi > 3 + \frac{284\tfrac{1}{4}}{2017\tfrac{1}{4}}</mrow>
+            </md>
+            to the simpler result
+            <md>
+                <mrow>3\,\frac{1}{7} > \pi > 3\,\frac{10}{71}.</mrow>
+            </md>
+            As a matter of fact <m>\dfrac{1}{7} = \dfrac{667\tfrac{1}{2}}{4672\tfrac{1}{2}}</m>, so that in the first fraction it was only necessary to make the small change of diminishing the denominator by 1 in order to obtain the simple <m>3\,\dfrac{1}{7}</m>.
+        </p>
+
+        <p>
+            As regards the <em>lower</em> limit for <m>\pi</m>, we see that <m>\dfrac{284\tfrac{1}{4}}{2017\tfrac{1}{4}} = \dfrac{1137}{8069}</m>; and Hultsch ingeniously suggests the method of trying the effect of increasing the denominator of the latter fraction by 1. This
+            <!-- page xc (PDF 94) -->
+            produces <m>\dfrac{1137}{8070}</m> or <m>\dfrac{379}{2690}</m>; and, if we divide 2690 by 379, the quotient is between 7 and 8, so that
+            <md>
+                <mrow>\frac{1}{7} > \frac{379}{2690} > \frac{1}{8}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now it is a known proposition (proved in Pappus VII. p. 689) that, if <m>\dfrac{a}{b} > \dfrac{c}{d}</m>, then
+            <md>
+                <mrow>\frac{a}{b} > \frac{a + c}{b + d}.</mrow>
+            </md>
+            Similarly it may be proved that
+            <md>
+                <mrow>\frac{a + c}{b + d} > \frac{c}{d}.</mrow>
+            </md>
+            It follows in the above case that
+            <md>
+                <mrow>\frac{379}{2690} > \frac{379 + 1}{2690 + 8} > \frac{1}{8},</mrow>
+            </md>
+            which exactly gives
+            <md>
+                <mrow>\frac{10}{71} > \frac{1}{8},</mrow>
+            </md>
+            and <m>\dfrac{10}{71}</m> is very much nearer to <m>\dfrac{379}{2690}</m> than <m>\dfrac{1}{8}</m> is.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered note, headed in italics and set in smaller type, after § 8 -->
+    <section xml:id="ch4-section-note-alternative-hypotheses">
+        <title>Note on alternative hypotheses with regard to the approximations to <m>\sqrt{3}</m></title>
+
+        <p>
+            For a description and examination of all the various theories put forward, up to the year 1882, for the purpose of explaining Archimedes' approximations to <m>\sqrt{3}</m> the reader is referred to the exhaustive paper by Dr Siegmund Günther, entitled <pubtitle>Die quadratischen Irrationalitäten der Alten und deren Entwickelungsmethoden</pubtitle> (Leipzig, 1882). The same author gives further references in his <pubtitle>Abriss der Geschichte der Mathematik und der Naturwissenschaften im Altertum</pubtitle> forming an Appendix to Vol. V. Pt. 1 of Iwan von Müller's <pubtitle>Handbuch der klassischen Altertums-wissenschaft</pubtitle> (München, 1894).
+        </p>
+
+        <p>
+            Günther groups the different hypotheses under three general heads:
+            <ol marker="(1)">
+                <li>those which amount to a more or less disguised use of the method of continued fractions and under which are included the solutions of De Lagny, Mollweide, Hauber, Buzengeiger, Zeuthen, P. Tannery (first solution), Heilermann;</li>
+                <li>those which give the approximations in the form of a series of fractions such as <m>a + \dfrac{1}{q_1} + \dfrac{1}{q_1 q_2} + \dfrac{1}{q_1 q_2 q_3} + \ldots</m>; under this class come the solutions of Radicke, v. Pessl, Rodet (with reference to the Çulvasūtras), Tannery (second solution);</li>
+                <!-- page xci (PDF 95) -->
+                <li>those which locate the incommensurable surd between a greater and lesser limit and then proceed to draw the limits closer and closer. This class includes the solutions of Oppermann, Alexejeff, Schönborn, Hunrath, though the first two are also connected by Günther with the method of continued fractions.</li>
+            </ol>
+        </p>
+
+        <p>
+            Of the methods so distinguished by Günther only those need be here referred to which can, more or less, claim to rest on a historical basis in the sense of representing applications or extensions of principles laid down in the works of Greek mathematicians other than Archimedes which have come down to us. Most of these quasi-historical solutions connect themselves with the system of <em>side-</em> and <em>diagonal-numbers</em> (<foreign xml:lang="grc">πλευρικοὶ</foreign> and <foreign xml:lang="grc">διαμετρικοὶ ἀριθμοί</foreign>) explained by Theon of Smyrna (c. 130 A.D.) in a work which was intended to give so much of the principles of mathematics as was necessary for the study of the works of Plato.
+        </p>
+
+        <p>
+            The <em>side-</em> and <em>diagonal-numbers</em> are formed as follows. We start with two units, and (<m>a</m>) from the sum of them, (<m>b</m>) from the sum of twice the first unit and once the second, we form two new numbers; thus
+            <md>
+                <mrow>1 \,.\, 1 + 1 = 2, \qquad 2 \,.\, 1 + 1 = 3.</mrow>
+            </md>
+            Of these numbers the first is a <em>side-</em> and the second a <em>diagonal</em>-number respectively, or (as we may say)
+            <md>
+                <mrow>a_2 = 2, \qquad d_2 = 3.</mrow>
+            </md>
+            In the same way as these numbers were formed from <m>a_1 = 1</m>, <m>d_1 = 1</m>, successive pairs of numbers are formed from <m>a_2</m>, <m>d_2</m>, and so on, in accordance with the formula
+            <md>
+                <mrow>a_{n+1} = a_n + d_n, \qquad d_{n+1} = 2a_n + d_n,</mrow>
+            </md>
+            whence we have
+            <md>
+                <mrow>a_3 \amp = 1 \,.\, 2 + 3 = 5, \amp d_3 \amp = 2 \,.\, 2 + 3 = 7,</mrow>
+                <mrow>a_4 \amp = 1 \,.\, 5 + 7 = 12, \amp d_4 \amp = 2 \,.\, 5 + 7 = 17,</mrow>
+            </md>
+            and so on.
+        </p>
+
+        <p>
+            Theon states, with reference to these numbers, the general proposition which we should express by the equation
+            <md>
+                <mrow>{d_n}^2 = 2{a_n}^2 \pm 1.</mrow>
+            </md>
+            The proof (no doubt omitted because it was well-known) is simple. For we have
+            <md>
+                <mrow>{d_n}^2 - 2{a_n}^2 \amp = (2a_{n-1} + d_{n-1})^2 - 2\,(a_{n-1} + d_{n-1})^2</mrow>
+                <mrow>\amp = 2{a_{n-1}}^2 - {d_{n-1}}^2</mrow>
+                <mrow>\amp = -({d_{n-1}}^2 - 2{a_{n-1}}^2)</mrow>
+                <mrow>\amp = +({d_{n-2}}^2 - 2{a_{n-2}}^2), \text{ and so on,}</mrow>
+            </md>
+            while <m>{d_1}^2 - 2{a_1}^2 = -1</m>; whence the proposition is established.
+        </p>
+
+        <p>
+            Cantor has pointed out that any one familiar with the truth of this proposition could not have failed to observe that, as the numbers were successively formed, the value of <m>{d_n}^2/{a_n}^2</m> would approach more and more nearly to 2, and consequently the successive fractions <m>d_n/a_n</m> would give
+            <!-- page xcii (PDF 96) -->
+            nearer and nearer approximations to the value of <m>\sqrt{2}</m>, or in other words that
+            <md>
+                <mrow>\frac{1}{1}, \frac{3}{2}, \frac{7}{5}, \frac{17}{12}, \frac{41}{29}, \ldots\ldots</mrow>
+            </md>
+            are successive approximations to <m>\sqrt{2}</m>. It is to be observed that the third of these approximations, <m>\dfrac{7}{5}</m>, is the Pythagorean approximation which appears to be hinted at by Plato, while the above scheme of Theon, amounting to a method of finding all the solutions in positive integers of the indeterminate equation
+            <md>
+                <mrow>2x^2 - y^2 = \pm 1,</mrow>
+            </md>
+            and given in a work designedly introductory to the study of Plato, distinctly suggests, as Tannery has pointed out, the probability that even in Plato's lifetime the systematic investigation of the said equation had already begun in the Academy. In this connexion Proclus' commentary on Eucl. I. 47 is interesting. It is there explained that in isosceles right-angled triangles <q>it is not possible to find numbers corresponding to the sides; for there is no square number which is double of a square except in the sense of <em>approximately</em> double, e.g. <m>7^2</m> is double of <m>5^2</m> less 1.</q> When it is remembered that Theon's process has for its object the finding of any number of squares differing only by unity from double the squares of another series of numbers respectively, and that the sides of the two sets of squares are called <em>diagonal-</em> and <em>side</em>-numbers respectively, the conclusion becomes almost irresistible that Plato had such a system in mind when he spoke of <foreign xml:lang="grc">ῥητὴ διάμετρος</foreign> (<em>rational</em> diagonal) as compared with <foreign xml:lang="grc">ἄρρητος διάμετρος</foreign> (<em>irrational</em> diagonal) <foreign xml:lang="grc">τῆς πεμπάδος</foreign> (cf. <xref ref="ch4-p-plato-diagonal" text="custom">p. lxxviii</xref> above).
+        </p>
+
+        <p>
+            One supposition then is that, following a similar line to that by which successive approximations to <m>\sqrt{2}</m> could be obtained from the successive solutions, in rational numbers, of the indeterminate equations <m>2x^2 - y^2 = \pm 1</m>, Archimedes set himself the task of finding all the solutions, in rational numbers, of the two indeterminate equations bearing a similar relation to <m>\sqrt{3}</m>, viz.
+            <md>
+                <mrow>x^2 - 3y^2 \amp = 1,</mrow>
+                <mrow>x^2 - 3y^2 \amp = -2.</mrow>
+            </md>
+            Zeuthen appears to have been the first to connect, <em>eo nomine</em>, the ancient approximations to <m>\sqrt{3}</m> with the solution of these equations, which are also made by Tannery the basis of his first method. But, in substance, the same method had been used as early as 1723 by De Lagny, whose hypothesis will be, for purposes of comparison, described after Tannery's which it so exactly anticipated.
+        </p>
+
+        <paragraphs xml:id="ch4-paragraphs-zeuthen">
+            <title>Zeuthen's solution</title>
+
+            <p>
+                After recalling the fact that, even before Euclid's time, the solution of the indeterminate equation <m>x^2 + y^2 = z^2</m> by means of the substitutions
+                <md>
+                    <mrow>x = mn, \qquad y = \frac{m^2 - n^2}{2}, \qquad z = \frac{m^2 + n^2}{2}</mrow>
+                </md>
+                <!-- page xciii (PDF 97) -->
+                was well known, Zeuthen concludes that there could have been no difficulty in deducing from Eucl. II. 5 the identity
+                <md>
+                    <mrow>3\,(mn)^2 + \left(\frac{m^2 - 3n^2}{2}\right)^2 = \left(\frac{m^2 + 3n^2}{2}\right)^2,</mrow>
+                </md>
+                from which, by multiplying up, it was easy to obtain the formula
+                <md>
+                    <mrow>3\,(2mn)^2 + (m^2 - 3n^2)^2 = (m^2 + 3n^2)^2.</mrow>
+                </md>
+            </p>
+
+            <p>
+                If therefore one solution <m>m^2 - 3n^2 = 1</m> was known, a second could at once be found by putting
+                <md>
+                    <mrow>x = m^2 + 3n^2, \qquad y = 2mn.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Now obviously the equation
+                <md>
+                    <mrow>m^2 - 3n^2 = 1</mrow>
+                </md>
+                is satisfied by the values <m>m = 2</m>, <m>n = 1</m>; hence the next solution of the equation
+                <md>
+                    <mrow>x^2 - 3y^2 = 1</mrow>
+                </md>
+                is
+                <md>
+                    <mrow>x_1 = 2^2 + 3 \,.\, 1 = 7, \qquad y_1 = 2 \,.\, 2 \,.\, 1 = 4;</mrow>
+                </md>
+                and, proceeding in like manner, we have any number of solutions as
+                <md>
+                    <mrow>x_2 \amp = 7^2 + 3 \,.\, 4^2 = 97, \amp y_2 \amp = 2 \,.\, 7 \,.\, 4 = 56,</mrow>
+                    <mrow>x_3 \amp = 97^2 + 3 \,.\, 56^2 = 18817, \amp y_3 \amp = 2 \,.\, 97 \,.\, 56 = 10864,</mrow>
+                </md>
+                and so on.
+            </p>
+
+            <p>
+                Next, addressing himself to the other equation
+                <md>
+                    <mrow>x^2 - 3y^2 = -2,</mrow>
+                </md>
+                Zeuthen uses the identity
+                <md>
+                    <mrow>(m + 3n)^2 - 3\,(m + n)^2 = -2\,(m^2 - 3n^2).</mrow>
+                </md>
+                Thus, if we know one solution of the equation <m>m^2 - 3n^2 = 1</m>, we can proceed to substitute
+                <md>
+                    <mrow>x = m + 3n, \qquad y = m + n.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Suppose <m>m = 2</m>, <m>n = 1</m>, as before; we then have
+                <md>
+                    <mrow>x_1 = 5, \qquad y_1 = 3.</mrow>
+                </md>
+            </p>
+
+            <p>
+                If we put <m>x_2 = x_1 + 3y_1 = 14</m>, <m>y_2 = x_1 + y_1 = 8</m>, we obtain
+                <md>
+                    <mrow>\frac{x_2}{y_2} = \frac{14}{8} = \frac{7}{4}</mrow>
+                </md>
+                (and <m>m = 7</m>, <m>n = 4</m> is seen to be a solution of <m>m^2 - 3n^2 = 1</m>).
+            </p>
+
+            <p>
+                Starting again from <m>x_2</m>, <m>y_2</m>, we have
+                <md>
+                    <mrow>x_3 = 38, \qquad y_3 = 22,</mrow>
+                </md>
+                and
+                <md>
+                    <mrow>\frac{x_3}{y_3} = \frac{19}{11}</mrow>
+                </md>
+                (<m>m = 19</m>, <m>n = 11</m> being a solution of the equation <m>m^2 - 3n^2 = -2</m>);
+                <md>
+                    <mrow>x_4 = 104, \qquad y_4 = 60,</mrow>
+                </md>
+                whence
+                <md>
+                    <mrow>\frac{x_4}{y_4} = \frac{26}{15}</mrow>
+                </md>
+                <!-- page xciv (PDF 98) -->
+                (and <m>m = 26</m>, <m>n = 15</m> satisfies <m>m^2 - 3n^2 = 1</m>),
+                <md>
+                    <mrow>x_5 = 284, \qquad y_5 = 164,</mrow>
+                </md>
+                or
+                <md>
+                    <mrow>\frac{x_5}{y_5} = \frac{71}{41}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Similarly <m>\dfrac{x_6}{y_6} = \dfrac{97}{56}</m>, <m>\dfrac{x_7}{y_7} = \dfrac{265}{153}</m>, and so on.
+            </p>
+
+            <p>
+                This method gives all the successive approximations to <m>\sqrt{3}</m>, taking account as it does of both the equations
+                <md>
+                    <mrow>x^2 - 3y^2 \amp = 1,</mrow>
+                    <mrow>x^2 - 3y^2 \amp = -2.</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch4-paragraphs-tannery-first">
+            <title>Tannery's first solution</title>
+
+            <p>
+                Tannery asks himself the question how Diophantus would have set about solving the two indeterminate equations. He takes the first equation in the generalised form
+                <md>
+                    <mrow>x^2 - ay^2 = 1,</mrow>
+                </md>
+                and then, assuming one solution (<m>p</m>, <m>q</m>) of the equation to be known, he supposes
+                <md>
+                    <mrow>p_1 = mx - p, \quad q_1 = x + q.</mrow>
+                </md>
+                Then
+                <md>
+                    <mrow>{p_1}^2 - a{q_1}^2 \equiv m^2x^2 - 2mpx + p^2 - ax^2 - 2aqx - aq^2 = 1,</mrow>
+                </md>
+                whence, since <m>p^2 - aq^2 = 1</m>, by hypothesis,
+                <md>
+                    <mrow>x = 2 \,.\, \frac{mp + aq}{m^2 - a},</mrow>
+                </md>
+                so that
+                <md>
+                    <mrow>p_1 = \frac{(m^2 + a)\,p + 2amq}{m^2 - a}, \quad q_1 = \frac{2mp + (m^2 + a)\,q}{m^2 - a},</mrow>
+                </md>
+                and <m>{p_1}^2 - a{q_1}^2 = 1</m>.
+            </p>
+
+            <p>
+                The values of <m>p_1</m>, <m>q_1</m> so found are rational but not necessarily integral; if integral solutions are wanted, we have only to put
+                <md>
+                    <mrow>p_1 = (u^2 + av^2)\,p + 2auvq, \qquad q_1 = 2puv + (u^2 + av^2)\,q,</mrow>
+                </md>
+                where (<m>u</m>, <m>v</m>) is another integral solution of <m>x^2 - ay^2 = 1</m>.
+            </p>
+
+            <p>
+                Generally, if (<m>p</m>, <m>q</m>) be a known solution of the equation
+                <md>
+                    <mrow>x^2 - ay^2 = r,</mrow>
+                </md>
+                suppose <m>p_1 = \alpha p + \beta q</m>, <m>q_1 = \gamma p + \delta q</m>, and <q><foreign xml:lang="fr">il suffit pour déterminer <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> de connaître les trois groupes de solutions les plus simples et de résoudre deux couples d'équations du premier degré à deux inconnues.</foreign></q> Thus (1) for the equation
+                <md>
+                    <mrow>x^2 - 3y^2 = 1,</mrow>
+                </md>
+                the first three solutions are
+                <md>
+                    <mrow>(p = 1, q = 0), \quad (p = 2, q = 1), \quad (p = 7, q = 4),</mrow>
+                </md>
+                whence
+                <md>
+                    <mrow>\left.\begin{aligned} 2 \amp = \alpha \\ 1 \amp = \gamma \end{aligned}\right\} \text{ and } \left.\begin{aligned} 7 \amp = 2\alpha + \beta \\ 4 \amp = 2\gamma + \delta \end{aligned}\right\},</mrow>
+                </md>
+                so that
+                <md>
+                    <mrow>\alpha = 2, \beta = 3, \gamma = 1, \delta = 2,</mrow>
+                </md>
+                <!-- page xcv (PDF 99) -->
+                and it follows that the fourth solution is given by
+                <md>
+                    <mrow>p \amp = 2 \,.\, 7 + 3 \,.\, 4 = 26,</mrow>
+                    <mrow>q \amp = 1 \,.\, 7 + 2 \,.\, 4 = 15;</mrow>
+                </md>
+                (2) for the equation
+                <md>
+                    <mrow>x^2 - 3y^2 = -2,</mrow>
+                </md>
+                the first three solutions being (1, 1), (5, 3), (19, 11), we have
+                <md>
+                    <mrow>\left.\begin{aligned} 5 \amp = \alpha + \beta \\ 3 \amp = \gamma + \delta \end{aligned}\right\} \text{ and } \left.\begin{aligned} 19 \amp = 5\alpha + 3\beta \\ 11 \amp = 5\gamma + 3\delta \end{aligned}\right\},</mrow>
+                </md>
+                whence <m>\alpha = 2</m>, <m>\beta = 3</m>, <m>\gamma = 1</m>, <m>\delta = 2</m>, and the next solution is given by
+                <md>
+                    <mrow>p \amp = 2 \,.\, 19 + 3 \,.\, 11 = 71,</mrow>
+                    <mrow>q \amp = 1 \,.\, 19 + 2 \,.\, 11 = 41,</mrow>
+                </md>
+                and so on.
+            </p>
+
+            <p>
+                Therefore, by using the two indeterminate equations and proceeding as shown, all the successive approximations to <m>\sqrt{3}</m> can be found.
+            </p>
+
+            <p>
+                Of the two methods of dealing with the equations it will be seen that Tannery's has the advantage, as compared with Zeuthen's, that it can be applied to the solution of <em>any</em> equation of the form <m>x^2 - ay^2 = r</m>.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch4-paragraphs-de-lagny">
+            <title>De Lagny's method</title>
+
+            <p>
+                The argument is this. If <m>\sqrt{3}</m> could be exactly expressed by an improper fraction, that fraction would fall between 1 and 2, and the square of its numerator would be three times the square of its denominator. Since this is impossible, two numbers have to be sought such that the square of the greater differs as little as possible from 3 times the square of the smaller, though it may be either greater or less. De Lagny then evolved the following successive relations,
+                <md>
+                    <mrow>2^2 = 3 \,.\, 1^2 + 1, \quad 5^2 = 3 \,.\, 3^2 - 2, \quad 7^2 = 3 \,.\, 4^2 + 1, \quad 19^2 = 3 \,.\, 11^2 - 2,</mrow>
+                    <mrow>26^2 = 3 \,.\, 15^2 + 1, \quad 71^2 = 3 \,.\, 41^2 - 2, \text{ etc.}</mrow>
+                </md>
+                From these relations were derived a series of fractions greater than <m>\sqrt{3}</m>, viz. <m>\dfrac{2}{1}, \dfrac{7}{4}, \dfrac{26}{15}</m>, etc., and another series of fractions less than <m>\sqrt{3}</m>, viz. <m>\dfrac{5}{3}, \dfrac{19}{11}, \dfrac{71}{41}</m>, etc. The law of formation was found in each case to be that, if <m>\dfrac{p}{q}</m> was one fraction in the series and <m>\dfrac{p'}{q'}</m> the next, then
+                <md>
+                    <mrow>\frac{p'}{q'} = \frac{2p + 3q}{p + 2q}.</mrow>
+                </md>
+                This led to the results
+                <md>
+                    <mrow>\frac{2}{1} > \frac{7}{4} > \frac{26}{15} > \frac{97}{56} > \frac{362}{209} > \frac{1351}{780} \ldots > \sqrt{3},</mrow>
+                </md>
+                and
+                <md>
+                    <mrow>\frac{5}{3} \lt \frac{19}{11} \lt \frac{71}{41} \lt \frac{265}{153} \lt \frac{989}{571} \lt \frac{3691}{2131} \ldots \lt \sqrt{3};</mrow>
+                </md>
+                <!-- page xcvi (PDF 100) -->
+                while the law of formation of the successive approximations in each series is precisely that obtained by Tannery as the result of treating the two indeterminate equations by the Diophantine method.
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch4-paragraphs-heilermann">
+            <title>Heilermann's method</title>
+
+            <p>
+                This method needs to be mentioned because it also depends upon a generalisation of the system of <em>side-</em> and <em>diagonal</em>-numbers given by Theon of Smyrna.
+            </p>
+
+            <p>
+                Theon's rule of formation was
+                <md>
+                    <mrow>S_n = S_{n-1} + D_{n-1}, \qquad D_n = 2S_{n-1} + D_{n-1};</mrow>
+                </md>
+                and Heilermann simply substitutes for 2 in the second relation any arbitrary number <m>a</m>, developing the following scheme,
+                <md>
+                    <mrow>S_1 \amp = S_0 + D_0, \amp D_1 \amp = aS_0 + D_0,</mrow>
+                    <mrow>S_2 \amp = S_1 + D_1, \amp D_2 \amp = aS_1 + D_1,</mrow>
+                    <mrow>S_3 \amp = S_2 + D_2, \amp D_3 \amp = aS_2 + D_2,</mrow>
+                    <mrow>\amp \vdots \amp \amp \vdots</mrow>
+                    <mrow>S_n \amp = S_{n-1} + D_{n-1}, \amp D_n \amp = aS_{n-1} + D_{n-1}.</mrow>
+                </md>
+                It follows that
+                <md>
+                    <mrow>a{S_n}^2 \amp = a{S_{n-1}}^2 + 2aS_{n-1}D_{n-1} + a{D_{n-1}}^2,</mrow>
+                    <mrow>{D_n}^2 \amp = a^2{S_{n-1}}^2 + 2aS_{n-1}D_{n-1} + {D_{n-1}}^2.</mrow>
+                </md>
+                By subtraction,
+                <md>
+                    <mrow>{D_n}^2 - a{S_n}^2 \amp = (1 - a)\,({D_{n-1}}^2 - a{S_{n-1}}^2)</mrow>
+                    <mrow>\amp = (1 - a)^2\,({D_{n-2}}^2 - a{S_{n-2}}^2), \text{ similarly,}</mrow>
+                    <mrow>\amp = \ldots\ldots\ldots</mrow>
+                    <mrow>\amp = (1 - a)^n\,({D_0}^2 - a{S_0}^2).</mrow>
+                </md>
+                This corresponds to the most general form of the <q>Pellian</q> equation
+                <md>
+                    <mrow>x^2 - ay^2 = (\text{const.}).</mrow>
+                </md>
+            </p>
+
+            <p>
+                If now we put <m>D_0 = S_0 = 1</m>, we have
+                <md>
+                    <mrow>\frac{{D_n}^2}{{S_n}^2} = a + \frac{(1 - a)^{n+1}}{{S_n}^2},</mrow>
+                </md>
+                from which it appears that, where the fraction on the right-hand side approaches zero as <m>n</m> increases, <m>\dfrac{D_n}{S_n}</m> is an approximate value for <m>\sqrt{a}</m>.
+            </p>
+
+            <p>
+                Clearly in the case where <m>a = 3</m>, <m>D_0 = 2</m>, <m>S_0 = 1</m> we have
+                <md>
+                    <mrow>\frac{D_0}{S_0} = \frac{2}{1}, \quad \frac{D_1}{S_1} = \frac{5}{3}, \quad \frac{D_2}{S_2} = \frac{14}{8} = \frac{7}{4}, \quad \frac{D_3}{S_3} = \frac{19}{11}, \quad \frac{D_4}{S_4} = \frac{52}{30} = \frac{26}{15},</mrow>
+                    <mrow>\frac{D_5}{S_5} = \frac{71}{41}, \quad \frac{D_6}{S_6} = \frac{194}{112} = \frac{97}{56}, \quad \frac{D_7}{S_7} = \frac{265}{153},</mrow>
+                </md>
+                and so on.
+            </p>
+
+            <!-- page xcvii (PDF 101) -->
+            <p>
+                But the method is, as shown by Heilermann, more rapid if it is used to find, not <m>\sqrt{a}</m>, but <m>b\sqrt{a}</m>, where <m>b</m> is so chosen as to make <m>b^2a</m> (which takes the place of <m>a</m>) somewhat near to unity. Thus suppose <m>a = \dfrac{27}{25}</m>, so that <m>\sqrt{a} = \dfrac{3}{5}\sqrt{3}</m>, and we then have (putting <m>D_0 = S_0 = 1</m>)
+                <md>
+                    <mrow>\amp S_1 = 2, \amp \amp D_1 = \frac{52}{25}, \text{ and } \sqrt{3} \backsim \frac{5}{3} \cdot \frac{26}{25}, \text{ or } \frac{26}{15},</mrow>
+                    <mrow>\amp S_2 = \frac{102}{25}, \amp \amp D_2 = \frac{54 + 52}{25} = \frac{106}{25}, \text{ and } \sqrt{3} \backsim \frac{5}{3} \cdot \frac{106}{102}, \text{ or } \frac{265}{153},</mrow>
+                    <mrow>\amp S_3 = \frac{208}{25}, \amp \amp D_3 = \frac{102 \,.\, 27}{25 \,.\, 25} + \frac{106}{25} = \frac{5404}{25 \,.\, 25},</mrow>
+                    <mrow>\text{and} \amp \amp \amp \sqrt{3} \backsim \frac{5404}{25 \,.\, 208} \cdot \frac{5}{3}, \text{ or } \frac{1351}{780}.</mrow>
+                </md>
+                This is one of the very few instances of success in bringing out the two Archimedean approximations in immediate sequence without any foreign values intervening. No other methods appear to connect the two values in this direct way except those of Hunrath and Hultsch depending on the formula
+                <md>
+                    <mrow>a \pm \frac{b}{2a} > \sqrt{a^2 \pm b} > a \pm \frac{b}{2a \pm 1}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                We now pass to the second class of solutions which develops the approximations in the form of the sum of a series of fractions, and under this head comes
+            </p>
+        </paragraphs>
+
+        <paragraphs xml:id="ch4-paragraphs-tannery-second">
+            <title>Tannery's second method</title>
+
+            <p>
+                This may be exhibited by means of its application (1) to the case of the square root of a large number, e.g. <m>\sqrt{349450}</m> or <m>\sqrt{571^2 + 23409}</m>, the first of the kind appearing in Archimedes, (2) to the case of <m>\sqrt{3}</m>.
+            </p>
+
+            <p>
+                (1) Using the formula
+                <md>
+                    <mrow>\sqrt{a^2 + b} \backsim a + \frac{b}{2a},</mrow>
+                </md>
+                we try the effect of putting for <m>\sqrt{571^2 + 23409}</m> the expression
+                <md>
+                    <mrow>571 + \frac{23409}{1142}.</mrow>
+                </md>
+                It turns out that this gives correctly the integral part of the root, and we now suppose the root to be
+                <md>
+                    <mrow>571 + 20 + \frac{1}{m}.</mrow>
+                </md>
+                Squaring and regarding <m>\dfrac{1}{m^2}</m> as negligible, we have
+                <md>
+                    <mrow>571^2 + 400 + 22840 + \frac{1142}{m} + \frac{40}{m} = 571^2 + 23409,</mrow>
+                </md>
+                <!-- page xcviii (PDF 102) -->
+                whence
+                <md>
+                    <mrow>\frac{1182}{m} = 169,</mrow>
+                </md>
+                and
+                <md>
+                    <mrow>\frac{1}{m} = \frac{169}{1182} > \frac{1}{7},</mrow>
+                </md>
+                so that
+                <md>
+                    <mrow>\sqrt{349450} > 591\,\frac{1}{7}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                (2) Bearing in mind that
+                <md>
+                    <mrow>\sqrt{a^2 + b} \backsim a + \frac{b}{2a + 1},</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>\sqrt{3} = \sqrt{1^2 + 2} \amp \backsim 1 + \frac{2}{2 \,.\, 1 + 1}</mrow>
+                    <mrow>\amp \backsim 1 + \frac{2}{3}, \text{ or } \frac{5}{3}.</mrow>
+                </md>
+                Assuming then that <m>\sqrt{3} = \left(\dfrac{5}{3} + \dfrac{1}{m}\right)</m>, squaring and neglecting <m>\dfrac{1}{m^2}</m>, we obtain
+                <md>
+                    <mrow>\frac{25}{9} + \frac{10}{3m} = 3,</mrow>
+                </md>
+                whence <m>m = 15</m>, and we get as the second approximation
+                <md>
+                    <mrow>\frac{5}{3} + \frac{1}{15}, \text{ or } \frac{26}{15}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                We have now
+                <md>
+                    <mrow>26^2 - 3 \,.\, 15^2 = 1,</mrow>
+                </md>
+                and can proceed to find other approximations by means of Tannery's first method.
+            </p>
+
+            <p>
+                Or we can also put
+                <md>
+                    <mrow>\left(1 + \frac{2}{3} + \frac{1}{15} + \frac{1}{n}\right)^2 = 3,</mrow>
+                </md>
+                and, neglecting <m>\dfrac{1}{n^2}</m>, we get
+                <md>
+                    <mrow>\frac{26^2}{15^2} + \frac{52}{15n} = 3,</mrow>
+                </md>
+                whence <m>n = -15 \,.\, 52 = -780</m>, and
+                <md>
+                    <mrow>\sqrt{3} \backsim \left(1 + \frac{2}{3} + \frac{1}{15} - \frac{1}{780} = \frac{1351}{780}\right).</mrow>
+                </md>
+            </p>
+
+            <p>
+                It is however to be observed that this method only connects <m>\dfrac{1351}{780}</m> with <m>\dfrac{26}{15}</m> and not with the intermediate approximation <m>\dfrac{265}{153}</m>, to obtain which Tannery implicitly uses a particular case of the formula of Hunrath and Hultsch.
+            </p>
+
+            <p>
+                <em>Rodet's method</em> was apparently invented to explain the approximation in the Çulvasūtras<!-- Original: footnote * --><fn>See Cantor, <pubtitle>Vorlesungen über Gesch. d. Math.</pubtitle> p. 600 sq.</fn>
+                <md>
+                    <mrow>\sqrt{2} \backsim 1 + \frac{1}{3} + \frac{1}{3 \,.\, 4} - \frac{1}{3 \,.\, 4 \,.\, 34};</mrow>
+                </md>
+                <!-- page xcix (PDF 103) -->
+                but, given the approximation <m>\dfrac{4}{3}</m>, the other two successive approximations indicated by the formula can be obtained by the method of squaring just described<!-- Original: footnote * --><fn>Cantor had already pointed this out in his first edition of 1880.</fn> without such elaborate work as that of Rodet, which, when applied to <m>\sqrt{3}</m>, only gives the same results as the simpler method.
+            </p>
+
+            <p>
+                Lastly, with reference to the third class of solutions, it may be mentioned
+            </p>
+
+            <p>
+                (1) that Oppermann used the formula
+                <md>
+                    <mrow>\frac{a + b}{2} > \sqrt{ab} > \frac{2ab}{a + b},</mrow>
+                </md>
+                which gave successively
+                <md>
+                    <mrow>\frac{2}{1} \amp > \sqrt{3} > \frac{3}{2},</mrow>
+                    <mrow>\frac{7}{4} \amp > \sqrt{3} > \frac{12}{7},</mrow>
+                    <mrow>\frac{97}{56} \amp > \sqrt{3} > \frac{168}{97},</mrow>
+                </md>
+                but only led to one of the Archimedean approximations, and that by combining the last two ratios, thus
+                <md>
+                    <mrow>\frac{97 + 168}{56 + 97} = \frac{265}{153},</mrow>
+                </md>
+            </p>
+
+            <p>
+                (2) that Schönborn came somewhat near to the formula successfully used by Hunrath and Hultsch when he proved<!-- Original: footnote † --><fn><pubtitle>Zeitschrift für Math. u. Physik</pubtitle> (<pubtitle>Hist. litt. Abtheilung</pubtitle>) XXVIII. (1883), p. 169 sq.</fn> that
+                <md>
+                    <mrow>a \pm \frac{b}{2a} > \sqrt{a^2 \pm b} > a \pm \frac{b}{2a \pm \sqrt{b}}.</mrow>
+                </md>
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
