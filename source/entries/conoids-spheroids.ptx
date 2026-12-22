@@ -391,30 +391,29 @@
                     <mrow xml:id="conoids-spheroids-l2-eq-1">n \,.\, A_n^2 \lt 3\,(A_1^2 + A_2^2 + \dots + A_n^2) \tag{1}.</mrow>
                 </md>
             </p>
+            <!-- The working from "Also" to "and therefore ..." is in roman type on the page; Cor. 1 runs on through result (2). -->
+            <p>
+                Also
+                <md>
+                    <mrow>A_n^2 = A_1 \{A_n + 2(A_{n-1} + A_{n-2} + \dots + A_1)\}, \text{ as above,}</mrow>
+                    <intertext>so that</intertext>
+                    <mrow>A_n^2 > A_1(A_n + A_{n-1} + \dots + A_1),</mrow>
+                </md>
+                and therefore
+                <md>
+                    <mrow>A_n^2 + A_1(A_1 + A_2 + \dots + A_n) \lt 2A_n^2.</mrow>
+                </md>
+            </p>
+            <!-- The next sentence is in italics on the page, the second statement of Cor. 1. -->
+            <p>
+                It follows from the proposition that
+                <md>
+                    <!-- Original: (2), the tag after a dotted leader -->
+                    <mrow xml:id="conoids-spheroids-l2-eq-2">n \,.\, A_n^2 > 3\,(A_1^2 + A_2^2 + \dots + A_{n-1}^2) \tag{2}.</mrow>
+                </md>
+            </p>
         </statement>
     </corollary>
-
-    <p>
-        Also
-        <md>
-            <mrow>A_n^2 = A_1 \{A_n + 2(A_{n-1} + A_{n-2} + \dots + A_1)\}, \text{ as above,}</mrow>
-            <intertext>so that</intertext>
-            <mrow>A_n^2 > A_1(A_n + A_{n-1} + \dots + A_1),</mrow>
-        </md>
-        and therefore
-        <md>
-            <mrow>A_n^2 + A_1(A_1 + A_2 + \dots + A_n) \lt 2A_n^2.</mrow>
-        </md>
-    </p>
-
-    <!-- The next sentence is set in italics, as part of the corollary's statement. -->
-    <p>
-        <em>It follows from the proposition that</em>
-        <md>
-            <!-- Original: (2), the tag after a dotted leader -->
-            <mrow xml:id="conoids-spheroids-l2-eq-2">n \,.\, A_n^2 > 3\,(A_1^2 + A_2^2 + \dots + A_{n-1}^2) \tag{2}.</mrow>
-        </md>
-    </p>
 
     <!-- Original: Cor. 2. -->
     <corollary xml:id="conoids-spheroids-l2-cor-2">
