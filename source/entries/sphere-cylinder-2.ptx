@@ -38,7 +38,7 @@
         If <m>V</m> be the given cone or cylinder, we can make a cylinder equal to <m>\tfrac{3}{2}V</m>. Let this cylinder be the cylinder whose base is the circle on <m>AB</m> as diameter and whose height is <m>OD</m>.
     </p>
     <p>
-        Now, if we could make another cylinder, equal to the cylinder (<m>OD</m>) but such that its height is equal to the diameter of its base, the problem would be solved, because this latter cylinder would be equal to <m>\tfrac{3}{2}V</m>, and the sphere whose diameter is equal to the height (or to the diameter of the base) of the same cylinder would then be the sphere required [I. 34, Cor.]<!-- XREF: sphere-cylinder-1, Prop. 34, Cor. -->.
+        Now, if we could make another cylinder, equal to the cylinder (<m>OD</m>) but such that its height is equal to the diameter of its base, the problem would be solved, because this latter cylinder would be equal to <m>\tfrac{3}{2}V</m>, and the sphere whose diameter is equal to the height (or to the diameter of the base) of the same cylinder would then be the sphere required [<xref ref="sphere-cylinder-1-prop-34" text="custom">I. 34</xref>, Cor.].
     </p>
 
     <!-- Original: unnumbered figure, page 57 (PDF 249) -->
@@ -145,10 +145,10 @@
     </figure>
 
     <p>
-        Let <m>C</m> be a cone whose base is equal to the surface of the segment <m>BAB'</m> of the sphere, i.e. to a circle with radius equal to <m>AB</m> [I. 42]<!-- XREF: sphere-cylinder-1, Prop. 42 -->, and whose height is equal to <m>OA</m>.
+        Let <m>C</m> be a cone whose base is equal to the surface of the segment <m>BAB'</m> of the sphere, i.e. to a circle with radius equal to <m>AB</m> [<xref ref="sphere-cylinder-1-prop-42" text="custom">I. 42</xref>], and whose height is equal to <m>OA</m>.
     </p>
     <p>
-        Then the cone <m>C</m> is equal to the solid sector <m>OBAB'</m> [I. 44]<!-- XREF: sphere-cylinder-1, Prop. 44 -->.
+        Then the cone <m>C</m> is equal to the solid sector <m>OBAB'</m> [<xref ref="sphere-cylinder-1-prop-44" text="custom">I. 44</xref>].
     </p>
     <p>
         Now, since
@@ -201,7 +201,7 @@
             Suppose <m>D</m> to be a cone whose base is equal to the surface of the whole sphere and whose height is equal to <m>OA</m>.
         </p>
         <p>
-            Thus <m>D</m> is equal to the volume of the sphere. [I. 33, 34]<!-- XREF: sphere-cylinder-1, Props. 33, 34 --><!-- The reference is printed at the right of the line. -->
+            Thus <m>D</m> is equal to the volume of the sphere. [<xref ref="sphere-cylinder-1-prop-33" text="custom">I. 33</xref>, <xref ref="sphere-cylinder-1-prop-34" text="custom">34</xref>]<!-- The reference is printed at the right of the line. -->
         </p>
         <p>
             Now, since
@@ -314,7 +314,7 @@
 
     <!-- page 62 (PDF 254) -->
     <p>
-        Now these surfaces are respectively equal to circles with radii equal to <m>AB</m>, <m>A'B</m> [I. 42, 43]<!-- XREF: sphere-cylinder-1, Props. 42, 43 -->.
+        Now these surfaces are respectively equal to circles with radii equal to <m>AB</m>, <m>A'B</m> [<xref ref="sphere-cylinder-1-prop-42" text="custom">I. 42</xref>, <xref ref="sphere-cylinder-1-prop-43" text="custom">43</xref>].
     </p>
     <p>
         Hence the ratio <m>AB^2 : A'B^2</m> is equal to the given ratio, i.e. <m>AM</m> is to <m>MA'</m> in the given ratio.
@@ -1033,7 +1033,7 @@
             <md>
                 <mrow>c\,(AA'), FA = \text{the sphere}.</mrow>
             </md>
-            [I. 34]<!-- XREF: sphere-cylinder-1, Prop. 34 --><!-- The reference is printed at the right of the display. -->
+            [<xref ref="sphere-cylinder-1-prop-34" text="custom">I. 34</xref>]<!-- The reference is printed at the right of the display. -->
         </p>
         <p>
             (2) <m>c\,(A'M), FM</m> can be proved equal to the segment of the sphere whose vertex is <m>A'</m> and height <m>A'M</m>.
@@ -1552,7 +1552,7 @@
         Join <m>AB</m>, <m>DF</m>, <m>df</m>.
     </p>
     <p>
-        Now, since the surfaces of the segments <m>def</m>, <m>ABB'</m> are equal, so are the circles on <m>df</m>, <m>AB</m> as diameters; [I. 42, 43]<!-- XREF: sphere-cylinder-1, Props. 42, 43 --><!-- The reference is printed at the right of the line. -->
+        Now, since the surfaces of the segments <m>def</m>, <m>ABB'</m> are equal, so are the circles on <m>df</m>, <m>AB</m> as diameters; [<xref ref="sphere-cylinder-1-prop-42" text="custom">I. 42</xref>, <xref ref="sphere-cylinder-1-prop-43" text="custom">43</xref>]<!-- The reference is printed at the right of the line. -->
         that is,
         <md>
             <mrow>df = AB.</mrow>
@@ -1613,7 +1613,7 @@
         whence, by <xref ref="sphere-cylinder-2-p6-eq-1" text="custom">(1)</xref>, <m>df = AB</m>.
     </p>
     <p>
-        Therefore the segment <m>def</m> has its surface equal to the surface of the segment <m>ABB'</m> [I. 42, 43]<!-- XREF: sphere-cylinder-1, Props. 42, 43 -->, while it is also similar to the segment <m>DEF</m>.
+        Therefore the segment <m>def</m> has its surface equal to the surface of the segment <m>ABB'</m> [<xref ref="sphere-cylinder-1-prop-42" text="custom">I. 42</xref>, <xref ref="sphere-cylinder-1-prop-43" text="custom">43</xref>], while it is also similar to the segment <m>DEF</m>.
     </p>
 
     <!-- Original: Proposition 7. (Problem.) -->
@@ -1775,7 +1775,7 @@
             <mrow>(\text{surface of } A'BB') : (\text{surface of } ABB') \amp = A'B^2 : AB^2</mrow>
             <mrow>\amp = A'M : AM.</mrow>
         </md>
-        [I. 42, 43]<!-- XREF: sphere-cylinder-1, Props. 42, 43 --><!-- The reference is printed at the right of the first line of the display. -->
+        [<xref ref="sphere-cylinder-1-prop-42" text="custom">I. 42</xref>, <xref ref="sphere-cylinder-1-prop-43" text="custom">43</xref>]<!-- The reference is printed at the right of the first line of the display. -->
     </p>
 
     <!-- page 87 (PDF 279) -->
@@ -1931,7 +1931,7 @@
     </figure>
 
     <p>
-        Since the surfaces are equal, <m>AB = DE</m>. [I. 42, 43]<!-- XREF: sphere-cylinder-1, Props. 42, 43 --><!-- The reference is printed at the right of the line. -->
+        Since the surfaces are equal, <m>AB = DE</m>. [<xref ref="sphere-cylinder-1-prop-42" text="custom">I. 42</xref>, <xref ref="sphere-cylinder-1-prop-43" text="custom">43</xref>]<!-- The reference is printed at the right of the line. -->
     </p>
     <p>
         Now, in <xref ref="sphere-cylinder-2-figure-prop-9" text="custom">Fig. 1</xref>,

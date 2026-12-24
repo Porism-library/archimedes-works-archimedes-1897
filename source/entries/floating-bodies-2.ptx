@@ -44,7 +44,7 @@
 
     <!-- page 264 (PDF 456) -->
     <p>
-        And the weight of <m>(A + B)</m> is equal to the weight of a volume <m>B</m> of the fluid [I. 5]<!-- XREF: On floating bodies I, Prop. 5 (floating-bodies-1-prop-5) -->, i.e. to the weight of <m>D</m>.
+        And the weight of <m>(A + B)</m> is equal to the weight of a volume <m>B</m> of the fluid [<xref ref="floating-bodies-1-prop-5" text="custom">I. 5</xref>], i.e. to the weight of <m>D</m>.
     </p>
 
     <p>
@@ -293,7 +293,7 @@
     </p>
 
     <p>
-        But, by <xref ref="floating-bodies-2-prop-1" text="custom">Prop. 1</xref>, the former ratio is equal to the ratio of the immersed portion to the whole solid, i.e. to the ratio <m>PV^2 : AN^2</m> [<pubtitle>On Conoids and Spheroids</pubtitle>, Prop. 24]<!-- XREF: On conoids and spheroids, Prop. 24 (conoids-spheroids-prop-24) -->.
+        But, by <xref ref="floating-bodies-2-prop-1" text="custom">Prop. 1</xref>, the former ratio is equal to the ratio of the immersed portion to the whole solid, i.e. to the ratio <m>PV^2 : AN^2</m> [<pubtitle>On Conoids and Spheroids</pubtitle>, <xref ref="conoids-spheroids-prop-24" text="custom">Prop. 24</xref>].
     </p>
 
     <p>
