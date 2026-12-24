@@ -18,12 +18,14 @@
         <subtitle>Edited in modern notation with introductory chapters</subtitle>
 
         <frontmatter>
-            <bibinfo>
-                <author><personname>Archimedes</personname></author>
-            </bibinfo>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
             <titlepage>
                 <titlepage-items/>
             </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
             <!-- Original: Preface, printed pages v-ix -->
             <xi:include href="entries/preface.ptx"/>
             <!-- Original: List of the principal works consulted, printed pages xi-xii -->
