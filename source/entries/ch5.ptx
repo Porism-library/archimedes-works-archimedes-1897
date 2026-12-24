@@ -41,19 +41,19 @@
         </figure>
 
         <p>
-            (1) Prop. 5<!-- XREF: On spirals, Prop. 5 (entry spirals) --> assumes the case where the tangent at <m>A</m> is parallel to <m>BC</m>,
+            (1) <xref ref="spirals-prop-5" text="custom">Prop. 5</xref> assumes the case where the tangent at <m>A</m> is parallel to <m>BC</m>,
         </p>
 
         <p>
-            (2) Prop. 6<!-- XREF: On spirals, Prop. 6 (entry spirals) --> the case where the points <m>A</m>, <m>P</m> in the figure are interchanged,
+            (2) <xref ref="spirals-prop-6" text="custom">Prop. 6</xref> the case where the points <m>A</m>, <m>P</m> in the figure are interchanged,
         </p>
 
         <p>
-            (3) Prop. 7<!-- XREF: On spirals, Prop. 7 (entry spirals) --> the case where <m>A</m>, <m>P</m> are in the relative positions shown in the figure.
+            (3) <xref ref="spirals-prop-7" text="custom">Prop. 7</xref> the case where <m>A</m>, <m>P</m> are in the relative positions shown in the figure.
         </p>
 
         <p>
-            Again, (4) Props. 8 and 9<!-- XREF: On spirals, Props. 8, 9 (entry spirals) --> each assume (as before, without proof, and without giving any solution of the implied problem) that, <em>if <m>AE</m>, <m>BC</m> be two chords of a circle intersecting at right angles in a point <m>D</m> such that <m>BD > DC</m>, then it is possible to draw through <m>A</m> another line <m>ARP</m>, meeting <m>BC</m> in <m>R</m> and the circle again in <m>P</m>, such that <m>PR = DE</m>.</em>
+            Again, (4) <xref ref="spirals-prop-8" text="custom">Props. 8</xref> and <xref ref="spirals-prop-9" text="custom">9</xref> each assume (as before, without proof, and without giving any solution of the implied problem) that, <em>if <m>AE</m>, <m>BC</m> be two chords of a circle intersecting at right angles in a point <m>D</m> such that <m>BD > DC</m>, then it is possible to draw through <m>A</m> another line <m>ARP</m>, meeting <m>BC</m> in <m>R</m> and the circle again in <m>P</m>, such that <m>PR = DE</m>.</em>
         </p>
 
         <!-- Original: unnumbered figure, page ci (PDF 105), set at the right of the paragraph above and the next -->
@@ -65,9 +65,9 @@
         </figure>
 
         <p>
-            Lastly, with the assumptions in Props. 5, 6, 7<!-- XREF: On spirals, Props. 5, 6, 7 (entry spirals) --> should be compared Prop. 8 of the <xref ref="book-of-lemmas" text="custom"><foreign xml:lang="la"><em>Liber Assumptorum</em></foreign></xref><!-- XREF: Book of lemmas, Prop. 8 (entry book-of-lemmas) -->, which may well be due to Archimedes, whatever may be said of the composition of the whole book. This proposition proves that, <em>if in the first figure <m>APR</m> is so drawn that <m>PR</m> is equal to the radius <m>OP</m>, then the arc <m>AB</m> is three times the arc <m>PC</m>.</em> In other words, if an arc <m>AB</m> of a circle be taken subtending any angle at the centre <m>O</m>, an arc equal to one-third of the given arc can be found, <em>i.e. the given angle can be trisected</em>, <em>if only <m>APR</m> can be drawn through <m>A</m> in such a manner
+            Lastly, with the assumptions in <xref ref="spirals-prop-5" text="custom">Props. 5</xref>, <xref ref="spirals-prop-6" text="custom">6</xref>, <xref ref="spirals-prop-7" text="custom">7</xref> should be compared Prop. 8 of the <xref ref="book-of-lemmas" text="custom"><foreign xml:lang="la"><em>Liber Assumptorum</em></foreign></xref><!-- XREF: Book of lemmas, Prop. 8 (entry book-of-lemmas) -->, which may well be due to Archimedes, whatever may be said of the composition of the whole book. This proposition proves that, <em>if in the first figure <m>APR</m> is so drawn that <m>PR</m> is equal to the radius <m>OP</m>, then the arc <m>AB</m> is three times the arc <m>PC</m>.</em> In other words, if an arc <m>AB</m> of a circle be taken subtending any angle at the centre <m>O</m>, an arc equal to one-third of the given arc can be found, <em>i.e. the given angle can be trisected</em>, <em>if only <m>APR</m> can be drawn through <m>A</m> in such a manner
             <!-- page cii (PDF 106) -->
-            that the intercept <m>PR</m> between the circle and <m>BO</m> produced is equal to the radius of the circle.</em> Thus the <em>trisection of an angle</em> is reduced to a <foreign xml:lang="grc">νεῦσις</foreign> exactly similar to those assumed as possible in Props. 6, 7<!-- XREF: On spirals, Props. 6, 7 (entry spirals) --> of the book <xref ref="spirals" text="custom">On Spirals</xref>.
+            that the intercept <m>PR</m> between the circle and <m>BO</m> produced is equal to the radius of the circle.</em> Thus the <em>trisection of an angle</em> is reduced to a <foreign xml:lang="grc">νεῦσις</foreign> exactly similar to those assumed as possible in <xref ref="spirals-prop-6" text="custom">Props. 6</xref>, <xref ref="spirals-prop-7" text="custom">7</xref> of the book <xref ref="spirals" text="custom">On Spirals</xref>.
         </p>
 
         <p>
@@ -99,7 +99,7 @@
         </p>
 
         <p>
-            The other <foreign xml:lang="grc">νεῦσις</foreign> referred to in Props. 8 and 9<!-- XREF: On spirals, Props. 8, 9 (entry spirals) --> can be solved in the more general form where <m>k</m>, the given length to which <m>PR</m> is to be equal, has any value within a certain maximum and is not
+            The other <foreign xml:lang="grc">νεῦσις</foreign> referred to in <xref ref="spirals-prop-8" text="custom">Props. 8</xref> and <xref ref="spirals-prop-9" text="custom">9</xref> can be solved in the more general form where <m>k</m>, the given length to which <m>PR</m> is to be equal, has any value within a certain maximum and is not
             <!-- page ciii (PDF 107) -->
             necessarily equal to <m>DE</m>, in exactly the same manner; and the two equations corresponding to <xref ref="ch5-eq-alpha" text="custom">(α)</xref> will be for the second figure
             <md>
@@ -118,13 +118,13 @@
         </p>
 
         <p>
-            The <q>solid <foreign xml:lang="grc">νεῦσις</foreign></q> referred to in this passage is that assumed to be possible in Props. 8 and 9<!-- XREF: On spirals, Props. 8, 9 (entry spirals) --> of the book <xref ref="spirals" text="custom">On Spirals</xref>, and is mentioned again by Pappus in another place where he shows how to solve the problem by means of conics<!-- Original: footnote * --><fn>Pappus IV. p. 298 sq.</fn>. This solution will be given later, but, when Pappus objects to the procedure of Archimedes as unorthodox, the objection appears strained if we consider what precisely it is that Archimedes assumes. It is not the actual solution which is assumed, but only its <em>possibility</em>; and its possibility can be perceived without any use of conics. For in the particular case it is only necessary, as a condition of possibility, that <m>DE</m> in the second figure above should not be the <em>maximum</em> length which the intercept <m>PR</m> could have as <m>APR</m> revolves about <m>A</m> from the position <m>ADE</m> in the direction of the centre of the circle; and that <m>DE</m> is not the maximum length which <m>PR</m> can have is almost self-evident. In fact, if <m>P</m>, instead of moving along the circle, moved along the straight line through <m>E</m> parallel to <m>BC</m>, and if <m>ARP</m> moved from the position <m>ADE</m> in the direction of the centre, the length of <m>PR</m> would continually increase, and <foreign xml:lang="la"><em>a fortiori</em></foreign>, so long as <m>P</m> is on the arc of the circle cut off by the parallel through <m>E</m> to <m>BC</m>, <m>PR</m> must be greater in length than <m>DE</m>; and on the other hand, as <m>ARP</m> moves further in the direction of <m>B</m>, it must sometime intercept a length <m>PR</m> equal to <m>DE</m> before <m>P</m> reaches <m>B</m>, when <m>PR</m> vanishes. Since, then, Archimedes' method merely depends upon the theoretical possibility of a solution of the <foreign xml:lang="grc">νεῦσις</foreign>, and this possibility could be inferred from quite elementary considerations, he had no occasion to use conic sections for the purpose immediately in view, and he cannot fairly be said to have solved a plane problem by the use of conics.
+            The <q>solid <foreign xml:lang="grc">νεῦσις</foreign></q> referred to in this passage is that assumed to be possible in <xref ref="spirals-prop-8" text="custom">Props. 8</xref> and <xref ref="spirals-prop-9" text="custom">9</xref> of the book <xref ref="spirals" text="custom">On Spirals</xref>, and is mentioned again by Pappus in another place where he shows how to solve the problem by means of conics<!-- Original: footnote * --><fn>Pappus IV. p. 298 sq.</fn>. This solution will be given later, but, when Pappus objects to the procedure of Archimedes as unorthodox, the objection appears strained if we consider what precisely it is that Archimedes assumes. It is not the actual solution which is assumed, but only its <em>possibility</em>; and its possibility can be perceived without any use of conics. For in the particular case it is only necessary, as a condition of possibility, that <m>DE</m> in the second figure above should not be the <em>maximum</em> length which the intercept <m>PR</m> could have as <m>APR</m> revolves about <m>A</m> from the position <m>ADE</m> in the direction of the centre of the circle; and that <m>DE</m> is not the maximum length which <m>PR</m> can have is almost self-evident. In fact, if <m>P</m>, instead of moving along the circle, moved along the straight line through <m>E</m> parallel to <m>BC</m>, and if <m>ARP</m> moved from the position <m>ADE</m> in the direction of the centre, the length of <m>PR</m> would continually increase, and <foreign xml:lang="la"><em>a fortiori</em></foreign>, so long as <m>P</m> is on the arc of the circle cut off by the parallel through <m>E</m> to <m>BC</m>, <m>PR</m> must be greater in length than <m>DE</m>; and on the other hand, as <m>ARP</m> moves further in the direction of <m>B</m>, it must sometime intercept a length <m>PR</m> equal to <m>DE</m> before <m>P</m> reaches <m>B</m>, when <m>PR</m> vanishes. Since, then, Archimedes' method merely depends upon the theoretical possibility of a solution of the <foreign xml:lang="grc">νεῦσις</foreign>, and this possibility could be inferred from quite elementary considerations, he had no occasion to use conic sections for the purpose immediately in view, and he cannot fairly be said to have solved a plane problem by the use of conics.
         </p>
 
         <p>
             At the same time we may safely assume that Archimedes was in possession of a solution of the <foreign xml:lang="grc">νεῦσις</foreign> referred to. But there is no evidence to show how he solved it, whether by means of conics, or otherwise. That he would have been <em>able</em> to effect the solution,
             <!-- page cv (PDF 109) -->
-            as Pappus does, by the use of conics cannot be doubted. A precedent for the introduction of conics where a <q>solid problem</q> had to be solved was at hand in the determination of two mean proportionals between two unequal straight lines by Menaechmus, the inventor of the conic sections, who used for the purpose the intersections of a parabola and a rectangular hyperbola. The solution of the cubic equation on which the proposition <xref ref="sphere-cylinder-2" text="custom">On the Sphere and Cylinder</xref> II. 4<!-- XREF: On the sphere and cylinder, Book II, Prop. 4 (entry sphere-cylinder-2) --> depends is also effected by means of the intersections of a parabola with a rectangular hyperbola in the fragment given by Eutocius and by him assumed to be the work of Archimedes himself<!-- Original: footnote * --><fn>See note to <xref ref="sphere-cylinder-2" text="custom">On the Sphere and Cylinder</xref>, II. 4<!-- XREF: On the sphere and cylinder, Book II, Prop. 4, the note on Eutocius' fragment (entry sphere-cylinder-2) -->.</fn>.
+            as Pappus does, by the use of conics cannot be doubted. A precedent for the introduction of conics where a <q>solid problem</q> had to be solved was at hand in the determination of two mean proportionals between two unequal straight lines by Menaechmus, the inventor of the conic sections, who used for the purpose the intersections of a parabola and a rectangular hyperbola. The solution of the cubic equation on which the proposition <xref ref="sphere-cylinder-2" text="custom">On the Sphere and Cylinder</xref> <xref ref="sphere-cylinder-2-prop-4" text="custom">II. 4</xref> depends is also effected by means of the intersections of a parabola with a rectangular hyperbola in the fragment given by Eutocius and by him assumed to be the work of Archimedes himself<!-- Original: footnote * --><fn>See note to <xref ref="sphere-cylinder-2" text="custom">On the Sphere and Cylinder</xref>, <xref ref="sphere-cylinder-2-prop-4" text="custom">II. 4</xref>.</fn>.
         </p>
 
         <p>
@@ -162,7 +162,7 @@
         <title/>
 
         <p>
-            The following is the way in which Pappus applies conic sections to the solution of the <foreign xml:lang="grc">νεῦσις</foreign> referred to in Props. 8, 9<!-- XREF: On spirals, Props. 8, 9 (entry spirals) --> of the book <xref ref="spirals" text="custom">On Spirals</xref>. He begins with two lemmas.
+            The following is the way in which Pappus applies conic sections to the solution of the <foreign xml:lang="grc">νεῦσις</foreign> referred to in <xref ref="spirals-prop-8" text="custom">Props. 8</xref>, <xref ref="spirals-prop-9" text="custom">9</xref> of the book <xref ref="spirals" text="custom">On Spirals</xref>. He begins with two lemmas.
         </p>
 
         <!-- page cviii (PDF 112) -->
@@ -278,7 +278,7 @@
 
         <!-- page cx (PDF 114) -->
         <p>
-            One of the two important applications of <sq>solid</sq> <foreign xml:lang="grc">νεύσεις</foreign> was discovered by Nicomedes, the inventor of the conchoid, who introduced that curve for solving a <foreign xml:lang="grc">νεῦσις</foreign> to which he reduced the problem of <em>doubling the cube</em><!-- Original: footnote * --><fn>Pappus IV. p. 242 sq. and III. p. 58 sq.; Eutocius on Archimedes, <xref ref="sphere-cylinder-2" text="custom">On the Sphere and Cylinder</xref>, II. 1<!-- XREF: On the sphere and cylinder, Book II, Prop. 1 (entry sphere-cylinder-2) --> (Vol. III. p. 114 sq.)</fn> or (what amounts to the same thing) the <em>finding of two mean proportionals between two given unequal straight lines.</em>
+            One of the two important applications of <sq>solid</sq> <foreign xml:lang="grc">νεύσεις</foreign> was discovered by Nicomedes, the inventor of the conchoid, who introduced that curve for solving a <foreign xml:lang="grc">νεῦσις</foreign> to which he reduced the problem of <em>doubling the cube</em><!-- Original: footnote * --><fn>Pappus IV. p. 242 sq. and III. p. 58 sq.; Eutocius on Archimedes, <xref ref="sphere-cylinder-2" text="custom">On the Sphere and Cylinder</xref>, <xref ref="sphere-cylinder-2-prop-1" text="custom">II. 1</xref> (Vol. III. p. 114 sq.)</fn> or (what amounts to the same thing) the <em>finding of two mean proportionals between two given unequal straight lines.</em>
         </p>
 
         <p>

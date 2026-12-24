@@ -140,7 +140,7 @@
     </lemma>
 
     <p>
-        [The proof of this is given incidentally in the treatise <xref ref="spirals" text="custom"><pubtitle>On Spirals</pubtitle></xref>, Prop. 11<!-- XREF: On spirals, Prop. 11 (entry spirals) -->. By placing lines side by side to represent the terms of the progression and then producing each so as to make it equal to the greatest term, Archimedes gives the equivalent of the following proof.
+        [The proof of this is given incidentally in the treatise <xref ref="spirals" text="custom"><pubtitle>On Spirals</pubtitle></xref>, <xref ref="spirals-prop-11" text="custom">Prop. 11</xref>. By placing lines side by side to represent the terms of the progression and then producing each so as to make it equal to the greatest term, Archimedes gives the equivalent of the following proof.
     </p>
 
     <p>
@@ -269,7 +269,7 @@
         <title>to Proposition 2</title>
         <statement>
             <p>
-                [<xref ref="spirals" text="custom"><pubtitle>On Spirals</pubtitle></xref>, Prop. 10.]<!-- XREF: On spirals, Prop. 10 (entry spirals) -->
+                [<xref ref="spirals" text="custom"><pubtitle>On Spirals</pubtitle></xref>, <xref ref="spirals-prop-10" text="custom">Prop. 10</xref>.]
             </p>
             <p>
                 If <m>A_1, A_2, A_3, \dots A_n</m> be <m>n</m> lines forming an ascending arithmetical progression in which the common difference is equal to the least term <m>A_1</m>, then
@@ -595,7 +595,7 @@
     </p>
 
     <p>
-        Hence also the area of the segment <m>PQQ'</m> is constant under the same conditions; for the segment is equal to <m>\frac{4}{3} \triangle PQQ'</m>. [<xref ref="quadrature-parabola" text="custom"><pubtitle>Quadrature of the Parabola</pubtitle></xref>, Prop. 17 or 24.]<!-- XREF: Quadrature of the Parabola, Props. 17 and 24 (entry quadrature-parabola) -->
+        Hence also the area of the segment <m>PQQ'</m> is constant under the same conditions; for the segment is equal to <m>\frac{4}{3} \triangle PQQ'</m>. [<xref ref="quadrature-parabola" text="custom"><pubtitle>Quadrature of the Parabola</pubtitle></xref>, <xref ref="quadrature-parabola-prop-17" text="custom">Prop. 17</xref> or <xref ref="quadrature-parabola-prop-24" text="custom">24</xref>.]
     </p>
     <!-- page 113 (PDF 305) -->
     <!-- Original: Proposition 4. -->
@@ -1116,7 +1116,7 @@
     </proposition>
 
     <p>
-        <q>And the proofs of all these propositions are evident.</q><!-- Original: footnote * --><fn>Cf. the Introduction, <xref ref="ch3" text="custom">chapter III.</xref> § 4.<!-- XREF: Introduction, chapter III, § 4 (entry ch3) --></fn>
+        <q>And the proofs of all these propositions are evident.</q><!-- Original: footnote * --><fn>Cf. the Introduction, <xref ref="ch3" text="custom">chapter III.</xref> <xref ref="ch3-section-surfaces-second-degree" text="custom">§ 4</xref>.</fn>
     </p>
     <!-- page 123 (PDF 315) -->
     <!-- Original: Proposition 12. -->
@@ -1238,7 +1238,7 @@
         Now
         <ol marker="(1)">
             <li>
-                in the hyperbola <m>OA \lt OP</m>, because <m>AT \lt AN</m><!-- Original: footnote * --><fn>With reference to this assumption cf. the Introduction, <xref ref="ch3" text="custom">chapter III.</xref> § 3.<!-- XREF: Introduction, chapter III, § 3 (entry ch3) --></fn>, and accordingly <m>OT \lt OP</m>, while <m>OA \lt OT</m>,
+                in the hyperbola <m>OA \lt OP</m>, because <m>AT \lt AN</m><!-- Original: footnote * --><fn>With reference to this assumption cf. the Introduction, <xref ref="ch3" text="custom">chapter III.</xref> <xref ref="ch3-section-conic-sections" text="custom">§ 3</xref>.</fn>, and accordingly <m>OT \lt OP</m>, while <m>OA \lt OT</m>,
             </li>
             <li>
                 <p>
@@ -2296,7 +2296,7 @@
     </p>
 
     <p>
-        Instead therefore of <xref ref="conoids-spheroids-prop-2" text="custom">Prop. 2</xref> we use the <em><xref ref="conoids-spheroids-l2-cor-1" text="custom">Lemma to Prop. 2, Cor. 1</xref></em>, given above [<xref ref="spirals" text="custom"><pubtitle>On Spirals</pubtitle></xref>, Prop. 10]<!-- XREF: On spirals, Prop. 10 (entry spirals) -->, and instead of the ratio <m>(c + b) : \left(\frac{c}{2} + \frac{2b}{3}\right)</m> we obtain the ratio <m>3 : 2</m>, whence
+        Instead therefore of <xref ref="conoids-spheroids-prop-2" text="custom">Prop. 2</xref> we use the <em><xref ref="conoids-spheroids-l2-cor-1" text="custom">Lemma to Prop. 2, Cor. 1</xref></em>, given above [<xref ref="spirals" text="custom"><pubtitle>On Spirals</pubtitle></xref>, <xref ref="spirals-prop-10" text="custom">Prop. 10</xref>], and instead of the ratio <m>(c + b) : \left(\frac{c}{2} + \frac{2b}{3}\right)</m> we obtain the ratio <m>3 : 2</m>, whence
         <md>
             <mrow>(\text{segment } ABB') : (\text{cone or segment of cone } ABB') = 2 : 1.</mrow>
         </md>
