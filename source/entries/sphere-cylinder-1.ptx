@@ -696,7 +696,7 @@
         </md>
         Also
         <md>
-            <mrow>\unicode{x25B1}\, EL = \text{surface of prism (excluding bases).}</mrow>
+            <mrow>\pgram\, EL = \text{surface of prism (excluding bases).}</mrow>
         </md>
         Produce <m>FE</m> to <m>N</m> so that <m>FE = EN</m>, and join <m>NL</m>.
     </p>
@@ -715,7 +715,7 @@
         Therefore
         <md>
             <mrow>(\text{polygon about } B) \amp = \triangle LFN</mrow>
-            <mrow>\amp = \unicode{x25B1}\, EL</mrow>
+            <mrow>\amp = \pgram\, EL</mrow>
             <mrow>\amp = (\text{surface of prism about } A),</mrow>
             <mrow>\amp \phantom{{}={}} \qquad \text{from above.}</mrow>
         </md>
@@ -765,7 +765,7 @@
         (since the perpendicular from the centre on a side of the polygon is less than the radius of <m>A</m>).
     </p>
     <p>
-        Also <m>\triangle LFN = \unicode{x25B1}\, EL = \text{surface of prism (excluding bases)}</m>.
+        Also <m>\triangle LFN = \pgram\, EL = \text{surface of prism (excluding bases)}</m>.
     </p>
     <p>
         Now

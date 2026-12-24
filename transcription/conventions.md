@@ -13,4 +13,4 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **< / ≮ and > / ≯**: the book prints 'not less than' and 'not greater than' as < or > with a short oblique stroke through it; plain < and > have no stroke. Never write them as ≥ or ≤ Write: `<, \not<, >, \not>`. (see PDF 210, 457)
 - **'= or >' stacked sign**: On floating bodies II prints '=' above a small 'or >' as one relation, meaning 'equal to or greater than'; keep the printed form rather than ≥ Write: `\mathrel{\substack{=\\ \text{or}\,>}}`. (see PDF 465)
 - **△ (triangle sign)**: an open upright triangle before the letters of a triangle Write: `\triangle`. (see PDF 209)
-- **▱ (parallelogram sign)**: a slanted parallelogram before two letters, 'the parallelogram (rectangle) EL'; not a square □ Write: `\unicode{x25B1}`. (see PDF 209, 210)
+- **▱ (parallelogram sign)**: a slanted parallelogram before two letters, 'the parallelogram (rectangle) EL'; not a square □ Write: `\pgram`. (see PDF 209, 210)

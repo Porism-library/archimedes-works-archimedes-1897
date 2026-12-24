@@ -142,7 +142,7 @@
             </md>
             and, <foreign xml:lang="la">a fortiori</foreign>,
             <md>
-                <mrow xml:id="sand-reckoner-eq-alpha">AB \lt \tfrac{1}{100}CO \tag{\alpha}</mrow>
+                <mrow xml:id="sand-reckoner-eq-alpha">AB \lt \tfrac{1}{100}CO \tag{$\alpha$}</mrow>
             </md>
         </p>
         <p>
@@ -183,7 +183,7 @@
         <p>
             Therefore
             <md>
-                <mrow xml:id="sand-reckoner-eq-beta">CF : EQ \lt 100 : 99 \tag{\beta}</mrow>
+                <mrow xml:id="sand-reckoner-eq-beta">CF : EQ \lt 100 : 99 \tag{$\beta$}</mrow>
             </md>
         </p>
         <p>

@@ -283,7 +283,7 @@
         an angle. Seeing therefore that the Greek geometers had used their best efforts to solve this problem before the invention of conics, it may easily be that they had succeeded in reducing it to the geometrical equivalent of a cubic equation. They would not have been unequal to effecting this reduction by means of the figure of the <foreign xml:lang="grc">νεῦσις</foreign> given above on p. cxii.<!-- XREF: page cxii (PDF 116), ch5, the figure of the rectangle ADBC and the line BEF used for trisecting an angle (ch5-figure-7) --> with a few lines added. The proof would of course be the equivalent of eliminating <m>x</m> between the two equations
         <md>
             <!-- Original: (α) -->
-            <mrow xml:id="ch6-eq-alpha">\left.\begin{gathered} xy = ab \\ (x - a)^2 + (y - b)^2 = 4 (a^2 + b^2) \end{gathered}\right\} \tag{\alpha}</mrow>
+            <mrow xml:id="ch6-eq-alpha">\left.\begin{gathered} xy = ab \\ (x - a)^2 + (y - b)^2 = 4 (a^2 + b^2) \end{gathered}\right\} \tag{$\alpha$}</mrow>
         </md>
         where <m>x = DF</m>, <m>y = FP = EC</m>, <m>a = DA</m>, <m>b = DB</m>.
         The second equation gives
@@ -297,7 +297,7 @@
             <mrow>(x - 3a)\, y = a (b - 3y);</mrow>
             <intertext>we have therefore</intertext>
             <!-- Original: (β) -->
-            <mrow xml:id="ch6-eq-beta">a^2 (b - 3y) = y^2 (3b - y) \tag{\beta}</mrow>
+            <mrow xml:id="ch6-eq-beta">a^2 (b - 3y) = y^2 (3b - y) \tag{$\beta$}</mrow>
             <intertext>[or</intertext>
             <mrow>y^3 - 3by^2 - 3a^2 y + a^2 b = 0].</mrow>
         </md>
