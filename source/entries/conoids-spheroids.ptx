@@ -168,7 +168,7 @@
     <p>
         Thus, if the progression is <m>a, 2a, \dots na</m>,
         <md>
-            <mrow>S_n = \frac{n\,(n + 1)}{2}\, a,</mrow>
+            <mrow>S_n \amp = \frac{n\,(n + 1)}{2}\, a,</mrow>
             <intertext>and</intertext>
             <mrow>n^2 a \amp \lt 2S_n,</mrow>
             <intertext>but</intertext>
@@ -183,13 +183,13 @@
                 If <m>A_1, B_1, C_1, \dots K_1</m> and <m>A_2, B_2, C_2, \dots K_2</m> be two series of magnitudes such that
                 <md>
                     <!-- Original: (α), a brace grouping the two lines, the tag after a dotted leader -->
-                    <mrow xml:id="conoids-spheroids-p1-eq-alpha">\left.\begin{array}{l} A_1 : B_1 = A_2 : B_2, \\ B_1 : C_1 = B_2 : C_2, \text{ and so on} \end{array}\right\} \tag{\alpha}</mrow>
+                    <mrow xml:id="conoids-spheroids-p1-eq-alpha">\left.\begin{array}{l} A_1 : B_1 = A_2 : B_2, \\ B_1 : C_1 = B_2 : C_2, \text{ and so on} \end{array}\right\} \tag{$\alpha$}</mrow>
                 </md>
                 <!-- page 106 (PDF 298) -->
                 and if <m>A_3, B_3, C_3, \dots K_3</m> and <m>A_4, B_4, C_4, \dots K_4</m> be two other series such that
                 <md>
                     <!-- Original: (β), a brace grouping the two lines, the tag after a dotted leader -->
-                    <mrow xml:id="conoids-spheroids-p1-eq-beta">\left.\begin{array}{l} A_1 : A_3 = A_2 : A_4, \\ B_1 : B_3 = B_2 : B_4, \text{ and so on} \end{array}\right\} \tag{\beta}</mrow>
+                    <mrow xml:id="conoids-spheroids-p1-eq-beta">\left.\begin{array}{l} A_1 : A_3 = A_2 : A_4, \\ B_1 : B_3 = B_2 : B_4, \text{ and so on} \end{array}\right\} \tag{$\beta$}</mrow>
                 </md>
                 then
                 <md>
@@ -216,7 +216,7 @@
         we have, <em>ex aequali</em>,
         <md>
             <!-- Original: (γ), a brace grouping the two lines (the second begun by "Similarly" at the paragraph indent), the tag after a dotted leader -->
-            <mrow xml:id="conoids-spheroids-p1-eq-gamma">\left.\begin{array}{rl} \amp A_3 : B_3 = A_4 : B_4. \\ \text{Similarly} \amp B_3 : C_3 = B_4 : C_4, \text{ and so on} \end{array}\right\} \tag{\gamma}</mrow>
+            <mrow xml:id="conoids-spheroids-p1-eq-gamma">\left.\begin{array}{rl} \amp A_3 : B_3 = A_4 : B_4. \\ \text{Similarly} \amp B_3 : C_3 = B_4 : C_4, \text{ and so on} \end{array}\right\} \tag{$\gamma$}</mrow>
         </md>
     </p>
 
@@ -319,7 +319,7 @@
         <md>
             <mrow>2(A_1 \,.\, A_{n-1} + A_2 \,.\, A_{n-2} + \dots + A_{n-1} \,.\, A_1) + A_1(A_1 + A_2 + A_3 + \dots + A_n) \amp</mrow>
             <!-- Original: (α), the tag after a dotted leader -->
-            <mrow xml:id="conoids-spheroids-l2-eq-alpha">\amp = A_1^2 + A_2^2 + \dots + A_n^2 \tag{\alpha}.</mrow>
+            <mrow xml:id="conoids-spheroids-l2-eq-alpha">\amp = A_1^2 + A_2^2 + \dots + A_n^2 \tag{$\alpha$}.</mrow>
         </md>
     </p>
 
@@ -495,9 +495,9 @@
     <p>
         Hence
         <md>
-            <mrow>\frac{an^2x}{2} + \frac{n\,(nx)^2}{3} \lt [(ax + x^2) + \{a \,.\, 2x + (2x)^2\} + \dots + \{a \,.\, nx + (nx)^2\}],</mrow>
+            <mrow>\frac{an^2x}{2} + \frac{n\,(nx)^2}{3} \amp \lt [(ax + x^2) + \{a \,.\, 2x + (2x)^2\} + \dots + \{a \,.\, nx + (nx)^2\}],</mrow>
             <intertext>and</intertext>
-            <mrow>> [(ax + x^2) + \{a \,.\, 2x + (2x)^2\} + \dots + \{a \,.\, \overline{n - 1}\, x + (\overline{n - 1}\, x)^2\}],</mrow>
+            <mrow>\amp > [(ax + x^2) + \{a \,.\, 2x + (2x)^2\} + \dots + \{a \,.\, \overline{n - 1}\, x + (\overline{n - 1}\, x)^2\}],</mrow>
             <intertext>or</intertext>
             <mrow>\frac{an^2x}{2} + \frac{n\,(nx)^2}{3} \amp \lt A_1 + A_2 + \dots + A_n,</mrow>
             <intertext>and</intertext>
@@ -1056,7 +1056,7 @@
     <p>
         Now
         <md>
-            <mrow>QH^2 : QM^2 = KR^2 : OR^2, \text{ by similar triangles.}</mrow>
+            <mrow>QH^2 : QM^2 \amp = KR^2 : OR^2, \text{ by similar triangles.}</mrow>
             <intertext>And</intertext>
             <mrow>QM^2 : AN \,.\, NA' \amp = DM \,.\, ME : AN \,.\, NA'</mrow>
             <mrow>\amp = OD^2 : CA^2.</mrow>
@@ -1568,7 +1568,7 @@
         it follows that
         <md>
             <!-- Original: (α), the tag after a dotted leader -->
-            <mrow xml:id="conoids-spheroids-p21-eq-alpha">(\text{inscribed figure}) > X \tag{\alpha}.</mrow>
+            <mrow xml:id="conoids-spheroids-p21-eq-alpha">(\text{inscribed figure}) > X \tag{$\alpha$}.</mrow>
         </md>
     </p>
 
@@ -1627,7 +1627,7 @@
         whence it follows that
         <md>
             <!-- Original: (β), the tag after a dotted leader -->
-            <mrow xml:id="conoids-spheroids-p21-eq-beta">(\text{circumscribed figure}) \lt X \tag{\beta}.</mrow>
+            <mrow xml:id="conoids-spheroids-p21-eq-beta">(\text{circumscribed figure}) \lt X \tag{$\beta$}.</mrow>
         </md>
     </p>
 
@@ -1838,7 +1838,7 @@
         Let <m>V</m> be a cone such that
         <md>
             <!-- Original: (α), the tag after a dotted leader -->
-            <mrow xml:id="conoids-spheroids-p25-eq-alpha">V : (\text{cone or segment of cone } ABB') = HD : A'D, \tag{\alpha}</mrow>
+            <mrow xml:id="conoids-spheroids-p25-eq-alpha">V : (\text{cone or segment of cone } ABB') = HD : A'D, \tag{$\alpha$}</mrow>
         </md>
         and we have to prove that <m>V</m> is equal to the segment.
     </p>
@@ -1854,7 +1854,7 @@
         Therefore, by means of <xref ref="conoids-spheroids-p25-eq-alpha" text="custom">(<m>\alpha</m>)</xref>,
         <md>
             <!-- Original: (β), the tag after a dotted leader -->
-            <mrow xml:id="conoids-spheroids-p25-eq-beta">(\text{cylinder or frustum } EB') : V = A'D : \frac{HD}{3} \tag{\beta}.</mrow>
+            <mrow xml:id="conoids-spheroids-p25-eq-beta">(\text{cylinder or frustum } EB') : V = A'D : \frac{HD}{3} \tag{$\beta$}.</mrow>
         </md>
     </p>
 
@@ -1872,7 +1872,7 @@
             <mrow>(\text{circumscribed fig.}) - (\text{inscr. fig.}) \lt (\text{segmt.}) - V,</mrow>
             <intertext>whence</intertext>
             <!-- Original: (γ), the tag after a dotted leader -->
-            <mrow xml:id="conoids-spheroids-p25-eq-gamma">(\text{inscribed figure}) > V \tag{\gamma}.</mrow>
+            <mrow xml:id="conoids-spheroids-p25-eq-gamma">(\text{inscribed figure}) > V \tag{$\gamma$}.</mrow>
         </md>
     </p>
 
@@ -1953,7 +1953,7 @@
         whence we derive
         <md>
             <!-- Original: (δ), the tag after a dotted leader -->
-            <mrow xml:id="conoids-spheroids-p25-eq-delta">V > (\text{circumscribed figure}) \tag{\delta}.</mrow>
+            <mrow xml:id="conoids-spheroids-p25-eq-delta">V > (\text{circumscribed figure}) \tag{$\delta$}.</mrow>
         </md>
     </p>
 
@@ -2065,7 +2065,7 @@
         Let <m>V</m> be such a cone that
         <md>
             <!-- Original: (α), the tag after a dotted leader -->
-            <mrow xml:id="conoids-spheroids-p27-eq-alpha">V : (\text{cone or segment of cone } ABB') = HD : A'D \tag{\alpha};</mrow>
+            <mrow xml:id="conoids-spheroids-p27-eq-alpha">V : (\text{cone or segment of cone } ABB') = HD : A'D \tag{$\alpha$};</mrow>
         </md>
         and we have to show that the segment <m>ABB'</m> is equal to <m>V</m>.
     </p>
@@ -2080,7 +2080,7 @@
         we have, by the aid of <xref ref="conoids-spheroids-p27-eq-alpha" text="custom">(<m>\alpha</m>)</xref>,
         <md>
             <!-- Original: (β), the tag after a dotted leader -->
-            <mrow xml:id="conoids-spheroids-p27-eq-beta">(\text{cylinder or frustum } EB') : V = A'D : \frac{HD}{3} \tag{\beta}.</mrow>
+            <mrow xml:id="conoids-spheroids-p27-eq-beta">(\text{cylinder or frustum } EB') : V = A'D : \frac{HD}{3} \tag{$\beta$}.</mrow>
         </md>
     </p>
 
@@ -2100,7 +2100,7 @@
         whence it follows that
         <md>
             <!-- Original: (γ), the tag after a dotted leader -->
-            <mrow xml:id="conoids-spheroids-p27-eq-gamma">(\text{inscribed fig.}) > V \tag{\gamma}.</mrow>
+            <mrow xml:id="conoids-spheroids-p27-eq-gamma">(\text{inscribed fig.}) > V \tag{$\gamma$}.</mrow>
         </md>
     </p>
 
@@ -2232,7 +2232,7 @@
             <mrow>(\text{circumscribed fig.}) - (\text{inscribed fig.}) \lt V - (\text{segment}),</mrow>
             <intertext>whence</intertext>
             <!-- Original: (δ), the tag after a dotted leader -->
-            <mrow xml:id="conoids-spheroids-p27-eq-delta">V > (\text{circumscribed fig.}) \tag{\delta}.</mrow>
+            <mrow xml:id="conoids-spheroids-p27-eq-delta">V > (\text{circumscribed fig.}) \tag{$\delta$}.</mrow>
         </md>
     </p>
 
@@ -2384,7 +2384,7 @@
             <mrow>(\text{cone or segmt. of cone } ABB') : (\text{cone or segmt. of cone } APP') \amp</mrow>
             <mrow>\amp = (CA : AN) \,.\, (BC^2 : PN^2)</mrow>
             <!-- Original: (α), the tag after a dotted leader -->
-            <mrow xml:id="conoids-spheroids-p31-eq-alpha">\amp = (CA : AN) \,.\, (CA \,.\, CA' : AN \,.\, A'N) \tag{\alpha}.</mrow>
+            <mrow xml:id="conoids-spheroids-p31-eq-alpha">\amp = (CA : AN) \,.\, (CA \,.\, CA' : AN \,.\, A'N) \tag{$\alpha$}.</mrow>
         </md>
     </p>
 
@@ -2459,7 +2459,7 @@
             <mrow>\amp = (AK \,.\, NH + NH' \,.\, NK) : A'N^2</mrow>
             <mrow>\amp = (AK \,.\, NH + NH' \,.\, NK) : (CA^2 + NH' \,.\, CN)</mrow>
             <!-- Original: (β), the tag after a dotted leader -->
-            <mrow xml:id="conoids-spheroids-p31-eq-beta">\amp = (AK \,.\, NH + NH' \,.\, NK) : (AK \,.\, AN + NH' \,.\, CN) \tag{\beta}.</mrow>
+            <mrow xml:id="conoids-spheroids-p31-eq-beta">\amp = (AK \,.\, NH + NH' \,.\, NK) : (AK \,.\, AN + NH' \,.\, CN) \tag{$\beta$}.</mrow>
         </md>
     </p>
 

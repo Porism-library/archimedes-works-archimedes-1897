@@ -172,7 +172,7 @@
             Archimedes first states, as a Lemma, a result proved incidentally in a proposition of another treatise (<xref ref="spirals" text="custom"><pubtitle>On Spirals</pubtitle></xref>, Prop. 11<!-- XREF: On spirals, Prop. 11 (entry spirals) -->), viz. that, if there be <m>n</m> terms of an arithmetical progression <m>h</m>, <m>2h</m>, <m>3h</m>, <m>\dots</m>, then
             <md>
                 <!-- Original: (α), a brace grouping the two lines, the tag after a dotted leader -->
-                <mrow xml:id="ch7-eq-alpha">\left.\begin{array}{rl} \amp h + 2h + 3h + \dots + nh > \tfrac{1}{2} n^2 h\\ \text{and} \amp h + 2h + 3h + \dots + (n - 1)\, h \lt \tfrac{1}{2} n^2 h \end{array}\right\} \tag{\alpha}</mrow>
+                <mrow xml:id="ch7-eq-alpha">\left.\begin{array}{rl} \amp h + 2h + 3h + \dots + nh > \tfrac{1}{2} n^2 h\\ \text{and} \amp h + 2h + 3h + \dots + (n - 1)\, h \lt \tfrac{1}{2} n^2 h \end{array}\right\} \tag{$\alpha$}</mrow>
             </md>
         </p>
 
@@ -236,7 +236,7 @@
             </md>
             <md>
                 <!-- Original: (β), a brace grouping the two lines, the tag after a dotted leader -->
-                <mrow xml:id="ch7-eq-beta">\left.\begin{array}{rl} \text{then} \amp n \{a \,.\, nh + (nh)^2\}/S_n \lt (a + nh) \Big/ \left(\dfrac{a}{2} + \dfrac{nh}{3}\right)\\[2ex] \text{and} \amp n \{a \,.\, nh + (nh)^2\}/S_{n-1} > (a + nh) \Big/ \left(\dfrac{a}{2} + \dfrac{nh}{3}\right) \end{array}\right\} \tag{\beta}</mrow>
+                <mrow xml:id="ch7-eq-beta">\left.\begin{array}{rl} \text{then} \amp n \{a \,.\, nh + (nh)^2\}/S_n \lt (a + nh) \Big/ \left(\dfrac{a}{2} + \dfrac{nh}{3}\right)\\[2ex] \text{and} \amp n \{a \,.\, nh + (nh)^2\}/S_{n-1} > (a + nh) \Big/ \left(\dfrac{a}{2} + \dfrac{nh}{3}\right) \end{array}\right\} \tag{$\beta$}</mrow>
             </md>
         </p>
 

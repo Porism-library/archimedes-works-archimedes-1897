@@ -503,13 +503,13 @@
         <md>
             <mrow>AO : OH_1 \amp = E_1O_1 : O_1R_1</mrow>
             <!-- Original: (α) -->
-            <mrow xml:id="quadrature-parabola-p14-eq-alpha">\amp = (E_1O_2) : (R_1O_2) \tag{\alpha},</mrow>
+            <mrow xml:id="quadrature-parabola-p14-eq-alpha">\amp = (E_1O_2) : (R_1O_2) \tag{$\alpha$},</mrow>
         </md>
         while
         <md>
             <mrow>AO : OH_2 \amp = E_2O_2 : O_2R_2</mrow>
             <!-- Original: (β) -->
-            <mrow xml:id="quadrature-parabola-p14-eq-beta">\amp = (E_1O_2) : (F_1O_2) \tag{\beta};</mrow>
+            <mrow xml:id="quadrature-parabola-p14-eq-beta">\amp = (E_1O_2) : (F_1O_2) \tag{$\beta$};</mrow>
         </md>
         and, since <xref ref="quadrature-parabola-p14-eq-alpha" text="custom">(<m>\alpha</m>)</xref> and <xref ref="quadrature-parabola-p14-eq-beta" text="custom">(<m>\beta</m>)</xref> are simultaneously true, we have, by <xref ref="quadrature-parabola-prop-12-13" text="custom">Props. 12, 13</xref>,
         <md>
@@ -600,7 +600,7 @@
         or
         <!-- Original: (α) -->
         <md>
-            <mrow xml:id="quadrature-parabola-p16-eq-alpha">(\text{area of segment}) - \triangle FqQ \gt \tfrac{1}{3} \triangle EqQ \tag{\alpha}.</mrow>
+            <mrow xml:id="quadrature-parabola-p16-eq-alpha">(\text{area of segment}) - \triangle FqQ \gt \tfrac{1}{3} \triangle EqQ \tag{$\alpha$}.</mrow>
         </md>
     </p>
     <!-- page 245 (PDF 437) -->
@@ -609,7 +609,7 @@
         <md>
             <mrow>\triangle FqQ \amp = (FO_1 + R_1O_2 + D_1O_3 + \dots)</mrow>
             <!-- Original: (β) -->
-            <mrow xml:id="quadrature-parabola-p16-eq-beta">\amp = (FO_1 + F_1D_1 + F_2D_2 + \dots + F_{n-1}D_{n-1} + \triangle E_nR_nQ) \tag{\beta}.</mrow>
+            <mrow xml:id="quadrature-parabola-p16-eq-beta">\amp = (FO_1 + F_1D_1 + F_2D_2 + \dots + F_{n-1}D_{n-1} + \triangle E_nR_nQ) \tag{$\beta$}.</mrow>
         </md>
         But
         <md>

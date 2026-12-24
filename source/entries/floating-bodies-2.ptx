@@ -721,7 +721,7 @@
         Let <m>X + Y</m> be a straight line such that
         <md>
             <!-- Original: (α), the tag after a dotted leader -->
-            <mrow xml:id="floating-bodies-2-p8-eq-alpha">(\text{spec. gr. of solid}) : (\text{spec. gr. of fluid}) = (X + Y)^2 : am^2 \tag{\alpha},</mrow>
+            <mrow xml:id="floating-bodies-2-p8-eq-alpha">(\text{spec. gr. of solid}) : (\text{spec. gr. of fluid}) = (X + Y)^2 : am^2 \tag{$\alpha$},</mrow>
         </md>
         and suppose <m>X = 2Y</m>.
     </p>
@@ -747,7 +747,7 @@
         Measure <m>ob</m> along <m>oa</m> equal to <m>X</m>, and draw <m>bd</m> perpendicular to <m>ab</m> and of such length that
         <md>
             <!-- Original: (β), the tag after a dotted leader -->
-            <mrow xml:id="floating-bodies-2-p8-eq-beta">bd^2 = \tfrac{1}{2} co \,.\, ab \tag{\beta}.</mrow>
+            <mrow xml:id="floating-bodies-2-p8-eq-beta">bd^2 = \tfrac{1}{2} co \,.\, ab \tag{$\beta$}.</mrow>
         </md>
         Join <m>ad</m>.
     </p>
@@ -1047,7 +1047,7 @@
             Divide <m>AM</m> at <m>C</m> so that <m>AC = 2CM</m>, and measure <m>CK</m> along <m>CA</m> so that
             <md>
                 <!-- Original: (α), the tag after a dotted leader -->
-                <mrow xml:id="floating-bodies-2-p10-eq-alpha">AM : CK = 15 : 4 \tag{\alpha},</mrow>
+                <mrow xml:id="floating-bodies-2-p10-eq-alpha">AM : CK = 15 : 4 \tag{$\alpha$},</mrow>
             </md>
             whence, by the hypothesis, <m>CK > \frac{1}{2} p</m>.
         </p>
@@ -1096,7 +1096,7 @@
                 <mrow>\amp = CM + CK : AC - CK</mrow>
                 <mrow>\amp = \left(\tfrac{1}{3} + \tfrac{4}{15}\right) AM : \left(\tfrac{2}{3} - \tfrac{4}{15}\right) AM</mrow>
                 <!-- Original: (β), the tag after a dotted leader -->
-                <mrow xml:id="floating-bodies-2-p10-eq-beta">\amp = 9 : 6 \tag{\beta}</mrow>
+                <mrow xml:id="floating-bodies-2-p10-eq-beta">\amp = 9 : 6 \tag{$\beta$}</mrow>
                 <mrow>\amp = MA : AC.</mrow>
             </md>
             <!-- page 285 (PDF 477) -->

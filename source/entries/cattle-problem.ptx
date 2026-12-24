@@ -47,21 +47,21 @@
         <p>
             <em>First part.</em>
             <md>
-                <mrow xml:id="cattle-problem-eq-alpha">\text{(I)}\qquad W \amp = \left(\tfrac{1}{2} + \tfrac{1}{3}\right) X + Y \tag{\alpha},</mrow>
-                <mrow xml:id="cattle-problem-eq-beta">X \amp = \left(\tfrac{1}{4} + \tfrac{1}{5}\right) Z + Y \tag{\beta},</mrow>
-                <mrow xml:id="cattle-problem-eq-gamma">Z \amp = \left(\tfrac{1}{6} + \tfrac{1}{7}\right) W + Y \tag{\gamma},</mrow>
-                <mrow xml:id="cattle-problem-eq-delta">\text{(II)}\qquad w \amp = \left(\tfrac{1}{3} + \tfrac{1}{4}\right) (X + x) \tag{\delta},</mrow>
-                <mrow xml:id="cattle-problem-eq-epsilon">x \amp = \left(\tfrac{1}{4} + \tfrac{1}{5}\right) (Z + z) \tag{\epsilon},</mrow>
-                <mrow xml:id="cattle-problem-eq-zeta">z \amp = \left(\tfrac{1}{5} + \tfrac{1}{6}\right) (Y + y) \tag{\zeta},</mrow>
-                <mrow xml:id="cattle-problem-eq-eta">y \amp = \left(\tfrac{1}{6} + \tfrac{1}{7}\right) (W + w) \tag{\eta}.</mrow>
+                <mrow xml:id="cattle-problem-eq-alpha">\text{(I)}\qquad W \amp = \left(\tfrac{1}{2} + \tfrac{1}{3}\right) X + Y \tag{$\alpha$},</mrow>
+                <mrow xml:id="cattle-problem-eq-beta">X \amp = \left(\tfrac{1}{4} + \tfrac{1}{5}\right) Z + Y \tag{$\beta$},</mrow>
+                <mrow xml:id="cattle-problem-eq-gamma">Z \amp = \left(\tfrac{1}{6} + \tfrac{1}{7}\right) W + Y \tag{$\gamma$},</mrow>
+                <mrow xml:id="cattle-problem-eq-delta">\text{(II)}\qquad w \amp = \left(\tfrac{1}{3} + \tfrac{1}{4}\right) (X + x) \tag{$\delta$},</mrow>
+                <mrow xml:id="cattle-problem-eq-epsilon">x \amp = \left(\tfrac{1}{4} + \tfrac{1}{5}\right) (Z + z) \tag{$\epsilon$},</mrow>
+                <mrow xml:id="cattle-problem-eq-zeta">z \amp = \left(\tfrac{1}{5} + \tfrac{1}{6}\right) (Y + y) \tag{$\zeta$},</mrow>
+                <mrow xml:id="cattle-problem-eq-eta">y \amp = \left(\tfrac{1}{6} + \tfrac{1}{7}\right) (W + w) \tag{$\eta$}.</mrow>
             </md>
         </p>
 
         <p>
             <em>Second part.</em>
             <md>
-                <mrow xml:id="cattle-problem-eq-theta">W + X \amp = \text{a square} \tag{\theta},</mrow>
-                <mrow xml:id="cattle-problem-eq-iota">Y + Z \amp = \text{a triangular number} \tag{\iota}.</mrow>
+                <mrow xml:id="cattle-problem-eq-theta">W + X \amp = \text{a square} \tag{$\theta$},</mrow>
+                <mrow xml:id="cattle-problem-eq-iota">Y + Z \amp = \text{a triangular number} \tag{$\iota$}.</mrow>
             </md>
         </p>
 
@@ -118,7 +118,7 @@
             <xref ref="cattle-problem-eq-beta" text="custom"><m>(\beta)</m></xref> by 280,
             <xref ref="cattle-problem-eq-gamma" text="custom"><m>(\gamma)</m></xref> by 126, and add; thus
             <md>
-                <mrow xml:id="cattle-problem-eq-alpha-p">297W = 742Y, \quad\text{or}\quad 3^3\cdot 11W = 2\cdot 7\cdot 53Y \tag{\alpha'}.</mrow>
+                <mrow xml:id="cattle-problem-eq-alpha-p">297W = 742Y, \quad\text{or}\quad 3^3\cdot 11W = 2\cdot 7\cdot 53Y \tag{$\alpha'$}.</mrow>
             </md>
         </p>
 
@@ -126,9 +126,9 @@
             Then from <xref ref="cattle-problem-eq-gamma" text="custom"><m>(\gamma)</m></xref>
             and <xref ref="cattle-problem-eq-beta" text="custom"><m>(\beta)</m></xref> we obtain
             <md>
-                <mrow xml:id="cattle-problem-eq-beta-p">891Z \amp = 1580Y, \quad\text{or}\quad 3^4\cdot 11Z = 2^2\cdot 5\cdot 79Y \tag{\beta'},</mrow>
+                <mrow xml:id="cattle-problem-eq-beta-p">891Z \amp = 1580Y, \quad\text{or}\quad 3^4\cdot 11Z = 2^2\cdot 5\cdot 79Y \tag{$\beta'$},</mrow>
                 <intertext>and</intertext>
-                <mrow xml:id="cattle-problem-eq-gamma-p">99X \amp = 178Y, \quad\text{or}\quad 3^2\cdot 11X = 2\cdot 89Y \tag{\gamma'}.</mrow>
+                <mrow xml:id="cattle-problem-eq-gamma-p">99X \amp = 178Y, \quad\text{or}\quad 3^2\cdot 11X = 2\cdot 89Y \tag{$\gamma'$}.</mrow>
             </md>
         </p>
 
@@ -147,7 +147,7 @@
             <md>
                 <mrow>297\cdot 4657w \amp = 2402120Y,</mrow>
                 <intertext>or</intertext>
-                <mrow xml:id="cattle-problem-eq-delta-p">3^3\cdot 11\cdot 4657w \amp = 2^3\cdot 5\cdot 7\cdot 23\cdot 373Y \tag{\delta'}.</mrow>
+                <mrow xml:id="cattle-problem-eq-delta-p">3^3\cdot 11\cdot 4657w \amp = 2^3\cdot 5\cdot 7\cdot 23\cdot 373Y \tag{$\delta'$}.</mrow>
             </md>
         </p>
 
@@ -156,10 +156,10 @@
             <xref ref="cattle-problem-eq-zeta" text="custom"><m>(\zeta)</m></xref>,
             <xref ref="cattle-problem-eq-epsilon" text="custom"><m>(\epsilon)</m></xref>, we have
             <md>
-                <mrow xml:id="cattle-problem-eq-epsilon-p">3^2\cdot 11\cdot 4657y \amp = 13\cdot 46489Y \tag{\epsilon'},</mrow>
-                <mrow xml:id="cattle-problem-eq-zeta-p">3^3\cdot 4657z \amp = 2^2\cdot 5\cdot 7\cdot 761Y \tag{\zeta'},</mrow>
+                <mrow xml:id="cattle-problem-eq-epsilon-p">3^2\cdot 11\cdot 4657y \amp = 13\cdot 46489Y \tag{$\epsilon'$},</mrow>
+                <mrow xml:id="cattle-problem-eq-zeta-p">3^3\cdot 4657z \amp = 2^2\cdot 5\cdot 7\cdot 761Y \tag{$\zeta'$},</mrow>
                 <intertext>and</intertext>
-                <mrow xml:id="cattle-problem-eq-eta-p">3^2\cdot 11\cdot 4657x \amp = 2\cdot 17\cdot 15991Y \tag{\eta'}.</mrow>
+                <mrow xml:id="cattle-problem-eq-eta-p">3^2\cdot 11\cdot 4657x \amp = 2\cdot 17\cdot 15991Y \tag{$\eta'$}.</mrow>
             </md>
         </p>
 

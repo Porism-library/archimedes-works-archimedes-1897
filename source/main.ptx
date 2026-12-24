@@ -10,7 +10,17 @@
         <macros>
             \newcommand{\digitframe}[1]{\mathord{\langle}\overline{\underline{\,#1\,}}\mathord{\rangle}}
             \newcommand{\myriad}[1]{\overset{\text{#1}}{\mathrm{M}}}
+            \newcommand{\pgram}{\text{▱}}
         </macros>
+        <!-- Latin Modern, PreTeXt's PDF font, has no Greek letters for text.  CMU Serif is the -->
+        <!-- same design with them, so these lines set the PDF in it; it has no small capitals, -->
+        <!-- double prime or parallelogram sign, so those are supplied here.                    -->
+        <latex-image-preamble>
+            \setmainfont{CMU Serif}[SmallCapsFont={Latin Modern Roman Caps}, ItalicFeatures={SmallCapsFont={CMU Serif Italic}}]
+            \usepackage{newunicodechar}
+            \newunicodechar{▱}{\tikz[baseline=0pt,line width=0.4pt]\draw (0,0) -- (0.65em,0) -- (0.9em,0.55em) -- (0.25em,0.55em) -- cycle;}
+            \newunicodechar{″}{\ensuremath{{}^{\prime\prime}}}
+        </latex-image-preamble>
     </docinfo>
 
     <book xml:id="book-archimedes-works-archimedes-1897">

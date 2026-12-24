@@ -962,7 +962,7 @@
             <!-- page 73 (PDF 265) -->
             and produce <m>AH</m> to <m>K</m> so that
             <md>
-                <mrow xml:id="sphere-cylinder-2-dion-eq-alpha">AK^2 = FA \cdot AH. \tag{\alpha}</mrow>
+                <mrow xml:id="sphere-cylinder-2-dion-eq-alpha">AK^2 = FA \cdot AH. \tag{$\alpha$}</mrow>
             </md>
         </p>
         <p>
@@ -1025,7 +1025,7 @@
         <p>
             Therefore
             <md>
-                <mrow xml:id="sphere-cylinder-2-dion-eq-beta">c\,(AA'), FA : c\,(A'M), FM = CE : ED. \tag{\beta}</mrow>
+                <mrow xml:id="sphere-cylinder-2-dion-eq-beta">c\,(AA'), FA : c\,(A'M), FM = CE : ED. \tag{$\beta$}</mrow>
             </md>
         </p>
         <p>
@@ -1112,9 +1112,9 @@
             <em>Given a straight line <m>AA'</m>, its extremities <m>A</m>, <m>A'</m>, a ratio <m>C : D</m>, and another straight line as <m>AK</m>, to divide <m>AA'</m> at <m>M</m> and to find two points <m>H</m>, <m>H'</m> on <m>A'A</m> and <m>AA'</m> produced respectively so that the following relations may hold simultaneously,</em>
             <!-- The three lines are joined by a brace at the right, before the dotted leaders and the labels. -->
             <md>
-                <mrow xml:id="sphere-cylinder-2-diocles-eq-alpha">C : D \amp = HM : MH', \tag{\alpha}</mrow>
-                <mrow xml:id="sphere-cylinder-2-diocles-eq-beta">HA : AM \amp = AK : A'M, \tag{\beta}</mrow>
-                <mrow xml:id="sphere-cylinder-2-diocles-eq-gamma">H'A' : A'M \amp = AK : AM. \tag{\gamma}</mrow>
+                <mrow xml:id="sphere-cylinder-2-diocles-eq-alpha">C : D \amp = HM : MH', \tag{$\alpha$}</mrow>
+                <mrow xml:id="sphere-cylinder-2-diocles-eq-beta">HA : AM \amp = AK : A'M, \tag{$\beta$}</mrow>
+                <mrow xml:id="sphere-cylinder-2-diocles-eq-gamma">H'A' : A'M \amp = AK : AM. \tag{$\gamma$}</mrow>
             </md>
         </p>
     </paragraphs>
@@ -1162,7 +1162,7 @@
         <p>
             Then, since <m>FA + AM = HM</m>, <m>EA' + A'M = MH'</m>, we have
             <md>
-                <mrow xml:id="sphere-cylinder-2-diocles-eq-delta">HM \cdot MH' = RM \cdot MR'. \tag{\delta}</mrow>
+                <mrow xml:id="sphere-cylinder-2-diocles-eq-delta">HM \cdot MH' = RM \cdot MR'. \tag{$\delta$}</mrow>
             </md>
             (Thus, if <m>R</m> falls between <m>A</m> and <m>H</m>, <m>R'</m> falls on the side of <m>H'</m> remote from <m>A'</m>, and <em>vice versa</em>.)
         </p>
@@ -1345,17 +1345,17 @@
             </md>
             or
             <md>
-                <mrow>HM : MH' = C : D. \tag{\alpha}</mrow>
+                <mrow>HM : MH' = C : D. \tag{$\alpha$}</mrow>
             </md>
             Also
             <md>
                 <mrow>HA : AM \amp = FA : AM,</mrow>
-                <mrow>\amp = A'K' : A'M, \text{ by similar triangles}, \tag{\beta}</mrow>
+                <mrow>\amp = A'K' : A'M, \text{ by similar triangles}, \tag{$\beta$}</mrow>
             </md>
             and
             <md>
                 <mrow>H'A' : A'M \amp = EA' : A'M</mrow>
-                <mrow>\amp = AK : AM. \tag{\gamma}</mrow>
+                <mrow>\amp = AK : AM. \tag{$\gamma$}</mrow>
             </md>
         </p>
         <p>
