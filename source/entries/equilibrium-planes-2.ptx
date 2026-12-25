@@ -1,7 +1,1035 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: ON THE EQUILIBRIUM OF PLANES. / BOOK II. (followed by a short rule) -->
 <chapter xml:id="equilibrium-planes-2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On the equilibrium of planes, Book II</title>
+
+    <!-- page 203 (PDF 395) -->
+    <!-- Original: Proposition 1. -->
+    <proposition xml:id="equilibrium-planes-2-prop-1">
+        <statement>
+            <p>
+                If <m>P</m>, <m>P'</m> be two parabolic segments and <m>D</m>, <m>E</m> their centres of gravity respectively, the centre of gravity of the two segments taken together will be at a point <m>C</m> on <m>DE</m> determined by the relation<!-- Original: footnote *, its mark printed after "CD" at the end of the display below --><fn>This proposition is really a particular case of <xref ref="equilibrium-planes-1-prop-6-7" text="custom">Props. 6, 7 of Book I.</xref> and is therefore hardly necessary. As, however, Book II. relates exclusively to parabolic segments, Archimedes' object was perhaps to emphasize the fact that the magnitudes in <xref ref="equilibrium-planes-1-prop-6-7" text="custom">I. 6, 7</xref> might be parabolic segments as well as rectilinear figures. His procedure is to substitute for the segments rectangles of equal area, a substitution which is rendered possible by the results obtained in his separate treatise on the <pubtitle>Quadrature of the Parabola</pubtitle>.</fn>
+                <md>
+                    <mrow>P : P' = CE : CD.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
     <p>
-        Not yet transcribed (printed pages 203-220).
+        In the same straight line with <m>DE</m> measure <m>EH</m>, <m>EL</m> each equal to <m>DC</m>, and <m>DK</m> equal to <m>DH</m>; whence it follows at once that <m>DK = CE</m>, and also that <m>KC = CL</m>.
+    </p>
+
+    <figure xml:id="equilibrium-planes-2-fig-prop-1">
+        <caption/>
+        <image source="equilibrium-planes-2-figure-1" width="78%">
+            <description>
+                <p>Two parabolic segments, labelled <m>(P)</m> on the left and <m>(P')</m> on the right, each bounded by a straight base and an arc. A long horizontal rectangle <m>MO</m> crosses both segments; its upper left corner is <m>M</m> and its upper right corner <m>O</m>. A horizontal line through its middle runs from <m>K</m>, on the left side, to <m>L</m>, on the right side, with the points <m>D</m>, <m>H</m>, <m>C</m>, <m>E</m> marked on it from left to right; <m>D</m> lies inside the segment <m>(P)</m> and <m>E</m> inside <m>(P')</m>. An upright line through <m>H</m> divides the rectangle into a smaller left part and a larger right part, and meets the lower side at <m>N</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page 204 (PDF 396) -->
+    <p>
+        Apply a rectangle <m>MN</m> equal in area to the parabolic segment <m>P</m> to a base equal to <m>KH</m>, and place the rectangle so that <m>KH</m> bisects it, and is parallel to its base.
+    </p>
+
+    <p>
+        Then <m>D</m> is the centre of gravity of <m>MN</m>, since <m>KD = DH</m>.
+    </p>
+
+    <p>
+        Produce the sides of the rectangle which are parallel to <m>KH</m>, and complete the rectangle <m>NO</m> whose base is equal to <m>HL</m>. Then <m>E</m> is the centre of gravity of the rectangle <m>NO</m>.
+    </p>
+
+    <p>
+        Now
+        <md>
+            <mrow>(MN) : (NO) \amp = KH : HL</mrow>
+            <mrow>\amp = DH : EH</mrow>
+            <mrow>\amp = CE : CD</mrow>
+            <mrow>\amp = P : P'.</mrow>
+            <intertext>But</intertext>
+            <mrow>(MN) \amp = P.</mrow>
+            <intertext>Therefore</intertext>
+            <mrow>(NO) \amp = P'.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Also, since <m>C</m> is the middle point of <m>KL</m>, <m>C</m> is the centre of gravity of the whole parallelogram made up of the two parallelograms <m>(MN)</m>, <m>(NO)</m>, which are equal to, and have the same centres of gravity as, <m>P</m>, <m>P'</m> respectively.
+    </p>
+
+    <p>
+        Hence <m>C</m> is the centre of gravity of <m>P</m>, <m>P'</m> taken together.
+    </p>
+
+    <!-- Original: "Definition and lemmas preliminary to Proposition 2." in bold, after a short rule, set like the headings of the propositions -->
+    <definition xml:id="equilibrium-planes-2-definition">
+        <title>Definition and lemmas preliminary to Proposition 2</title>
+        <statement>
+            <p>
+                <lq/>If in a segment bounded by a straight line and a section of a right-angled cone [a parabola] a triangle be inscribed having the same base as the segment and equal height, if again triangles be inscribed in the remaining segments having the same bases as the segments and equal height, and if in the remaining segments triangles be inscribed in the same manner, let the resulting figure be said to be <term>inscribed in the recognised manner</term> (<foreign xml:lang="grc">γνωρίμως ἐγγράφεσθαι</foreign>) in the segment.
+            </p>
+            <!-- Original: the three properties, each beginning a line flush left with "(1)", "(2)", "(3)" -->
+            <p>
+                And it is plain
+                <ol marker="(1)">
+                    <li xml:id="equilibrium-planes-2-lemma-1">
+                        that <em>the lines joining the two angles of the figure so inscribed which are nearest to the vertex of the segment, and the next
+                        <!-- page 205 (PDF 397) -->
+                        pairs of angles in order, will be parallel to the base of the segment</em>,
+                    </li>
+                    <li xml:id="equilibrium-planes-2-lemma-2">
+                        that <em>the said lines will be bisected by the diameter of the segment</em>, and
+                    </li>
+                    <li xml:id="equilibrium-planes-2-lemma-3">
+                        that <em>they will cut the diameter in the proportions of the successive odd numbers, the number one having reference to</em> [<em>the length adjacent to</em>] <em>the vertex of the segment</em>.
+                    </li>
+                </ol>
+            </p>
+            <p>
+                And these properties will have to be proved in their proper places (<foreign xml:lang="grc">ἐν ταῖς τάξεσιν</foreign>).<rq/>
+            </p>
+        </statement>
+    </definition>
+
+    <p>
+        [The last words indicate an intention to give these propositions in their proper connexion with systematic proofs; but the intention does not appear to have been carried out, or at least we know of no lost work of Archimedes in which they could have appeared. The results can however be easily derived from propositions given in the <pubtitle>Quadrature of the Parabola</pubtitle> as follows.
+    </p>
+
+    <p xml:id="equilibrium-planes-2-lemma-1-proof">
+        (1) Let <m>BRQPApqrb</m> be a figure inscribed <sq>in the recognised manner</sq> in the parabolic segment <m>BAb</m> of which <m>Bb</m> is the base, <m>A</m> the vertex and <m>AO</m> the diameter.
+    </p>
+
+    <figure xml:id="equilibrium-planes-2-fig-lemmas">
+        <caption/>
+        <image source="equilibrium-planes-2-figure-2" width="41%">
+            <description>
+                <p>A parabolic segment with its base <m>Bb</m> running from <m>B</m>, at the top right, down to <m>b</m>, at the bottom, and its vertex <m>A</m> on the arc at the left. The points <m>R</m>, <m>Q</m>, <m>P</m> on the upper part of the arc and <m>p</m>, <m>q</m>, <m>r</m> on the lower part are joined to make the inscribed figure <m>BRQPApqrb</m>, with the chords from <m>A</m> to <m>B</m> and to <m>b</m> and the other chords of the construction drawn. The diameter <m>AO</m> runs from <m>A</m> to <m>O</m> on the base, passing through <m>V</m>, <m>W</m>, <m>X</m>. Lines parallel to <m>AO</m> run from the base points <m>G</m>, <m>F</m>, <m>E</m> above <m>O</m> to <m>R</m>, <m>Q</m>, <m>P</m>, and from <m>e</m>, <m>f</m>, <m>g</m> below <m>O</m> to <m>p</m>, <m>q</m>, <m>r</m>. Slanting lines through the figure join <m>R</m> and <m>r</m>, <m>Q</m> and <m>q</m>, <m>P</m> and <m>p</m>. <m>L</m> marks where <m>AB</m> crosses <m>RG</m>, and <m>l</m> where <m>Ab</m> crosses <m>rg</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Bisect each of the lines <m>BQ</m>, <m>BA</m>, <m>QA</m>, <m>Aq</m>, <m>Ab</m>, <m>qb</m>, and through the middle points draw lines parallel to <m>AO</m> meeting <m>Bb</m> in <m>G</m>, <m>F</m>, <m>E</m>, <m>e</m>, <m>f</m>, <m>g</m> respectively.
+    </p>
+
+    <!-- page 206 (PDF 398) -->
+    <p>
+        These lines will then pass through the vertices <m>R</m>, <m>Q</m>, <m>P</m>, <m>p</m>, <m>q</m>, <m>r</m> of the respective parabolic segments [<pubtitle>Quadrature of the Parabola</pubtitle>, <xref ref="quadrature-parabola-prop-18" text="custom">Prop. 18</xref>], i.e. through the angular points of the inscribed figure (since the triangles and segments are of equal height).
+    </p>
+
+    <p>
+        Also <m>BG = GF = FE = EO</m>, and <m>Oe = ef = fg = gb</m>. But <m>BO = Ob</m>, and therefore all the parts into which <m>Bb</m> is divided are equal.
+    </p>
+
+    <p>
+        If now <m>AB</m>, <m>RG</m> meet in <m>L</m>, and <m>Ab</m>, <m>rg</m> in <m>l</m>, we have
+        <md>
+            <mrow>BG : GL \amp = BO : OA, \text{ by parallels,}</mrow>
+            <mrow>\amp = bO : OA</mrow>
+            <mrow>\amp = bg : gl,</mrow>
+        </md>
+        whence <m>GL = gl</m>.
+    </p>
+
+    <p>
+        Again [<em>ibid.</em>, <xref ref="quadrature-parabola-prop-4" text="custom">Prop. 4</xref>]
+        <md>
+            <mrow>GL : LR \amp = BO : OG</mrow>
+            <mrow>\amp = bO : Og</mrow>
+            <mrow>\amp = gl : lr;</mrow>
+        </md>
+        and, since <m>GL = gl</m>, <m>LR = lr</m>.
+    </p>
+
+    <p>
+        Therefore <m>GR</m>, <m>gr</m> are equal as well as parallel.
+    </p>
+
+    <p>
+        Hence <m>GRrg</m> is a parallelogram, and <m>Rr</m> is parallel to <m>Bb</m>.
+    </p>
+
+    <p>
+        Similarly it may be shown that <m>Pp</m>, <m>Qq</m> are each parallel to <m>Bb</m>.
+    </p>
+
+    <p xml:id="equilibrium-planes-2-lemma-2-proof">
+        (2) Since <m>RGgr</m> is a parallelogram, and <m>RG</m>, <m>rg</m> are parallel to <m>AO</m>, while <m>GO = Og</m>, it follows that <m>Rr</m> is bisected by <m>AO</m>.
+    </p>
+
+    <p>
+        And similarly for <m>Pp</m>, <m>Qq</m>.
+    </p>
+
+    <p xml:id="equilibrium-planes-2-lemma-3-proof">
+        (3) Lastly, if <m>V</m>, <m>W</m>, <m>X</m> be the points of bisection of <m>Pp</m>, <m>Qq</m>, <m>Rr</m>,
+        <md>
+            <mrow>AV : AW : AX : AO \amp = PV^2 : QW^2 : RX^2 : BO^2</mrow>
+            <mrow>\amp = 1 : 4 : 9 : 16,</mrow>
+            <intertext>whence</intertext>
+            <mrow>AV : VW : WX : XO \amp = 1 : 3 : 5 : 7.]</mrow>
+        </md>
+    </p>
+
+    <!-- page 207 (PDF 399) -->
+    <!-- Original: Proposition 2. -->
+    <proposition xml:id="equilibrium-planes-2-prop-2">
+        <statement>
+            <p>
+                If a figure be <sq>inscribed in the recognised manner</sq> in a parabolic segment, the centre of gravity of the figure so inscribed will lie on the diameter of the segment.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        For, in the figure of the foregoing lemmas, the centre of gravity of the trapezium <m>BRrb</m> must lie on <m>XO</m>, that of the trapezium <m>RQqr</m> on <m>WX</m>, and so on, while the centre of gravity of the triangle <m>PAp</m> lies on <m>AV</m>.
+    </p>
+
+    <p>
+        Hence the centre of gravity of the whole figure lies on <m>AO</m>.
+    </p>
+
+    <!-- Original: Proposition 3. -->
+    <proposition xml:id="equilibrium-planes-2-prop-3">
+        <statement>
+            <p>
+                If <m>BAB'</m>, <m>bab'</m> be two similar parabolic segments whose diameters are <m>AO</m>, <m>ao</m> respectively, and if a figure be inscribed in each segment <sq>in the recognised manner,</sq> the number of sides in each figure being equal, the centres of gravity of the inscribed figures will divide <m>AO</m>, <m>ao</m> in the same ratio.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        [Archimedes enunciates this proposition as true of <em>similar</em> segments, but it is equally true of segments which are not similar, as the course of the proof will show.]
+    </p>
+
+    <p>
+        Suppose <m>BRQPAP'Q'R'B'</m>, <m>brqpap'q'r'b'</m> to be the two figures inscribed <sq>in the recognised manner.</sq> Join <m>PP'</m>, <m>QQ'</m>, <m>RR'</m> meeting <m>AO</m> in <m>L</m>, <m>M</m>, <m>N</m>, and <m>pp'</m>, <m>qq'</m>, <m>rr'</m> meeting <m>ao</m> in <m>l</m>, <m>m</m>, <m>n</m>.
+    </p>
+
+    <p>
+        Then [<xref ref="equilibrium-planes-2-lemma-3" text="custom">Lemma (3)</xref>]
+        <md>
+            <mrow>AL : LM : MN : NO</mrow>
+            <mrow>= 1 : 3 : 5 : 7</mrow>
+            <mrow>= al : lm : mn : no,</mrow>
+        </md>
+        so that <m>AO</m>, <m>ao</m> are divided in the same proportion.
+    </p>
+
+    <p>
+        Also, by reversing the proof of <xref ref="equilibrium-planes-2-lemma-3" text="custom">Lemma (3)</xref>, we see that
+        <md>
+            <mrow>PP' : pp' = QQ' : qq' = RR' : rr' = BB' : bb'.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Since then <m>RR' : BB' = rr' : bb'</m>, and these ratios respectively determine the proportion in which <m>NO</m>, <m>no</m> are divided
+        <!-- page 208 (PDF 400) -->
+        by the centres of gravity of the trapezia <m>BRR'B'</m>, <m>brr'b'</m> [<xref ref="equilibrium-planes-1-prop-15" text="custom">I. 15</xref>], it follows that the centres of gravity of the trapezia divide <m>NO</m>, <m>no</m> in the same ratio.
+    </p>
+
+    <figure xml:id="equilibrium-planes-2-fig-prop-3">
+        <caption/>
+        <image source="equilibrium-planes-2-figure-3" width="85%">
+            <description>
+                <p>Two parabolic segments side by side, a smaller one on the left lettered in italic lower case and a larger one on the right lettered in capitals, each with a figure inscribed in it. In the right-hand segment the base <m>BB'</m> runs from <m>B</m>, at the top right, down to <m>B'</m>, and the vertex <m>A</m> is on the arc at the left; the inscribed figure has the angular points <m>B</m>, <m>R</m>, <m>Q</m>, <m>P</m>, <m>A</m>, <m>P'</m>, <m>Q'</m>, <m>R'</m>, <m>B'</m>. The diameter <m>AO</m> is drawn to <m>O</m> on the base, and the lines <m>PP'</m>, <m>QQ'</m>, <m>RR'</m>, slanting parallel to the base, cross it at <m>L</m>, <m>M</m>, <m>N</m>. The left-hand segment is drawn in the same way with the letters <m>b</m>, <m>r</m>, <m>q</m>, <m>p</m>, <m>a</m>, <m>p'</m>, <m>q'</m>, <m>r'</m>, <m>b'</m>, its diameter <m>ao</m> crossed at <m>l</m>, <m>m</m>, <m>n</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Similarly the centres of gravity of the trapezia <m>RQQ'R'</m>, <m>rqq'r'</m> divide <m>MN</m>, <m>mn</m> in the same ratio respectively, and so on.
+    </p>
+
+    <p>
+        Lastly, the centres of gravity of the triangles <m>PAP'</m>, <m>pap'</m> divide <m>AL</m>, <m>al</m> respectively in the same ratio.
+    </p>
+
+    <p>
+        Moreover the corresponding trapezia and triangles are, each to each, in the same proportion (since their sides and heights are respectively proportional), while <m>AO</m>, <m>ao</m> are divided in the same proportion.
+    </p>
+
+    <p>
+        Therefore the centres of gravity of the complete inscribed figures divide <m>AO</m>, <m>ao</m> in the same proportion.
+    </p>
+
+    <!-- Original: Proposition 4. -->
+    <proposition xml:id="equilibrium-planes-2-prop-4">
+        <statement>
+            <p>
+                The centre of gravity of any parabolic segment cut off by a straight line lies on the diameter of the segment.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>BAB'</m> be a parabolic segment, <m>A</m> its vertex and <m>AO</m> its diameter.
+    </p>
+
+    <p>
+        Then, if the centre of gravity of the segment does not lie on <m>AO</m>, suppose it to be, if possible, the point <m>F</m>. Draw <m>FE</m> parallel to <m>AO</m> meeting <m>BB'</m> in <m>E</m>.
+    </p>
+
+    <!-- page 209 (PDF 401) -->
+    <p>
+        Inscribe in the segment the triangle <m>ABB'</m> having the same vertex and height as the segment, and take an area <m>S</m> such that
+        <md>
+            <mrow>\triangle ABB' : S = BE : EO.</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="equilibrium-planes-2-fig-prop-4">
+        <caption/>
+        <image source="equilibrium-planes-2-figure-4" width="53%">
+            <description>
+                <p>On the left, a parabolic segment with its base <m>BB'</m> running from <m>B</m>, at the top right, down to <m>B'</m>, and its vertex <m>A</m> on the arc at the left. The triangle <m>ABB'</m> and a figure of further chords are inscribed in it. The diameter <m>AO</m> runs from <m>A</m> to <m>O</m> on the base, with <m>H</m> on it. A line rises from <m>H</m> through <m>F</m> and <m>K</m> to <m>L</m>, above the segment; <m>FE</m> runs from <m>F</m> to <m>E</m> on the base, and <m>KB</m> from <m>K</m> to <m>B</m>, both parallel to <m>AO</m>. On the right, apart, a triangle labelled <m>S</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        We can then inscribe in the segment <sq>in the recognised manner</sq> a figure such that the segments of the parabola left over are together less than <m>S</m>. [For <xref ref="quadrature-parabola-prop-20" text="custom">Prop. 20</xref> of the <pubtitle>Quadrature of the Parabola</pubtitle> proves that, if in any segment the triangle with the same base and height be inscribed, the triangle is greater than half the segment; whence it appears that, each time that we increase the number of the sides of the figure inscribed <sq>in the recognised manner,</sq> we take away more than half of the remaining segments.]
+    </p>
+
+    <p>
+        Let the inscribed figure be drawn accordingly; its centre of gravity then lies on <m>AO</m> [<xref ref="equilibrium-planes-2-prop-2" text="custom">Prop. 2</xref>]. Let it be the point <m>H</m>.
+    </p>
+
+    <p>
+        Join <m>HF</m> and produce it to meet in <m>K</m> the line through <m>B</m> parallel to <m>AO</m>.
+    </p>
+
+    <p>
+        Then we have
+        <md>
+            <mrow>(\text{inscribed figure}) : (\text{remainder of segmt.}) \amp > \triangle ABB' : S</mrow>
+            <mrow>\amp > BE : EO</mrow>
+            <mrow>\amp > KF : FH.</mrow>
+        </md>
+        Suppose <m>L</m> taken on <m>HK</m> produced so that the former ratio is equal to the ratio <m>LF : FH</m>.
+    </p>
+
+    <!-- page 210 (PDF 402) -->
+    <p>
+        Then, since <m>H</m> is the centre of gravity of the inscribed figure, and <m>F</m> that of the segment, <m>L</m> must be the centre of gravity of all the segments taken together which form the remainder of the original segment. [<xref ref="equilibrium-planes-1-prop-8" text="custom">I. 8</xref>]
+    </p>
+
+    <p>
+        But this is impossible, since all these segments lie on one side of the line drawn through <m>L</m> parallel to <m>AO</m> [Cf. <xref ref="equilibrium-planes-1-post-7" text="custom"><em>Post.</em> 7</xref>].
+    </p>
+
+    <p>
+        Hence the centre of gravity of the segment cannot but lie on <m>AO</m>.
+    </p>
+
+    <!-- Original: Proposition 5. -->
+    <proposition xml:id="equilibrium-planes-2-prop-5">
+        <statement>
+            <p>
+                If in a parabolic segment a figure be inscribed <sq>in the recognised manner,</sq> the centre of gravity of the segment is nearer to the vertex of the segment than the centre of gravity of the inscribed figure is.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>BAB'</m> be the given segment, and <m>AO</m> its diameter. <em>First</em>, let <m>ABB'</m> be the <em>triangle</em> inscribed <sq>in the recognised manner.</sq>
+    </p>
+
+    <!-- The figure is set to the right of the next three paragraphs. -->
+    <figure xml:id="equilibrium-planes-2-fig-prop-5-first">
+        <caption/>
+        <image source="equilibrium-planes-2-figure-5" width="38%">
+            <description>
+                <p>A parabolic segment with its base <m>BB'</m> running from <m>B</m>, at the top right, down to <m>B'</m>, and its vertex <m>A</m> on the arc at the left, with the triangle <m>ABB'</m> inscribed. The diameter <m>AO</m> runs from <m>A</m> to <m>O</m> on the base, with <m>K</m>, <m>E</m>, <m>F</m> marked on it in that order from <m>A</m>. <m>D</m> and <m>D'</m> are the middle points of <m>AB</m> and <m>AB'</m>, and <m>DD'</m> crosses <m>AO</m> at <m>E</m>. Short lines <m>QD</m> and <m>Q'D'</m>, parallel to <m>AO</m>, run from the arc to <m>D</m> and <m>D'</m>; <m>H</m> lies on <m>QD</m> and <m>H'</m> on <m>Q'D'</m>, and <m>HH'</m> crosses <m>AO</m> at <m>K</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Divide <m>AO</m> in <m>F</m> so that <m>AF = 2FO</m>; <m>F</m> is then the centre of gravity of the triangle <m>ABB'</m>.
+    </p>
+
+    <p>
+        Bisect <m>AB</m>, <m>AB'</m> in <m>D</m>, <m>D'</m> respectively, and join <m>DD'</m> meeting <m>AO</m> in <m>E</m>. Draw <m>DQ</m>, <m>D'Q'</m> parallel to <m>OA</m> to meet the curve. <m>QD</m>, <m>Q'D'</m> will then be the diameters of the segments whose bases are <m>AB</m>, <m>AB'</m>, and the centres of gravity of those segments will lie respectively on <m>QD</m>, <m>Q'D'</m> [<xref ref="equilibrium-planes-2-prop-4" text="custom">Prop. 4</xref>]. Let them be <m>H</m>, <m>H'</m>, and join <m>HH'</m> meeting <m>AO</m> in <m>K</m>.
+    </p>
+
+    <p>
+        Now <m>QD</m>, <m>Q'D'</m> are equal<!-- Original: footnote * --><fn>This may either be inferred from <xref ref="equilibrium-planes-2-lemma-1" text="custom">Lemma (1)</xref> above (since <m>QQ'</m>, <m>DD'</m> are both parallel to <m>BB'</m>), or from <xref ref="quadrature-parabola-prop-19" text="custom">Prop. 19</xref> of the <pubtitle>Quadrature of the Parabola</pubtitle>, which applies equally to <m>Q</m> or <m>Q'</m>.</fn>, and therefore the segments of which they are the diameters are equal [<pubtitle>On Conoids and Spheroids</pubtitle>, <xref ref="conoids-spheroids-prop-3" text="custom">Prop. 3</xref>].
+    </p>
+
+    <!-- page 211 (PDF 403) -->
+    <p>
+        Also, since <m>QD</m>, <m>Q'D'</m> are parallel<!-- Original: footnote * --><fn>There is clearly some interpolation in the text here, which has the words <foreign xml:lang="grc">καὶ ἐπεὶ παραλληλόγραμμόν ἐστι τὸ ΘΖΗΙ</foreign>. It is not yet proved that <m>H'D'DH</m> is a <em>parallelogram</em>; this can only be inferred from the fact that <m>H</m>, <m>H'</m> divide <m>QD</m>, <m>Q'D'</m> respectively in the same ratio. But this latter property does not appear till <xref ref="equilibrium-planes-2-prop-7" text="custom">Prop. 7</xref>, and is then only enunciated of <em>similar</em> segments. The interpolation must have been made before Eutocius' time, because he has a note on the phrase, and explains it by gravely assuming that <m>H</m>, <m>H'</m> divide <m>QD</m>, <m>Q'D'</m> respectively in the same ratio.</fn>, and <m>DE = ED'</m>, <m>K</m> is the middle point of <m>HH'</m>.
+    </p>
+
+    <p>
+        Hence the centre of gravity of the equal segments <m>AQB</m>, <m>AQ'B'</m> taken together is <m>K</m>, where <m>K</m> lies between <m>E</m> and <m>A</m>. And the centre of gravity of the triangle <m>ABB'</m> is <m>F</m>.
+    </p>
+
+    <p>
+        It follows that the centre of gravity of the whole segment <m>BAB'</m> lies between <m>K</m> and <m>F</m>, and is therefore nearer to the vertex <m>A</m> than <m>F</m> is.
+    </p>
+
+    <p>
+        <em>Secondly</em>, take the <em>five-sided</em> figure <m>BQAQ'B'</m> inscribed <sq>in the recognised manner,</sq> <m>QD</m>, <m>Q'D'</m> being, as before, the diameters of the segments <m>AQB</m>, <m>AQ'B'</m>.
+    </p>
+
+    <p>
+        Then, by the first part of this proposition, the centre of gravity of the segment <m>AQB</m> (lying of course on <m>QD</m>) is nearer to <m>Q</m> than the centre of gravity of the triangle <m>AQB</m> is. Let the centre of gravity of the segment be <m>H</m>, and that of the triangle <m>I</m>.
+    </p>
+
+    <p>
+        Similarly let <m>H'</m> be the centre of gravity of the segment <m>AQ'B'</m>, and <m>I'</m> that of the triangle <m>AQ'B'</m>.
+    </p>
+
+    <!-- The figure is set to the right of the next two paragraphs. -->
+    <figure xml:id="equilibrium-planes-2-fig-prop-5-second">
+        <caption/>
+        <image source="equilibrium-planes-2-figure-6" width="37%">
+            <description>
+                <p>The parabolic segment <m>BAB'</m> of the previous figure, with the five-sided figure <m>BQAQ'B'</m> inscribed in it and the segments on <m>AQ</m>, <m>QB</m>, <m>AQ'</m>, <m>Q'B'</m> cut off by further chords. The diameter <m>AO</m> runs from <m>A</m> to <m>O</m> on the base, with <m>K</m>, <m>L</m>, <m>G</m>, <m>F'</m>, <m>F</m> marked on it in that order from <m>A</m>. Short lines <m>QD</m> and <m>Q'D'</m> parallel to <m>AO</m> carry the points <m>H</m>, <m>I</m> and <m>H'</m>, <m>I'</m>; two close parallel lines <m>HH'</m> and <m>II'</m> cross <m>AO</m> at <m>K</m> and <m>L</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        It follows that the centre of gravity of the two segments <m>AQB</m>, <m>AQ'B'</m> taken together is <m>K</m>, the middle point of <m>HH'</m>, and that of the two triangles <m>AQB</m>, <m>AQ'B'</m> is <m>L</m>, the middle point of <m>II'</m>.
+    </p>
+
+    <p>
+        If now the centre of gravity of the triangle <m>ABB'</m> be <m>F</m>, the centre of gravity of the whole segment <m>BAB'</m> (i.e. that of the triangle <m>ABB'</m> and the two segments <m>AQB</m>, <m>AQ'B'</m> taken together) is a point <m>G</m> on <m>KF</m> determined by the proportion
+        <md>
+            <mrow>(\text{sum of segments } AQB,\ AQ'B') : \triangle ABB' = FG : GK.</mrow>
+        </md>
+        [<xref ref="equilibrium-planes-1-prop-6-7" text="custom">I. 6, 7</xref>]
+    </p>
+
+    <!-- page 212 (PDF 404) -->
+    <p>
+        And the centre of gravity of the inscribed figure <m>BQAQ'B'</m> is a point <m>F'</m> on <m>LF</m> determined by the proportion
+        <md>
+            <mrow>(\triangle AQB + \triangle AQ'B') : \triangle ABB' = FF' : F'L.</mrow>
+        </md>
+        [<xref ref="equilibrium-planes-1-prop-6-7" text="custom">I. 6, 7</xref>]
+        [Hence
+        <md>
+            <mrow>FG : GK \amp > FF' : F'L,</mrow>
+            <intertext>or</intertext>
+            <mrow>GK : FG \amp \lt F'L : FF',</mrow>
+            <intertext>and, <em>componendo</em>,</intertext>
+            <mrow>FK : FG \amp \lt FL : FF', \text{ while } FK > FL.]</mrow>
+        </md>
+        Therefore <m>FG > FF'</m>, or <m>G</m> lies nearer than <m>F'</m> to the vertex <m>A</m>.
+    </p>
+
+    <p>
+        Using this last result, and proceeding in the same way, we can prove the proposition for <em>any</em> figure inscribed <sq>in the recognised manner.</sq>
+    </p>
+
+    <!-- Original: Proposition 6. -->
+    <proposition xml:id="equilibrium-planes-2-prop-6">
+        <statement>
+            <p>
+                Given a segment of a parabola cut off by a straight line, it is possible to inscribe in it <sq>in the recognised manner</sq> a figure such that the distance between the centres of gravity of the segment and of the inscribed figure is less than any assigned length.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let <m>BAB'</m> be the segment, <m>AO</m> its diameter, <m>G</m> its centre of gravity, and <m>ABB'</m> the triangle inscribed <sq>in the recognised manner.</sq>
+    </p>
+
+    <p>
+        Let <m>D</m> be the assigned length and <m>S</m> an area such that
+        <md>
+            <mrow>AG : D = \triangle ABB' : S.</mrow>
+        </md>
+    </p>
+
+    <p>
+        In the segment inscribe <sq>in the recognised manner</sq> a figure such that the sum of the segments left over is less than <m>S</m>. Let <m>F</m> be the centre of gravity of the inscribed figure.
+    </p>
+
+    <p>
+        We shall prove that <m>FG \lt D</m>.
+    </p>
+
+    <p>
+        For, if not, <m>FG</m> must be either equal to, or greater than, <m>D</m>.
+    </p>
+
+    <p>
+        And clearly
+        <md>
+            <mrow>(\text{inscribed fig.}) : (\text{sum of remaining segmts.})</mrow>
+            <mrow>> \triangle ABB' : S</mrow>
+            <mrow>> AG : D</mrow>
+            <mrow>> AG : FG, \text{ by hypothesis (since } FG \not\lt D).</mrow>
+        </md>
+    </p>
+
+    <!-- page 213 (PDF 405) -->
+    <p>
+        Let the first ratio be equal to the ratio <m>KG : FG</m> (where <m>K</m> lies on <m>GA</m> produced); and it follows that <m>K</m> is the centre of gravity of the small segments taken together. [<xref ref="equilibrium-planes-1-prop-8" text="custom">I. 8</xref>]
+    </p>
+
+    <figure xml:id="equilibrium-planes-2-fig-prop-6">
+        <caption/>
+        <image source="equilibrium-planes-2-figure-7" width="55%">
+            <description>
+                <p>On the left, a parabolic segment with its base <m>BB'</m> running from <m>B</m>, at the top right, down to <m>B'</m>, and its vertex <m>A</m> on the arc at the left, with the triangle <m>ABB'</m> and the chords <m>AQ</m>, <m>QB</m>, <m>AQ'</m>, <m>Q'B'</m> inscribed. The diameter <m>AO</m> is produced beyond <m>A</m> to <m>K</m>, and <m>G</m>, <m>F</m> are marked close together on it, <m>G</m> nearer to <m>A</m>. A line through <m>K</m> parallel to <m>BB'</m> is drawn only as a short stroke beyond <m>B'</m>. On the right, apart, a short upright line labelled <m>D</m> and a triangle labelled <m>S</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        But this is impossible, since the segments are all on the same side of a line drawn through <m>K</m> parallel to <m>BB'</m>.
+    </p>
+
+    <p>
+        Hence <m>FG</m> cannot but be less than <m>D</m>.
+    </p>
+
+    <!-- Original: Proposition 7. -->
+    <proposition xml:id="equilibrium-planes-2-prop-7">
+        <statement>
+            <p>
+                If there be two similar parabolic segments, their centres of gravity divide their diameters in the same ratio.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        [This proposition, though enunciated of <em>similar</em> segments only, like <xref ref="equilibrium-planes-2-prop-3" text="custom">Prop. 3</xref> on which it depends, is equally true of <em>any</em> segments. This fact did not escape Archimedes, who uses the proposition in its more general form for the proof of <xref ref="equilibrium-planes-2-prop-8" text="custom">Prop. 8</xref> immediately following.]
+    </p>
+
+    <p>
+        Let <m>BAB'</m>, <m>bab'</m> be the two similar segments, <m>AO</m>, <m>ao</m> their diameters, and <m>G</m>, <m>g</m> their centres of gravity respectively.
+    </p>
+
+    <p>
+        Then, if <m>G</m>, <m>g</m> do not divide <m>AO</m>, <m>ao</m> respectively in the same ratio, suppose <m>H</m> to be such a point on <m>AO</m> that
+        <md>
+            <mrow>AH : HO = ag : go;</mrow>
+        </md>
+        <!-- page 214 (PDF 406) -->
+        and inscribe in the segment <m>BAB'</m> <sq>in the recognised manner</sq> a figure such that, if <m>F</m> be its centre of gravity,
+        <md>
+            <mrow>GF \lt GH.</mrow>
+        </md>
+        [<xref ref="equilibrium-planes-2-prop-6" text="custom">Prop. 6</xref>]
+    </p>
+
+    <figure xml:id="equilibrium-planes-2-fig-prop-7">
+        <caption/>
+        <image source="equilibrium-planes-2-figure-8" width="61%">
+            <description>
+                <p>Two similar parabolic segments side by side, a larger one on the left lettered in capitals and a smaller one on the right lettered in italic lower case. In the left one the base <m>BB'</m> runs from <m>B</m>, at the top right, down to <m>B'</m>, the vertex <m>A</m> is on the arc at the left, and the figure <m>BQAQ'B'</m> is inscribed; the diameter <m>AO</m> carries the points <m>G</m>, <m>F</m>, <m>H</m> close together, in that order from <m>A</m>. The right one is drawn in the same way with the letters <m>b</m>, <m>q</m>, <m>a</m>, <m>q'</m>, <m>b'</m> and <m>o</m>, its diameter <m>ao</m> carrying the points <m>g</m>, <m>f</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Inscribe in the segment <m>bab'</m> <sq>in the recognised manner</sq> a similar figure; then, if <m>f</m> be the centre of gravity of this figure,
+        <md>
+            <mrow>ag \lt af.</mrow>
+        </md>
+        [<xref ref="equilibrium-planes-2-prop-5" text="custom">Prop. 5</xref>]
+        And, by <xref ref="equilibrium-planes-2-prop-3" text="custom">Prop. 3</xref>,
+        <md>
+            <mrow>af : fo \amp = AF : FO.</mrow>
+            <intertext>But</intertext>
+            <mrow>AF : FO \amp \lt AH : HO</mrow>
+            <mrow>\amp \lt ag : go, \text{ by hypothesis.}</mrow>
+            <intertext>Therefore</intertext>
+            <mrow>af : fo \amp \lt ag : go; \text{ which is impossible.}</mrow>
+        </md>
+    </p>
+
+    <p>
+        It follows that <m>G</m>, <m>g</m> cannot but divide <m>AO</m>, <m>ao</m> in the same ratio.
+    </p>
+
+    <!-- Original: Proposition 8. -->
+    <proposition xml:id="equilibrium-planes-2-prop-8">
+        <statement>
+            <p>
+                If <m>AO</m> be the diameter of a parabolic segment, and <m>G</m> its centre of gravity, then
+                <md>
+                    <mrow>AG = \tfrac{3}{2} GO.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Let the segment be <m>BAB'</m>. Inscribe the triangle <m>ABB'</m> <sq>in the recognised manner,</sq> and let <m>F</m> be its centre of gravity.
+    </p>
+
+    <p>
+        Bisect <m>AB</m>, <m>AB'</m> in <m>D</m>, <m>D'</m>, and draw <m>DQ</m>, <m>D'Q'</m> parallel to <m>OA</m> to meet the curve, so that <m>QD</m>, <m>Q'D'</m> are the diameters of the segments <m>AQB</m>, <m>AQ'B'</m> respectively.
+    </p>
+
+    <p>
+        Let <m>H</m>, <m>H'</m> be the centres of gravity of the segments <m>AQB</m>, <m>AQ'B'</m> respectively. Join <m>QQ'</m>, <m>HH'</m> meeting <m>AO</m> in <m>V</m>, <m>K</m> respectively.
+    </p>
+
+    <!-- page 215 (PDF 407) -->
+    <p>
+        <m>K</m> is then the centre of gravity of the two segments <m>AQB</m>, <m>AQ'B'</m> taken together.
+    </p>
+
+    <!-- The figure is set to the right of the next five paragraphs. -->
+    <figure xml:id="equilibrium-planes-2-fig-prop-8">
+        <caption/>
+        <image source="equilibrium-planes-2-figure-9" width="41%">
+            <description>
+                <p>A parabolic segment with its base <m>BB'</m> running from <m>B</m>, at the top right, down to <m>B'</m>, and its vertex <m>A</m> on the arc at the left, with the triangle <m>ABB'</m> inscribed. The diameter <m>AO</m> carries the points <m>V</m>, <m>L</m>, <m>K</m>, <m>G</m>, <m>F</m> in that order from <m>A</m>. Short lines <m>QD</m> and <m>Q'D'</m>, parallel to <m>AO</m>, run from the arc to the middle points <m>D</m>, <m>D'</m> of <m>AB</m>, <m>AB'</m>, with <m>H</m> on <m>QD</m> and <m>H'</m> on <m>Q'D'</m>. Three parallel slanting lines cross <m>AO</m>: <m>QQ'</m> at <m>V</m>, <m>HH'</m> at <m>K</m>, and <m>DD'</m> nearer to <m>O</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Now
+        <md>
+            <mrow>AG : GO = QH : HD,</mrow>
+        </md>
+        [<xref ref="equilibrium-planes-2-prop-7" text="custom">Prop. 7</xref>]
+        whence
+        <md>
+            <mrow>AO : OG = QD : HD.</mrow>
+        </md>
+        But <m>AO = 4QD</m> [as is easily proved by means of <xref ref="equilibrium-planes-2-lemma-3" text="custom">Lemma (3)</xref>, <xref ref="equilibrium-planes-2-lemma-3-proof" text="custom">p. 206</xref>].
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>OG \amp = 4HD;</mrow>
+            <intertext>and, by subtraction,</intertext>
+            <mrow>AG \amp = 4QH.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Also, by <xref ref="equilibrium-planes-2-lemma-2" text="custom">Lemma (2)</xref>, <m>QQ'</m> is parallel to <m>BB'</m> and therefore to <m>DD'</m>. It follows from <xref ref="equilibrium-planes-2-prop-7" text="custom">Prop. 7</xref> that <m>HH'</m> is also parallel to <m>QQ'</m> or <m>DD'</m>, and hence
+        <md>
+            <mrow>QH = VK.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>AG \amp = 4VK,</mrow>
+            <intertext>and</intertext>
+            <mrow>AV + KG \amp = 3VK.</mrow>
+        </md>
+        Measuring <m>VL</m> along <m>VK</m> so that <m>VL = \tfrac{1}{3} AV</m>, we have
+        <!-- Original: (1), after a row of dots -->
+        <md>
+            <mrow xml:id="equilibrium-planes-2-p8-eq-1">KG = 3LK \tag{1}.</mrow>
+        </md>
+        <!-- "[Lemma (3)]" is printed at the right of the first line of the next display. -->
+        Again
+        <md>
+            <mrow>AO \amp = 4AV</mrow>
+            <mrow>\amp = 3AL, \text{ since } AV = 3VL,</mrow>
+        </md>
+        [<xref ref="equilibrium-planes-2-lemma-3" text="custom">Lemma (3)</xref>]
+        whence
+        <!-- Original: (2), after a row of dots -->
+        <md>
+            <mrow xml:id="equilibrium-planes-2-p8-eq-2">AL = \tfrac{1}{3} AO = OF \tag{2}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Now, by <xref ref="equilibrium-planes-1-prop-6-7" text="custom">I. 6, 7</xref>,
+        <md>
+            <mrow>\triangle ABB' : (\text{sum of segmts. } AQB,\ AQ'B') = KG : GF,</mrow>
+        </md>
+        and
+        <md>
+            <mrow>\triangle ABB' = 3\,(\text{sum of segments } AQB,\ AQ'B')</mrow>
+        </md>
+        [since the segment <m>ABB'</m> is equal to <m>\tfrac{4}{3} \triangle ABB'</m> (<pubtitle>Quadrature of the Parabola</pubtitle>, <xref ref="quadrature-parabola-prop-17" text="custom">Props. 17</xref>, <xref ref="quadrature-parabola-prop-24" text="custom">24</xref>)].
+    </p>
+
+    <p>
+        Hence
+        <md>
+            <mrow>KG \amp = 3GF.</mrow>
+            <intertext>But</intertext>
+            <mrow>KG \amp = 3LK, \text{ from (1) above.}</mrow>
+            <intertext>Therefore</intertext>
+            <mrow>LF \amp = LK + KG + GF</mrow>
+            <mrow>\amp = 5GF.</mrow>
+        </md>
+    </p>
+
+    <!-- page 216 (PDF 408) -->
+    <p>
+        And, from <xref ref="equilibrium-planes-2-p8-eq-2" text="custom">(2)</xref>,
+        <md>
+            <mrow>LF = (AO - AL - OF) = \tfrac{1}{3} AO = OF.</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>OF \amp = 5GF,</mrow>
+            <intertext>and</intertext>
+            <mrow>OG \amp = 6GF.</mrow>
+            <intertext>But</intertext>
+            <mrow>AO \amp = 3OF = 15GF.</mrow>
+        </md>
+        Therefore, by subtraction,
+        <md>
+            <mrow>AG \amp = 9GF</mrow>
+            <mrow>\amp = \tfrac{3}{2} GO.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 9 (Lemma). -->
+    <proposition xml:id="equilibrium-planes-2-prop-9">
+        <title>Lemma</title>
+        <statement>
+            <p>
+                If <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> be four lines in continued proportion and in descending order of magnitude, and if
+                <md>
+                    <mrow>d : (a - d) = x : \tfrac{3}{5} (a - c),</mrow>
+                    <mrow>\text{and}\quad (2a + 4b + 6c + 3d) : (5a + 10b + 10c + 5d) = y : (a - c),</mrow>
+                </md>
+                it is required to prove that
+                <md>
+                    <mrow>x + y = \tfrac{2}{5} a.</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+
+    <!-- The figure is set in the margin to the right of the paragraph below. -->
+    <p>
+        [The following is the proof given by Archimedes, with the only difference that it is set out in algebraical instead of geometrical notation. This is done in the particular case simply in order to make the proof easier to follow. Archimedes exhibits his lines in the figure reproduced in the margin, but, now that it is possible to use algebraical notation, there is no advantage in using the figure and the more cumbrous notation which only obscures the course of the proof. The relation between Archimedes' figure and the letters used below is as follows;
+        <md>
+            <mrow>\mathrm{AB} = a,\ \Gamma\mathrm{B} = b,\ \Delta\mathrm{B} = c,\ \mathrm{EB} = d,\ \mathrm{ZH} = x,\ \mathrm{H}\Theta = y,\ \Delta\mathrm{O} = z.]</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="equilibrium-planes-2-fig-prop-9">
+        <caption/>
+        <image source="equilibrium-planes-2-figure-10" width="22%">
+            <description>
+                <p>Two upright straight lines lettered in Greek capitals. The longer, on the right, runs from <m>\mathrm{A}</m> at the top to <m>\mathrm{B}</m> at the bottom, with the points <m>\Gamma</m>, <m>\Delta</m>, <m>\mathrm{O}</m>, <m>\mathrm{E}</m> marked on it in that order downwards, <m>\mathrm{O}</m> and <m>\mathrm{E}</m> close together. The shorter, on the left, runs from <m>\Theta</m> at the top to <m>\mathrm{Z}</m> at the bottom, with <m>\mathrm{H}</m> marked on it a little below the middle.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        We have
+        <!-- Original: (1), after a row of dots -->
+        <md>
+            <mrow xml:id="equilibrium-planes-2-p9-eq-1">\frac{a}{b} = \frac{b}{c} = \frac{c}{d} \tag{1},</mrow>
+        </md>
+        whence
+        <md>
+            <mrow>\frac{a - b}{b} = \frac{b - c}{c} = \frac{c - d}{d},</mrow>
+        </md>
+        and therefore
+        <!-- Original: (2), after a row of dots -->
+        <md>
+            <mrow xml:id="equilibrium-planes-2-p9-eq-2">\frac{a - b}{b - c} = \frac{b - c}{c - d} = \frac{a}{b} = \frac{b}{c} = \frac{c}{d} \tag{2}.</mrow>
+        </md>
+        Now
+        <md>
+            <mrow>\frac{2\,(a + b)}{2c} = \frac{a + b}{c} = \frac{a + b}{b} \cdot \frac{b}{c} = \frac{a - c}{b - c} \cdot \frac{b - c}{c - d} = \frac{a - c}{c - d}.</mrow>
+        </md>
+    </p>
+
+    <!-- page 217 (PDF 409) -->
+    <p>
+        And, in like manner,
+        <md>
+            <mrow>\frac{b + c}{d} = \frac{b + c}{c} \cdot \frac{c}{d} = \frac{a - c}{c - d}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        It follows from the last two relations that
+        <!-- Original: (3), after a row of dots -->
+        <md>
+            <mrow xml:id="equilibrium-planes-2-p9-eq-3">\frac{a - c}{c - d} = \frac{2a + 3b + c}{2c + d} \tag{3}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Suppose <m>z</m> to be so taken that
+        <!-- Original: (4), after a row of dots -->
+        <md>
+            <mrow xml:id="equilibrium-planes-2-p9-eq-4">\frac{2a + 4b + 4c + 2d}{2c + d} = \frac{a - c}{z} \tag{4},</mrow>
+        </md>
+        so that <m>z \lt (c - d)</m>.
+    </p>
+
+    <p>
+        Therefore
+        <md>
+            <mrow>\frac{a - c + z}{a - c} = \frac{2a + 4b + 6c + 3d}{2\,(a + d) + 4\,(b + c)}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        And, by hypothesis,
+        <!-- The page shows a faint mark over the 0 of "10" in the numerator below: a speck, not a sign. -->
+        <md>
+            <mrow>\frac{a - c}{y} = \frac{5\,(a + d) + 10\,(b + c)}{2a + 4b + 6c + 3d},</mrow>
+        </md>
+        so that
+        <!-- Original: (5), after a row of dots -->
+        <md>
+            <mrow xml:id="equilibrium-planes-2-p9-eq-5">\frac{a - c + z}{y} = \frac{5\,(a + d) + 10\,(b + c)}{2\,(a + d) + 4\,(b + c)} = \frac{5}{2} \tag{5}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Again, dividing <xref ref="equilibrium-planes-2-p9-eq-3" text="custom">(3)</xref> by <xref ref="equilibrium-planes-2-p9-eq-4" text="custom">(4)</xref> crosswise, we obtain
+        <md>
+            <mrow>\frac{z}{c - d} = \frac{2a + 3b + c}{2\,(a + d) + 4\,(b + c)},</mrow>
+        </md>
+        whence
+        <!-- Original: (6), after a row of dots -->
+        <md>
+            <mrow xml:id="equilibrium-planes-2-p9-eq-6">\frac{c - d - z}{c - d} = \frac{b + 3c + 2d}{2\,(a + d) + 4\,(b + c)} \tag{6}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        But, by <xref ref="equilibrium-planes-2-p9-eq-2" text="custom">(2)</xref>,
+        <md>
+            <mrow>\frac{c - d}{d} = \frac{a - b}{b} = \frac{3\,(b - c)}{3c} = \frac{2\,(c - d)}{2d},</mrow>
+        </md>
+        so that
+        <!-- Original: (7), after a row of dots -->
+        <md>
+            <mrow xml:id="equilibrium-planes-2-p9-eq-7">\frac{c - d}{d} = \frac{(a - b) + 3\,(b - c) + 2\,(c - d)}{b + 3c + 2d} \tag{7}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Combining <xref ref="equilibrium-planes-2-p9-eq-6" text="custom">(6)</xref> and <xref ref="equilibrium-planes-2-p9-eq-7" text="custom">(7)</xref>, we have
+        <md>
+            <mrow>\frac{c - d - z}{d} = \frac{(a - b) + 3\,(b - c) + 2\,(c - d)}{2\,(a + d) + 4\,(b + c)},</mrow>
+        </md>
+        whence
+        <!-- Original: (8), after a row of dots -->
+        <md>
+            <mrow xml:id="equilibrium-planes-2-p9-eq-8">\frac{c - z}{d} = \frac{3a + 6b + 3c}{2\,(a + d) + 4\,(b + c)} \tag{8}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        And, since [by <xref ref="equilibrium-planes-2-p9-eq-1" text="custom">(1)</xref>]
+        <md>
+            <mrow>\frac{c - d}{c + d} = \frac{b - c}{b + c} = \frac{a - b}{a + b},</mrow>
+        </md>
+        <!-- page 218 (PDF 410) -->
+        we have
+        <md>
+            <mrow>\frac{c - d}{a - c} = \frac{c + d}{b + c + a + b},</mrow>
+        </md>
+        whence
+        <!-- Original: (9), after a row of dots -->
+        <md>
+            <mrow xml:id="equilibrium-planes-2-p9-eq-9">\frac{a - d}{a - c} = \frac{a + 2b + 2c + d}{a + 2b + c} = \frac{2\,(a + d) + 4\,(b + c)}{2\,(a + c) + 4b} \tag{9}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Thus
+        <md>
+            <mrow>\frac{a - d}{\tfrac{3}{5}\,(a - c)} = \frac{2\,(a + d) + 4\,(b + c)}{\tfrac{3}{5}\,\{2\,(a + c) + 4b\}},</mrow>
+        </md>
+        and therefore, by hypothesis,
+        <md>
+            <mrow>\frac{d}{x} = \frac{2\,(a + d) + 4\,(b + c)}{\tfrac{3}{5}\,\{2\,(a + c) + 4b\}}.</mrow>
+        </md>
+        But, by <xref ref="equilibrium-planes-2-p9-eq-8" text="custom">(8)</xref>,
+        <md>
+            <mrow>\frac{c - z}{d} = \frac{3a + 6b + 3c}{2\,(a + d) + 4\,(b + c)};</mrow>
+        </md>
+        and it follows, <em>ex aequali</em>, that
+        <md>
+            <mrow>\frac{c - z}{x} = \frac{3\,(a + c) + 6b}{\tfrac{3}{5}\,\{2\,(a + c) + 4b\}} = \frac{5}{3} \cdot \frac{3}{2} = \frac{5}{2}.</mrow>
+        </md>
+        And, by <xref ref="equilibrium-planes-2-p9-eq-5" text="custom">(5)</xref>,
+        <md>
+            <mrow>\frac{a - c + z}{y} = \frac{5}{2}.</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>\frac{5}{2} \amp = \frac{a}{x + y},</mrow>
+            <intertext>or</intertext>
+            <mrow>x + y \amp = \tfrac{2}{5} a.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Proposition 10. -->
+    <proposition xml:id="equilibrium-planes-2-prop-10">
+        <statement>
+            <p>
+                If <m>PP'B'B</m> be the portion of a parabola intercepted between two parallel chords <m>PP'</m>, <m>BB'</m> bisected respectively in <m>N</m>, <m>O</m> by the diameter <m>ANO</m> (<m>N</m> being nearer than <m>O</m> to <m>A</m>, the vertex of the segments), and if <m>NO</m> be divided into five equal parts of which <m>LM</m> is the middle one (<m>L</m> being nearer than <m>M</m> to <m>N</m>), then, if <m>G</m> be a point on <m>LM</m> such that
+                <md>
+                    <mrow>LG : GM = BO^2 \cdot (2PN + BO) : PN^2 \cdot (2BO + PN),</mrow>
+                </md>
+                <m>G</m> will be the centre of gravity of the area <m>PP'B'B</m>.
+            </p>
+        </statement>
+    </proposition>
+
+    <p>
+        Take a line <m>ao</m> equal to <m>AO</m>, and <m>an</m> on it equal to <m>AN</m>. Let <m>p</m>, <m>q</m> be points on the line <m>ao</m> such that
+        <!-- Original: (1) and (2), each after a row of dots -->
+        <md>
+            <mrow xml:id="equilibrium-planes-2-p10-eq-1">ao : aq \amp = aq : an \tag{1},</mrow>
+            <mrow xml:id="equilibrium-planes-2-p10-eq-2">ao : an \amp = aq : ap \tag{2},</mrow>
+        </md>
+        [whence <m>ao : aq = aq : an = an : ap</m>, or <m>ao</m>, <m>aq</m>, <m>an</m>, <m>ap</m> are lines in continued proportion and in descending order of magnitude].
+    </p>
+
+    <p>
+        Measure along <m>GA</m> a length <m>GF</m> such that
+        <!-- Original: (3), after a row of dots -->
+        <md>
+            <mrow xml:id="equilibrium-planes-2-p10-eq-3">op : ap = OL : GF \tag{3}.</mrow>
+        </md>
+    </p>
+
+    <!-- page 219 (PDF 411) -->
+    <p>
+        Then, since <m>PN</m>, <m>BO</m> are ordinates to <m>ANO</m>,
+        <!-- Original: (4) and (5), each after a row of dots -->
+        <md>
+            <mrow>BO^2 : PN^2 \amp = AO : AN</mrow>
+            <mrow>\amp = ao : an</mrow>
+            <mrow>\amp = ao^2 : aq^2, \text{ by (1)},</mrow>
+            <intertext>so that</intertext>
+            <mrow xml:id="equilibrium-planes-2-p10-eq-4">BO : PN \amp = ao : aq \tag{4},</mrow>
+            <intertext>and</intertext>
+            <mrow>BO^3 : PN^3 \amp = ao^3 : aq^3</mrow>
+            <mrow>\amp = (ao : aq) \cdot (aq : an) \cdot (an : ap)</mrow>
+            <mrow xml:id="equilibrium-planes-2-p10-eq-5">\amp = ao : ap \tag{5}.</mrow>
+        </md>
+    </p>
+
+    <figure xml:id="equilibrium-planes-2-fig-prop-10">
+        <caption/>
+        <image source="equilibrium-planes-2-figure-11" width="74%">
+            <description>
+                <p>On the left, a parabolic segment with its base <m>BB'</m> running from <m>B</m>, at the top right, down to <m>B'</m>, and its vertex <m>A</m> on the arc at the left. The chord <m>PP'</m>, parallel to <m>BB'</m>, cuts off the smaller segment <m>PAP'</m>. The diameter <m>AO</m> runs from <m>A</m> to <m>O</m>, the middle point of <m>BB'</m>, and crosses <m>PP'</m> at <m>N</m>; it carries the points <m>H</m>, <m>N</m>, <m>F</m>, <m>L</m>, <m>G</m>, <m>M</m> in that order from <m>A</m>, the last four close together. On the right, apart, a horizontal line <m>ao</m> with the points <m>p</m>, <m>n</m>, <m>q</m> marked on it in that order from <m>a</m>.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Thus
+        <md>
+            <mrow>(\text{segment } BAB') : (\text{segment } PAP')</mrow>
+            <mrow>= \triangle BAB' : \triangle PAP'</mrow>
+            <mrow>= BO^3 : PN^3</mrow>
+            <mrow>= ao : ap,</mrow>
+        </md>
+        whence
+        <!-- Original: (6), after a row of dots -->
+        <md>
+            <mrow>(\text{area } PP'B'B) : (\text{segment } PAP') \amp = op : ap</mrow>
+            <mrow>\amp = OL : GF, \text{ by (3)},</mrow>
+            <mrow xml:id="equilibrium-planes-2-p10-eq-6">\amp = \tfrac{3}{5} ON : GF \tag{6}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Now
+        <md>
+            <mrow>BO^2 \cdot (2PN + BO) : BO^3 \amp = (2PN + BO) : BO</mrow>
+            <mrow>\amp = (2aq + ao) : ao, \text{ by (4)},</mrow>
+            <mrow>BO^3 : PN^3 \amp = ao : ap, \text{ by (5)},</mrow>
+            <intertext>and</intertext>
+            <mrow>PN^3 : PN^2 \cdot (2BO + PN) \amp = PN : (2BO + PN)</mrow>
+            <mrow>\amp = aq : (2ao + aq), \text{ by (4)},</mrow>
+            <mrow>\amp = ap : (2an + ap), \text{ by (2)}.</mrow>
+        </md>
+    </p>
+
+    <!-- page 220 (PDF 412) -->
+    <p>
+        Hence, <em>ex aequali</em>,
+        <md>
+            <mrow>BO^2 \cdot (2PN + BO) : PN^2 \cdot (2BO + PN) = (2aq + ao) : (2an + ap),</mrow>
+        </md>
+        so that, by hypothesis,
+        <md>
+            <mrow>LG : GM = (2aq + ao) : (2an + ap).</mrow>
+        </md>
+        <em>Componendo</em>, and multiplying the antecedents by 5,
+        <md>
+            <mrow>ON : GM = \{5\,(ao + ap) + 10\,(aq + an)\} : (2an + ap).</mrow>
+        </md>
+        But
+        <md>
+            <mrow>ON : OM \amp = 5 : 2</mrow>
+            <mrow>\amp = \{5\,(ao + ap) + 10\,(aq + an)\} : \{2\,(ao + ap) + 4\,(aq + an)\}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        It follows that
+        <md>
+            <mrow>ON : OG = \{5\,(ao + ap) + 10\,(aq + an)\} : (2ao + 4aq + 6an + 3ap).</mrow>
+        </md>
+        Therefore
+        <md>
+            <mrow>(2ao + 4aq + 6an + 3ap) : \{5\,(ao + ap) + 10\,(aq + an)\} \amp = OG : ON</mrow>
+            <mrow>\amp = OG : on.</mrow>
+        </md>
+        And
+        <md>
+            <mrow>ap : (ao - ap) \amp = ap : op</mrow>
+            <mrow>\amp = GF : OL, \text{ by hypothesis,}</mrow>
+            <mrow>\amp = GF : \tfrac{3}{5} on,</mrow>
+        </md>
+        while <m>ao</m>, <m>aq</m>, <m>an</m>, <m>ap</m> are in continued proportion.
+    </p>
+
+    <p>
+        Therefore, by <xref ref="equilibrium-planes-2-prop-9" text="custom">Prop. 9</xref>,
+        <md>
+            <mrow>GF + OG = OF = \tfrac{2}{5} ao = \tfrac{2}{5} OA.</mrow>
+        </md>
+        Thus <m>F</m> is the centre of gravity of the segment <m>BAB'</m>. [<xref ref="equilibrium-planes-2-prop-8" text="custom">Prop. 8</xref>]
+    </p>
+
+    <p>
+        Let <m>H</m> be the centre of gravity of the segment <m>PAP'</m>, so that <m>AH = \tfrac{3}{5} AN</m>.
+    </p>
+
+    <p>
+        And, since
+        <md>
+            <mrow>AF \amp = \tfrac{3}{5} AO,</mrow>
+            <intertext>we have, by subtraction,</intertext>
+            <mrow>HF \amp = \tfrac{3}{5} ON.</mrow>
+        </md>
+        But, by <xref ref="equilibrium-planes-2-p10-eq-6" text="custom">(6)</xref> above,
+        <md>
+            <mrow>(\text{area } PP'B'B) : (\text{segment } PAP') \amp = \tfrac{3}{5} ON : GF</mrow>
+            <mrow>\amp = HF : FG.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Thus, since <m>F</m>, <m>H</m> are the centres of gravity of the segments <m>BAB'</m>, <m>PAP'</m> respectively, it follows [by <xref ref="equilibrium-planes-1-prop-6-7" text="custom">I. 6, 7</xref>] that <m>G</m> is the centre of gravity of the area <m>PP'B'B</m>.
     </p>
 </chapter>
