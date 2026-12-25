@@ -1,0 +1,10 @@
+entry: equilibrium-planes-2
+decisions:
+  - pdf_page: 397
+    where: "Definition and lemmas preliminary to Prop. 2, property (3)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "the page sets 'the length adjacent to' in italic inside upright square brackets; the words are now emphasised, with the brackets left outside the emphasis as printed"
+summary: "The single finding was confirmed on the scan: the bracketed words in lemma (3) on p. 205 are italic, and are now emphasised. Nothing else needed changing."
