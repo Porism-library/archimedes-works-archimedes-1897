@@ -51,7 +51,7 @@
         </p>
 
         <p>
-            It results from this that the application of areas is of much less frequent occurrence in Archimedes than in Apollonius. It is however used by the former in all but the most general form. The simplest form of <q>applying a rectangle</q> to a given straight line which shall be equal to a given area occurs e.g. in the proposition <xref ref="equilibrium-planes-2" text="custom">On the equilibrium of Planes</xref> II. 1<!-- XREF: On the equilibrium of planes, Book II, Prop. 1 (entry equilibrium-planes-2) -->; and the same mode of expression is used (as in Apollonius) for the property <m>y^2 = px</m> in the parabola, <m>px</m> being described in Archimedes' phrase as the rectangle <q>applied to</q> (<foreign xml:lang="grc">παραπίπτον παρά</foreign>) a line equal to <m>p</m> and <q>having at its width</q> (<foreign xml:lang="grc">πλάτος ἔχον</foreign>) the abscissa (<m>x</m>). Then in <xref ref="conoids-spheroids-prop-2" text="custom">Props. 2</xref>, <xref ref="conoids-spheroids-prop-25-26" text="custom">25</xref>, <xref ref="conoids-spheroids-prop-25-26" text="custom">26</xref>, <xref ref="conoids-spheroids-prop-27-30" text="custom">29</xref> of the book <xref ref="conoids-spheroids" text="custom">On Conoids and Spheroids</xref> we have the complete expression which is the equivalent of solving the equation
+            It results from this that the application of areas is of much less frequent occurrence in Archimedes than in Apollonius. It is however used by the former in all but the most general form. The simplest form of <q>applying a rectangle</q> to a given straight line which shall be equal to a given area occurs e.g. in the proposition <xref ref="equilibrium-planes-2" text="custom">On the equilibrium of Planes</xref> <xref ref="equilibrium-planes-2-prop-1" text="custom">II. 1</xref>; and the same mode of expression is used (as in Apollonius) for the property <m>y^2 = px</m> in the parabola, <m>px</m> being described in Archimedes' phrase as the rectangle <q>applied to</q> (<foreign xml:lang="grc">παραπίπτον παρά</foreign>) a line equal to <m>p</m> and <q>having at its width</q> (<foreign xml:lang="grc">πλάτος ἔχον</foreign>) the abscissa (<m>x</m>). Then in <xref ref="conoids-spheroids-prop-2" text="custom">Props. 2</xref>, <xref ref="conoids-spheroids-prop-25-26" text="custom">25</xref>, <xref ref="conoids-spheroids-prop-25-26" text="custom">26</xref>, <xref ref="conoids-spheroids-prop-27-30" text="custom">29</xref> of the book <xref ref="conoids-spheroids" text="custom">On Conoids and Spheroids</xref> we have the complete expression which is the equivalent of solving the equation
             <md>
                 <mrow>ax + x^2 = b^2,</mrow>
             </md>
@@ -92,7 +92,7 @@
         </p>
 
         <p>
-            1. A good example of a reduction in the order of a ratio after the manner just shown is furnished by <xref ref="equilibrium-planes-2" text="custom">On the equilibrium of Planes</xref> II. 10<!-- XREF: On the equilibrium of planes, Book II, Prop. 10 (entry equilibrium-planes-2) -->. Here Archimedes has a ratio which we will call <m>a^3/b^3</m>, where <m>a^2/b^2 = c/d</m>; and he reduces the ratio between cubes to a ratio between straight lines by taking two lines <m>x</m>, <m>y</m> such that
+            1. A good example of a reduction in the order of a ratio after the manner just shown is furnished by <xref ref="equilibrium-planes-2" text="custom">On the equilibrium of Planes</xref> <xref ref="equilibrium-planes-2-prop-10" text="custom">II. 10</xref>. Here Archimedes has a ratio which we will call <m>a^3/b^3</m>, where <m>a^2/b^2 = c/d</m>; and he reduces the ratio between cubes to a ratio between straight lines by taking two lines <m>x</m>, <m>y</m> such that
             <md>
                 <mrow>\frac{c}{x} = \frac{x}{d} = \frac{d}{y}.</mrow>
             </md>
@@ -128,7 +128,7 @@
         </p>
 
         <p>
-            Again the proposition <xref ref="equilibrium-planes-2" text="custom">On the equilibrium of Planes</xref> II. 9<!-- XREF: On the equilibrium of planes, Book II, Prop. 9 (entry equilibrium-planes-2) --> proves by the same method of proportions that, if <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m>, <m>x</m>, <m>y</m>, are straight lines satisfying the conditions
+            Again the proposition <xref ref="equilibrium-planes-2" text="custom">On the equilibrium of Planes</xref> <xref ref="equilibrium-planes-2-prop-9" text="custom">II. 9</xref> proves by the same method of proportions that, if <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m>, <m>x</m>, <m>y</m>, are straight lines satisfying the conditions
             <md>
                 <mrow>\left.\begin{array}{rc} \amp \dfrac{a}{b} = \dfrac{b}{c} = \dfrac{c}{d}, \quad (a \gt b \gt c \gt d) \\[2ex] \amp \dfrac{d}{a - d} = \dfrac{x}{\frac{3}{5}(a - c)}, \\[2ex] \text{and} \amp \dfrac{2a + 4b + 6c + 3d}{5a + 10b + 10c + 5d} = \dfrac{y}{a - c}, \end{array}\right\}</mrow>
             </md>
