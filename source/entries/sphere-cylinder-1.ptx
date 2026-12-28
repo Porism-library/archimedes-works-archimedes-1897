@@ -460,10 +460,9 @@
             <intertext>and</intertext>
             <mrow>(\text{surface } OEHC) + (\text{segment } EHC) \gt \triangle OEC.</mrow>
         </md>
-        Therefore
+        Therefore<fn xml:id="sphere-cylinder-1-corrected-1">The original prints <m>OAGHC</m>, an apparent misprint. It is the sum of the surfaces <m>OAGE</m> and <m>OEHC</m>.</fn>
         <md>
-            <!-- "OAGHC": so printed (for OAGEHC). -->
-            <mrow>(\text{surface } OAGHC) + (\text{segments } AGE,\ EHC) \amp</mrow>
+            <mrow>(\text{surface } OAGEHC) + (\text{segments } AGE,\ EHC) \amp</mrow>
             <mrow>\amp \gt \triangle OAE + \triangle OEC</mrow>
             <mrow>\amp \gt \triangle OAC, \textit{ a fortiori.}</mrow>
         </md>

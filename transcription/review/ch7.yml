@@ -1,3 +1,13 @@
 entry: ch7
-decisions: []
+decisions:
+  - pdf_page: 153
+    where: 'p. cxlix'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_0^b (ax - x^2),'
+    corrected: '\int_0^b (ax - x^2)\, dx,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only findings file present (findings-claude.yml) reports no findings, and a check of PDF 146 against the transcription found nothing wrong, so ch7.ptx is unchanged. No second reviewer's file and no findings-checks.yml were found."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

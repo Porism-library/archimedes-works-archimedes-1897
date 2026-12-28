@@ -43,4 +43,14 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints \"p. 42..\" with a doubled point. It is now kept as printed, with a comment saying so."
+  - pdf_page: 204
+    where: 'p. 12'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\text{surface } OAGHC)'
+    corrected: '(\text{surface } OAGEHC)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two real findings were fixed: four roman constructions had been set in italics as statements (now upright through em), and a doubled full stop in a footnote is now kept as printed. The four \"circumscribing\" checks were OCR artefacts: the word is printed correctly on the page. Nothing is left open."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

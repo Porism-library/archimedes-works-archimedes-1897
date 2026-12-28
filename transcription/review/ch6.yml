@@ -1,3 +1,22 @@
 entry: ch6
-decisions: []
+decisions:
+  - pdf_page: 130
+    where: 'p. cxxvi'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'if <m>b^2 c = \frac{4}{27}\, a^2</m>'
+    corrected: 'if <m>b^2 c = \frac{4}{27}\, a^3</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 130
+    where: 'p. cxxvi'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>b^2 c \lt \frac{4}{27}\, a^2</m>'
+    corrected: '<m>b^2 c \lt \frac{4}{27}\, a^3</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only reviewer (claude) reported no findings, and there is no checks file. A spot-check of p. cxxxii (PDF 136) against the scan (the ellipse and hyperbola, the elimination, (B) and the check that follows, plus the paragraph breaks) found it matching, so the transcription is unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

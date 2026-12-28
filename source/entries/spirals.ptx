@@ -1186,7 +1186,7 @@
     </p>
 
     <p>
-        Let the other lines dividing the angle <m>BOC</m> into equal parts meet the spiral in <m>P</m>, <m>Q</m>, and let <m>Or</m> meet it in <m>R</m>. With <m>O</m> as centre and radii <m>OB</m>, <m>OP</m>, <m>OQ</m>, <m>OR</m> respectively describe arcs of circles <m>Bp'</m>, <m>bBq'</m><!-- As printed: "bBq'"; the arc with radius OP is presumably meant, bPq'. -->, <m>pQr'</m>, <m>qRc'</m>, each meeting the adjacent radii as shown in the figure. In each case the arc in the <sq>forward</sq> direction from each point will fall within, and the arc in the <sq>backward</sq> direction outside, the spiral.
+        Let the other lines dividing the angle <m>BOC</m> into equal parts meet the spiral in <m>P</m>, <m>Q</m>, and let <m>Or</m> meet it in <m>R</m>. With <m>O</m> as centre and radii <m>OB</m>, <m>OP</m>, <m>OQ</m>, <m>OR</m> respectively describe arcs of circles <m>Bp'</m>, <m>bPq'</m><fn xml:id="spirals-corrected-1">The original prints <m>bBq'</m>, an apparent misprint. It is the arc of radius <m>OP</m>.</fn>, <m>pQr'</m>, <m>qRc'</m>, each meeting the adjacent radii as shown in the figure. In each case the arc in the <sq>forward</sq> direction from each point will fall within, and the arc in the <sq>backward</sq> direction outside, the spiral.
     </p>
 
     <!-- page 177 (PDF 369) -->
@@ -1281,7 +1281,7 @@
     </p>
 
     <p>
-        For, if not, <m>R_1</m> must be either greater or less than <m>C_1</m>.<!-- As printed: "C_1", not "1/3 C_1". -->
+        For, if not, <m>R_1</m> must be either greater or less than <m>\tfrac{1}{3} C_1</m><fn xml:id="spirals-corrected-2">The original prints <m>C_1</m>, an apparent misprint. The two cases that follow compare <m>R_1</m> with <m>\tfrac{1}{3} C_1</m>.</fn>.
     </p>
 
     <p>
