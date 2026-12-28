@@ -14,4 +14,14 @@ decisions:
     verdict: fixed
     cause: dropped
     note: "The page prints a bar over ͵θ in 'τϛ̄ . ͵θ̄ μορ.'; added \\overline to θ."
+  - pdf_page: 91
+    where: 'p. lxxxvii'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sqrt{3380929} = 1838^2'
+    corrected: '3380929 = 1838^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were confirmed on the scan and fixed. The bar over ͵θ in the footnote on PDF 74 was added. The 1,823 numeral on PDF 73 is now kept as printed, with no bar, and marked as a misprint."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -1,3 +1,22 @@
 entry: floating-bodies-2
-decisions: []
+decisions:
+  - pdf_page: 470
+    where: 'p. 278, Prop. 8'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '(\text{rest of solid})'
+    corrected: '(\text{whole solid})'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 489
+    where: 'p. 297, Prop. 10'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>BP_1q</m> are equal'
+    corrected: '<m>BP''q</m> are equal'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one findings file found (findings-claude.yml) reports no findings for PDF pages 455-492, so there was nothing to settle and the transcription is unchanged. No findings-codex.yml or findings-checks.yml was found. Bash was unavailable, so the folder could not be listed and ./scan could not be run, and no independent check against the scan was made."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

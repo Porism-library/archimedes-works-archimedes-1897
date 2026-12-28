@@ -547,12 +547,11 @@
             <!-- Original: heading of case (2), on a line of its own -->
 
             <p>
-                The usual process for extraction of the square root gave as the integral part of it 1838, and as the remainder 2685. As before, it was easy to see that the exact root was nearer to 1839 than to 1838, and that
+                The usual process for extraction of the square root gave as the integral part of it 1838, and as the remainder 2685. As before, it was easy to see that the exact root was nearer to 1839 than to 1838, and that<fn xml:id="ch4-corrected-1">The original prints <m>\sqrt{3380929}</m>, an apparent misprint. The square root is taken in the next step.</fn>
                 <md>
-                    <mrow>\sqrt{3380929} = 1838^2 + 2685 \amp = 1839^2 - 2 \,.\, 1838 - 1 + 2685</mrow>
+                    <mrow>3380929 = 1838^2 + 2685 \amp = 1839^2 - 2 \,.\, 1838 - 1 + 2685</mrow>
                     <mrow>\amp = 1839^2 - 992.</mrow>
                 </md>
-                <!-- As printed: the line begins with the root sign over 3380929, which the sense does not require. -->
                 The Archimedean formula then gave
                 <md>
                     <mrow>1839 - \frac{992}{2 \,.\, 1839} > \sqrt{3380929}.</mrow>

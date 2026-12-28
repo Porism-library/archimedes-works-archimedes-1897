@@ -7,4 +7,14 @@ decisions:
     verdict: fixed
     cause: paragraph
     note: "The line 'A, A′ are the points of contact ...' is set flush left after the display, as 'The proposition is merely ...' is on the same page, so it continues the paragraph of '3. Yet another instance ...'. The two paragraphs have been joined."
+  - pdf_page: 51
+    where: 'p. xlvii'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'having being proved'
+    corrected: 'having been proved'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "There was one finding, a paragraph break on PDF 48 after a display. The scan shows the text continuing flush left, so the break was removed. No other changes were made."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

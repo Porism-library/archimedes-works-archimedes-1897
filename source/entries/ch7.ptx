@@ -299,10 +299,9 @@
         <title>Volume of a segment of a spheroid</title>
 
         <p>
-            Archimedes does not here give the equivalent of the integration
+            Archimedes does not here give the equivalent of the integration<fn xml:id="ch7-corrected-1">The original prints the integral without <m>dx</m>, an apparent misprint.</fn>
             <md>
-                <!-- As printed: no dx (zoomed) -->
-                <mrow>\int_0^b (ax - x^2),</mrow>
+                <mrow>\int_0^b (ax - x^2)\, dx,</mrow>
             </md>
             presumably because, with his method, it would have required yet another lemma corresponding to that in which the results <xref ref="ch7-eq-beta" text="custom">(β)</xref> above are established.
         </p>
