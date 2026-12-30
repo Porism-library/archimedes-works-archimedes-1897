@@ -790,7 +790,7 @@
     </p>
 
     <p>
-        Now<fn xml:id="floating-bodies-2-corrected-1">The original prints (rest of solid), an apparent typo. The specific gravities are as the portion immersed is to the whole solid, as in Prop. 10.</fn>
+        Now<fn xml:id="floating-bodies-2-corrected-1">The original prints (rest of solid), an apparent typo for (whole solid). The specific gravities are as the portion immersed is to the whole solid, as in Prop. 10.</fn>
         <md>
             <mrow>(X + Y)^2 : am^2 \amp = (\text{spec. gr. of solid}) : (\text{spec. gr. of fluid})</mrow>
             <mrow>\amp = (\text{portion immersed}) : (\text{whole solid})</mrow>
@@ -1678,7 +1678,7 @@
             <md>
                 <mrow>PV = l = P'V',</mrow>
             </md>
-            and the segments <m>BPQ</m>, <m>BP'q</m> are equal<fn xml:id="floating-bodies-2-corrected-2">The original prints <m>BP_1q</m>, an apparent misprint. The figure and the line before have <m>P'</m>.</fn> and similar.
+            and the segments <m>BPQ</m>, <m>BP'q</m> are equal<fn xml:id="floating-bodies-2-corrected-2">The original prints <m>BP_1q</m>, an apparent misprint for <m>BP'q</m>. The figure and the line before have <m>P'</m>.</fn> and similar.
         </p>
 
         <p>
